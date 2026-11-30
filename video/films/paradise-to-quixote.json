@@ -1,0 +1,12 @@
+{
+  "question": "Every book mentions another book.",
+  "accent": "another",
+  "path": [
+    "f-scott-fitzgerald/this-side-of-paradise",
+    "james-joyce/a-portrait-of-the-artist-as-a-young-man",
+    "alexandre-dumas/the-count-of-monte-cristo",
+    "miguel-de-cervantes/don-quixote"
+  ],
+  "end": "bookjumpr.com",
+  "layout": "chain"
+}
