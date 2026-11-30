@@ -30,9 +30,13 @@ def _d(arr, close=True):
     return 'M' + ' L'.join('%.1f,%.1f' % (x, y) for x, y in arr) + ('Z' if close else '')
 
 
-def ink_path(pts, w=4.0, seed=0, closed=False, taper=(1, 1), wob=0.7, press=0.3, smooth=True):
+def ink_path(pts, w=4.0, seed=0, closed=False, taper=(1, 1), wob=0.35, press=0.25, smooth=True):
     """Point list -> filled polygon: Catmull-Rom, pressure swell, tapered ends, slight wobble."""
     rng = random.Random(seed)
+    if closed:
+        taper = (0, 0)
+        if not smooth:
+            pts = list(pts) + [pts[0]]
     c = catmull(pts, closed=closed) if smooth and len(pts) > 2 else np.array(
         [np.array(pts[i], float) + (np.array(pts[i + 1], float) - np.array(pts[i], float)) * k / 6
          for i in range(len(pts) - 1) for k in range(6)] + [np.array(pts[-1], float)])
@@ -79,9 +83,11 @@ class D:
         s.f, s.i, s.defs = [], [], []
         s._clip, s._seed, s._n = None, seed * 7919, 0
 
-    def _sd(s, seed):
-        s._n += 1
-        return s._seed + s._n if seed is None else s._seed + 100000 + seed
+    def _sd(s, seed, pts=None):
+        # stable: the same geometry always gets the same wobble, whatever was drawn before it
+        if seed is None:
+            seed = (hash(tuple((int(x) // 3, int(y) // 3) for x, y in pts)) & 0xfffff) if pts is not None else 0
+        return s._seed + 100000 + seed
 
     def _add(s, layer, el):
         if s._clip:
@@ -101,22 +107,18 @@ class D:
                 q.append(((x + x2) / 2 + rng.uniform(-jit, jit), (y + y2) / 2 + rng.uniform(-jit, jit)))
         return np.array(q)
 
-    def fill(s, pts, color, smooth=True, jit=1.0, seed=None, op=1.0, layer='f'):
-        arr = s._outline(pts, smooth, jit, s._sd(seed))
+    def fill(s, pts, color, smooth=True, jit=0.35, seed=None, op=1.0, layer='f'):
+        arr = s._outline(pts, smooth, jit, s._sd(seed, pts))
         s._add(layer, '<path d="%s" fill="%s"%s/>' % (_d(arr), color, '' if op >= 1 else ' fill-opacity="%.2f"' % op))
 
     def line(s, pts, w=4.0, color=INK, seed=None, op=1.0, layer='i', **k):
         s._add(layer, '<path d="%s" fill="%s"%s/>' % (
-            ink_path(pts, w, s._sd(seed), **k), color, '' if op >= 1 else ' fill-opacity="%.2f"' % op))
+            ink_path(pts, w, s._sd(seed, pts), **k), color, '' if op >= 1 else ' fill-opacity="%.2f"' % op))
 
-    def shape(s, pts, color, w=4.0, smooth=True, seed=None, ink=INK, jit=1.0):
-        sd = s._sd(seed)
+    def shape(s, pts, color, w=4.0, smooth=True, seed=None, ink=INK, jit=0.35):
+        sd = s._sd(seed, pts) - s._seed - 100000
         s.fill(pts, color, smooth, jit, seed=sd)
-        if smooth:
-            s.line(pts, w, ink, seed=sd, closed=True)
-        else:
-            for i in range(len(pts)):
-                s.line([pts[i], pts[(i + 1) % len(pts)]], w, ink, seed=sd + i, smooth=False, taper=(1, 1), press=0.2)
+        s.line(pts, w, ink, seed=sd, closed=True, smooth=smooth, press=0.18)
 
     def rect(s, x, y, w, h, color, **k):
         s.fill([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], color, smooth=False, **k)

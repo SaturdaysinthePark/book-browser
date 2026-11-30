@@ -1,4 +1,4 @@
-"""BookJumpr cartoon, test scene: one reader, one quote, one jump through the page.
+"""BookJumpr cartoon, test scene (v2): one reader, one quote, one fly-through into the next reader.
 
   python3 video/cartoon/film.py sheet                 design sheet  -> video/out/cartoon-sheet.png
   python3 video/cartoon/film.py contact               contact sheet -> video/out/cartoon-contact.png
@@ -6,14 +6,19 @@
   python3 video/cartoon/film.py render                the MP4       -> video/out/paradise-to-quixote-cartoon-test.mp4
 
 Titles and the quote come from video/films/paradise-to-quixote.data.js (node video/build-data.mjs).
+
+How motion stays smooth: faces are drawn from numbers and tweened (no swapping between drawings);
+every pose and camera move eases between keys; ink wobble is seeded by geometry, so a still line never
+changes; the one transition is a continuous camera move through the book's cover.
 """
-import sys, os, json, math, subprocess, shutil
+import sys, os, json, math, subprocess, shutil, functools
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
+import chars                                     # sets the softer skin before art draws anything
 from ink import D, Part, T, S, R, blit, INK, FINE
 import art
 from art import CREAM, RUST, ORANGE
@@ -26,18 +31,24 @@ DATA = json.loads(_s[_s.index('{'):_s.rindex('}') + 1])
 B0, B1, B2 = DATA['path'][0], DATA['path'][1], DATA['path'][2]
 QUOTE = DATA['hops'][0]['quote']
 F_SERIF = '/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf'
+F_SERIF_B = art.SERIF_B
 F_SERIF_BI = '/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf'
 F_SERIF_I = '/usr/share/fonts/truetype/crosextra/Caladea-Italic.ttf'
-F_CAP = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
-if not os.path.exists(F_SERIF_BI):
-    F_SERIF_BI = art.SERIF_B
 
-JUMP, LAND = 210, 256            # frames: the jump starts; scene 2 is fully in colour
-SHOTS = [(0, 36), (36, 90), (90, 210), (210, 300)]
+LIFT, PUSH, DOOR, ARRIVE = 168, 182, 214, 240     # he offers the book · push in · cover opens · we're through
+SHOTS = [(0, 100), (100, 200), (200, 300)]
+
+# the held book: open_book(pw=230, ph=320) has its front cover at local x 13..243, y -160..160
+CW, CH, CX0, CY0 = 230, 320, 13, -160
 
 
-# ---------------------------------------------------------------- helpers
+# ---------------------------------------------------------------- easing
 def sm(x):
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def smoo(x):
     x = min(1.0, max(0.0, x))
     return x * x * x * (x * (x * 6 - 15) + 10)
 
@@ -46,26 +57,29 @@ def lerp(a, b, k):
     return a + (b - a) * k
 
 
-def track(keys, f, over=0.22):
-    """Snap to each new key in one frame, then settle with a spring overshoot."""
-    cur, prev, f0 = keys[0][1], keys[0][1], 0
-    for kf, v in keys:
-        if kf <= f:
-            prev, cur, f0 = cur, v, kf
-    t = (f - f0) / FPS
-    return cur + (cur - prev) * over * math.exp(-t * 7) * math.cos(t * 19)
-
-
-def key(keys, f):
+def tween(keys, f, dur=10):
+    """Ease from each key's value to the next over `dur` frames, starting at that key's frame."""
     v = keys[0][1]
-    for kf, x in keys:
-        if kf <= f:
-            v = x
+    for kf, x in keys[1:]:
+        if f >= kf:
+            k = smoo((f - kf) / dur)
+            v = lerp(v, x, k) if not isinstance(v, dict) else chars.mix(v, x, k)
     return v
 
 
-def cam(cx, cy, z, rot=0.0):
-    return T(W / 2, H / 2) @ S(z) @ R(rot) @ T(-cx, -cy)
+def path(keys, f):
+    """Smooth path through (frame, value) keys: eases in and out of every key, no stops in between jumps."""
+    if f <= keys[0][0]:
+        return keys[0][1]
+    for (f0, a), (f1, b) in zip(keys, keys[1:]):
+        if f < f1:
+            k = smoo((f - f0) / (f1 - f0))
+            return tuple(lerp(a[i], b[i], k) for i in range(len(a)))
+    return keys[-1][1]
+
+
+def cam(cx, cy, z):
+    return T(W / 2, H / 2) @ S(z) @ T(-cx, -cy)
 
 
 def layer(C, cx, cy, p):
@@ -84,74 +98,303 @@ def img_part(im):
 P = {}
 
 
-def build(ink_too=True):
+def build():
     if P:
         return P
-    A_EX = ['neutral', 'blink', 'readL', 'readR', 'puzzled', 'sad', 'shock']
-    B_EX = ['readL', 'readR', 'blink', 'lookup', 'joy', 'shock']
-    for e in A_EX:
-        P['am_' + e] = Part(art.amory_head(e), 4)
     P['am_body'] = Part(art.amory_body(), 3)
     P['am_lap'] = Part(art.amory_lap(), 2)
     P['am_armL'] = Part(art.sleeve(flip=True), 3)
     P['am_armR'] = Part(art.sleeve(shaded=True), 3)
-    P['book1'] = Part(art.open_book(B1['t'], B1['a']), 4)
-    P['handL'] = Part(art.hand(flip=True, ring=False), 4)
-    P['handR'] = Part(art.hand(shaded=True, ring=True), 4)
+    P['book1'] = Part(art.open_book(B1['t'], B1['a'], with_cover=False), 4)
+    d = D(840, 1160, 20, 24, 3)
+    art.cover(d, 0, 0, 800, 1112, B1['t'], B1['a'], seed=3)
+    P['cover1'] = Part(d, 1.6)
+    P['handL'] = Part(chars.hand(flip=True), 4)
+    P['handR'] = Part(chars.hand(shaded=True), 4)
     P['s1_back'] = Part(art.set1_back(), 1.5)
     P['s1_mid'] = Part(art.set1_mid(), 1.5)
-    P['s1_fg'] = Part(art.set1_fg(), 1, blur=5)
+    P['s1_fg'] = Part(art.set1_fg(), 1, blur=4)
     P['curtain1'] = Part(art.curtain(), 2)
     P['smoke'] = Part(art.smoke(), 2, blur=1.2)
-    d = D(840, 1160, 20, 580, 3)
-    art.cover(d, 0, -556, 800, 1112, B1['t'], B1['a'], seed=3)
-    P['bigcover'] = Part(d, 1.5)
+    P['s2_back'] = Part(art.set2_back(), 1.5)
+    P['s2_table'] = Part(art.set2_table(), 1.5)
+    P['s2_fg'] = Part(art.set2_fg(), 1, blur=4)
+    P['curtain2'] = Part(art.curtain(h=860, seed=62), 2)
+    P['boy_body'] = Part(art.boy_body(), 3)
+    P['book2'] = Part(art.open_book(B2['t'], B2['a'], 180, 250, ragged=True, seed=4), 4)
+    P['bhandL'] = Part(chars.hand(flip=True, sleeve=art.DEEP, k=.8, seed=6), 4)
+    P['bhandR'] = Part(chars.hand(shaded=True, sleeve=art.BLUE, k=.8, seed=7), 4)
+    P['flame'] = Part(art.flame(), 3)
+    P['twinkle'] = Part(art.twinkle(), 3)
     P['page'] = Part(art.page(), 1)
-    P['lbook'] = Part(art.little_book(), 2)
-    d = D(40, 40, 20, 20, 1)
-    d.dot(0, 0, 9)
-    P['dot'] = Part(d, 2)
-    # scene 2, in colour and as ink only (the page redraws itself as the set before colour floods in)
-    two = {'s2_back': (art.set2_back(), 1.5, 0), 's2_table': (art.set2_table(), 1.5, 0), 's2_fg': (art.set2_fg(), 1, 5),
-           'curtain2': (art.curtain(h=860, seed=62), 2, 0), 'boy_body': (art.boy_body(), 3, 0),
-           'book2': (art.open_book(B2['t'], B2['a'], 180, 250, ragged=True, seed=4), 4, 0),
-           'bhandL': (art.hand(flip=True, sleeve=art.DEEP, k=.8, seed=6), 4, 0),
-           'bhandR': (art.hand(shaded=True, sleeve=art.BLUE, k=.8, seed=7), 4, 0),
-           'flame': (art.flame(), 3, 0), 'twinkle': (art.twinkle(), 3, 0)}
-    for e in B_EX:
-        two['boy_' + e] = (art.boy_head(e), 4, 0)
-    for k, (d, sc, bl) in two.items():
-        P[k] = Part(d, sc, blur=bl)
-        if ink_too:
-            P[k + '#i'] = Part(d, min(sc, 2), which='i', blur=bl)
-    # overlays
-    d = D(560, 150, 0, 0, 5)
-    pill = [(20, 8), (540, 8), (554, 30), (554, 120), (540, 142), (20, 142), (6, 120), (6, 30)]
-    d.shape(pill, CREAM, 3.4)
-    for i in range(4):
-        x = 43 + i * 130
-        for a, b in (((x, 28), (x + 62, 28)), ((x + 62, 28), (x + 62, 122)), ((x + 62, 122), (x, 122)), ((x, 122), (x, 28))):
-            d.line([a, b], 2, FINE, op=.3, smooth=False)
-    P['strip'] = Part(d, 2)
-    for i, b in enumerate(DATA['path']):
-        d = D(80, 120, 9, 13, 20 + i)
-        art.cover(d, 0, 0, 62, 94, b['t'], color=b['c'], small=True, seed=i)
-        P['mini%d' % i] = Part(d, 2)
-    d = D(16, 16, 8, 8, 2)
-    d.dot(0, 0, 4, RUST)
-    P['sdot'] = Part(d, 2)
-    P['card'] = img_part(quote_card())
     return P
 
 
-def quote_card():
-    """Cream card, ink lettering, the next book's title in rust, the source book beneath."""
-    cw, ch = 960, 330
-    d = D(cw, ch, 0, 0, 77)
-    d.shape([(14, 22), (cw - 16, 12), (cw - 10, ch - 24), (18, ch - 12)], CREAM, 4.5, smooth=False)
-    im = d.img(1)
-    dr = ImageDraw.Draw(im)
-    f1, f2 = ImageFont.truetype(F_SERIF, 54), ImageFont.truetype(F_SERIF_BI, 54)
+@functools.lru_cache(maxsize=64)
+def _head(who, key):
+    p = dict(zip(sorted(chars.BASE), key))
+    return Part((chars.amory_head if who == 'am' else chars.boy_head)(p), 2.6)
+
+
+def head(who, p):
+    # quantise so near-identical frames share a drawing; steps are far below a pixel
+    return _head(who, tuple(round(p[n], 2) for n in sorted(chars.BASE)))
+
+
+# ---------------------------------------------------------------- acting
+def reading_eyes(f, f0, period=34):
+    """Eyes run along a line left to right, then flick back (a 3-frame saccade)."""
+    t = (f - f0) % period
+    if t < period - 4:
+        return lerp(-.65, .65, t / (period - 4))
+    return lerp(.65, -.65, (t - (period - 4)) / 4)
+
+
+def blink(f, at):
+    for b in at:
+        if b <= f < b + 6:
+            return [1, .45, 0, 0, .5, 1][f - b]
+    return 1.0
+
+
+A_KEYS = [(0, chars.READ), (66, chars.PUZZLED), (98, chars.READ), (124, chars.GLUM), (156, chars.CURIOUS)]
+A_BLINK = [26, 92, 150, 196]
+
+
+def amory_face(f):
+    p = dict(tween(A_KEYS, f, 9))
+    if f < 66 or 98 <= f < 124:
+        p['px'] = reading_eyes(f, 0 if f < 66 else 98)
+    p['lid'] = min(p['lid'], blink(f, A_BLINK)) if blink(f, A_BLINK) < 1 else p['lid']
+    return p
+
+
+B_KEYS = [(0, chars.READ), (272, chars.LOOKUP), (284, chars.DELIGHT)]
+B_BLINK = [258, 292]
+
+
+def boy_face(f):
+    p = dict(tween(B_KEYS, f, 8))
+    if f < 272:
+        p['px'] = reading_eyes(f, 230, 30)
+    b = blink(f, B_BLINK)
+    if b < 1:
+        p['lid'] = min(p['lid'], b)
+    return p
+
+
+# ---------------------------------------------------------------- scene 1
+CAM1 = [(0, (540, 1010, .9)), (62, (540, 870, 1.32)), (150, (552, 880, 1.3)), (LIFT + 10, (560, 960, 1.22))]
+
+
+def book1_matrix(f):
+    """The held book's pose in world space. He lifts it toward us before we fly in."""
+    br = math.sin(f / 12.5)
+    turn = math.sin(math.pi * sm((f - 104) / 12)) if 104 <= f <= 116 else 0
+    lift = smoo((f - LIFT) / 16)
+    sag = sm((f - 124) / 24) * (1 - lift)
+    return (T(540, 1090 + 3 * br + 10 * sag - 70 * lift) @ R(1.2 * math.sin(f / 23) * (1 - lift) + 2.5 * turn)
+            @ S(1 + .1 * lift)), turn, sag, lift
+
+
+def cover_quad(M):
+    return [tuple((M @ np.array([x, y, 1.0]))[:2]) for x, y in
+            ((CX0, CY0), (CX0 + CW, CY0), (CX0 + CW, CY0 + CH), (CX0, CY0 + CH))]
+
+
+def camera1(f):
+    """Before the push: the scene's own camera. During it: aim at the cover and close in on it."""
+    cx, cy, z = path(CAM1, f)
+    if f < PUSH:
+        return cx, cy, z
+    Bk = book1_matrix(f)[0]
+    q = cover_quad(Bk)
+    tx, ty = sum(p[0] for p in q) / 4, sum(p[1] for p in q) / 4
+    k = smoo((f - PUSH) / (DOOR - PUSH))
+    cx, cy = lerp(cx, tx, k), lerp(cy, ty, k)
+    fill = 0.86 * W / (CW * 1.1)                    # the cover nearly fills the width at DOOR
+    z = math.exp(lerp(math.log(z), math.log(fill), k))
+    if f > DOOR:                                     # keep accelerating through the opened cover
+        z *= math.exp(((f - DOOR) / (ARRIVE - DOOR)) ** 2 * 1.35)
+    return cx, cy, z
+
+
+def scene1(f, fr):
+    cx, cy, z = camera1(f)
+    C = cam(cx, cy, z)
+    fr[:] = (86, 90, 158)
+    blit(fr, P['s1_back'], layer(C, cx, cy, .85))
+    blit(fr, P['curtain1'], layer(C, cx, cy, .85) @ T(318, 96) @ np.array(
+        [[1, .03 * math.sin(f / 21), 0], [0, 1, 0], [0, 0, 1.0]]))
+    blit(fr, P['s1_mid'], C)
+    for i in range(3):
+        ph = ((f + i * 34) % 100) / 100
+        blit(fr, P['smoke'], C @ T(1114 + 14 * math.sin(f / 13 + i * 2), 1228 - ph * 190) @ S(.7 + ph * .7),
+             alpha=math.sin(math.pi * ph) * .8)
+    Bk, turn, sag, lift = book1_matrix(f)
+    br = math.sin(f / 12.5)
+    tilt = tween([(0, 0.0), (66, 5.0), (98, -1.0), (124, 2.0), (156, -3.0)], f, 12)
+    nod = tween([(0, 6.0), (66, 0.0), (98, 6.0), (124, 14.0), (156, -6.0)], f, 12)
+    body = C @ T(540, 1300) @ S(1, 1 + .012 * br - .015 * sag)
+    blit(fr, P['am_body'], body)
+    blit(fr, P['am_lap'], C)
+    blit(fr, head('am', amory_face(f)), body @ T(0, -552 + nod + 1.5 * br) @ R(tilt + .5 * math.sin(f / 17)) @ S(1.2))
+    blit(fr, P['am_armL'], body @ T(-150, -432 + 8 * sag) @ R(1.0 * math.sin(f / 23) + 10 * lift))
+    blit(fr, P['am_armR'], body @ T(150, -432 + 8 * sag) @ R(1.0 * math.sin(f / 23) - 4 * turn - 10 * lift))
+    Mb = C @ Bk
+    blit(fr, P['book1'], Mb)
+    if f < DOOR:
+        blit(fr, P['cover1'], Mb @ T(CX0, CY0) @ S(CW / 800))
+    blit(fr, P['handL'], Mb @ T(-243, 44))
+    blit(fr, P['handR'], Mb @ T(243 + 26 * turn, 44 - 90 * turn) @ R(-14 * turn))
+    if f < PUSH + 6:
+        blit(fr, P['s1_fg'], layer(C, cx, cy, 1.25))
+    return C @ Bk
+
+
+# ---------------------------------------------------------------- scene 2
+def scene2(f, fr):
+    k = smoo((f - DOOR) / 56)
+    cx, cy, z = 540, lerp(1060, 1000, k), lerp(1.7, .96, k) + .035 * max(0, f - 270) / 30
+    C = cam(cx, cy, z)
+    fr[:] = (47, 85, 144)
+    blit(fr, P['s2_back'], layer(C, cx, cy, .85))
+    blit(fr, P['curtain2'], layer(C, cx, cy, .85) @ T(770, 100) @ np.array(
+        [[1, .03 * math.sin(f / 19), 0], [0, 1, 0], [0, 0, 1.0]]))
+    br = math.sin(f / 10.5)
+    tilt = tween([(0, -2.0), (272, 4.0), (284, -3.0)], f, 10)
+    nod = tween([(0, 10.0), (272, -10.0)], f, 10)
+    body = C @ T(540, 1250) @ S(1, 1 + .014 * br)
+    blit(fr, P['boy_body'], body)
+    blit(fr, head('boy', boy_face(f)), body @ T(0, -346 + nod + br) @ R(tilt + .6 * math.sin(f / 15)) @ S(1.05))
+    blit(fr, P['s2_table'], C)
+    fl = 1 + .07 * math.sin(f * .9) + .04 * math.sin(f * 1.7)
+    blit(fr, P['flame'], C @ T(180, 1056) @ S(1, fl))
+    turn = math.sin(math.pi * sm((f - 258) / 12)) if 258 <= f <= 270 else 0
+    low = smoo((f - 272) / 10)
+    bk = C @ T(540, 1112 + 2 * br + 24 * low) @ R(1.2 * math.sin(f / 19) - 3 * low + 2 * turn)
+    blit(fr, P['book2'], bk)
+    blit(fr, P['bhandL'], bk @ T(-193, 30))
+    blit(fr, P['bhandR'], bk @ T(193 + 20 * turn, 30 - 60 * turn) @ R(-12 * turn))
+    for i, (x, y) in enumerate(((1000, 1010), (730, 1120), (1064, 1150))):
+        s = max(0, math.sin(f / 6 + i * 2.1))
+        blit(fr, P['twinkle'], C @ T(x, y) @ R(f * 2 + i * 40) @ S(.25 + .7 * s), alpha=s)
+    blit(fr, P['s2_fg'], layer(C, cx, cy, 1.25))
+
+
+# ---------------------------------------------------------------- the fly-through
+def perspective_blit(frame, part, quad):
+    """Draw a whole part into a screen quad (corners TL, TR, BR, BL) with a true perspective warp."""
+    sc, im = part.level(max(math.dist(quad[0], quad[1]) / part.w, math.dist(quad[1], quad[2]) / part.h))
+    x0, y0 = max(0, int(min(p[0] for p in quad))), max(0, int(min(p[1] for p in quad)))
+    x1, y1 = min(W, int(math.ceil(max(p[0] for p in quad)))), min(H, int(math.ceil(max(p[1] for p in quad))))
+    if x1 - x0 < 2 or y1 - y0 < 2:
+        return
+    # the part's own rectangle (its drawing area) in image pixels
+    src = [(0, 0), (im.size[0], 0), (im.size[0], im.size[1]), (0, im.size[1])]
+    A, b = [], []
+    for (X_, Y_), (u, v) in zip([(p[0] - x0, p[1] - y0) for p in quad], src):
+        A.append([X_, Y_, 1, 0, 0, 0, -u * X_, -u * Y_]); b.append(u)
+        A.append([0, 0, 0, X_, Y_, 1, -v * X_, -v * Y_]); b.append(v)
+    co = np.linalg.solve(np.array(A, float), np.array(b, float))
+    t = np.asarray(im.transform((x1 - x0, y1 - y0), Image.PERSPECTIVE, tuple(co), Image.BICUBIC)).astype(np.uint16)
+    a = t[..., 3:4]
+    reg = frame[y0:y1, x0:x1].astype(np.uint16)
+    frame[y0:y1, x0:x1] = np.clip(t[..., :3] + reg * (255 - a) // 255, 0, 255).astype(np.uint8)
+
+
+def poly_mask(quad, feather=0.0):
+    m = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(m).polygon([tuple(p) for p in quad], fill=255)
+    if feather:
+        m = m.filter(ImageFilter.GaussianBlur(feather))
+    return np.asarray(m, np.float32)[..., None] / 255
+
+
+_yy, _xx = np.mgrid[0:H, 0:W]
+
+
+def compose(f):
+    fr = np.zeros((H, W, 3), np.uint8)
+    if f >= ARRIVE:
+        scene2(f, fr)
+        return fr
+    Mb = scene1(f, fr)
+    if f >= PUSH:                                    # the room falls away into shadow around the cover
+        q = cover_quad(Mb)
+        k = smoo((f - PUSH) / (DOOR - PUSH))
+        m = poly_mask(q, 40)
+        dark = np.array([30, 24, 52], np.float32)
+        fr[:] = (fr * (m + (1 - m) * (1 - .82 * k)) + dark * (1 - m) * .82 * k).astype(np.uint8)
+    if f < DOOR:
+        return fr
+    # behind the cover: the first page, then the next book's world through it
+    q = cover_quad(Mb)
+    inside = np.zeros_like(fr)
+    s2 = np.zeros_like(fr)
+    scene2(f, s2)
+    pg = np.empty_like(fr)
+    pg[:] = (243, 236, 220)
+    w = math.dist(q[0], q[1]) / CW
+    blit(pg, P['page'], T((q[0][0] + q[2][0]) / 2, (q[0][1] + q[2][1]) / 2) @ S(w * CW / 1500 * 1.0))
+    r = smoo((f - DOOR - 4) / 16) * 1500             # a soft iris opens from the page's centre
+    cxp, cyp = (q[0][0] + q[2][0]) / 2, (q[0][1] + q[2][1]) / 2
+    im = np.clip((r - np.hypot(_xx - cxp, _yy - cyp)) / 140, 0, 1)[..., None]
+    inside[:] = (pg * (1 - im) + s2 * im).astype(np.uint8)
+    m = poly_mask(q, 2)
+    fr[:] = (fr * (1 - m) + inside * m).astype(np.uint8)
+    # the cover swings open on its spine, toward us
+    th = math.radians(100 * smoo((f - DOOR) / 18))
+    if th < math.radians(88):
+        (lx, ty), (rx_, _), (_, by), _ = q
+        wv = rx_ - lx
+        fz = 1400.0
+
+        def pr(x, y, zz):
+            s = fz / (fz - zz)
+            return (cxp + (x - cxp) * s, cyp + (y - cyp) * s)
+        ex, ez = lx + wv * math.cos(th), wv * math.sin(th)
+        quad = [pr(lx, ty, 0), pr(ex, ty, ez), pr(ex, by, ez), pr(lx, by, 0)]
+        perspective_blit(fr, P['cover1'], quad)
+        shade = math.sin(th) * .5                    # it darkens as it turns from the light
+        if shade > .01:
+            m2 = poly_mask(quad)
+            fr[:] = (fr * (1 - m2 * shade)).astype(np.uint8)
+    return fr
+
+
+# ---------------------------------------------------------------- finishing
+_rng = np.random.default_rng(7)
+_mot = np.asarray(Image.fromarray((_rng.random((40, 24)) * 255).astype(np.uint8)).resize((W + 240, H + 240), Image.BICUBIC),
+                  np.float32) / 255 - .5
+_vig = 1 - .18 * (((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2) ** 1.2 / 2
+_GRAIN = [np.random.default_rng(1000 + i).normal(0, .011, (H, W)).astype(np.float32) for i in range(6)]
+
+
+def finish(fr, f):
+    im = Image.fromarray(fr).filter(ImageFilter.GaussianBlur(.55))
+    a = np.asarray(im, np.float32) / 255
+    bloom = np.asarray(im.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(7)).resize((W, H), Image.BILINEAR),
+                       np.float32) / 255
+    a = a + np.clip(bloom - .66, 0, 1) * .3
+    ox, oy = int(120 + 100 * math.sin(f / 120)), int(120 + 100 * math.cos(f / 95))
+    a *= (1 + .045 * _mot[oy:oy + H, ox:ox + W])[..., None]
+    a *= np.array([1.03, 1.0, .955], np.float32)
+    a = a * .95 + np.array([.06, .035, .03], np.float32)
+    a *= _vig[..., None]
+    a += _GRAIN[(f // 2) % 6][..., None]             # grain changes every other frame: film, not fizz
+    return (np.clip(a, 0, 1) * 255).astype(np.uint8)
+
+
+# ---------------------------------------------------------------- the one caption track: the quote
+QUOTE_IN, WORD = 26, 5                               # first word appears at frame 26, a new word every 5 frames
+QUOTE_OUT = LIFT + 4
+
+
+@functools.lru_cache(maxsize=1)
+def quote_layout():
+    cw = 960
+    f1, f2 = ImageFont.truetype(F_SERIF, 56), ImageFont.truetype(F_SERIF_BI, 56)
     q = QUOTE
     i = q.find(B1['t'])
     j = i + len(B1['t'])
@@ -169,249 +412,67 @@ def quote_card():
         cur.append((w, hot, wd))
         x += wd
     lines.append((cur, x))
-    y = 50 + (3 - len(lines)) * 30
+    return cw, lines, f1, f2
+
+
+@functools.lru_cache(maxsize=64)
+def quote_card(nw):
+    cw, lines, f1, f2 = quote_layout()
+    ch = 120 + 70 * len(lines)
+    d = D(cw, ch, 0, 0, 77)
+    d.shape([(14, 18), (cw - 14, 12), (cw - 10, ch - 18), (16, ch - 12)], CREAM, 4.0, smooth=False, seed=1)
+    im = d.img(1)
+    dr = ImageDraw.Draw(im)
+    y, n = 40, 0
     for ln, wd in lines:
         x = (cw - wd) / 2
         for w, hot, ww in ln:
-            dr.text((x, y), w, font=f2 if hot else f1, fill=RUST if hot else INK)
+            if n < nw:
+                dr.text((x, y), w, font=f2 if hot else f1, fill=RUST if hot else INK)
+            n += 1
             x += ww
-        y += 66
-    f3 = ImageFont.truetype(art.SERIF_B, 30)
-    f4 = ImageFont.truetype(F_SERIF_I, 30)
+        y += 70
+    f3, f4 = ImageFont.truetype(F_SERIF_B, 30), ImageFont.truetype(F_SERIF_I, 30)
     a, b = B0['t'].upper(), '  ·  ' + B0['a']
     tw = f3.getlength(a) + f4.getlength(b)
-    dr.text(((cw - tw) / 2, ch - 82), a, font=f3, fill=FINE)
-    dr.text(((cw - tw) / 2 + f3.getlength(a), ch - 82), b, font=f4, fill=FINE)
-    return im
+    dr.text(((cw - tw) / 2, ch - 64), a, font=f3, fill=FINE)
+    dr.text(((cw - tw) / 2 + f3.getlength(a), ch - 64), b, font=f4, fill=FINE)
+    return img_part(im)
 
 
-# ---------------------------------------------------------------- scene 1
-A_EXPR = [(0, 'readL'), (9, 'readR'), (18, 'readL'), (24, 'blink'), (27, 'readR'), (36, 'readL'), (45, 'readR'),
-          (54, 'puzzled'), (64, 'blink'), (67, 'puzzled'), (74, 'readL'), (82, 'readR'), (90, 'puzzled'), (104, 'readL'),
-          (113, 'readR'), (122, 'sad'), (140, 'blink'), (143, 'sad'), (158, 'neutral'), (170, 'blink'), (173, 'sad'),
-          (188, 'readL'), (196, 'puzzled'), (JUMP, 'shock')]
-A_POSE = {'readL': (-2, 6), 'readR': (2, 6), 'blink': (0, 6), 'puzzled': (7, 0), 'sad': (-4, 16), 'neutral': (0, -4),
-          'shock': (9, -30)}
-CAM1 = [(0, (540, 1010, .86), (540, 992, .93)), (36, (540, 585, 1.9), (546, 580, 2.04)),
-        (90, (540, 962, 1.1), (552, 958, 1.17)), (150, (552, 958, 1.17), (524, 962, 1.2))]
-
-
-def cam_pose(segs, f, end):
-    def at(i, f):
-        f0, a, b = segs[i]
-        f1 = segs[i + 1][0] if i + 1 < len(segs) else end
-        k = (f - f0) / max(1, f1 - f0)
-        return [lerp(a[n], b[n], k) for n in range(3)]
-    i = max(n for n in range(len(segs)) if segs[n][0] <= f)
-    p = at(i, f)
-    if i and f - segs[i][0] < 5:                    # a 5-frame whip between framings instead of a cut
-        q = at(i - 1, f)
-        k = sm((f - segs[i][0] + 1) / 5)
-        p = [lerp(q[n], p[n], k) for n in range(3)]
-    return p
-
-
-def scene1(f, fr):
-    cx, cy, z = cam_pose(CAM1, min(f, JUMP + 8), JUMP)
-    j = f - JUMP
-    if j >= 0:
-        cx += 6 * math.sin(j * 2.1) * math.exp(-j / 5)
-        z *= 1 + .05 * sm(j / 8)
-    C = cam(cx, cy, z)
-    back = np.empty_like(fr)
-    back[:] = (86, 90, 158)
-    blit(back, P['s1_back'], layer(C, cx, cy, .85))
-    blit(back, P['curtain1'], layer(C, cx, cy, .85) @ T(318, 96) @ np.array(
-        [[1, .035 * math.sin(f / 21), 0], [0, 1, 0], [0, 0, 1.0]]))
-    blit(back, P['s1_mid'], C)
-    for i in range(3):                              # cigarette smoke, always rising
-        ph = ((f + i * 34) % 100) / 100
-        blit(back, P['smoke'], C @ T(1114 + 14 * math.sin(f / 13 + i * 2), 1228 - ph * 190) @ S(.7 + ph * .7),
-             alpha=math.sin(math.pi * ph) * .85)
-    if z > 1.5:                                     # defocus the set behind a close-up
-        back = np.asarray(Image.fromarray(back).filter(ImageFilter.GaussianBlur((z - 1.2) * 5)))
-    fr[:] = back
-    ex = key(A_EXPR, f)
-    rot = track([(k, A_POSE[e][0]) for k, e in A_EXPR], f)
-    dy = track([(k, A_POSE[e][1]) for k, e in A_EXPR], f)
-    br = math.sin(f / 12.5)
-    sag = sm((f - 122) / 40) * (1 - sm((f - 186) / 10))
-    sh = sm(j / 2) if j >= 0 else 0                 # shock: thrown back, hands off the book
-    shs = track([(0, 0), (JUMP, 1)], f, .35) if j >= 0 else 0
-    body = C @ T(540, 1300) @ R(-3.5 * shs) @ S(1, 1 + .012 * br - .02 * sag + .03 * shs)
-    blit(fr, P['am_body'], body)
-    blit(fr, P['am_lap'], C)
-    blit(fr, P['am_' + ex], body @ T(0, -552 + dy) @ R(rot + .6 * math.sin(f / 17)))
-    turn = math.sin(math.pi * sm((f - 44) / 10)) if 44 <= f <= 54 else 0      # a page turn
-    tremble = (2.5 * math.sin(f * 2.3) if 196 <= f < JUMP else 0)
-    bk = T(540, 1090 + 3 * br + 12 * sag) @ R(1.4 * math.sin(f / 23) + 3 * turn + tremble)
-    blit(fr, P['am_armL'], body @ T(-150, -432 + 8 * sag) @ R(1.2 * math.sin(f / 23) + 38 * shs))
-    blit(fr, P['am_armR'], body @ T(150, -432 + 8 * sag) @ R(1.2 * math.sin(f / 23) - 5 * turn - 38 * shs))
-    Mb = C @ bk
-    if j >= 0:                                      # the book turns to face us: its front cover fills the frame
-        k = sm(j / 6)
-        Mb = Mb * (1 - k) + (T(540, 980) @ S(800 / 230) @ T(-128, 0)) * k
-    if j < 6:
-        blit(fr, P['book1'], Mb)
-    hl = C @ bk @ T(-243, 44) if j < 0 else C @ T(540 - 243 - 170 * shs, 1134 - 150 * shs) @ R(-40 * shs)
-    hr = C @ bk @ T(243 + 30 * turn, 44 - 110 * turn) @ R(-18 * turn) if j < 0 else \
-        C @ T(540 + 243 + 170 * shs, 1134 - 150 * shs) @ R(40 * shs)
-    blit(fr, P['handL'], hl)
-    blit(fr, P['handR'], hr)
-    blit(fr, P['s1_fg'], layer(C, cx, cy, 1.25))
-
-
-# ---------------------------------------------------------------- scene 2
-B_EXPR = [(0, 'readL'), (250, 'readR'), (258, 'readL'), (264, 'readR'), (270, 'lookup'), (282, 'blink'), (285, 'lookup'),
-          (292, 'joy')]
-B_POSE = {'readL': (-3, 10), 'readR': (2, 10), 'blink': (0, -6), 'lookup': (3, -8), 'joy': (-5, -12)}
-
-
-def scene2(f, fr, ink=False):
-    sfx = '#i' if ink else ''
-    k = sm((f - 236) / 34)
-    cx, cy, z = 540, lerp(1040, 1000, k), lerp(1.42, .95, k) + .05 * max(0, f - 270) / 30
-    C = cam(cx, cy, z)
-    fl = 1 + .08 * math.sin(f * 1.9) + .05 * math.sin(f * 3.1)
-    blit(fr, P['s2_back' + sfx], layer(C, cx, cy, .85))
-    blit(fr, P['curtain2' + sfx], layer(C, cx, cy, .85) @ T(770, 100) @ np.array(
-        [[1, .03 * math.sin(f / 19), 0], [0, 1, 0], [0, 0, 1.0]]))
-    ex = key(B_EXPR, f)
-    rot = track([(q, B_POSE[e][0]) for q, e in B_EXPR], f, .35)
-    dy = track([(q, B_POSE[e][1]) for q, e in B_EXPR], f, .35)
-    br = math.sin(f / 10.5)
-    body = C @ T(540, 1250) @ S(1, 1 + .014 * br)
-    blit(fr, P['boy_body' + sfx], body)
-    blit(fr, P['boy_' + ex + sfx], body @ T(0, -346 + dy) @ R(rot + .8 * math.sin(f / 15)))
-    blit(fr, P['s2_table' + sfx], C)
-    blit(fr, P['flame' + sfx], C @ T(180, 1056) @ S(1, fl))
-    low = track([(0, 0), (270, 1)], f, .3) if f >= 270 else 0
-    bk = C @ T(540, 1112 + 2 * br + 26 * low) @ R(1.5 * math.sin(f / 19) - 4 * low)
-    blit(fr, P['book2' + sfx], bk)
-    blit(fr, P['bhandL' + sfx], bk @ T(-193, 30))
-    blit(fr, P['bhandR' + sfx], bk @ T(193, 30))
-    if not ink:
-        for i, (x, y) in enumerate(((1000, 1010), (730, 1120), (1064, 1150))):
-            s = max(0, math.sin(f / 4.5 + i * 2.1))
-            blit(fr, P['twinkle'], C @ T(x, y) @ R(f * 3 + i * 40) @ S(.25 + .75 * s), alpha=s)
-    blit(fr, P['s2_fg' + sfx], layer(C, cx, cy, 1.25))
-
-
-# ---------------------------------------------------------------- the jump
-_yy, _xx = np.mgrid[0:H, 0:W]
-_ang = np.arctan2(_yy - 980, _xx - 560)
-_dist = np.hypot(_xx - 560, _yy - 980) * (1 + .06 * np.sin(_ang * 7) + .04 * np.sin(_ang * 13 + 1))
-
-
-def bez(a, b, c, t):
-    return ((1 - t) ** 2 * a[0] + 2 * t * (1 - t) * b[0] + t * t * c[0], (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * b[1] + t * t * c[1])
-
-
-def compose(f):
-    """One frame before finishing and overlays."""
-    fr = np.zeros((H, W, 3), np.uint8)
-    j = f - JUMP
-    if f >= LAND:
-        scene2(f, fr)
-        return fr
-    scene1(f, fr)
-    if j < 6:
-        return fr
-    op = sm((j - 12) / 8)                           # the cover swings open
-    grow = sm((j - 12) / 11)
-    ps = lerp(.62, 1.0, grow) * (1 + .1 * sm((j - 22) / 24))
-    Mp = T(540, 980) @ S(ps)
-    if j >= 12:
-        pg = np.empty_like(fr)
-        pg[:] = (243, 236, 220)
-        blit(pg, P['page'], Mp)
-        pts = [(-430, -90), (-120, -640), (20, 0)]
-        A_, B_, C_ = [tuple((Mp @ np.array([x, y, 1.0]))[:2]) for x, y in pts]
-        nd = int(16 * sm((j - 17) / 10))
-        for i in range(nd):                         # a line of ticks lifts off and becomes the dotted path
-            x, y = bez(A_, B_, C_, (i + .5) / 16)
-            blit(pg, P['dot'], T(x, y) @ S(.8))
-        if j >= 26:                                 # the page's ink redraws itself as the next set
-            s2 = np.empty_like(fr)
-            s2[:] = (243, 236, 220)
-            scene2(f, s2, ink=True)
-            k = sm((j - 26) / 9)
-            pg = (pg * (1 - k) + s2 * k).astype(np.uint8)
-            fk = (j - 33) / 13                      # colour floods in from where the little book dived
-            if fk > 0:
-                full = np.zeros_like(fr)
-                scene2(f, full)
-                m = np.clip((sm(fk) * 1500 - _dist) / 26, 0, 1)[..., None]
-                pg = (pg * (1 - m) + full * m).astype(np.uint8)
-        t = sm((j - 20) / 13)
-        if 20 <= j < 34:                            # the little rust book rides the path into the page
-            x, y = bez(A_, B_, C_, t)
-            blit(pg, P['lbook'], T(x, y) @ R(38 + 50 * t + 8 * math.sin(j)) @ S(1.25 * (1 - sm((t - .7) / .3) * .9)))
-        x0, x1 = int(lerp(140, 0, grow)), int(lerp(940, W, grow))
-        y0, y1 = int(lerp(424, 0, grow)), int(lerp(1536, H, grow))
-        fr[y0:y1, x0:x1] = pg[y0:y1, x0:x1]
-    if op < .97:
-        kx = 1 - op
-        bob = 1 + .05 * math.exp(-(j - 6) / 3) * math.cos((j - 6) * 1.1)
-        M = T(140, 980) @ S(bob) @ np.array([[kx, 0, 0], [-.22 * op, 1, 0], [0, 0, 1.0]])
-        blit(fr, P['bigcover'], M)
-    return fr
-
-
-# ---------------------------------------------------------------- finishing
-_rng = np.random.default_rng(7)
-_mot = np.asarray(Image.fromarray((_rng.random((40, 24)) * 255).astype(np.uint8)).resize((W + 240, H + 240), Image.BICUBIC),
-                  np.float32) / 255 - .5
-_vig = 1 - .2 * (((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2) ** 1.2 / 2
-
-
-def finish(fr, f):
-    im = Image.fromarray(fr).filter(ImageFilter.GaussianBlur(.8))                       # soften the ink
-    im = im.filter(ImageFilter.UnsharpMask(radius=5, percent=60, threshold=0))           # faint pale rim
-    y, cb, cr = im.convert('YCbCr').split()
-    cb = cb.filter(ImageFilter.GaussianBlur(2.6)).transform((W, H), Image.AFFINE, (1, 0, 2, 0, 1, 0))
-    cr = cr.filter(ImageFilter.GaussianBlur(2.6)).transform((W, H), Image.AFFINE, (1, 0, -2, 0, 1, 0))
-    im = Image.merge('YCbCr', (y, cb, cr)).convert('RGB')
-    a = np.asarray(im, np.float32) / 255
-    bloom = np.asarray(im.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(7)).resize((W, H), Image.BILINEAR),
-                       np.float32) / 255
-    a = a + np.clip(bloom - .62, 0, 1) * .38
-    ox, oy = int(120 + 100 * math.sin(f / 90)), int(120 + 100 * math.cos(f / 70))
-    a *= (1 + .07 * _mot[oy:oy + H, ox:ox + W])[..., None]                               # drifting mottling
-    a *= np.array([1.035, 1.0, .95], np.float32)                                         # warmth
-    a = a * .93 + np.array([.085, .05, .035], np.float32) * .8                           # lifted deep-brown blacks
-    a *= _vig[..., None]
-    g = np.random.default_rng(1000 + f).normal(0, .016, (H, W)).astype(np.float32)       # luminance-only grain
-    a += g[..., None]
-    return (np.clip(a, 0, 1) * 255).astype(np.uint8)
-
-
-# ---------------------------------------------------------------- overlays
-CAPS = [(4, 31, 'Every book'), (31, 58, 'mentions'), (58, 86, 'another book.')]
+# ---------------------------------------------------------------- the chain tag (top)
+@functools.lru_cache(maxsize=4)
+def tag(i):
+    b = DATA['path'][i]
+    f1, f2 = ImageFont.truetype(F_SERIF_B, 40), ImageFont.truetype(F_SERIF_I, 28)
+    tw = max(f1.getlength(b['t']), f2.getlength(b['a'])) + 230
+    tw = min(tw, 1000)
+    d = D(int(tw), 150, 0, 0, 90 + i)
+    d.shape([(8, 10), (tw - 8, 8), (tw - 6, 140), (10, 142)], CREAM, 3.4, smooth=False, seed=1)
+    art.cover(d, 22, 24, 66, 100, b['t'], color=b['c'], small=True, seed=i)
+    im = d.img(1)
+    dr = ImageDraw.Draw(im)
+    dr.text((110, 36), b['t'], font=f1, fill=INK)
+    dr.text((110, 88), b['a'], font=f2, fill=FINE)
+    for k in range(4):                               # where we are in the chain: four links, this one filled
+        x = tw - 26 - (3 - k) * 26
+        dr.ellipse((x - 8, 22, x + 8, 38), fill=RUST if k <= i else CREAM, outline=INK, width=3)
+    return img_part(im)
 
 
 def overlays(fr, f):
-    blit(fr, P['strip'], T(260, 48))
-    blit(fr, P['mini0'], T(303, 76))
-    if f >= 258:                                    # landing adds a link to the chain
-        n = int(5 * sm((f - 258) / 10))
-        for i in range(n):
-            blit(fr, P['sdot'], T(379 + i * 12, 123))
-        if f >= 268:
-            s = track([(0, 0), (268, 1)], f, .45)
-            blit(fr, P['mini1'], T(433 + 31, 76 + 47) @ S(s) @ R(-6 * (1 - s)) @ T(-31, -47))
-    if 90 <= f < JUMP + 3:
-        s = track([(0, .86), (90, 1)], f, .3)
-        a = min(1, (f - 89) / 3) * (1 - sm((f - JUMP) / 3))
-        blit(fr, P['card'], T(540, 1500) @ S(s) @ T(-480, -165), alpha=a)
-    for f0, f1, txt in CAPS:
-        if f0 <= f < f1:
-            im = Image.fromarray(fr)
-            dr = ImageDraw.Draw(im)
-            font = ImageFont.truetype(F_CAP, 96)
-            col = (255, 226, 26) if f - f0 >= 3 else (150, 132, 16)
-            dr.text((540, 1520), txt, font=font, fill=col, anchor='mm', stroke_width=11, stroke_fill=(23, 11, 8))
-            fr[:] = np.asarray(im)
+    k_out = smoo((f - (ARRIVE - 18)) / 10)
+    k_in = smoo((f - ARRIVE) / 12)
+    for i, k in ((0, 1 - k_out), (1, k_in)):
+        if k > .01:
+            t = tag(i)
+            blit(fr, t, T(540 - t.w / 2, 40 - 190 * (1 - k)), alpha=k)
+    if QUOTE_IN <= f < QUOTE_OUT + 8:
+        nw = 1 + (f - QUOTE_IN) // WORD
+        c = quote_card(min(nw, 99))
+        a = min(1, (f - QUOTE_IN + 1) / 5) * (1 - smoo((f - QUOTE_OUT) / 8))
+        rise = 20 * (1 - smoo((f - QUOTE_IN) / 8))
+        blit(fr, c, T(540 - c.w / 2, 1560 + rise), alpha=a)
 
 
 def frame(f):
@@ -437,7 +498,7 @@ def render():
             if i % 30 == 0:
                 print('frame', i, flush=True)
     parts = []
-    for n, (a, b) in enumerate(SHOTS):                                                    # one MP4 per shot, then concat
+    for n, (a, b) in enumerate(SHOTS):
         p = os.path.join(fd, 'shot%d.mp4' % n)
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', str(FPS), '-start_number', str(a), '-i',
                         os.path.join(fd, '%04d.png'), '-frames:v', str(b - a), '-c:v', 'libx264', '-crf', '17',
@@ -448,18 +509,19 @@ def render():
     out = os.path.join(OUT, FILM + '-cartoon-test.mp4')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy',
                     '-movflags', '+faststart', out], check=True)
+    shutil.rmtree(fd, ignore_errors=True)
     print(out)
 
 
 def contact():
     build()
-    picks = [(18, 'Land: wide push'), (60, 'Read: close-up'), (112, 'Quote: two-shot'), (150, 'Quote: he sags'),
-             (213, 'Jump: shock'), (219, 'Jump: cover'), (228, 'Jump: opens'), (238, 'Jump: little book'),
-             (247, 'Page becomes set'), (253, 'Colour floods'), (266, 'Land: parlour'), (296, 'He looks up')]
+    picks = [(10, 'Land: wide push'), (50, 'Quote types in, reading'), (80, 'Puzzled'), (140, 'Glum'),
+             (175, 'He offers the book'), (198, 'Push into the cover'), (218, 'Cover opens'), (226, 'Through the page'),
+             (234, 'The parlour appears'), (250, 'Arrive: Stephen reading'), (280, 'Looks up'), (296, 'Delighted')]
     cw, chh = 360, 640
     sheet = Image.new('RGB', (4 * cw + 50, 3 * (chh + 60) + 20), CREAM)
     dr = ImageDraw.Draw(sheet)
-    font = ImageFont.truetype(art.SERIF_B, 26)
+    font = ImageFont.truetype(F_SERIF_B, 26)
     for i, (f, name) in enumerate(picks):
         im = Image.fromarray(frame(f)).resize((cw, chh), Image.LANCZOS)
         x, y = 10 + (i % 4) * (cw + 10), 10 + (i // 4) * (chh + 60)
@@ -469,38 +531,26 @@ def contact():
 
 
 def sheet():
-    build(ink_too=False)
-    Wd, Hd = 2400, 3000
+    build()
+    Wd, Hd = 2400, 2400
     fr = np.empty((Hd, Wd, 3), np.uint8)
     fr[:] = (243, 236, 220)
-    for i, e in enumerate(['neutral', 'blink', 'readL', 'puzzled', 'sad', 'shock']):
-        blit(fr, P['am_' + e], T(230 + i * 390, 620) @ S(.8))
-    for i, e in enumerate(['readL', 'blink', 'lookup', 'joy', 'shock']):
-        blit(fr, P['boy_' + e], T(250 + i * 400, 1140) @ S(.8))
-    blit(fr, P['book1'], T(2190, 1010) @ S(.75))
-    blit(fr, P['handL'], T(1990, 1320) @ S(1.2))
-    blit(fr, P['handR'], T(2290, 1320) @ S(1.2))
-    blit(fr, P['bigcover'], T(60, 1960) @ S(.5))
-    blit(fr, P['book2'], T(760, 1900) @ S(.9))
-    blit(fr, P['lbook'], T(1080, 1800) @ R(38))
-    for name, f, x in (('s1', 20, 1240), ('s2', 290, 1820)):
+    for i, e in enumerate([chars.READ, chars.PUZZLED, chars.GLUM, chars.CURIOUS, chars.X(lid=0)]):
+        blit(fr, head('am', e), T(260 + i * 460, 560) @ S(1.1))
+    for i, e in enumerate([chars.READ, chars.LOOKUP, chars.DELIGHT, chars.CURIOUS, chars.X(lid=0)]):
+        blit(fr, head('boy', e), T(260 + i * 460, 1100) @ S(1.0))
+    for name, f, x in (('s1', 20, 60), ('s2', 296, 660)):
         im = Image.fromarray(compose(f)).resize((540, 960), Image.LANCZOS)
-        fr[1500:2460, x:x + 540] = np.asarray(im)
+        fr[1250:2210, x:x + 540] = np.asarray(im)
+    blit(fr, P['cover1'], T(1300, 1300) @ S(.5))
+    blit(fr, P['book2'], T(1990, 1640) @ S(1))
     im = Image.fromarray(fr)
     dr = ImageDraw.Draw(im)
-    f1, f2 = ImageFont.truetype(art.SERIF_B, 50), ImageFont.truetype(F_SERIF_I, 38)
-    dr.text((60, 40), 'BookJumpr cartoon · design sheet · %s to %s' % (B0['t'], B1['t']), font=f1, fill=INK)
-    dr.text((60, 180), 'Amory Blaine: the reader in This Side of Paradise', font=f2, fill=FINE)
-    dr.text((60, 700), 'Stephen as a boy: the reader in A Portrait of the Artist', font=f2, fill=FINE)
-    dr.text((1900, 780), 'the held book, hands', font=f2, fill=FINE)
-    dr.text((60, 1440), 'the cover we jump through · the next book · the little book', font=f2, fill=FINE)
-    dr.text((1240, 1440), 'sets: New York, day · Dublin parlour, evening', font=f2, fill=FINE)
-    pal = [('cobalt', art.BLUE), ('skin', art.SKIN), ('skin shadow', art.SKIN_D), ('skin light', art.SKIN_L),
-           ('cream', CREAM), ('rust', RUST), ('cover', ORANGE), ('lilac', art.LILAC), ('violet', art.VIO), ('ink', INK)]
-    for i, (n, c) in enumerate(pal):
-        x = 60 + i * 232
-        dr.rectangle((x, 2620, x + 200, 2800), fill=c, outline=INK, width=4)
-        dr.text((x, 2812), '%s %s' % (n, c), font=ImageFont.truetype(F_SERIF, 26), fill=INK)
+    f1, f2 = ImageFont.truetype(F_SERIF_B, 50), ImageFont.truetype(F_SERIF_I, 36)
+    dr.text((60, 40), 'BookJumpr cartoon v2 · design sheet', font=f1, fill=INK)
+    dr.text((60, 120), 'Amory Blaine (This Side of Paradise): read · puzzled · glum · curious · blink', font=f2, fill=FINE)
+    dr.text((60, 640), 'Stephen as a boy (A Portrait of the Artist): read · look up · delight · curious · blink', font=f2, fill=FINE)
+    dr.text((1300, 1250), 'the cover we fly through · the next book', font=f2, fill=FINE)
     im.save(os.path.join(OUT, 'cartoon-sheet.png'))
 
 

@@ -68,7 +68,7 @@ def cover(d, x, y, w, h, title, author=None, color=ORANGE, ragged=False, small=F
         d.line([pts[i], pts[(i + 1) % len(pts)]], lw, seed=7000 + i, smooth=False, press=.2)
 
 
-def open_book(title, author, pw=230, ph=320, ragged=False, seed=3):
+def open_book(title, author, pw=230, ph=320, ragged=False, seed=3, with_cover=True):
     """An open book seen from outside, held up to the reader: back cover, spine, front cover. Pivot: centre."""
     d = D(2 * pw + 140, ph + 120, pw + 70, ph / 2 + 60, seed)
     sp = 26
@@ -86,7 +86,8 @@ def open_book(title, author, pw=230, ph=320, ragged=False, seed=3):
     r = pw * .07
     d.fill([(-pw / 2 - sp / 2, -r), (-pw / 2 - sp / 2 + r, 0), (-pw / 2 - sp / 2, r), (-pw / 2 - sp / 2 - r, 0)], CREAM,
            smooth=False, jit=.4)
-    cover(d, sp / 2, -ph / 2, pw, ph, title, author, ragged=ragged, seed=seed)
+    if with_cover:
+        cover(d, sp / 2, -ph / 2, pw, ph, title, author, ragged=ragged, seed=seed)
     d.box(-sp / 2, -ph / 2 - 4, sp, ph + 8, RUST if not ragged else RUST_D, 3.2)   # spine
     for yy in (-ph * .3, ph * .3):
         d.line([(-sp / 2, yy), (sp / 2, yy)], 2.2, smooth=False)
@@ -107,7 +108,7 @@ def hand(shaded=False, flip=False, ring=False, cuff=CREAM, sleeve=BLUE, seed=5, 
         f = P([(14, y - 13), (-ln * .5, y - 15), (-ln, y - 10), (-ln - 7, y + 1), (-ln, y + 12), (-ln * .5, y + 14),
                (14, y + 13)])
         d.shape(f, sk, 3.0, seed=40 + i)
-        d.fill(P([(-ln + 8, y - 8), (-ln - 4, y - 5), (-ln - 6, y + 2), (-ln + 8, y + 3)]), HAIR, jit=.4)   # nail
+        d.fill(P([(-ln + 8, y - 8), (-ln - 4, y - 5), (-ln - 6, y + 2), (-ln + 8, y + 3)]), SKIN_L, jit=.2)   # nail
         d.line(P([(-3, y - 12), (3, y - 16), (9, y - 12)]), 2.2, seed=60 + i)                               # knuckle
         d.line(P([(-ln * .5 - 2, y - 9), (-ln * .5, y + 8)]), 2.0, FINE, seed=80 + i, op=.8)                # crease
         d.line(P([(-ln * .5 + 20, y - 7), (-ln * .5 + 21, y + 6)]), 1.8, FINE, seed=90 + i, op=.6)
