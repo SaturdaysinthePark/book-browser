@@ -1633,7 +1633,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=27'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=28'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1692,13 +1692,13 @@
     if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=27'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=28'], function () { self.forceUpdate(); self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=27'] : ['network-regions.js?v=2', 'explorer.js?v=27'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=28'] : ['network-regions.js?v=2', 'explorer.js?v=28'];
     if (this._vLab()) srcs.push('layouts-data.js?v=8');
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
@@ -2259,7 +2259,13 @@
               r.to.forEach(function (b, i) { if (i) tos.push(', '); tos.push(bookA(b)); });
               return h('div', { key: r.from.id }, bookA(r.from), h('span', { style: { opacity: 0.5 } }, ' → '), tos);
             }),
-            rows.length > 6 ? h('div', { style: { opacity: 0.55 } }, '+ ' + (rows.length - 6) + ' more') : null));
+            // the rest stay in the page, folded (search engines read them too)
+            rows.length > 6 ? h('details', null, h('summary', { style: { opacity: 0.55, cursor: 'pointer' } }, '+ ' + (rows.length - 6) + ' more'),
+              rows.slice(6).map(function (r) {
+                var tos = [];
+                r.to.forEach(function (b, i) { if (i) tos.push(', '); tos.push(bookA(b)); });
+                return h('div', { key: r.from.id }, bookA(r.from), h('span', { style: { opacity: 0.5 } }, ' → '), tos);
+              })) : null));
       };
       var sideEl = function (sd, dir, label) {
         if (!sd.groups.length && !sd.own.length) return null;
@@ -2438,14 +2444,18 @@
       var titleMap = {
         home: 'BookJumpr: Books Mentioned Inside Other Books',
         book: vals.b_docTitle || (vals.b_title || 'Book') + ' — BookJumpr',
-        author: (vals.a_name || 'Author') + ' — BookJumpr',
+        // the same titles the edge function writes (netlify/seo/render.js)
+        author: (vals.a_name || 'Author') + ': books, and the books they mention | BookJumpr',
         search: '“' + (route.q || '') + '” — Search — BookJumpr',
-        stats: 'Stats — BookJumpr',
-        network: 'Network — BookJumpr',
-        about: 'About — BookJumpr',
-        authors: (route.letter ? 'Authors: ' + route.letter.toUpperCase() : 'Authors A–Z') + ' — BookJumpr'
+        stats: 'The most name-dropped books: which books are mentioned most in other books | BookJumpr',
+        network: 'The network of books mentioned in books — BookJumpr',
+        about: 'About BookJumpr: how it maps the books mentioned inside other books',
+        authors: route.letter ? 'Authors starting with ' + route.letter.toUpperCase() + ' | BookJumpr' : 'Authors A–Z: every author on BookJumpr, and the books they mention'
       };
-      document.title = titleMap[page] || titleMap.home;
+      // On the page the visitor (or a crawler) arrived on, keep the title the server wrote: it's the one
+      // search engines index, and some carry detail the app doesn't rebuild (e.g. a letter page's name range).
+      if (this._arrival === undefined) this._arrival = { path: location.pathname, title: document.title };
+      document.title = this._arrival.path === location.pathname && page !== 'search' && this._arrival.title ? this._arrival.title : (titleMap[page] || titleMap.home);
       // keep the canonical URL in step with the address bar (the edge function sets it for the first page loaded)
       var can = document.querySelector('link[rel="canonical"]');
       if (can && /^(home|book|author|authors|stats|about|network)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());

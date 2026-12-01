@@ -313,7 +313,7 @@ function networkPage(D, focus) {
   return {
     title: b ? `${b[0]} in the network — BookJumpr` : 'The network of books mentioned in books — BookJumpr',
     desc: 'Every book on BookJumpr as one network: each line is one book mentioning another. Pick a book and follow the lines.',
-    canonical: '/network', ogType: 'website', noindex: !!focus,
+    canonical: '/network', ogType: 'website', noindex: true,   // a map with almost no text: kept out of search and the sitemap
     body: ['<nav><a href="/">BookJumpr</a></nav>', '<h1>The network</h1>', '<p>Every book on BookJumpr as one network: each line is one book mentioning another.</p>',
       b ? `<p>Centered on ${link(D, focus)}.</p>` : ''],
     ld: [],
