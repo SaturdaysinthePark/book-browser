@@ -155,7 +155,10 @@ synopsis 57% of the time and 1 link. Across the old sitemap, 72% of book pages h
 
 So only substantial pages are put forward now (`netlify/seo/quality.js`):
 
-- **Book pages**: a synopsis, plus 3+ books it mentions or is mentioned by, or 2+ of those with a quoted line.
+- **Book pages**: a synopsis, plus 3+ books it mentions or is mentioned by, or 2+ of those with a quoted line; and
+  (since Dec 2026) 800+ characters of the page's own text: the synopsis plus the quoted lines. The Dec 1 audit found
+  637 of 1,764 sitemap URLs under 300 words, nearly all book pages with one or two mentions around a template
+  sentence; this drops most of them (about 685 book pages stay in).
 - **Author pages**: 5+ mentions to or from their books in total.
 
 Pages below the bar still work for visitors but are served with `noindex, follow` and left out of `sitemap.xml`
@@ -163,3 +166,12 @@ Pages below the bar still work for visitors but are served with `noindex, follow
 `npm run bj:build`, so a page that gains a synopsis or more mentions comes back by itself — adding synopses to the
 most-mentioned books that lack one is the quickest way to grow the indexed set. `tools/check-seo.mjs` checks both sides.
 Expect recovery to take weeks to months: Google re-evaluates site quality slowly.
+
+## December 2026 audit: what Google renders
+
+Google indexes a page as it looks after its script runs. The app hides the crawler text block once it starts, so what
+counts is what the app itself shows. Until Dec 2026 book pages showed the first 12 mentions (on phones, only one of
+the two lists, "Mentions" or "Mentioned by"), with the rest loaded on "Show all". Author pages listed 6 mentioning
+books per author. Every mention and its line is now in the page from the start: past the first ones they're folded
+away (`.bkn-card.is-folded`, `.bkn-col.is-off`, `<details>` on author pages) until opened. The app also no longer
+replaces the title the server wrote for the page a visitor arrives on.

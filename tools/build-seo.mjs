@@ -7,7 +7,7 @@
 //    never see it.
 // 2. llms.txt — the same as plain text for AI crawlers, plus question-and-answer pairs drawn from the data.
 // 3. llms-full.txt — every book that mentions another, with what it mentions and the quote.
-// 4. sitemap.xml — the homepage, about/stats/network, the A–Z author index, and the book and author pages above the
+// 4. sitemap.xml — the homepage, about/stats, the A–Z author index, and the book and author pages above the
 //    quality bar (netlify/seo/quality.js), each with <lastmod> from bookjumpr.db.
 // 5. netlify/seo/data.js — the data the edge function (netlify/edge-functions/seo.js) renders each page's head and
 //    crawler text from, including which books have their own preview card in og/ (rendered by tools/render-og.mjs).
@@ -218,7 +218,7 @@ export function renderSitemap(s, dates) {
     if (indexableAuthor(s.edge, as) && !(authors[as] >= t)) authors[as] = t;
   }
   return ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    url('/', s.updated), url('/about', s.updated), url('/stats', s.updated), url('/network', s.updated),
+    url('/', s.updated), url('/about', s.updated), url('/stats', s.updated),
     url('/authors', s.updated), ...authorIndex(s.edge).letters.map(x => url('/authors/' + x.slug, s.updated)),
     ...s.pages.slice().sort().map(k => url('/' + k, dates[k] || s.updated)),
     ...Object.keys(authors).sort().map(a => url('/' + a, authors[a])),
