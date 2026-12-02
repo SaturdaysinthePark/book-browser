@@ -1,6 +1,6 @@
 # BookJumpr: every book and the books it mentions
 
-> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-02. 1,052 books that mention other books, 8,789 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
+> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-02. 1,052 books that mention other books, 8,851 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
 
 ## 10:04 by Ben Lerner (2014)
 https://bookjumpr.com/ben-lerner/10-04
@@ -12,6 +12,10 @@ https://bookjumpr.com/ben-lerner/10-04
 - The Door by Robert Creeley: "I played him reading ‘The Door’ in the early sixties"
 - High Flight by John Gillespie Magee Jr.: "they were taken from a poem by John Gillespie Magee entitled ‘High Flight’"
 - Correspondances by Charles Baudelaire: "And of course we have Baudelaire’s sense of ‘Correspondances.’"
+- The Bridge by Hart Crane: "I talked about how Hart Crane had written The Bridge in a Brooklyn Heights apartment he only learned after the fact had been occupied by the bridge’s engineer, Washington Roebling, where he’d retreated after getting decompression sickness. (I wanted to describe the men laboring in poorly lit caissons, in danger, if they surfaced too…"
+- Icarus: An Anthology of the Poetry of Flight by R. de la Bere: "The last line of ‘High Flight’—‘And touched the face of God’—also concludes a poem by a man named Cuthbert Hicks, a poem that was published three years before Magee’s in a book called Icarus: An Anthology of the Poetry of Flight."
+- Metropole by Geoffrey G. O'Brien: "I said some things about the form of Metropole I thought he might find useful, and he took notes, head bent over a legal pad. But when I stopped talking, he kept writing. “So has reading Metropole made you think any more about the prose poems at the center of your manuscript, how you might strategically disrupt your sentences, for…"
+- The Cantos by Ezra Pound: "As I took in my office from the doorway, I felt I was looking into the office of a dead man—a mildly musty smell, despite the open window; the disarranged papers, a leftover plastic Starbucks cup that had once held iced coffee, a small plastic bag of almonds, an open copy of the Cantos facedown on the desk: it felt like somebody had…"
 
 ## 11/22/63 by Stephen King (2011)
 https://bookjumpr.com/stephen-king/11-22-63
@@ -149,6 +153,7 @@ https://bookjumpr.com/marlon-james/a-brief-history-of-seven-killings
 - The Lorax by Seuss: "Nodding off between two pages of The Lorax."
 - Miami and the Siege of Chicago by Norman Mailer: "In Miami and the Siege of Chicago, Norman Mailer dropped his own bad self into an event"
 - The Happy Hooker by Xaviera Hollander: "…so that I can get tips from The Happy Hooker?"
+- Mistress of Falconhurst by Lance Horner: "Well of course he did, he came over and said howdy, and perfect timing too, right after the Frenchman was thrown out for shouting where are my car keys, you cohhnt, and the Italian went over to dance with some stupid American woman who flew here all alone because she saved up for twenty-six months and damn it, this big fat bitch is going…"
 
 ## A Brief History of Time by Stephen Hawking (1988)
 https://bookjumpr.com/stephen-hawking/a-brief-history-of-time
@@ -1119,6 +1124,13 @@ https://bookjumpr.com/ali-smith/artful
 - i thank You God for most this amazing day by E. E. Cummings: "EE Cummings is in no doubt about the answer in this sonnet: i thank You God for most this amazing day"
 - Man Equals Man by Bertolt Brecht: "'Don't try to hold on to the wave...' BERTOLT BRECHT (epigraph; sources note identifies Man Equals Man)"
 - The Sandal by Edwin Morgan: "A late poem by Edwin Morgan, The Sandal, does the same thing but this time for a poet"
+- The Theban Plays by Sophocles: "What—a sea-change? no, I’d never be able to get that much distance on my true character this late in life, no, it all started because I was thinking about Antigone, the girl from Sophocles’s Theban Plays who tried to bury her dead brother, but her dead brother had been declared a traitor, so her uncle the king, who’d ruled this burial…"
+- Austerlitz by W. G. Sebald: "In his last work, Austerlitz (translated here by Anthea Bell)—and arguably his most novel-like novel, while simultaneously a work intensely uneasy with notions of fiction and with itself as a fiction—in its most virtuosic, most tortuous, darkest passage, an eleven-page-long single sentence about the concentration camp Theresienstadt and…"
+- Lanark by Alasdair Gray: "His first novel, Lanark (1981), was a juxtapositioning fusion of futuristic fantasy and realism which changed the chemical of both genres in the combination; in its Epilogue Gray filled the margins next to the main body of the text with what he called his Index of Plagiarisms."
+- Wise Children by Angela Carter: "But in her final novel, Wise Children (1991), Carter resolves the fracturing, the cultural deceptions and vanities which up to now she has associated with mirror-imaging, in her creation of Dora and Nora Chance, a pair of twins born on the wrong side of the tracks, mirrors to each other and a mirror, too, to their own far side, the…"
+- The Hour of the Star by Clarice Lispector: "Here’s to what George Mackay Brown said about how he spent his days: ‘I assure you, there are few jobs in life like the leafing and blossoming of the imagination.’ Here’s to what Clarice Lispector (in her 1977 novel, The Hour of the Star, translated by Giovanni Pontiero) said: ‘So long as I have questions to which there are no answers, I…"
+- Mrs. Dalloway by Virginia Woolf: "And the novel is bound to be linear, even if it’s a rearranged BS Johnson work—even when it seems to or attempts to deny linearity. Even Woolf, who knew the novel form differently, being one of the few people successful in remaking it (interestingly enough via a great deal of initial help from the critical eye and advice of her friend…"
+- The Waves by Virginia Woolf: "The wanderings in time of Mrs. Dalloway have to be held in the matrix of a single day. The flow of time and change in The Waves must still be held in a fundamentally consequential chronology between birth, death and birth in nine gestative sections. Books themselves take time, more time than most of us are used to giving them. Books…"
 
 ## Astrophysics for People in a Hurry by Neil deGrasse Tyson (2017)
 https://bookjumpr.com/neil-degrasse-tyson/astrophysics-for-people-in-a-hurry
@@ -1220,6 +1232,9 @@ https://bookjumpr.com/r-f-kuang/babel
 - London by William Blake: "How the Chimney-sweepers cry / Every blackning Church appalls... WILLIAM BLAKE, 'London' (epigraph)"
 - The Cummerbund by Edward Lear: "EDWARD LEAR, 'The Cummerbund' (chapter epigraph) (epigraph)"
 - Gramática de la lengua castellana by Antonio de Nebrija: "Language has always been the companion of empire... ANTONIO DE NEBRIJA, Gramática de la lengua castellana (epigraph)"
+- Translation of the Letters of a Hindoo Rajah by Elizabeth Hamilton: "Victoire insisted that England’s best theorists could not hold a candle to Voltaire or Diderot, and Robin would have given her the benefit of the doubt if only she didn’t keep scoffing at the translations he took out from the Bodleian on the grounds that ‘They’re nothing compared to the original, you might as well not read it at all.’…"
+- Élémens de la grammaire chinoise by Jean-Pierre Abel-Rémusat: "These are questions Richard and I are still trying to answer. We’re far from a satisfactory edition of the Chinese Grammatica, you see. When I was studying Chinese, I had no good Chinese-English resources – I had to make do with Abel-Rémusat’s Elémens de la grammaire chinoise and Fourmont’s Grammatica Sinica. Can you imagine? I still…"
+- Linguae Sinarum Mandarinicae hieroglyphicae grammatica duplex by Étienne Fourmont: "These are questions Richard and I are still trying to answer. We’re far from a satisfactory edition of the Chinese Grammatica, you see. When I was studying Chinese, I had no good Chinese-English resources – I had to make do with Abel-Rémusat’s Elémens de la grammaire chinoise and Fourmont’s Grammatica Sinica. Can you imagine? I still…"
 
 ## Babel Tower by A. S. Byatt (1996)
 https://bookjumpr.com/a-s-byatt/babel-tower
@@ -1862,6 +1877,8 @@ https://bookjumpr.com/rachel-cusk/coventry
 - The Road by Cormac McCarthy: "as in Cormac McCarthy's The Road, the novel's horrific imaginings almost become a perverse kind of sentimentality"
 - The Plague by Albert Camus: "it has more in common with a novel such as Camus's The Plague, in which a dystopian but familiar reality dramatises the dilemmas of the age"
 - The Fall by Albert Camus: "Albert Camus, more eerily, foretold precisely the manner of his death in La Chute"
+- Mrs. Dalloway by Virginia Woolf: "Stumblingly, Woolf hazards the guess that a ‘female’ literature will be shorter, more fragmentary, interrupted, ‘for interruptions there will always be’. And her own Mrs Dalloway might be read as a novel about its author’s fear of her own ordinariness and triviality, her dread sexual ancestry with its silence and compromise and…"
+- Lady Chatterley's Lover by D. H. Lawrence: "The damage done to his reputation almost a century ago has proved curiously permanent; justice – even the famous overturning of the ban on Lady Chatterley’s Lover at the Old Bailey in 1960 fixed his libidinous image still more firmly by associating it with the mores of that decade – has an uncanny way of eluding him."
 
 ## Cranford by Elizabeth Gaskell (1853)
 https://bookjumpr.com/elizabeth-gaskell/cranford
@@ -1976,6 +1993,25 @@ https://bookjumpr.com/emily-wilson/crossing-the-wine-dark-sea
 - Mythology by Edith Hamilton: "Along with Mythology, her retelling"
 - War Music by Christopher Logue: "Perhaps the most powerful example is Christopher Logue's War Music – a powerful poetic reimagining of the Iliad"
 - A Lexicon of the Homeric Dialect by Richard John Cunliffe: "to quote Richard Cunliffe's A Lexicon of the Homeric Dialect – a key resource for any translator of Homer"
+- Beyond Greek by Denis Feeney: "In his book Beyond Greek (2016), Denis Feeney argues that the Romans used the Games as part of a ‘new international dialogue’, asserting their power and cultural credibility to the rest of the Mediterranean world."
+- The Philosophy of Translation by Damion Searls: "Susan Bernofsky has noted that a translator must, above all, ‘be a writer’, which may entail ‘pushing the boundaries of language’, in the service of literary art. Damion Searls’ lively book, The Philosophy of Translation (2024), develops this insight, showing the reader that the translator is not merely a ‘copyist’, but a creator, who is…"
+- The Translator's Invisibility by Lawrence Venuti: "Berman died in 1991 at the age of only forty-nine, but some of his legacy is perpetuated in the work of Lawrence Venuti, an American translator of Italian novels and a professor at Temple University, who is the best-known name in contemporary translation theory. Venuti has written passionately (most influentially in The Translator’s…"
+- The Maculate Muse by Jeffrey Henderson: "In classical Athens, the island of Lesbos was associated with sexual activity in general, but primarily with blow jobs. In Jeffrey Henderson’s classic study of obscene language in Attic comedy, The Maculate Muse (1975), the index entry for ‘Lesbianism’ reads: ‘See Fellatio’. The Greek verb lesbiazein means ‘to fellate’."
+- Prince Charming by Christopher Logue: "As a child, Logue had a habit of petty theft. In his memoir, Prince Charming, he reveals that he stole money from his parents, then sweets from the local shop, and later pornographic magazines. He once robbed a little girl of her ice cream at toy-gun-point – a crime that resulted in his being sent miserably away to boarding school."
+- Lust by Christopher Logue: "On his return to England, he became active in the nascent campaign against nuclear arms, and was briefly imprisoned. He published poems in journals like the TLS and in a couple of books, churned out a pornographic novel, Lust (for which he was paid $1 a page), wrote some screenplays, adapted Pablo Neruda’s ‘Twenty Love Poems’ and…"
+- Autumn Journal by Louis MacNeice: "Sparrows and Scrubbers Chill Out with the Stoics War Music Unwind the Thread Ancient Worlds: Edith Hamilton and the Popularisation of the Classics Translating the Odyssey Afterword: Twenty Rules Acknowledgements Further Reading Index OceanofPDF.com INTRODUCTION In his wonderful long poem Autumn Journal, written on the eve of the Second…"
+- Mythos by Stephen Fry: "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes,…"
+- Heroes by Stephen Fry: "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes,…"
+- Troy by Stephen Fry: "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes,…"
+- Gods and Mortals by Sarah Iles Johnston: "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes,…"
+- D'Aulaires' Book of Greek Myths by Ingri and Edgar Parin d'Aulaire: "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes,…"
+- Four Comedies by Plautus: "Plautus, for example, throws in plenty of anachronistic references to Roman customs, which destroy any illusion of realism about his Greek settings. The Prologue to the Menaechmi includes a characteristic wave to the Roman audience: ‘‘‘It all takes place in Athens, folks,” is what they say, / So that way everything will seem more Greek…"
+- Against World Literature by Emily Apter: "Emily Apter, in the provocatively titled Against World Literature (2013) and the earlier The Translation Zone (2005), has pointed to the dangers of the ‘liberal inclusiveness’ implied by the study of world literature in translation, and argued for a greater recognition of what might be untranslatable across literary and linguistic…"
+- The Translation Zone by Emily Apter: "Emily Apter, in the provocatively titled Against World Literature (2013) and the earlier The Translation Zone (2005), has pointed to the dangers of the ‘liberal inclusiveness’ implied by the study of world literature in translation, and argued for a greater recognition of what might be untranslatable across literary and linguistic…"
+- The Daily Stoic by Ryan Holiday and Stephen Hanselman: "OceanofPDF.com CHILL OUT WITH THE STOICS Stoicism is having a moment. Ryan Holiday and Stephen Hanselman’s The Daily Stoic (2016) has been a bestseller in the Business Motivation, Success Self-Help, and Greek and Roman Philosophy categories – despite, or perhaps because of, its simplistic self-importance. Holiday – formerly a marketer…"
+- Switch: The Complete Catullus by Isobel Williams: "Translators frequently omit the reference to money: for instance, James Laughlin has ‘Let us love each other / caring nothing for what jealous old men may say about us.’ But as the wonderfully lively and experimental recent version by Isobel Williams reminds us (Switch, 2023), Catullus is a poet of power, bondage, money and social class…"
+- Nox by Anne Carson: "Catullus wrote less than Ovid, but his work is extraordinarily varied: it is difficult for any translator or imitator to capture every Catullan mood equally well. Anne Carson’s Nox (2010), which fuses a sequence of meditations on the life and premature death of her brother with extensive meditations on Catullus and other ancient authors,…"
+- Sympathy for the Traitor by Mark Polizzotti: "As Mark Polizzotti points out in his 2018 polemic, Sympathy for the Traitor, the academic study of translation tends to involve ‘increasingly abstract discourse’, which is useless for helping people understand what translation is, and does nothing to enable the production of better translations – or even to help us define what ‘better’…"
 
 ## Cyrano de Bergerac by Edmond Rostand (1897)
 https://bookjumpr.com/edmond-rostand/cyrano-de-bergerac
@@ -2676,6 +2712,10 @@ https://bookjumpr.com/barbara-kingsolver/flight-behavior
 - King Lear by William Shakespeare: "“Preston was my dad’s name,” Dellarobia offered. “And Cordelia is from King Lear. Of course!” Tina …"
 - A Christmas Carol by Charles Dickens: "the hooded skeleton pointing at gravestones that scared the bejesus out of her in childhood. A library book, Charles Dickens. But that was the Yet to Come ghost"
 - Do Not Go Gentle into That Good Night by Dylan Thomas: "Rage, rage against the dying of the light. That was the end of a poem, brought to her by the one bright spot in her education, Mrs. Lake"
+- A Wrinkle in Time by Madeleine L'Engle: "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow…"
+- Are You There God? It's Me, Margaret by Judy Blume: "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow…"
+- The Name of the Rose by Umberto Eco: "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow…"
+- The Boxcar Children by Gertrude Chandler Warner: "Dovey’s focus was on the flat, flyaway hair. “Who were the little orphan girls in those books we read?” “The boxcar children.” “Them! I’m a boxcar child.”"
 
 ## Flights by Olga Tokarczuk (2007)
 https://bookjumpr.com/olga-tokarczuk/flights
@@ -3369,6 +3409,7 @@ https://bookjumpr.com/ali-smith/how-to-be-both
 - Il Libro dell’Arte by Cennino Cennini: "The great Cennini … in his Handbook for Painters … Good work, good pay, as the great Cennini says in his Handbook for picturemakers"
 - As You Like It by William Shakespeare: "the festival she was working at last summer, she was selling and tearing tickets for As You Like It at St John’s … Heigh-ho, green holly. Most friendship is feigning, most loving mere folly."
 - Hamlet by William Shakespeare: "at her afternoon performance of the Hamlet someone had exploded a bottle of cherryade just as she started doing her rosemary for remembrance speech"
+- The Hunger Games by Suzanne Collins: "Yeah, that’s her, H is saying. The heroine of the Anger Games. It’s Hunger Games, Henry says. Catnip, H says. Her name’s not Catnip, Henry says."
 
 ## How to Live on Twenty-Four Hours a Day by Arnold Bennett (1910)
 https://bookjumpr.com/arnold-bennett/how-to-live-on-twenty-four-hours-a-day
@@ -3661,6 +3702,7 @@ https://bookjumpr.com/h-g-wells/in-the-days-of-the-comet
 ## In the Fold by Rachel Cusk (2005)
 https://bookjumpr.com/rachel-cusk/in-the-fold
 - The Cherry Orchard by Anton Chekhov: "Epigraph: Liubov Andreyevna's speech, 'Chekhov, The Cherry Orchard' (epigraph)"
+- Mary Wollstonecraft and the Feminist Imagination by Barbara Taylor: "D’you see what they’ve done to my dong? They’ve gift- wrapped it, do you see?’ He folded back his covers to reveal part of a hooped wire contraption that stood in an ominous arch over his hips, and then drew them quickly up again before it could be established what was underneath. ‘And what else is there – “Mary Wollstonecraft and the…"
 
 ## Incidents in the Life of a Slave Girl by Harriet Jacobs (1861)
 https://bookjumpr.com/harriet-jacobs/incidents-in-the-life-of-a-slave-girl
@@ -4250,6 +4292,7 @@ https://bookjumpr.com/ali-smith/like
 - The Go-Between by L. P. Hartley: "'announced the beginnings of novels, the past is a foreign country, she called, they do things differently there'"
 - A Lover's Discourse: Fragments by Roland Barthes: "'books I knew she particularly liked. Hiroshima Mon Amour, A Lover's Discourse' (thrown on a fire)"
 - Northern Antiquities by Paul-Henri Mallet: "'The ash is the greatest and best of all trees ... (Malet's Northern Antiquities)' in a quoted dictionary entry"
+- The Member of the Wedding by Carson McCullers: "When you’re ill you have a temperature because your body is working so hard to fight the germs that have invaded it. Don’t worry. (The back of her hand on my forehead to test it.) According to the Aztecs, the world is made out of a goddess who was torn apart by some gods, so that the earth is her top half and the sky her bottom half, and…"
 
 ## Literary Life: A Second Memoir by Larry McMurtry (2009)
 https://bookjumpr.com/larry-mcmurtry/literary-life-a-second-memoir
@@ -6115,6 +6158,12 @@ https://bookjumpr.com/barbara-kingsolver/small-wonder
 - The Poisonwood Bible by Barbara Kingsolver: "my friends at the Book Mark asked me to give the debut reading of my eighth book, The Poisonwood Bible, at their store"
 - The Bean Trees by Barbara Kingsolver: "This great apple that had fallen into my lap became my first novel, The Bean Trees."
 - Roget’s Thesaurus by Peter Mark Roget: "My St. Martin’s Roget’s Thesaurus obligingly offers up … a whopping fifteen synonyms for copulation"
+- This Organic Life by Joan Dye Gussow: "It doesn’t taste so good when you think about what died going into it. Responsible eating is not so impossible as it seems. I was encouraged in my quest by This Organic Life, a compelling book by Joan Dye Gussow that tells how, and more important why, she aspired to and achieved vegetable self-sufficiency. She does it in her small…"
+- Nickel and Dimed by Barbara Ehrenreich: "It doesn’t take higher math to show they were having to go into debt, deeper each month, to stay alive. This truth was demonstrated dramatically in more recent years by Barbara Ehrenreich, who gave two years of her life at the end of the 1990s to the challenge of surviving on the best wages she could find as an unskilled worker, and then…"
+- The American Promise by Arthur Blaustein: "The figures above came from a book by Arthur Blaustein, who was appointed by President Carter in 1977 to chair the National Advisory Council on Economic Opportunity. The council was abolished in 1981 by the Reagan administration, which didn’t like the council’s findings. But Blaustein published the work anyway, in his book The American…"
+- Earth in the Balance by Al Gore: "Brown; Earth in the Balance, by Al Gore; Shattering: Food, Politics and the Loss of Genetic Diversity, by Cary Fowler and Pat Mooney; Stolen Harvest: The Hijacking of the Global Food Supply, by Vandana Shiva; No Logo, by Naomi Klein; When Corporations Rule the World, by David C."
+- Lady Chatterley's Lover by D. H. Lawrence: "But I was surprised, on the humid afternoon I spent pulling down books and looking for scenes that had burned themselves into my memory, to see how often they were implied situations rather than blow- by-blow enactments. Copious use of the spacebreak, in other words. The scene in Lady Chatterley’s Lover I’d remembered down the years, it…"
+- Life Is a Miracle by Wendell Berry: "Copyright 1930, 1939, 1969 by Henry Holt and Co., © 1958 by Robert Frost, © 1967 by Lesley Frost Ballantine. Reprinted by permission of Henry Holt and Company, LLC. Epigraph from Life Is a Miracle, by Wendell Berry, © 2000 by Wendell Berry. Used by permission of Counterpoint Press. SMALL WONDER."
 
 ## Smoke by Ivan Turgenev (1867)
 https://bookjumpr.com/ivan-turgenev/smoke
@@ -7633,6 +7682,9 @@ https://bookjumpr.com/marlon-james/the-disappearers
 - Hamlet by William Shakespeare: "Hamlet did fucking delay, too, you know."
 - Pharsalia by Lucan: "I really want to pick the Theban plays or Lucan's Civil War"
 - The Theban Plays by Sophocles: "I really want to pick the Theban plays or Lucan's Civil War"
+- Great Expectations by Charles Dickens: "I imagine that I am exactly the person Junior Reid singing about who always ah worry, them ah worry, them ah worry, them ah worry them foreign mind. That song always felt like it was inching up behind me to slap the back of my neck. No lie, I wanted to see Havelock’s Kingston, I don’t know why I thought his house would be the dead stamp…"
+- Shuttlecock by Phil Andros: "And then there’s the title. Dionne is already laughing so loud she’s screaming. Shuttlecock, by Phil Andros. “Funny. Really funny.”"
+- Lord of the Flies by William Golding: "Easily flustered, this queen. He then tells everybody else that the play had all these layers about the individual and society, the nature of violence, the inevitability of corruption and the fall of man. “It’s like Lord of the Flies with big people.” “But with man-on-man fucking,” Jordan says. “Anyway, this is the kind of play that…"
 
 ## The Djinn in the Nightingale's Eye by A. S. Byatt (1994)
 https://bookjumpr.com/a-s-byatt/the-djinn-in-the-nightingale-s-eye
@@ -8469,6 +8521,8 @@ https://bookjumpr.com/barbara-kingsolver/the-lacuna
 - The Hucksters by Frederic Wakeman: "Now you want to be Llewelyn Evans in The Hucksters, selling Beautee Soap to unsuspecting housewives?"
 - Look Homeward, Angel by Thomas Wolfe: "carrying Look Homeward, Angel and Tropic of Cancer without raising an eyebrow"
 - Tropic of Cancer by Henry Miller: "carrying Look Homeward, Angel and Tropic of Cancer without raising an eyebrow. All of Henry Miller in fact"
+- The Peacock Sheds His Tail by Alice Tisdale Hobart: "Mrs. Herb Lutheridge, President, opened the program with the Pledge of Allegiance and introduction of speakers. Miss Harriet Boudreaux began the festivities with her review of “The Peacock Sheds His Tail” by Alice Hobart. The book concerns the love story of a Mexican girl and American diplomat in the turbulence of unrest in modern-day…"
+- Studs Lonigan by James T. Farrell: "By its end, the author has tackled some surprising themes, including the atom-bomb question. These pilgrims hike for decades, pushed by a mad king who always promises happiness is just around the bend. The author’s “Studs Lonigan” is an Indian youth named Poatlicue, watched by the jealous king as he hones his skill in battle. Golden boy…"
 
 ## The Lady of the Lake by Walter Scott (1810)
 https://bookjumpr.com/walter-scott/the-lady-of-the-lake
@@ -8542,6 +8596,8 @@ https://bookjumpr.com/rachel-cusk/the-last-supper
 - The Sick Rose by William Blake: "'like the sick rose in Blake's poem'"
 - Extra Virgin by Annie Hawes: "'one or two paperbacks in the sitting room, with titles like Extra Virgin and Tuscany for Beginners'"
 - Tuscany for Beginners by Imogen Edwards-Jones: "'paperbacks in the sitting room, with titles like Extra Virgin and Tuscany for Beginners (Love and War in a Hot Climate!)'"
+- The Lorax by Seuss: "In the car they were reading The Cat in the Hat. They read it aloud: it made me laugh. When they were small, a friend of mine once dramatised The Lorax for them in its entirety, and as she came to the felling and extinction of the trufula trees dignified tears rolled steadily down her cheeks. They watched her reverently; for them, too,…"
+- Contatti by Mariolina Freeth and Giuliana Checketts: "I like them in their spotless condition and cannot quite imagine the congress that is their destiny. Vengo, vieni, viene, veniamo, venite, vengono. I also have an Italian textbook, called Contatti!. There are various recurring characters in Contatti!, Italian men consecrated in the national customs of eating and drinking, earnest young…"
 
 ## The Law and the Lady by Wilkie Collins (1875)
 https://bookjumpr.com/wilkie-collins/the-law-and-the-lady
@@ -8585,6 +8641,7 @@ https://bookjumpr.com/ben-lerner/the-lichtenberg-figures
 - Paradise Lost by John Milton: "'I confused her body for a simplified prose version of Paradise Lost.'"
 - Tungsten by Cesar Vallejo: "'Her death is the author of Tungsten, Cesar Vallejo's social-realist experiment.'"
 - The Complete Posthumous Poetry by Cesar Vallejo: "'My death is the author of Cesar Vallejo: The Complete Posthumous Poetry.'"
+- Trilce by César Vallejo: "My death graduated from the University of California, Berkeley. Your death was the 1996 Kansas State Wrestling Champion (157 lbs). Your death is the author of César Vallejo’s Trilce. Your death was the third death in your family to deliver a commencement address at the University of California, Berkeley. Her death doesn’t care about your…"
 
 ## The Lifted Veil by George Eliot (1859)
 https://bookjumpr.com/george-eliot/the-lifted-veil
@@ -10303,6 +10360,8 @@ https://bookjumpr.com/ben-lerner/the-topeka-school
 - The Anatomy of Melancholy by Robert Burton: "'There was rumored to be a copy of The Anatomy of Melancholy bound in human skin.'"
 - How the Grinch Stole Christmas! by Seuss: "'Mrs. Lewis demands he read aloud from How the Grinch Stole Christmas! in fourth grade'"
 - A Portrait of the Artist as a Young Man by James Joyce: "'Once upon a time and a very good time it was there was a moocow... In the opening of Joyce's Portrait'"
+- Iron John by Robert Bly: "That’s Robert Bly machismo bullshit, he’d claim, having heard mocking summaries of Iron John around the house, but when his dad said calmly, You’ve got that wrong, this is, as you know, a group of pro- feminist friends, he’d accuse them of being a bunch of emasculated yuppies who thought floating platitudes about fatherhood made them…"
+- Sportsmanlike Driving by American Automobile Association: "I didn’t really care; I needed a scientific-sounding topic, but I knew I wanted to be a therapist, and I doubted any of the graduate center faculty read the dissertations closely; the chair of my committee was totally checked out. (I’d focused on an auditory process in the first place because I’d already bought some rudimentary sound…"
 
 ## The Torrents of Spring by Ivan Turgenev (1872)
 https://bookjumpr.com/ivan-turgenev/the-torrents-of-spring
@@ -11226,6 +11285,8 @@ https://bookjumpr.com/barbara-kingsolver/unsheltered
 - Alice's Adventures in Wonderland by Lewis Carroll: "Tweedledee and Tweedledum. They're from Alice in Wonderland."
 - My Ántonia by Willa Cather: "It's from My Antonia. By Willa Cather. Mama's favorite book."
 - I Hear America Singing by Walt Whitman: "I hear America singing! Singing with open mouths their strong melodious songs!"
+- Religio Medici by Thomas Browne: "I have no objection to the Lord’s Prayer we recite at assembly. My complaint is with some of the Lord’s more extravagant prophets. Namely Sir Thomas Browne and the Religio Medici, as interpreted by Professor Cutler.” “Oh, blast. I suppose it does no good to tell you Cutler was an ally of Joseph’s, at least for a time."
+- Home Studies in Nature by Mary Treat: "“She had a thing for birds,” Willa said. “My Mary Treat. I’m reading one of her books, Home Studies in Nature.” “The tiny man let you bring home one of her books?” “No, I found it online."
 
 ## Unto This Last, and Other Essays on Political Economy by John Ruskin (1860)
 https://bookjumpr.com/john-ruskin/unto-this-last-and-other-essays-on-political-economy
@@ -11723,6 +11784,7 @@ https://bookjumpr.com/ali-smith/winter
 - A Christmas Carol by Charles Dickens: ""All Dickens says in A Christmas Carol is that bye and bye they had a song"; later "an old copy of A Christmas Carol by Charles Dickens""
 - Cymbeline by William Shakespeare: "Cymbeline, Lux says. A play about a kingdom subsumed in chaos..."
 - Hamlet by William Shakespeare: "relief much thanks (Hamlet)"
+- The Owl Service by Alan Garner: "Some of the art looks really modern. Some of it looks primitive, that stone with a hole in it like a small standing stone. Like in the book The Owl Service, she tells him when he comes back up. Yes, he says, and she does that, Hepworth, I think, puts the holes through what she makes, because she wants people to think about exactly what…"
 
 ## Within a Budding Grove by Marcel Proust (1919)
 https://bookjumpr.com/marcel-proust/within-a-budding-grove

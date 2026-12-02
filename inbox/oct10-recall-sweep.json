@@ -1,0 +1,765 @@
+{
+ "_readme": [
+  "Oct 10 recall sweep: dropped candidates re-verified against fulltext. Notes are verbatim excerpts (title sentence +-2 sentences, capped)."
+ ],
+ "books": [
+  {
+   "title": "Translation of the Letters of a Hindoo Rajah",
+   "author": "Elizabeth Hamilton",
+   "year": 1796,
+   "genre": "FICTION",
+   "synopsis": "A satirical epistolary novel in which a young Hindu raja travels to England and writes home to a Brahmin friend, viewing British manners, politics and fashionable philosophy with an outsider's eye."
+  },
+  {
+   "title": "Élémens de la grammaire chinoise",
+   "author": "Jean-Pierre Abel-Rémusat",
+   "year": 1822,
+   "genre": "MISC",
+   "synopsis": "A grammar of the Chinese written language by the first professor of Chinese at the Collège de France, an early scholarly European treatment of the subject."
+  },
+  {
+   "title": "Linguae Sinarum Mandarinicae hieroglyphicae grammatica duplex",
+   "author": "Étienne Fourmont",
+   "year": 1742,
+   "genre": "MISC",
+   "synopsis": "Étienne Fourmont's Latin grammar of Mandarin Chinese, published in Paris in 1742."
+  },
+  {
+   "title": "Mistress of Falconhurst",
+   "author": "Lance Horner",
+   "year": 1973,
+   "genre": "FICTION",
+   "synopsis": "A pulp historical novel in the Falconhurst series of antebellum Southern plantation melodramas begun with Kyle Onstott's Mandingo."
+  },
+  {
+   "title": "This Organic Life",
+   "author": "Joan Dye Gussow",
+   "year": 2001,
+   "genre": "BIOGRAPHY & MEMOIR",
+   "synopsis": "A nutritionist's memoir of growing and preserving her own food in the Hudson Valley, and of what a more local food supply would take."
+  },
+  {
+   "title": "Nickel and Dimed",
+   "author": "Barbara Ehrenreich",
+   "year": 2001,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "The journalist takes a series of low-wage jobs across the United States to find out whether anyone can live on them, and reports on what she finds."
+  },
+  {
+   "title": "The American Promise",
+   "author": "Arthur Blaustein",
+   "year": 1982,
+   "genre": "POLITICS & WORLD",
+   "synopsis": "A collection edited by Arthur Blaustein on equal justice and economic opportunity in the United States."
+  },
+  {
+   "title": "Earth in the Balance",
+   "author": "Al Gore",
+   "year": 1992,
+   "genre": "POLITICS & WORLD",
+   "synopsis": "Al Gore's argument that the global environmental crisis is a defining issue of the age, and his proposals for a response."
+  },
+  {
+   "title": "Life Is a Miracle",
+   "author": "Wendell Berry",
+   "year": 2000,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Wendell Berry's essay against the modern scientific outlook, defending a view of life as a mystery that cannot be fully mastered."
+  },
+  {
+   "title": "The Boxcar Children",
+   "author": "Gertrude Chandler Warner",
+   "year": 1924,
+   "genre": "FICTION",
+   "synopsis": "Four orphaned siblings, hiding from a grandfather they fear, set up house in an abandoned railway boxcar in the woods."
+  },
+  {
+   "title": "The Member of the Wedding",
+   "author": "Carson McCullers",
+   "year": 1946,
+   "genre": "FICTION",
+   "synopsis": "Twelve-year-old Frankie Addams, lonely and restless in a small Georgia town, fixes on her older brother's wedding as the way out of her life."
+  },
+  {
+   "title": "Trilce",
+   "author": "César Vallejo",
+   "year": 1922,
+   "genre": "POETRY & EPICS",
+   "synopsis": "César Vallejo's second collection of poems, a landmark of the avant-garde in Spanish, famed for its fractured syntax and invented words."
+  },
+  {
+   "title": "Shuttlecock",
+   "author": "Phil Andros",
+   "year": 1972,
+   "genre": "FICTION",
+   "synopsis": "A novel in the Phil Andros series, narrated by a hustler who calls himself Shuttlecock after the places he has been and the men he has had."
+  },
+  {
+   "title": "Iron John",
+   "author": "Robert Bly",
+   "year": 1990,
+   "genre": "PSYCHOLOGY",
+   "synopsis": "Robert Bly's book on modern manhood, built around a Grimm fairy tale and the founding text of the mythopoetic men's movement."
+  },
+  {
+   "title": "Sportsmanlike Driving",
+   "author": "American Automobile Association",
+   "year": 0,
+   "genre": "MISC",
+   "synopsis": "The American Automobile Association's driver-education textbook, issued in many editions for use in schools."
+  },
+  {
+   "title": "Lanark",
+   "author": "Alasdair Gray",
+   "year": 1981,
+   "genre": "FICTION",
+   "synopsis": "Alasdair Gray's novel in four books, setting a realist account of a Glasgow art student against a fantastical underworld city."
+  },
+  {
+   "title": "Wise Children",
+   "author": "Angela Carter",
+   "year": 1991,
+   "genre": "FICTION",
+   "synopsis": "Dora and Nora Chance, illegitimate twin daughters of a great Shakespearean actor, look back on a long life in the theatre on their seventy-fifth birthday."
+  },
+  {
+   "title": "The Hour of the Star",
+   "author": "Clarice Lispector",
+   "year": 1977,
+   "genre": "FICTION",
+   "synopsis": "Clarice Lispector's last novel, narrated by a writer who tells the story of Macabéa, a poor typist from the north-east of Brazil living in Rio de Janeiro."
+  },
+  {
+   "title": "Home Studies in Nature",
+   "author": "Mary Treat",
+   "year": 1885,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Mary Treat's 1885 account of her observations of plants, insects and birds around her New Jersey home."
+  },
+  {
+   "title": "Mary Wollstonecraft and the Feminist Imagination",
+   "author": "Barbara Taylor",
+   "year": 2003,
+   "genre": "HISTORY",
+   "synopsis": "Barbara Taylor's study of Wollstonecraft's thought and of the role of imagination and desire in her feminism."
+  },
+  {
+   "title": "Contatti",
+   "author": "Mariolina Freeth and Giuliana Checketts",
+   "year": 0,
+   "genre": "MISC",
+   "synopsis": "An Italian language course for adult beginners by Mariolina Freeth and Giuliana Checketts."
+  },
+  {
+   "title": "The Peacock Sheds His Tail",
+   "author": "Alice Tisdale Hobart",
+   "year": 1945,
+   "genre": "FICTION",
+   "synopsis": "Alice Tisdale Hobart's 1945 novel of a Mexican girl and an American diplomat in Mexico City."
+  },
+  {
+   "title": "Studs Lonigan",
+   "author": "James T. Farrell",
+   "year": 1935,
+   "genre": "FICTION",
+   "synopsis": "James T. Farrell's trilogy following an Irish-American boy from Chicago's South Side through a life of narrowing prospects."
+  },
+  {
+   "title": "Beyond Greek",
+   "author": "Denis Feeney",
+   "year": 2016,
+   "genre": "HISTORY",
+   "synopsis": "Denis Feeney's account of how Latin literature began, as Romans took up Greek models and made them their own."
+  },
+  {
+   "title": "The Philosophy of Translation",
+   "author": "Damion Searls",
+   "year": 2024,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Damion Searls's study of what translation is and how its theory has been understood."
+  },
+  {
+   "title": "The Translator's Invisibility",
+   "author": "Lawrence Venuti",
+   "year": 1995,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Lawrence Venuti's history of translation in English, arguing that fluent, domesticating translation hides the translator's work."
+  },
+  {
+   "title": "The Maculate Muse",
+   "author": "Jeffrey Henderson",
+   "year": 1975,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Jeffrey Henderson's study of obscene language in Attic comedy."
+  },
+  {
+   "title": "Prince Charming",
+   "author": "Christopher Logue",
+   "year": 1999,
+   "genre": "BIOGRAPHY & MEMOIR",
+   "synopsis": "Christopher Logue's memoir of his life, from a Catholic boyhood to prison and a career as a poet."
+  },
+  {
+   "title": "Lust",
+   "author": "Christopher Logue",
+   "year": 1959,
+   "genre": "FICTION",
+   "synopsis": "An erotic novel Christopher Logue wrote under the pseudonym Count Palmiro Vicarion, for which he was paid by the page."
+  },
+  {
+   "title": "Autumn Journal",
+   "author": "Louis MacNeice",
+   "year": 1939,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Louis MacNeice's long poem of the months around the 1938 Munich crisis, mixing personal memory with a country on the edge of war."
+  },
+  {
+   "title": "Mythos",
+   "author": "Stephen Fry",
+   "year": 2017,
+   "genre": "FICTION",
+   "synopsis": "Stephen Fry's retelling of the Greek myths, from the birth of the gods through the stories of the Olympians."
+  },
+  {
+   "title": "Heroes",
+   "author": "Stephen Fry",
+   "year": 2018,
+   "genre": "FICTION",
+   "synopsis": "Stephen Fry's retelling of the Greek tales of mortal heroes, including Perseus, Heracles and Theseus."
+  },
+  {
+   "title": "Troy",
+   "author": "Stephen Fry",
+   "year": 2020,
+   "genre": "FICTION",
+   "synopsis": "Stephen Fry's retelling of the Trojan War, from the judgement of Paris to the fall of the city."
+  },
+  {
+   "title": "Gods and Mortals",
+   "author": "Sarah Iles Johnston",
+   "year": 2023,
+   "genre": "HISTORY",
+   "synopsis": "Sarah Iles Johnston's introduction to the Greek myths and what they show about the ancient world."
+  },
+  {
+   "title": "Four Comedies",
+   "author": "Plautus",
+   "year": 1996,
+   "genre": "DRAMA & PLAYS",
+   "synopsis": "Erich Segal's translations of four comedies by Plautus."
+  },
+  {
+   "title": "Against World Literature",
+   "author": "Emily Apter",
+   "year": 2013,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Emily Apter's critique of world literature as a field, arguing for the untranslatable."
+  },
+  {
+   "title": "The Translation Zone",
+   "author": "Emily Apter",
+   "year": 2005,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Emily Apter's case for a comparative literature built around translation."
+  },
+  {
+   "title": "The Daily Stoic",
+   "author": "Ryan Holiday and Stephen Hanselman",
+   "year": 2016,
+   "genre": "PHILOSOPHY",
+   "synopsis": "Ryan Holiday and Stephen Hanselman's year of daily readings from the Stoic philosophers."
+  },
+  {
+   "title": "Switch: The Complete Catullus",
+   "author": "Isobel Williams",
+   "year": 2023,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Isobel Williams's translation of all of Catullus's poems."
+  },
+  {
+   "title": "Nox",
+   "author": "Anne Carson",
+   "year": 2010,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Anne Carson's elegy for her brother, a book-in-a-box that reproduces a scroll of notes, photographs and a translation of Catullus 101."
+  },
+  {
+   "title": "Sympathy for the Traitor",
+   "author": "Mark Polizzotti",
+   "year": 2018,
+   "genre": "ESSAYS & JOURNALISM",
+   "synopsis": "Mark Polizzotti's manifesto for translation, defending fidelity to the spirit of a text over the letter."
+  },
+  {
+   "title": "The Bridge",
+   "author": "Hart Crane",
+   "year": 1930,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Hart Crane's long poem, a mythic vision of America built around the Brooklyn Bridge."
+  },
+  {
+   "title": "Icarus: An Anthology of the Poetry of Flight",
+   "author": "R. de la Bere",
+   "year": 1938,
+   "genre": "POETRY & EPICS",
+   "synopsis": "An anthology of poems about flight compiled by R. de la Bere and published in 1938."
+  },
+  {
+   "title": "Metropole",
+   "author": "Geoffrey G. O'Brien",
+   "year": 2011,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Geoffrey G. O'Brien's 2011 collection of poems."
+  },
+  {
+   "title": "The Cantos",
+   "author": "Ezra Pound",
+   "year": 1925,
+   "genre": "POETRY & EPICS",
+   "synopsis": "Ezra Pound's long, unfinished modernist poem, written over most of his working life."
+  },
+  {
+   "title": "The Owl Service",
+   "author": "Alan Garner",
+   "year": 1967,
+   "genre": "FANTASY",
+   "synopsis": "Alan Garner's novel in which three teenagers in a Welsh valley find the old legend of Blodeuwedd replaying itself through them."
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Babel",
+   "mentioned": "Translation of the Letters of a Hindoo Rajah",
+   "author": "Elizabeth Hamilton",
+   "note": "Victoire insisted that England’s best theorists could not hold a candle to Voltaire or Diderot, and Robin would have given her the benefit of the doubt if only she didn’t keep scoffing at the translations he took out from the Bodleian on the grounds that ‘They’re nothing compared to the original, you might as well not read it at all.’ Victoire and Letty, though normally quite close, seemed to always get snippy on issues of money and whether Letty truly counted as poor as she claimed to be just because her father had cut her off.* And Letty and Ramy bickered most of all, largely over Ramy’s claim that Letty had never stepped foot in the colonies and therefore shouldn’t opine on the supposed benefits of the British presence in India. ‘I do know a thing or two about India,’ Letty would insist. ‘I’ve read all sorts of essays, I’ve read Hamilton’s Translation of the Letters of a Hindoo Rajah—’ ‘Oh, yes?’ Ramy would ask. ‘The one where India is a lovely Hindu nation, overrun by tyrannical Muslim invaders?",
+   "confidence": "high"
+  },
+  {
+   "source": "Babel",
+   "mentioned": "Élémens de la grammaire chinoise",
+   "author": "Jean-Pierre Abel-Rémusat",
+   "note": "These are questions Richard and I are still trying to answer. We’re far from a satisfactory edition of the Chinese Grammatica, you see. When I was studying Chinese, I had no good Chinese-English resources – I had to make do with Abel-Rémusat’s Elémens de la grammaire chinoise and Fourmont’s Grammatica Sinica. Can you imagine? I still associate both Chinese and French with a headache.",
+   "confidence": "high"
+  },
+  {
+   "source": "Babel",
+   "mentioned": "Linguae Sinarum Mandarinicae hieroglyphicae grammatica duplex",
+   "author": "Étienne Fourmont",
+   "note": "These are questions Richard and I are still trying to answer. We’re far from a satisfactory edition of the Chinese Grammatica, you see. When I was studying Chinese, I had no good Chinese-English resources – I had to make do with Abel-Rémusat’s Elémens de la grammaire chinoise and Fourmont’s Grammatica Sinica. Can you imagine? I still associate both Chinese and French with a headache.",
+   "confidence": "medium"
+  },
+  {
+   "source": "A Brief History of Seven Killings",
+   "mentioned": "Mistress of Falconhurst",
+   "author": "Lance Horner",
+   "note": "Well of course he did, he came over and said howdy, and perfect timing too, right after the Frenchman was thrown out for shouting where are my car keys, you cohhnt, and the Italian went over to dance with some stupid American woman who flew here all alone because she saved up for twenty-six months and damn it, this big fat bitch is going to F.U.C.K. The Italian wasn’t the black, bulging, big-cocked mandingo that she had read about in Mistress of Falconhurst, but his skin was a little dark so he’d do. Of course I was there every night.",
+   "confidence": "high"
+  },
+  {
+   "source": "How to be both",
+   "mentioned": "The Hunger Games",
+   "author": "Suzanne Collins",
+   "note": "Yeah, that’s her, H is saying. The heroine of the Anger Games. It’s Hunger Games, Henry says. Catnip, H says. Her name’s not Catnip, Henry says.",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "This Organic Life",
+   "author": "Joan Dye Gussow",
+   "note": "It doesn’t taste so good when you think about what died going into it. Responsible eating is not so impossible as it seems. I was encouraged in my quest by This Organic Life, a compelling book by Joan Dye Gussow that tells how, and more important why, she aspired to and achieved vegetable self-sufficiency. She does it in her small backyard in upstate New York, challenging me to make better use of my luxuries of larger space and milder clime. Sure enough, she’s right.",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "Nickel and Dimed",
+   "author": "Barbara Ehrenreich",
+   "note": "It doesn’t take higher math to show they were having to go into debt, deeper each month, to stay alive. This truth was demonstrated dramatically in more recent years by Barbara Ehrenreich, who gave two years of her life at the end of the 1990s to the challenge of surviving on the best wages she could find as an unskilled worker, and then writing about it in her remarkable book Nickeled and Dimed: On (Not) Getting By in America. When workers earning minimum wage can no longer meet their bills, they must decide which of the following things to give up: housing, food, medical care.",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "The American Promise",
+   "author": "Arthur Blaustein",
+   "note": "The figures above came from a book by Arthur Blaustein, who was appointed by President Carter in 1977 to chair the National Advisory Council on Economic Opportunity. The council was abolished in 1981 by the Reagan administration, which didn’t like the council’s findings. But Blaustein published the work anyway, in his book The American Promise, which outlines our nation’s disastrous approach to dealing with poverty. In his introduction he mentions an interview between Bill Moyers and Robert Penn Warren, a writer I’m proud to claim as a fellow Kentuckian, who was at that time America’s Poet Laureate. Mr.",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "Earth in the Balance",
+   "author": "Al Gore",
+   "note": "Brown; Earth in the Balance, by Al Gore; Shattering: Food, Politics and the Loss of Genetic Diversity, by Cary Fowler and Pat Mooney; Stolen Harvest: The Hijacking of the Global Food Supply, by Vandana Shiva; No Logo, by Naomi Klein; When Corporations Rule the World, by David C.",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "Lady Chatterley's Lover",
+   "author": "D. H. Lawrence",
+   "note": "But I was surprised, on the humid afternoon I spent pulling down books and looking for scenes that had burned themselves into my memory, to see how often they were implied situations rather than blow- by-blow enactments. Copious use of the spacebreak, in other words. The scene in Lady Chatterley’s Lover I’d remembered down the years, it turns out, was invented mostly by me, not by D. H. Lawrence (and given Lawrence’s knowledge of love from the female perspective, is that any wonder?).",
+   "confidence": "high"
+  },
+  {
+   "source": "Small Wonder",
+   "mentioned": "Life Is a Miracle",
+   "author": "Wendell Berry",
+   "note": "Copyright 1930, 1939, 1969 by Henry Holt and Co., © 1958 by Robert Frost, © 1967 by Lesley Frost Ballantine. Reprinted by permission of Henry Holt and Company, LLC. Epigraph from Life Is a Miracle, by Wendell Berry, © 2000 by Wendell Berry. Used by permission of Counterpoint Press. SMALL WONDER.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Flight Behavior",
+   "mentioned": "A Wrinkle in Time",
+   "author": "Madeleine L'Engle",
+   "note": "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow the expense. Dellarobia would pull up a chair and read her library book, A Wrinkle in Time or It’s Me, Margaret or The Name of the Rose, depending on the year. The oak table had been built by her father, a broad, smooth-grained surface underpinning the family endeavors long after he was gone. She missed that too, the table.",
+   "confidence": "high"
+  },
+  {
+   "source": "Flight Behavior",
+   "mentioned": "Are You There God? It's Me, Margaret.",
+   "author": "Judy Blume",
+   "note": "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow the expense. Dellarobia would pull up a chair and read her library book, A Wrinkle in Time or It’s Me, Margaret or The Name of the Rose, depending on the year. The oak table had been built by her father, a broad, smooth-grained surface underpinning the family endeavors long after he was gone. She missed that too, the table.",
+   "confidence": "high"
+  },
+  {
+   "source": "Flight Behavior",
+   "mentioned": "The Name of the Rose",
+   "author": "Umberto Eco",
+   "note": "The sight of Dovey with the clips in her mouth made her homesick for her mother, who used to spend afternoons with that same mouth-full-of-pins frown, pinning pattern pieces to a bolt of fabric spread over the dining table. The more expensive the fabric, the deeper the quiet and that frown, lest she make a wrong cut and have to swallow the expense. Dellarobia would pull up a chair and read her library book, A Wrinkle in Time or It’s Me, Margaret or The Name of the Rose, depending on the year. The oak table had been built by her father, a broad, smooth-grained surface underpinning the family endeavors long after he was gone. She missed that too, the table.",
+   "confidence": "high"
+  },
+  {
+   "source": "Flight Behavior",
+   "mentioned": "The Boxcar Children",
+   "author": "Gertrude Chandler Warner",
+   "note": "Dovey’s focus was on the flat, flyaway hair. “Who were the little orphan girls in those books we read?” “The boxcar children.” “Them! I’m a boxcar child.”",
+   "confidence": "medium"
+  },
+  {
+   "source": "Coventry",
+   "mentioned": "Mrs Dalloway",
+   "author": "Virginia Woolf",
+   "note": "Stumblingly, Woolf hazards the guess that a ‘female’ literature will be shorter, more fragmentary, interrupted, ‘for interruptions there will always be’. And her own Mrs Dalloway might be read as a novel about its author’s fear of her own ordinariness and triviality, her dread sexual ancestry with its silence and compromise and mediocrity, the awful frailty of her expressive gift, without which, as she wrote in her diary, she believed she would be nothing at all. It may be that today’s woman writer doesn’t have much to do with the concept of ‘women’s writing’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Coventry",
+   "mentioned": "Lady Chatterley's Lover",
+   "author": "D. H. Lawrence",
+   "note": "The damage done to his reputation almost a century ago has proved curiously permanent; justice – even the famous overturning of the ban on Lady Chatterley’s Lover at the Old Bailey in 1960 fixed his libidinous image still more firmly by associating it with the mores of that decade – has an uncanny way of eluding him.",
+   "confidence": "high"
+  },
+  {
+   "source": "Like",
+   "mentioned": "The Member of the Wedding",
+   "author": "Carson McCullers",
+   "note": "When you’re ill you have a temperature because your body is working so hard to fight the germs that have invaded it. Don’t worry. (The back of her hand on my forehead to test it.) According to the Aztecs, the world is made out of a goddess who was torn apart by some gods, so that the earth is her top half and the sky her bottom half, and trees and flowers are her hair, mountains are her shoulders, caves are her eyes. You look like Frankie from The Member of the Wedding. Uncanny, that last one, one of the first things she said to me. As usual I hadn’t the faintest idea what she was talking about.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lichtenberg Figures",
+   "mentioned": "Trilce",
+   "author": "César Vallejo",
+   "note": "My death graduated from the University of California, Berkeley. Your death was the 1996 Kansas State Wrestling Champion (157 lbs). Your death is the author of César Vallejo’s Trilce. Your death was the third death in your family to deliver a commencement address at the University of California, Berkeley. Her death doesn’t care about your death’s fame or physique.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Disappearers",
+   "mentioned": "Great Expectations",
+   "author": "Charles Dickens",
+   "note": "I imagine that I am exactly the person Junior Reid singing about who always ah worry, them ah worry, them ah worry, them ah worry them foreign mind. That song always felt like it was inching up behind me to slap the back of my neck. No lie, I wanted to see Havelock’s Kingston, I don’t know why I thought his house would be the dead stamp of Miss Havisham’s in Great Expectations, or maybe some old American movie star from the ’50s or some bitter Cooper’s Hill queen who would have pictures of the actual queen on his wall. But when we got to his door, Havelock threw his arm over Jordan’s shoulder and said, “We will take it from here, Mr. Porteous.”",
+   "confidence": "high"
+  },
+  {
+   "source": "The Disappearers",
+   "mentioned": "Shuttlecock",
+   "author": "Phil Andros",
+   "note": "And then there’s the title. Dionne is already laughing so loud she’s screaming. Shuttlecock, by Phil Andros. “Funny. Really funny.”",
+   "confidence": "high"
+  },
+  {
+   "source": "The Disappearers",
+   "mentioned": "Lord of the Flies",
+   "author": "William Golding",
+   "note": "Easily flustered, this queen. He then tells everybody else that the play had all these layers about the individual and society, the nature of violence, the inevitability of corruption and the fall of man. “It’s like Lord of the Flies with big people.” “But with man-on-man fucking,” Jordan says. “Anyway, this is the kind of play that blows open the whole fragile myth of Jamaican male sexuality and homophobia,” Havelock says.",
+   "confidence": "medium"
+  },
+  {
+   "source": "The Topeka School",
+   "mentioned": "Iron John",
+   "author": "Robert Bly",
+   "note": "That’s Robert Bly machismo bullshit, he’d claim, having heard mocking summaries of Iron John around the house, but when his dad said calmly, You’ve got that wrong, this is, as you know, a group of pro- feminist friends, he’d accuse them of being a bunch of emasculated yuppies who thought floating platitudes about fatherhood made them enlightened.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Topeka School",
+   "mentioned": "Sportsmanlike Driving",
+   "author": "American Automobile Association",
+   "note": "I didn’t really care; I needed a scientific-sounding topic, but I knew I wanted to be a therapist, and I doubted any of the graduate center faculty read the dissertations closely; the chair of my committee was totally checked out. (I’d focused on an auditory process in the first place because I’d already bought some rudimentary sound equipment for the short films I was making in my spare time.) Scientific significance aside, the shadowing was riveting to watch, at once disturbing and a little comic, an effect amplified by the grandiosity of the driver’s education manual, which sounded like it was written by Hesse: Shadowed passage, Task 1, 180 Words Per Minute, Presented in Left Ear (Sportsmanlike Driving, pp. 105–106) When you have looked at a shiny, new automobile, have you ever stopped to think that, through all the countless thousands of generations that preceded this century, not even the most powerful kings on earth could have owned one like it?",
+   "confidence": "medium"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "The Theban Plays",
+   "author": "Sophocles",
+   "note": "What—a sea-change? no, I’d never be able to get that much distance on my true character this late in life, no, it all started because I was thinking about Antigone, the girl from Sophocles’s Theban Plays who tried to bury her dead brother, but her dead brother had been declared a traitor, so her uncle the king, who’d ruled this burial against the law, condemned Antigone to death for breaking it, then decided he’d bury her alive instead, put her in a cave and wall up the mouth, a death that wouldn’t look quite so bad to the populace.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "Austerlitz",
+   "author": "W. G. Sebald",
+   "note": "In his last work, Austerlitz (translated here by Anthea Bell)—and arguably his most novel-like novel, while simultaneously a work intensely uneasy with notions of fiction and with itself as a fiction—in its most virtuosic, most tortuous, darkest passage, an eleven-page-long single sentence about the concentration camp Theresienstadt and about relentless connectivity, paralleled here in both language and industrialized mass murder, he uses simile only once, to describe prisoners who’ve been made to stand in ranked rows and in severe winter weather for many hours, ‘bowed and swaying like reeds in the showers that now swept over the countryside.’ Immediately after this, the foul paint-job preparation and transformation of the camp by the Nazis to make it look, for the benefit of Red Cross visitors, like a holiday resort, takes place, with the almost-inference that it was this moment of simile slippage, in a novel whose subject is the telling of truths, which made this fabrication possible. ‘In the very essence of poetry there is something indecent,’ Czesław Miłosz says in his poem Ars Poetica? (translated into English by himself and Lillian Vallee): a thing is brought forth which we didn’t know we had in us, so we blink our eyes, as if a tiger had sprung out and stood in the light, lashing its tail.… The purpose of poetry is to remind us how difficult it is to remain just one person, For our house is open, there are no keys in the doors, and invisible guests come in and out at will.",
+   "confidence": "high"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "Lanark",
+   "author": "Alasdair Gray",
+   "note": "His first novel, Lanark (1981), was a juxtapositioning fusion of futuristic fantasy and realism which changed the chemical of both genres in the combination; in its Epilogue Gray filled the margins next to the main body of the text with what he called his Index of Plagiarisms.",
+   "confidence": "high"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "Wise Children",
+   "author": "Angela Carter",
+   "note": "But in her final novel, Wise Children (1991), Carter resolves the fracturing, the cultural deceptions and vanities which up to now she has associated with mirror-imaging, in her creation of Dora and Nora Chance, a pair of twins born on the wrong side of the tracks, mirrors to each other and a mirror, too, to their own far side, the upper-class family to which they illegitimately belong.",
+   "confidence": "high"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "The Hour of the Star",
+   "author": "Clarice Lispector",
+   "note": "Here’s to what George Mackay Brown said about how he spent his days: ‘I assure you, there are few jobs in life like the leafing and blossoming of the imagination.’ Here’s to what Clarice Lispector (in her 1977 novel, The Hour of the Star, translated by Giovanni Pontiero) said: ‘So long as I have questions to which there are no answers, I shall go on writing.’ Here’s to what Edwin Morgan said: ‘Forget your literature?—forget your soul.’ He said this in a poem called Retrieving and Renewing.",
+   "confidence": "high"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "Mrs Dalloway",
+   "author": "Virginia Woolf",
+   "note": "And the novel is bound to be linear, even if it’s a rearranged BS Johnson work—even when it seems to or attempts to deny linearity. Even Woolf, who knew the novel form differently, being one of the few people successful in remaking it (interestingly enough via a great deal of initial help from the critical eye and advice of her friend and rival, the short story writer Mansfield), depends on chronology. The wanderings in time of Mrs. Dalloway have to be held in the matrix of a single day. The flow of time and change in The Waves must still be held in a fundamentally consequential chronology between birth, death and birth in nine gestative sections.",
+   "confidence": "high"
+  },
+  {
+   "source": "Artful",
+   "mentioned": "The Waves",
+   "author": "Virginia Woolf",
+   "note": "The wanderings in time of Mrs. Dalloway have to be held in the matrix of a single day. The flow of time and change in The Waves must still be held in a fundamentally consequential chronology between birth, death and birth in nine gestative sections. Books themselves take time, more time than most of us are used to giving them. Books demand time.",
+   "confidence": "high"
+  },
+  {
+   "source": "Unsheltered",
+   "mentioned": "Religio Medici",
+   "author": "Thomas Browne",
+   "note": "I have no objection to the Lord’s Prayer we recite at assembly. My complaint is with some of the Lord’s more extravagant prophets. Namely Sir Thomas Browne and the Religio Medici, as interpreted by Professor Cutler.” “Oh, blast. I suppose it does no good to tell you Cutler was an ally of Joseph’s, at least for a time.",
+   "confidence": "high"
+  },
+  {
+   "source": "Unsheltered",
+   "mentioned": "Home Studies in Nature",
+   "author": "Mary Treat",
+   "note": "“She had a thing for birds,” Willa said. “My Mary Treat. I’m reading one of her books, Home Studies in Nature.” “The tiny man let you bring home one of her books?” “No, I found it online.",
+   "confidence": "high"
+  },
+  {
+   "source": "In the Fold",
+   "mentioned": "Mary Wollstonecraft and the Feminist Imagination",
+   "author": "Barbara Taylor",
+   "note": "D’you see what they’ve done to my dong? They’ve gift- wrapped it, do you see?’ He folded back his covers to reveal part of a hooped wire contraption that stood in an ominous arch over his hips, and then drew them quickly up again before it could be established what was underneath. ‘And what else is there – “Mary Wollstonecraft and the Feminist Imagination”! I think I’ll save that for Vivian, if she ever comes.’ Beside me Hamish made his bell noise.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Last Supper",
+   "mentioned": "The Lorax",
+   "author": "Dr. Seuss",
+   "note": "In the car they were reading The Cat in the Hat. They read it aloud: it made me laugh. When they were small, a friend of mine once dramatised The Lorax for them in its entirety, and as she came to the felling and extinction of the trufula trees dignified tears rolled steadily down her cheeks. They watched her reverently; for them, too, books are the highest reality. They were different in those far-off days: more distinct and compact, entire unto themselves.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Last Supper",
+   "mentioned": "Contatti",
+   "author": "Mariolina Freeth and Giuliana Checketts",
+   "note": "I like them in their spotless condition and cannot quite imagine the congress that is their destiny. Vengo, vieni, viene, veniamo, venite, vengono. I also have an Italian textbook, called Contatti!. There are various recurring characters in Contatti!, Italian men consecrated in the national customs of eating and drinking, earnest young Italian women who ask for directions to public landmarks, and even an English couple called the Robinsons. It is full of human situations that are both stilted and consoling, as though through this gauze of language everything impure and uncertain has been filtered away.",
+   "confidence": "low"
+  },
+  {
+   "source": "The Lacuna",
+   "mentioned": "The Peacock Sheds His Tail",
+   "author": "Alice Tisdale Hobart",
+   "note": "Mrs. Herb Lutheridge, President, opened the program with the Pledge of Allegiance and introduction of speakers. Miss Harriet Boudreaux began the festivities with her review of “The Peacock Sheds His Tail” by Alice Hobart. The book concerns the love story of a Mexican girl and American diplomat in the turbulence of unrest in modern-day Mexico City. For her presentation Miss Boudreaux wore native dress of embroidered blouse and skirt brought from the Mexican continent by her aunt, who traveled there as a bride.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lacuna",
+   "mentioned": "Studs Lonigan",
+   "author": "James T. Farrell",
+   "note": "By its end, the author has tackled some surprising themes, including the atom-bomb question. These pilgrims hike for decades, pushed by a mad king who always promises happiness is just around the bend. The author’s “Studs Lonigan” is an Indian youth named Poatlicue, watched by the jealous king as he hones his skill in battle. Golden boy Poatlicue was singled out by the gods at thirteen to hurl the first atl-atl—a razor-sharp flying weapon put in the hero’s hand as he was about to die in his first battle. In a New World Deus ex machina, the weapon was carried to the hero by an eagle.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Beyond Greek",
+   "author": "Denis Feeney",
+   "note": "In his book Beyond Greek (2016), Denis Feeney argues that the Romans used the Games as part of a ‘new international dialogue’, asserting their power and cultural credibility to the rest of the Mediterranean world.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "The Philosophy of Translation",
+   "author": "Damion Searls",
+   "note": "Susan Bernofsky has noted that a translator must, above all, ‘be a writer’, which may entail ‘pushing the boundaries of language’, in the service of literary art. Damion Searls’ lively book, The Philosophy of Translation (2024), develops this insight, showing the reader that the translator is not merely a ‘copyist’, but a creator, who is ‘necessarily producing new work in and for a new context’. A translator who fails to think hard enough about how to use the resources of her own language, and the expectations of the translation’s readers, will almost certainly produce a stylistically muddled, ineffective text.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "The Translator's Invisibility",
+   "author": "Lawrence Venuti",
+   "note": "Berman died in 1991 at the age of only forty-nine, but some of his legacy is perpetuated in the work of Lawrence Venuti, an American translator of Italian novels and a professor at Temple University, who is the best-known name in contemporary translation theory. Venuti has written passionately (most influentially in The Translator’s Invisibility, 1995) against the prevailing anglophone idea that translations of non-anglophone literature should mask their own status as translations. He argues that translators, and their publishers, need to make themselves more visible to combat the stranglehold of English on the global literary marketplace.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "The Maculate Muse",
+   "author": "Jeffrey Henderson",
+   "note": "In classical Athens, the island of Lesbos was associated with sexual activity in general, but primarily with blow jobs. In Jeffrey Henderson’s classic study of obscene language in Attic comedy, The Maculate Muse (1975), the index entry for ‘Lesbianism’ reads: ‘See Fellatio’. The Greek verb lesbiazein means ‘to fellate’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Prince Charming",
+   "author": "Christopher Logue",
+   "note": "As a child, Logue had a habit of petty theft. In his memoir, Prince Charming, he reveals that he stole money from his parents, then sweets from the local shop, and later pornographic magazines. He once robbed a little girl of her ice cream at toy-gun-point – a crime that resulted in his being sent miserably away to boarding school.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Lust",
+   "author": "Christopher Logue",
+   "note": "On his return to England, he became active in the nascent campaign against nuclear arms, and was briefly imprisoned. He published poems in journals like the TLS and in a couple of books, churned out a pornographic novel, Lust (for which he was paid $1 a page), wrote some screenplays, adapted Pablo Neruda’s ‘Twenty Love Poems’ and combined them with a jazz track by Tony Kinsey on the wonderful record ‘Red Bird’, and appeared in several films as an actor, including as Cardinal Richelieu in Ken Russell’s Devils. One of Logue’s main life goals was to avoid anything like an actual job.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Autumn Journal",
+   "author": "Louis MacNeice",
+   "note": "Sparrows and Scrubbers Chill Out with the Stoics War Music Unwind the Thread Ancient Worlds: Edith Hamilton and the Popularisation of the Classics Translating the Odyssey Afterword: Twenty Rules Acknowledgements Further Reading Index OceanofPDF.com INTRODUCTION In his wonderful long poem Autumn Journal, written on the eve of the Second World War, Louis MacNeice meditates on the value of looking back to Greek and Roman antiquity in such dark times – or, perhaps, at the futility of such an endeavour.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Mythos",
+   "author": "Stephen Fry",
+   "note": "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes, Troy and Odyssey, and Sarah Iles Johnston’s fine Gods and Mortals. But neither writes with the resonant (albeit often unearned) panache and authority of Hamilton. It is hard to think of a contemporary writer who fills anything like the cultural position she enjoyed in the mid-twentieth century.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Heroes",
+   "author": "Stephen Fry",
+   "note": "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes, Troy and Odyssey, and Sarah Iles Johnston’s fine Gods and Mortals. But neither writes with the resonant (albeit often unearned) panache and authority of Hamilton. It is hard to think of a contemporary writer who fills anything like the cultural position she enjoyed in the mid-twentieth century.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Troy",
+   "author": "Stephen Fry",
+   "note": "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes, Troy and Odyssey, and Sarah Iles Johnston’s fine Gods and Mortals. But neither writes with the resonant (albeit often unearned) panache and authority of Hamilton. It is hard to think of a contemporary writer who fills anything like the cultural position she enjoyed in the mid-twentieth century.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Gods and Mortals",
+   "author": "Sarah Iles Johnston",
+   "note": "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes, Troy and Odyssey, and Sarah Iles Johnston’s fine Gods and Mortals. But neither writes with the resonant (albeit often unearned) panache and authority of Hamilton. It is hard to think of a contemporary writer who fills anything like the cultural position she enjoyed in the mid-twentieth century.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "D'Aulaires' Book of Greek Myths",
+   "author": "Ingri and Edgar Parin d'Aulaire",
+   "note": "There is one last possible reason for Hamilton’s continuing commercial success: the lack of an obvious heir. D’Aulaires’ Greek Myths is a picture book designed for significantly younger readers. There have been many more recent retellings of Greek and Roman myths for adult and young adult readers, including Stephen Fry’s Mythos, Heroes, Troy and Odyssey, and Sarah Iles Johnston’s fine Gods and Mortals.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Four Comedies",
+   "author": "Plautus",
+   "note": "Plautus, for example, throws in plenty of anachronistic references to Roman customs, which destroy any illusion of realism about his Greek settings. The Prologue to the Menaechmi includes a characteristic wave to the Roman audience: ‘‘‘It all takes place in Athens, folks,” is what they say, / So that way everything will seem more Greek to you. / But I reveal the real locations when I speak to you’ (the translation is Erich Segal’s, in the Oxford World’s Classics selection of Four Comedies by Plautus, which provides a good introduction to the poet). Plautus’s comedy gives a voice to the inanimate and the voiceless.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Against World Literature",
+   "author": "Emily Apter",
+   "note": "Emily Apter, in the provocatively titled Against World Literature (2013) and the earlier The Translation Zone (2005), has pointed to the dangers of the ‘liberal inclusiveness’ implied by the study of world literature in translation, and argued for a greater recognition of what might be untranslatable across literary and linguistic traditions.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "The Translation Zone",
+   "author": "Emily Apter",
+   "note": "Emily Apter, in the provocatively titled Against World Literature (2013) and the earlier The Translation Zone (2005), has pointed to the dangers of the ‘liberal inclusiveness’ implied by the study of world literature in translation, and argued for a greater recognition of what might be untranslatable across literary and linguistic traditions.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "The Daily Stoic",
+   "author": "Ryan Holiday and Stephen Hanselman",
+   "note": "OceanofPDF.com CHILL OUT WITH THE STOICS Stoicism is having a moment. Ryan Holiday and Stephen Hanselman’s The Daily Stoic (2016) has been a bestseller in the Business Motivation, Success Self-Help, and Greek and Roman Philosophy categories – despite, or perhaps because of, its simplistic self-importance. Holiday – formerly a marketer for American Apparel – is one of many current motivators and influencers promoting a revised version of ancient Stoicism as the best way to achieve calm in our current age of anxiety.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Switch: The Complete Catullus",
+   "author": "Isobel Williams",
+   "note": "Translators frequently omit the reference to money: for instance, James Laughlin has ‘Let us love each other / caring nothing for what jealous old men may say about us.’ But as the wonderfully lively and experimental recent version by Isobel Williams reminds us (Switch, 2023), Catullus is a poet of power, bondage, money and social class as well as of love and hatred.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Nox",
+   "author": "Anne Carson",
+   "note": "Catullus wrote less than Ovid, but his work is extraordinarily varied: it is difficult for any translator or imitator to capture every Catullan mood equally well. Anne Carson’s Nox (2010), which fuses a sequence of meditations on the life and premature death of her brother with extensive meditations on Catullus and other ancient authors, creates a vivid sense of the Roman poet’s ability to evoke the specificities of place and of loss. By contrast, the more straightforward translations of Peter Green are least successful when Catullus is tender and emotional.",
+   "confidence": "high"
+  },
+  {
+   "source": "Crossing the Wine-Dark Sea",
+   "mentioned": "Sympathy for the Traitor",
+   "author": "Mark Polizzotti",
+   "note": "As Mark Polizzotti points out in his 2018 polemic, Sympathy for the Traitor, the academic study of translation tends to involve ‘increasingly abstract discourse’, which is useless for helping people understand what translation is, and does nothing to enable the production of better translations – or even to help us define what ‘better’ or ‘worse’ might mean in this case.",
+   "confidence": "high"
+  },
+  {
+   "source": "10:04",
+   "mentioned": "The Bridge",
+   "author": "Hart Crane",
+   "note": "I talked about how Hart Crane had written The Bridge in a Brooklyn Heights apartment he only learned after the fact had been occupied by the bridge’s engineer, Washington Roebling, where he’d retreated after getting decompression sickness. (I wanted to describe the men laboring in poorly lit caissons, in danger, if they surfaced too quickly, of developing nitrogen bubbles in the blood, but I thought it might disturb the intern.) When the bridge was finished, the celebration surpassed that marking the end of the Civil War, I remembered the narrator saying over still images of crowds and fireworks.",
+   "confidence": "high"
+  },
+  {
+   "source": "10:04",
+   "mentioned": "Icarus: An Anthology of the Poetry of Flight",
+   "author": "R. de la Bere",
+   "note": "The last line of ‘High Flight’—‘And touched the face of God’—also concludes a poem by a man named Cuthbert Hicks, a poem that was published three years before Magee’s in a book called Icarus: An Anthology of the Poetry of Flight.",
+   "confidence": "high"
+  },
+  {
+   "source": "10:04",
+   "mentioned": "Metropole",
+   "author": "Geoffrey G. O'Brien",
+   "note": "I said some things about the form of Metropole I thought he might find useful, and he took notes, head bent over a legal pad. But when I stopped talking, he kept writing. “So has reading Metropole made you think any more about the prose poems at the center of your manuscript, how you might strategically disrupt your sentences, for instance?” And writing. “Calvin?”",
+   "confidence": "medium"
+  },
+  {
+   "source": "10:04",
+   "mentioned": "The Cantos",
+   "author": "Ezra Pound",
+   "note": "As I took in my office from the doorway, I felt I was looking into the office of a dead man—a mildly musty smell, despite the open window; the disarranged papers, a leftover plastic Starbucks cup that had once held iced coffee, a small plastic bag of almonds, an open copy of the Cantos facedown on the desk: it felt like somebody had planned to be right back and never returned, dissected.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Winter",
+   "mentioned": "The Owl Service",
+   "author": "Alan Garner",
+   "note": "Some of the art looks really modern. Some of it looks primitive, that stone with a hole in it like a small standing stone. Like in the book The Owl Service, she tells him when he comes back up. Yes, he says, and she does that, Hepworth, I think, puts the holes through what she makes, because she wants people to think about exactly what you just said, time, and ancient things, but also because she really just wants them to want to touch what she makes, you know, to be reminded about things that are quite physical, sensory, immediate, he says. A gallery’d never allow people touching it, she says.",
+   "confidence": "high"
+  }
+ ]
+}
