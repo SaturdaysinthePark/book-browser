@@ -106,7 +106,7 @@ npm run bj:unreviewed -- inbox/pending/<slug>.candidates.json inbox/pending/<slu
 Every candidate you drop goes in `<slug>.rejected.json` (`[{"surface": "...", "why": "..."}]`),
 so a drop is auditable and the helper stops listing it.
 
-Put the triggering quote in each mention's `note` (stored, not shown on the site) and an
+Put the triggering quote in each mention's `note` (stored, not shown on the site). **Verbatim only**: a contiguous excerpt copied from the text, the sentence naming the title plus two sentences either side, with no paraphrase, framing or ellipses and an
 optional `confidence` (`high`/`medium`/`low`, ignored by the importer) to speed review.
 
 ### 4. Review + import
