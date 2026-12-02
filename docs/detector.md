@@ -92,6 +92,20 @@ play**, resolve canonical **title + author**, and drop the exclusions —
   its own text), which is almost always apparatus. `bj doctor` flags these where both
   publication years are known.
 
+**Never drop a candidate just because you don't recognise it.** The dictionary and a model's
+memory both lag recent releases. A quoted title with no `dictAuthor` (a bare dialogue answer
+like `"The Bee Sting," I said`, especially near a "what to read / finished it / have you read"
+cue) must be web-searched before it is rejected. Missed *Whistler*'s *The Bee Sting* and
+*The Loneliness of Sonia and Sunny* this way: the detector surfaced both, the verify pass
+skipped them. Run the worklist helper and clear it:
+
+```bash
+npm run bj:unreviewed -- inbox/pending/<slug>.candidates.json inbox/pending/<slug>.batch.json inbox/pending/<slug>.rejected.json
+```
+
+Every candidate you drop goes in `<slug>.rejected.json` (`[{"surface": "...", "why": "..."}]`),
+so a drop is auditable and the helper stops listing it.
+
 Put the triggering quote in each mention's `note` (stored, not shown on the site) and an
 optional `confidence` (`high`/`medium`/`low`, ignored by the importer) to speed review.
 
@@ -110,5 +124,7 @@ and routes identity through `slug()`, so re-running is safe.
 - **False positives** are controlled by the human/LLM gate in step 3 — the dictionary never
   auto-imports. Every kept row shows its quote, so review is fast.
 - **Recall gaps**: a title that is neither Title-Case, quoted, in the dictionary, nor near a
-  trigger can be missed (rare in practice). Use `--full` for a book that looks light.
+  trigger can be missed. For every in-copyright book, also run `--full` and search the text
+  for recommendation scenes ("what to read", "finished it", "novel", "book club", "bookstore",
+  "have you read"); bare quoted titles in dialogue are where recall slips.
 - Tunables live at the top of `tools/detect.mjs` (`TRIGGERS`, `TRIGGER_WINDOW`, `KEEP`).

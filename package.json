@@ -14,6 +14,7 @@
     "bj:dict": "node --experimental-sqlite --no-warnings tools/build-dict.mjs",
     "bj:graph": "node --experimental-sqlite --no-warnings tools/build-book-graph.mjs",
     "bj:detect": "node --no-warnings tools/detect.mjs",
+    "bj:unreviewed": "node --no-warnings tools/unreviewed-candidates.mjs",
     "serve": "node tools/serve.mjs",
     "admin": "node --experimental-sqlite --no-warnings tools/admin-server.mjs",
     "bj:regions": "node --no-warnings tools/build-regions.mjs",

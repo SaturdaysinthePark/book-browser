@@ -1,0 +1,37 @@
+{
+ "_readme": [
+  "Whistler: two named-work mentions missed by the Oct 10 verify pass. Both were in whistler.candidates.json (quoted, score 3, no dictAuthor) and dropped as unrecognised. Verified against inbox/archive/batch-10-10/whistler.fulltext.txt."
+ ],
+ "books": [
+  {
+   "title": "The Bee Sting",
+   "author": "Paul Murray",
+   "year": 2023,
+   "genre": "FICTION",
+   "synopsis": "In the aftermath of Ireland's financial crash, the Barnes family of a midlands town watches its car dealership, its marriage and its savings come apart. The novel moves between husband, wife, teenage daughter and young son as each of them hides a private fear while the household drifts toward disaster."
+  },
+  {
+   "title": "The Loneliness of Sonia and Sunny",
+   "author": "Kiran Desai",
+   "year": 2025,
+   "genre": "FICTION",
+   "synopsis": "Sonia, an aspiring writer from India, and Sunny, a young journalist in New York, meet and keep losing each other across continents and years. A sprawling love story about family, class and migration, it follows two lonely people who keep circling one another."
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Whistler",
+   "mentioned": "The Bee Sting",
+   "author": "Paul Murray",
+   "note": "\"Je refuse.\" \"The Bee Sting,\" I said. Maxine smiled... \"Good,\" she said to me. \"Smart.\" (Stump the Band at the party)",
+   "confidence": "high"
+  },
+  {
+   "source": "Whistler",
+   "mentioned": "The Loneliness of Sonia and Sunny",
+   "author": "Kiran Desai",
+   "note": "\"The Loneliness of Sonia and Sunny,\" I said, trying again. \"I finished it two weeks ago.\"",
+   "confidence": "high"
+  }
+ ]
+}
