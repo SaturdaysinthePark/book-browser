@@ -207,13 +207,6 @@
    "synopsis": "An erotic novel Christopher Logue wrote under the pseudonym Count Palmiro Vicarion, for which he was paid by the page."
   },
   {
-   "title": "Autumn Journal",
-   "author": "Louis MacNeice",
-   "year": 1939,
-   "genre": "POETRY & EPICS",
-   "synopsis": "Louis MacNeice's long poem of the months around the 1938 Munich crisis, mixing personal memory with a country on the edge of war."
-  },
-  {
    "title": "Mythos",
    "author": "Stephen Fry",
    "year": 2017,
@@ -387,7 +380,7 @@
    "source": "Small Wonder",
    "mentioned": "Earth in the Balance",
    "author": "Al Gore",
-   "note": "Brown; Earth in the Balance, by Al Gore; Shattering: Food, Politics and the Loss of Genetic Diversity, by Cary Fowler and Pat Mooney; Stolen Harvest: The Hijacking of the Global Food Supply, by Vandana Shiva; No Logo, by Naomi Klein; When Corporations Rule the World, by David C.",
+   "note": "In the meantime, and largely as a result, the rate of species extinctions has reached astounding new highs; many scientists predict we will lose about a quarter of the world’s wildlife over the next two decades. “We ignore these losses at our peril,” warned Al Gore in his brilliant book Earth in the Balance. “They’re like the proverbial miners’ canaries, silent alarms whose message in this case is that living species of animals and plants are now vanishing around the world one thousand times faster than at any time in the past 65 million years.”",
    "confidence": "high"
   },
   {
@@ -633,13 +626,6 @@
    "mentioned": "Lust",
    "author": "Christopher Logue",
    "note": "On his return to England, he became active in the nascent campaign against nuclear arms, and was briefly imprisoned. He published poems in journals like the TLS and in a couple of books, churned out a pornographic novel, Lust (for which he was paid $1 a page), wrote some screenplays, adapted Pablo Neruda’s ‘Twenty Love Poems’ and combined them with a jazz track by Tony Kinsey on the wonderful record ‘Red Bird’, and appeared in several films as an actor, including as Cardinal Richelieu in Ken Russell’s Devils. One of Logue’s main life goals was to avoid anything like an actual job.",
-   "confidence": "medium"
-  },
-  {
-   "source": "Crossing the Wine-Dark Sea",
-   "mentioned": "Autumn Journal",
-   "author": "Louis MacNeice",
-   "note": "Sparrows and Scrubbers Chill Out with the Stoics War Music Unwind the Thread Ancient Worlds: Edith Hamilton and the Popularisation of the Classics Translating the Odyssey Afterword: Twenty Rules Acknowledgements Further Reading Index OceanofPDF.com INTRODUCTION In his wonderful long poem Autumn Journal, written on the eve of the Second World War, Louis MacNeice meditates on the value of looking back to Greek and Roman antiquity in such dark times – or, perhaps, at the futility of such an endeavour.",
    "confidence": "medium"
   },
   {
