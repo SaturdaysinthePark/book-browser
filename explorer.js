@@ -631,11 +631,13 @@
     var byDeg = function (x, y) { return (books[y].in.length + books[y].out.length) - (books[x].in.length + books[x].out.length); };
     var col = function (side) {
       var out = side === 'out', ids = (out ? b.out : b.in).filter(keep).sort(byDeg);
-      var all = (out ? st.allOut : st.allIn) === b.id, shown = all ? ids : ids.slice(0, CAP);
-      var cards = shown.map(function (id) {
+      // every card is in the page (search engines read the full list, with its lines); past CAP they stay
+      // folded away until "Show all"
+      var all = (out ? st.allOut : st.allIn) === b.id;
+      var cards = ids.map(function (id, i) {
         var bk = books[id], yl = self.yearLabel(bk.year), hot = st.xHover === id;
         var mutual = out ? b.in.indexOf(id) !== -1 : b.out.indexOf(id) !== -1;
-        return h('article', { key: id, className: 'bkn-card' + (hot ? ' is-hot' : ''),
+        return h('article', { key: id, className: 'bkn-card' + (hot ? ' is-hot' : '') + (!all && i >= CAP ? ' is-folded' : ''),
           onMouseEnter: tabs ? null : function () { if (self.state.xHover !== id) self.setState({ xHover: id }); },
           onMouseLeave: tabs ? null : function () { if (self.state.xHover === id) self.setState({ xHover: null }); } },
           h('a', { className: 'bkn-cv', href: '/' + id, 'aria-label': bk.title, onClick: self._linkGo(function (e) { self.xJump(id, e.currentTarget); }) }, self.cover(bk)),
@@ -645,7 +647,7 @@
             h('div', { className: 'bkn-a' }, bk.author ? self.authorEl(bk.author) : 'author unknown', yl ? '  ·  ' + yl : '', mutual ? h('span', { className: 'mut', title: 'they mention each other' }, ' ⇄') : null),
             out ? self.noteEl(b.id, id) : self.noteEl(id, b.id)));
       });
-      return h('section', { key: side, className: 'bkn-col ' + side },
+      return h('section', { key: side, className: 'bkn-col ' + side + (tabs && side !== shownSide ? ' is-off' : '') },
         tabs ? h('div', { className: 'bkn-cap' }, out ? 'Books found inside ' + b.title : 'Books that reference ' + b.title)
           : h('div', { className: 'bkn-h' },
             h('h2', null, out ? 'Mentions' : 'Mentioned by'),
@@ -653,17 +655,18 @@
             h('span', { className: 'cap' }, (out ? 'found inside ' : 'that reference ') + b.title)),
         cards.length ? h('div', { className: 'bkn-cards' }, cards)
           : h('p', { className: 'bjx-note' }, out ? 'It doesn’t mention any books.' : 'No book mentions it.'),
-        ids.length > shown.length ? h('button', { className: 'pill more', onClick: function () { self.setState(out ? { allOut: b.id } : { allIn: b.id }); } }, 'Show all ' + ids.length) : null);
+        !all && ids.length > CAP ? h('button', { className: 'pill more', onClick: function () { self.setState(out ? { allOut: b.id } : { allIn: b.id }); } }, 'Show all ' + ids.length) : null);
     };
+    var shownSide = st.bkTab && st.bkTab.id === b.id ? st.bkTab.side : b.in.length > b.out.length ? 'in' : 'out';
     if (!tabs) return h('div', { key: 'lists', className: 'bkn-lists' }, col('out'), col('in'));
-    var side = st.bkTab && st.bkTab.id === b.id ? st.bkTab.side : b.in.length > b.out.length ? 'in' : 'out';
+    var side = shownSide;
     var tab = function (sd, label, n) {
       return h('button', { key: sd, role: 'tab', 'aria-selected': side === sd ? 'true' : 'false', className: 'bkn-tab ' + sd + (side === sd ? ' on' : ''),
         onClick: function () { self.setState({ bkTab: { id: b.id, side: sd } }); } }, label, h('span', { className: 'n' }, n));
     };
     return h('div', { key: 'lists', className: 'bkn-lists tabbed' },
       h('div', { className: 'bkn-tabs', role: 'tablist' }, tab('out', 'Mentions', b.out.length), tab('in', 'Mentioned by', b.in.length)),
-      col(side));
+      col('out'), col('in'));   // both lists are in the page; the tab only shows one
   };
 
   // ---- ?v=next: the network page is the star map ---------------------------------------------
