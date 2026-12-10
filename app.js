@@ -1476,7 +1476,7 @@
     if (window.BookJumprChanges || this._changesLoading) return;
     this._changesLoading = true;
     var self = this, sc = document.createElement('script');
-    sc.src = '/changelog-data.js?v=1';
+    sc.src = '/changelog-data.js?v=2';
     sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { r: [], o: [] }; self.forceUpdate(); };
     document.body.appendChild(sc);
   };
@@ -2375,7 +2375,14 @@
             W.o.map(function (o, i) {
               // the oldest day is when the database was created: everything collected before went in at once
               var txt = i === W.o.length - 1 ? 'the first ' + plural(o[1], 'mention', 'mentions') + (o[2] ? ' and ' + plural(o[2], 'book', 'books') : '') + ', when the database started.' : line(o[1], o[2]);
-              return h('li', { key: o[0] }, longDate(o[0]) + ': ' + txt);
+              // each earlier day opens to the books added that day (collapsed: in the page, out of the way)
+              return h('li', { key: o[0] }, h('details', null,
+                h('summary', { style: { cursor: 'pointer' } }, longDate(o[0]) + ': ' + txt),
+                h('ul', { style: { listStyle: 'none', padding: '4px 0 10px 18px', margin: 0, fontFamily: 'inherit' } }, (o[3] || []).filter(function (x) { return byId[x[0]]; }).map(function (x) {
+                  var b = byId[x[0]];
+                  return h('li', { key: x[0], style: { fontFamily: 'Helvetica,Arial,sans-serif', fontSize: '15px', lineHeight: 1.7 } },
+                    bl(x[0], true), b.author ? ' by ' + b.author : '', ' mentions ' + plural(x[1], 'book', 'books'));
+                }))));
             }))));
       }
       vals.newIndex = h(React.Fragment, null, h('div', { style: nmono }, "What's new"),
