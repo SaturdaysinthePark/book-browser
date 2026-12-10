@@ -27,7 +27,7 @@ const noReload = (page) => page.evaluate(() => window.__noReload === 1);
 console.log(`Testing ${BASE}\n\nEvery kind of page loads`);
 for (const [p, want] of [
   ['/', /Every book is a door/], ['/haruki-murakami/norwegian-wood', /Norwegian Wood/], ['/haruki-murakami', /Haruki Murakami/],
-  ['/about', /Books talk about books/], ['/authors', /Authors A–Z/], ['/authors/m', /Authors: M/], ['/stats', /most name-dropped/], ['/search/kafka', /kafka/], ['/?home=a', /./],
+  ['/about', /Books talk about books/], ['/authors', /Authors A–Z/], ['/authors/m', /Authors: M/], ['/stats', /most name-dropped/], ['/new', /What's new/], ['/search/kafka', /kafka/], ['/?home=a', /./],
 ]) {
   const page = await open(p);
   const t = await h1(page);
@@ -125,6 +125,12 @@ console.log('\nHeader, search, stats and about');
   ok(await page.locator('section h2:has-text("Machiavelli and other books")').count() === 1, 'author page shows the "… and other books" write-up');
   await page.locator('a[href="/authors"]').first().click(); await page.waitForTimeout(1000);
   ok(path(page) === '/authors' && (await noReload(page)), `author page "All authors A–Z" → ${path(page)}`);
+  await page.goto(BASE + '/authors'); await page.waitForTimeout(1200); await mark(page);
+  await page.locator('a[href="/new"]').first().click(); await page.waitForTimeout(1500);
+  const newRows = await page.locator('section ul li').count();
+  ok(path(page) === '/new' && (await noReload(page)) && newRows >= 5, `A–Z "what's new" → ${path(page)}, ${newRows} rows`);
+  await page.locator('section ul li a').first().click(); await page.waitForTimeout(1200);
+  ok(/^\/[^/]+\/[^/]+$/.test(path(page)) && (await noReload(page)), `what's new book link → ${path(page)}`);
   await page.goto(BASE + '/about'); await page.waitForTimeout(1200); await mark(page);
   await page.locator('a.ob-door').first().click(); await page.waitForTimeout(1200);
   ok(path(page) === '/anonymous/a-thousand-and-one-nights' && (await noReload(page)), `about page book link → ${path(page)}`);

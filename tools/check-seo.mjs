@@ -68,7 +68,7 @@ console.log('\nAuthor page /haruki-murakami');
 }
 
 console.log('\nOther pages');
-for (const [path, re] of [['/about', /^About BookJumpr/], ['/stats', /most name-dropped/]]) {
+for (const [path, re] of [['/about', /^About BookJumpr/], ['/stats', /most name-dropped/], ['/new', /^What's new on BookJumpr/]]) {
   const { status, html } = await get(path);
   ok(status === 200 && re.test(title(html) || '') && canonical(html) === SITE + path, `${path}: ${status}, "${title(html)}", canonical ${canonical(html)}`);
 }
@@ -79,6 +79,14 @@ for (const [path, re] of [['/about', /^About BookJumpr/], ['/stats', /most name-
   ok(nw.status === 200 && /noindex/.test(robots(nw.html) || '') && canonical(nw.html) === `${SITE}/network`, `/network: ${nw.status}, noindex (a map, almost no text), canonical /network`);
   const n = await get('/network/haruki-murakami/norwegian-wood');
   ok(n.status === 200 && /noindex/.test(robots(n.html) || '') && canonical(n.html) === `${SITE}/network`, `/network/<book>: ${n.status}, noindex, canonical /network`);
+}
+
+{
+  const { html } = await get('/new');
+  const b = block(html);
+  ok(/<h2>[A-Z][a-z]+ \d{1,2}, 20\d\d<\/h2>/.test(b) && (b.match(/<li><a href="\/[^"]+\/[^"]+">/g) || []).length >= 5 && !/noindex/.test(robots(html) || ''),
+    '/new: indexable, dated sections listing new books and what they mention');
+  ok(/href="\/new"/.test(block((await get('/authors')).html)) && /href="\/new"/.test(block((await get('/about')).html)), '/authors and /about link to /new');
 }
 
 console.log('\nAuthors A–Z');
@@ -142,6 +150,7 @@ for (const path of ['/app.js?v=6', '/bookjumpr-data.js?v=2', '/vendor/react.prod
   const n = (sm.match(/<url>/g) || []).length;
   ok(n > 1000 && sm.includes(`<loc>${SITE}/haruki-murakami/norwegian-wood</loc>`), `sitemap lists ${n} pages, including book pages`);
   ok(sm.includes(`<loc>${SITE}/authors</loc>`) && sm.includes(`<loc>${SITE}/authors/m</loc>`), 'sitemap lists the A–Z author index');
+  ok(sm.includes(`<loc>${SITE}/new</loc>`), 'sitemap lists /new');
 }
 
 console.log(failed ? `\n✗ ${failed} check(s) failed` : '\n✓ all checks passed');

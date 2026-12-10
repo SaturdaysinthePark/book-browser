@@ -384,6 +384,7 @@
     this._startToTop();
     this._settleSmil();
     if (this.state.route.page === 'book') this._loadNotes();
+    if (this.state.route.page === 'new') this._loadChanges();
   };
   P.componentWillUnmount = function () {
     window.removeEventListener('popstate', this._onPop);
@@ -419,6 +420,7 @@
     if (nowStats && !wasStats) this._setupStatsReveal();
     else if (!nowStats && wasStats) this._teardownStatsReveal();
     if (this.state.route.page === 'book') this._loadNotes();
+    if (this.state.route.page === 'new') this._loadChanges();
     if (prevState.route !== this.state.route) { this._settleSmil(); var hd = document.querySelector('.bj-hdr'); if (hd) hd.classList.remove('hdr-hide'); }
     // Network deep link (#/network/<book>): focus that book once the engine is up.
     var cst = this._constellation, fk = this.state.route.page === 'network' && this.state.route.focus;
@@ -1031,6 +1033,7 @@
     if (hh === 'network') return { page: 'network' };
     if (hh.indexOf('network/') === 0) return { page: 'network', focus: hh.slice(8) };
     if (hh === 'about') return { page: 'about' };
+    if (hh === 'new') return { page: 'new' };
     if (hh === 'authors') return { page: 'authors' };
     if (hh.indexOf('authors/') === 0) return { page: 'authors', letter: hh.slice(8).toLowerCase() };
     if (hh.indexOf('book/') === 0) return { page: 'book', id: hh.slice(5) }; // legacy alias
@@ -1468,6 +1471,16 @@
     this.navigate({ page: 'network', focus: id }, '#/network/' + id);
   };
 
+  // ---------- what's new (lazy: changelog-data.js, built by tools/build-seo.mjs) ----------
+  P._loadChanges = function () {
+    if (window.BookJumprChanges || this._changesLoading) return;
+    this._changesLoading = true;
+    var self = this, sc = document.createElement('script');
+    sc.src = '/changelog-data.js?v=1';
+    sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { r: [], o: [] }; self.forceUpdate(); };
+    document.body.appendChild(sc);
+  };
+
   // ---------- mention notes (lazy: bookjumpr-notes.js) ----------
   P._loadNotes = function () {
     if (this._notes || this._notesLoading) return;
@@ -1877,7 +1890,8 @@
       pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
       pgNetMap: page === 'network' && this._netMode() === 'map', pgExplorer: page === 'network' && this._netExplorer(),
       pgAtlas: page === 'network' && this._netMode() === 'atlas', pgStars: page === 'network' && this._netMode() === 'stars',
-      pgAuthor: page === 'author', pgAuthors: page === 'authors',
+      pgAuthor: page === 'author', pgAuthors: page === 'authors', pgNew: page === 'new',
+      goNew: function (e) { if (e && e.preventDefault) { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return; e.preventDefault(); } self.navigate({ page: 'new' }, '#/new'); },
       goAuthors: function (e) { if (e && e.preventDefault) { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return; e.preventDefault(); } self.navigate({ page: 'authors' }, '#/authors'); },
       goHome: go(function () { self.navigate({ page: 'home' }, '#/'); }),
       goStats: go(function () { self.navigate({ page: 'stats' }, '#/stats'); }),
@@ -2318,9 +2332,52 @@
       } else {
         body = [h('div', { key: 'n', style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '12px', opacity: .6 } }, az.total.toLocaleString('en-US') + ' authors, by surname'), bar,
           h('h2', { key: 'h', style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '26px', margin: '8px 0 10px' } }, 'The most-mentioned authors'),
-          h('ol', { key: 'l', style: { padding: '0 0 0 22px', margin: 0, columnWidth: '260px', columnGap: '32px' } }, az.top.map(row))];
+          h('ol', { key: 'l', style: { padding: '0 0 0 22px', margin: 0, columnWidth: '260px', columnGap: '32px' } }, az.top.map(row)),
+          h('p', { key: 'new', style: { marginTop: '40px' } }, lnk('/new', function () { self.navigate({ page: 'new' }, '#/new'); },
+            { fontFamily: "'IBM Plex Mono',monospace", fontSize: '11px', letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--mut)' }, "Recently added: what's new →"))];
       }
       vals.authorsIndex = h(React.Fragment, null, h('div', { style: mono }, 'Authors'), head, body);
+    }
+
+    // What's new (/new): the latest batches of books and mentions, by day. Mirrors newPage in netlify/seo/render.js.
+    vals.newIndex = null;
+    if (page === 'new' && all.length) {
+      var W = window.BookJumprChanges, byId = this.books || {}, nmono = { fontFamily: "'IBM Plex Mono',monospace", fontSize: '10.5px', letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--mut)' };
+      var longDate = function (d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }); };
+      var plural = function (n, one, many) { return n + ' ' + (n === 1 ? one : many); };
+      var line = function (nm, nb) { return plural(nm, 'mention', 'mentions') + ' added' + (nb ? ', ' + plural(nb, 'new book', 'new books') : '') + '.'; };
+      var bl = function (k, bold) {
+        var b = byId[k]; if (!b) return null;
+        return h('a', { key: k, href: '/' + k, onClick: self._linkGo(function (e) { self.goBook(k, e && e.currentTarget); }), style: { color: 'inherit', fontWeight: bold ? 700 : 400, textDecoration: bold ? 'none' : 'underline', textDecorationColor: 'var(--mut)', textUnderlineOffset: '3px' } }, b.title);
+      };
+      var joinLinks = function (ks) {
+        var out = [];
+        ks.forEach(function (k, i) { if (i) out.push(i === ks.length - 1 ? ' and ' : ', '); out.push(bl(k)); });
+        return out;
+      };
+      var nbody;
+      if (!W) nbody = [h('div', { key: 'ld', style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '12px', opacity: .6, marginTop: '20px' } }, 'Loading…')];
+      else {
+        nbody = W.r.map(function (day) {
+          var src = day[3].filter(function (x) { return byId[x[0]]; });
+          return h('section', { key: day[0], style: { marginTop: '34px' } },
+            h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 4px' } }, longDate(day[0])),
+            h('div', { style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '12px', opacity: .6, marginBottom: '12px' } }, line(day[2], day[1])),
+            h('ul', { style: { listStyle: 'none', padding: 0, margin: 0 } }, src.map(function (x) {
+              var b = byId[x[0]], ks = x[1].filter(function (k) { return byId[k]; });
+              return h('li', { key: x[0], style: { padding: '9px 0', borderBottom: '1px solid color-mix(in srgb, var(--ink) 14%, transparent)', lineHeight: 1.55, fontSize: '16px' } },
+                bl(x[0], true), b.author ? ' by ' + b.author : '', ' mentions ', joinLinks(ks));
+            })));
+        });
+        if (W.o.length) nbody.push(h('section', { key: 'older', style: { marginTop: '40px' } },
+          h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 8px' } }, 'Earlier'),
+          h('ul', { style: { listStyle: 'none', padding: 0, margin: 0, fontFamily: "'IBM Plex Mono',monospace", fontSize: '12.5px', lineHeight: 1.9 } },
+            W.o.map(function (o) { return h('li', { key: o[0] }, longDate(o[0]) + ': ' + line(o[1], o[2])); }))));
+      }
+      vals.newIndex = h(React.Fragment, null, h('div', { style: nmono }, "What's new"),
+        h('h1', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: 'clamp(32px,6vw,46px)', lineHeight: 1.06, margin: '10px 0 8px' } }, "What's new"),
+        h('p', { style: { fontSize: '16px', lineHeight: 1.7, margin: 0, opacity: .8 } }, 'The books and mentions added to BookJumpr lately, by the day they went in. Each line is a book and the books it mentions.'),
+        nbody);
     }
 
     // search page
@@ -2450,6 +2507,7 @@
         stats: 'The most name-dropped books: which books are mentioned most in other books | BookJumpr',
         network: 'The network of books mentioned in books — BookJumpr',
         about: 'About BookJumpr: how it maps the books mentioned inside other books',
+        'new': "What's new on BookJumpr: the latest books and mentions added",
         authors: route.letter ? 'Authors starting with ' + route.letter.toUpperCase() + ' | BookJumpr' : 'Authors A–Z: every author on BookJumpr, and the books they mention'
       };
       // On the page the visitor (or a crawler) arrived on, keep the title the server wrote: it's the one
@@ -2458,7 +2516,7 @@
       document.title = this._arrival.path === location.pathname && page !== 'search' && this._arrival.title ? this._arrival.title : (titleMap[page] || titleMap.home);
       // keep the canonical URL in step with the address bar (the edge function sets it for the first page loaded)
       var can = document.querySelector('link[rel="canonical"]');
-      if (can && /^(home|book|author|authors|stats|about|network)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
+      if (can && /^(home|book|author|authors|stats|about|network|new)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
     }
 
     return vals;
