@@ -127,9 +127,12 @@ console.log('\nHeader, search, stats and about');
   ok(path(page) === '/authors' && (await noReload(page)), `author page "All authors A–Z" → ${path(page)}`);
   await page.goto(BASE + '/authors'); await page.waitForTimeout(1200); await mark(page);
   await page.locator('a[href="/new"]').first().click(); await page.waitForTimeout(1500);
-  const newRows = await page.locator('section ul li').count();
-  ok(path(page) === '/new' && (await noReload(page)) && newRows >= 5, `A–Z "what's new" → ${path(page)}, ${newRows} rows`);
-  await page.locator('section ul li a').first().click(); await page.waitForTimeout(1200);
+  const newRows = await page.locator('.wn-src').count(), days = await page.locator('.wn-day').count();
+  ok(path(page) === '/new' && (await noReload(page)) && newRows >= 5 && days > 5 && (await page.locator('.wn-day.is-open').count()) === 1,
+    `A–Z "what's new" → ${path(page)}, ${days} days, the newest open with ${newRows} books`);
+  await page.locator('.wn-day').nth(1).locator('.wn-sum').click(); await page.waitForTimeout(400);
+  ok((await page.locator('.wn-day').nth(1).locator('.wn-src').count()) > 0, 'an earlier day opens to its books');
+  await page.locator('.wn-pill').first().click(); await page.waitForTimeout(1200);
   ok(/^\/[^/]+\/[^/]+$/.test(path(page)) && (await noReload(page)), `what's new book link → ${path(page)}`);
   await page.goto(BASE + '/about'); await page.waitForTimeout(1200); await mark(page);
   await page.locator('a.ob-door').first().click(); await page.waitForTimeout(1200);
