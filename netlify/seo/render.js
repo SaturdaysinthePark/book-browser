@@ -330,7 +330,7 @@ function newPage(D) {
       : 'The latest books and mentions added to BookJumpr, by date.',
     canonical: '/new', ogType: 'website',
     body: ['<nav><a href="/">BookJumpr</a></nav>', "<h1>What's new</h1>",
-      '<p>The books and mentions added to BookJumpr lately, by the day they went in. Each line is a book and the books it mentions.</p>',
+      '<p>Every book and mention on BookJumpr, by the day it was added. Each line is a book and the books it mentions.</p>',
       ...W.r.flatMap(([d, nb, nm, src]) => [`<h2>${esc(longDate(d))}</h2>`, `<p>${batchLine(nm, nb)}</p>`, '<ul>',
         ...src.map(([k, l]) => `<li>${link(D, k)}${byline(D, k)} mentions ${names(l.map((m) => link(D, m)), l.length)}</li>`), '</ul>']),
       ...(W.o.length ? ['<h2>Earlier</h2>', '<ul>', ...W.o.map(([d, nm, nb, src], i) => `<li><details><summary>${esc(longDate(d))}: ${i === W.o.length - 1 ? firstLine(nm, nb) : batchLine(nm, nb)}</summary><ul>${

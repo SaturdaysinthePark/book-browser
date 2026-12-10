@@ -1476,8 +1476,8 @@
     if (window.BookJumprChanges || this._changesLoading) return;
     this._changesLoading = true;
     var self = this, sc = document.createElement('script');
-    sc.src = '/changelog-data.js?v=2';
-    sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { r: [], o: [] }; self.forceUpdate(); };
+    sc.src = '/changelog-data.js?v=3';
+    sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { M: -1, d: [] }; self.forceUpdate(); };
     document.body.appendChild(sc);
   };
 
@@ -2339,55 +2339,68 @@
       vals.authorsIndex = h(React.Fragment, null, h('div', { style: mono }, 'Authors'), head, body);
     }
 
-    // What's new (/new): the latest batches of books and mentions, by day. Mirrors newPage in netlify/seo/render.js.
+    // What's new (/new): every book and mention by the day it was added, newest first. The newest day starts open;
+    // a day's list is only built when it's opened. changelog-data.js lists each day's mentions as indexes into
+    // DATA.MENTIONS (tools/build-seo.mjs). The server-rendered version is newPage in netlify/seo/render.js.
     vals.newIndex = null;
     if (page === 'new' && all.length) {
-      var W = window.BookJumprChanges, byId = this.books || {}, nmono = { fontFamily: "'IBM Plex Mono',monospace", fontSize: '10.5px', letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--mut)' };
+      var C = window.BookJumprChanges, byId = this.books || {}, M = DATA.MENTIONS || [];
+      var open = this._wnOpen || (this._wnOpen = {}), groups = this._wnGroups || (this._wnGroups = {});
       var longDate = function (d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }); };
       var plural = function (n, one, many) { return n.toLocaleString('en-US') + ' ' + (n === 1 ? one : many); };
-      var line = function (nm, nb) { return plural(nm, 'mention', 'mentions') + ' added' + (nb ? ', ' + plural(nb, 'new book', 'new books') : '') + '.'; };
-      var bl = function (k, bold) {
-        var b = byId[k]; if (!b) return null;
-        return h('a', { key: k, href: '/' + k, onClick: self._linkGo(function (e) { self.goBook(k, e && e.currentTarget); }), style: { color: 'inherit', fontWeight: bold ? 700 : 400, textDecoration: bold ? 'none' : 'underline', textDecorationColor: 'var(--mut)', textUnderlineOffset: '3px' } }, b.title);
+      var title = function (k) { return byId[k] ? byId[k].title : k; };
+      var goTo = function (k) { return self._linkGo(function (e) { self.goBook(k, e && e.currentTarget); }); };
+      // one day's mentions, grouped by the book doing the mentioning: most mentions first, mentioned books A–Z
+      var group = function (day) {
+        if (groups[day[0]]) return groups[day[0]];
+        var by = {};
+        day[3].forEach(function (i) { var m = M[i]; if (m && byId[m[0]] && byId[m[1]]) (by[m[0]] = by[m[0]] || []).push(m[1]); });
+        return (groups[day[0]] = Object.keys(by).map(function (k) { return [k, by[k].sort(function (x, y) { return title(x).localeCompare(title(y)); })]; })
+          .sort(function (x, y) { return y[1].length - x[1].length || title(x[0]).localeCompare(title(y[0])); }));
       };
-      var joinLinks = function (ks) {
-        var out = [];
-        ks.forEach(function (k, i) { if (i) out.push(i === ks.length - 1 ? ' and ' : ', '); out.push(bl(k)); });
-        return out;
+      var dayList = function (day) {
+        return h('div', { className: 'wn-list' }, group(day).map(function (g) {
+          var b = byId[g[0]];
+          return h('div', { key: g[0], className: 'wn-src' },
+            h('a', { href: '/' + g[0], onClick: goTo(g[0]), className: 'wn-cv', 'aria-hidden': 'true', tabIndex: -1 }, self.cover(b)),
+            h('div', { style: { minWidth: 0 } },
+              h('a', { href: '/' + g[0], onClick: goTo(g[0]), className: 'wn-t' }, b.title),
+              h('div', { className: 'wn-by' }, (b.author ? b.author + ' · ' : '') + 'mentions ' + plural(g[1].length, 'book', 'books')),
+              h('div', { className: 'wn-pills' }, g[1].map(function (k) {
+                return h('a', { key: k, href: '/' + k, onClick: goTo(k), className: 'wn-pill' }, title(k));
+              }))));
+        }));
       };
       var nbody;
-      if (!W) nbody = [h('div', { key: 'ld', style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '12px', opacity: .6, marginTop: '20px' } }, 'Loading…')];
+      if (!C) nbody = h('div', { className: 'wn-meta', style: { marginTop: '28px' } }, 'Loading…');
+      else if (C.M !== M.length) nbody = h('div', { className: 'wn-meta', style: { marginTop: '28px' } }, 'The list is updating. Reload in a moment.');
       else {
-        nbody = W.r.map(function (day) {
-          var src = day[3].filter(function (x) { return byId[x[0]]; });
-          return h('section', { key: day[0], style: { marginTop: '34px' } },
-            h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 4px' } }, longDate(day[0])),
-            h('div', { style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '12px', opacity: .6, marginBottom: '12px' } }, line(day[2], day[1])),
-            h('ul', { style: { listStyle: 'none', padding: 0, margin: 0 } }, src.map(function (x) {
-              var b = byId[x[0]], ks = x[1].filter(function (k) { return byId[k]; });
-              return h('li', { key: x[0], style: { padding: '9px 0', borderBottom: '1px solid color-mix(in srgb, var(--ink) 14%, transparent)', lineHeight: 1.55, fontSize: '16px' } },
-                bl(x[0], true), b.author ? ' by ' + b.author : '', ' mentions ', joinLinks(ks));
-            })));
-        });
-        if (W.o.length) nbody.push(h('section', { key: 'older', style: { marginTop: '40px' } },
-          h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 8px' } }, 'Earlier'),
-          h('ul', { style: { listStyle: 'none', padding: 0, margin: 0, fontFamily: "'IBM Plex Mono',monospace", fontSize: '12.5px', lineHeight: 1.9 } },
-            W.o.map(function (o, i) {
-              // the oldest day is when the database was created: everything collected before went in at once
-              var txt = i === W.o.length - 1 ? 'the first ' + plural(o[1], 'mention', 'mentions') + (o[2] ? ' and ' + plural(o[2], 'book', 'books') : '') + ', when the database started.' : line(o[1], o[2]);
-              // each earlier day opens to the books added that day (collapsed: in the page, out of the way)
-              return h('li', { key: o[0] }, h('details', null,
-                h('summary', { style: { cursor: 'pointer' } }, longDate(o[0]) + ': ' + txt),
-                h('ul', { style: { listStyle: 'none', padding: '4px 0 10px 18px', margin: 0, fontFamily: 'inherit' } }, (o[3] || []).filter(function (x) { return byId[x[0]]; }).map(function (x) {
-                  var b = byId[x[0]];
-                  return h('li', { key: x[0], style: { fontFamily: 'Helvetica,Arial,sans-serif', fontSize: '15px', lineHeight: 1.7 } },
-                    bl(x[0], true), b.author ? ' by ' + b.author : '', ' mentions ' + plural(x[1], 'book', 'books'));
-                }))));
-            }))));
+        var last = C.d.length - 1, total = C.d.reduce(function (n, d) { return n + d[2]; }, 0);
+        nbody = h(React.Fragment, null,
+          h('div', { className: 'wn-stats' },
+            h('span', null, 'Last added ', h('b', null, C.d.length ? longDate(C.d[0][0]) : '—')),
+            h('span', null, h('b', null, total.toLocaleString('en-US')), ' mentions'),
+            h('span', null, h('b', null, all.length.toLocaleString('en-US')), ' books'),
+            h('span', null, h('b', null, C.d.length), ' updates')),
+          h('div', { className: 'wn-days' }, C.d.map(function (day, i) {
+            var isOpen = day[0] in open ? open[day[0]] : i === 0;
+            // the oldest day is when the database was created: everything collected before went in at once
+            var meta = i === last ? 'The first ' + plural(day[2], 'mention', 'mentions') + (day[1] ? ' and ' + plural(day[1], 'book', 'books') : '') + ', when the database started'
+              : plural(day[2], 'mention', 'mentions') + (day[1] ? ' · ' + plural(day[1], 'new book', 'new books') : '');
+            return h('section', { key: day[0], className: 'wn-day' + (isOpen ? ' is-open' : '') },
+              h('button', { type: 'button', className: 'wn-sum', 'aria-expanded': isOpen ? 'true' : 'false',
+                onClick: function () { open[day[0]] = !isOpen; self.forceUpdate(); } },
+                h('span', { className: 'wn-date' }, longDate(day[0])),
+                i === 0 ? h('span', { className: 'wn-latest' }, 'Latest') : null,
+                h('span', { className: 'wn-meta' }, meta),
+                h('span', { className: 'wn-tog', 'aria-hidden': 'true' }, isOpen ? '−' : '+')),
+              isOpen ? dayList(day) : null);
+          })));
       }
-      vals.newIndex = h(React.Fragment, null, h('div', { style: nmono }, "What's new"),
-        h('h1', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: 'clamp(32px,6vw,46px)', lineHeight: 1.06, margin: '10px 0 8px' } }, "What's new"),
-        h('p', { style: { fontSize: '16px', lineHeight: 1.7, margin: 0, opacity: .8 } }, 'The books and mentions added to BookJumpr lately, by the day they went in. Each line is a book and the books it mentions.'),
+      vals.newIndex = h(React.Fragment, null,
+        h('div', { style: { fontFamily: "'IBM Plex Mono',monospace", fontSize: '10.5px', letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--mut)' } }, "What's new"),
+        h('h1', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: 'clamp(36px,6.5vw,54px)', lineHeight: 1.04, margin: '10px 0 10px' } }, "What's new"),
+        h('p', { style: { fontSize: '17px', lineHeight: 1.65, margin: 0, maxWidth: '600px' } }, 'Every book and mention on BookJumpr, by the day it was added. Open a day to see each book and the books it mentions.'),
         nbody);
     }
 
