@@ -12,6 +12,8 @@
 //   I: { key: [mentioningKey, …] }                              A: { authorSlug: [name, [key, …]] }
 //   G: { key: imageHash }  — books with their own preview card at /og/<key>.png (tools/render-og.mjs)
 //   L: { key: [other titles] }  — alternate titles, emitted as the Book's alternateName
+//   W: { r: [[day, newBooks, mentions, [[sourceKey, [mentionedKey, …]], …]], …], o: [[day, mentions, newBooks], …] }
+//      — what's new, by the day books were added (the /new page)
 // Routes mirror P._routeFromHash in app.js.
 
 import { authorIndex, letterFromSlug } from './authors.js';
@@ -47,6 +49,7 @@ function routeOf(pathname) {
   if (p === 'network') return { page: 'network' };
   if (p.startsWith('network/')) return { page: 'network', focus: p.slice(8) };
   if (p === 'about') return { page: 'about' };
+  if (p === 'new') return { page: 'new' };
   if (p === 'authors') return { page: 'authors' };
   if (p.startsWith('authors/')) return { page: 'authors', letter: p.slice(8).toLowerCase() };
   if (p.startsWith('book/')) return { page: 'legacy', id: p.slice(5) };
@@ -264,7 +267,7 @@ function aboutPage(D) {
     canonical: '/about', ogType: 'website',
     body: ['<nav><a href="/">BookJumpr</a></nav>', '<h1>About BookJumpr: books talk about books</h1>', ...ABOUT_TEXT.map((p) => `<p>${esc(p)}</p>`),
       '<h2>Questions</h2>', ...faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`),
-      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>.</p>'],
+      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>, or see <a href="/new">what’s new</a>.</p>'],
     ld: [crumbs([['BookJumpr', `${SITE}/`], ['About', `${SITE}/about`]]),
       { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
   };
@@ -287,7 +290,8 @@ function authorsPage(D, letterSlug) {
       canonical: '/authors', ogType: 'website',
       body: ['<nav><a href="/">BookJumpr</a></nav>', '<h1>Authors A–Z</h1>',
         `<p>${n.toLocaleString('en-US')} authors with a book on BookJumpr, sorted by surname. Pick a letter, or start with the most-mentioned.</p>`,
-        letterNav(az), '<h2>The most-mentioned authors</h2>', '<ol>', ...az.top.map(authorLi), '</ol>'],
+        letterNav(az), '<h2>The most-mentioned authors</h2>', '<ol>', ...az.top.map(authorLi), '</ol>',
+        '<p>Recently added books: <a href="/new">what’s new</a>.</p>'],
       ld: [{ '@type': 'CollectionPage', name: 'Authors A–Z', url: `${SITE}/authors` }, crumbs(crumb)],
     };
   }
@@ -305,6 +309,29 @@ function authorsPage(D, letterSlug) {
     ld: [{ '@type': 'CollectionPage', name: `Authors: ${label}`, url, mainEntity: { '@type': 'ItemList',
       itemListElement: g.authors.map((a, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Person', name: a.name, url: `${SITE}/${a.slug}` } })) } },
       crumbs([...crumb, [label, url]])],
+  };
+}
+
+// 'December 2, 2026' from '2026-12-02'
+export const longDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
+const batchLine = (nm, nb) => `${plural(nm, 'mention', 'mentions')} added${nb ? `, ${plural(nb, 'new book', 'new books')}` : ''}.`;
+
+// /new: what's been added lately, by day, so new books have a page linking to them
+function newPage(D) {
+  const W = D.W || { r: [], o: [] }, last = W.r[0];
+  const crumb = [['BookJumpr', `${SITE}/`], ["What's new", `${SITE}/new`]];
+  return {
+    title: "What's new on BookJumpr: the latest books and mentions added",
+    desc: last ? `The latest books and mentions added to BookJumpr, by date. Most recently, ${longDate(last[0])}: ${plural(last[2], 'mention', 'mentions')}${last[1] ? ` and ${plural(last[1], 'new book', 'new books')}` : ''}.`
+      : 'The latest books and mentions added to BookJumpr, by date.',
+    canonical: '/new', ogType: 'website',
+    body: ['<nav><a href="/">BookJumpr</a></nav>', "<h1>What's new</h1>",
+      '<p>The books and mentions added to BookJumpr lately, by the day they went in. Each line is a book and the books it mentions.</p>',
+      ...W.r.flatMap(([d, nb, nm, src]) => [`<h2>${esc(longDate(d))}</h2>`, `<p>${batchLine(nm, nb)}</p>`, '<ul>',
+        ...src.map(([k, l]) => `<li>${link(D, k)}${byline(D, k)} mentions ${names(l.map((m) => link(D, m)), l.length)}</li>`), '</ul>']),
+      ...(W.o.length ? ['<h2>Earlier</h2>', '<ul>', ...W.o.map(([d, nm, nb]) => `<li>${esc(longDate(d))}: ${batchLine(nm, nb)}</li>`), '</ul>'] : []),
+      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>.</p>'],
+    ld: [{ '@type': 'CollectionPage', name: "What's new on BookJumpr", url: `${SITE}/new`, ...(last ? { dateModified: last[0] } : {}) }, crumbs(crumb)],
   };
 }
 
@@ -333,6 +360,7 @@ function pageFor(D, r) {
     case 'author': return D.A[r.slug] ? authorPage(D, r.slug) : notFound();
     case 'stats': return statsPage(D);
     case 'about': return aboutPage(D);
+    case 'new': return newPage(D);
     case 'authors': return authorsPage(D, r.letter);
     case 'network': return networkPage(D, r.focus);
     case 'search': return {
