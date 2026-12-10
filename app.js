@@ -2344,7 +2344,7 @@
     if (page === 'new' && all.length) {
       var W = window.BookJumprChanges, byId = this.books || {}, nmono = { fontFamily: "'IBM Plex Mono',monospace", fontSize: '10.5px', letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--mut)' };
       var longDate = function (d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }); };
-      var plural = function (n, one, many) { return n + ' ' + (n === 1 ? one : many); };
+      var plural = function (n, one, many) { return n.toLocaleString('en-US') + ' ' + (n === 1 ? one : many); };
       var line = function (nm, nb) { return plural(nm, 'mention', 'mentions') + ' added' + (nb ? ', ' + plural(nb, 'new book', 'new books') : '') + '.'; };
       var bl = function (k, bold) {
         var b = byId[k]; if (!b) return null;
@@ -2372,7 +2372,11 @@
         if (W.o.length) nbody.push(h('section', { key: 'older', style: { marginTop: '40px' } },
           h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 8px' } }, 'Earlier'),
           h('ul', { style: { listStyle: 'none', padding: 0, margin: 0, fontFamily: "'IBM Plex Mono',monospace", fontSize: '12.5px', lineHeight: 1.9 } },
-            W.o.map(function (o) { return h('li', { key: o[0] }, longDate(o[0]) + ': ' + line(o[1], o[2])); }))));
+            W.o.map(function (o, i) {
+              // the oldest day is when the database was created: everything collected before went in at once
+              var txt = i === W.o.length - 1 ? 'the first ' + plural(o[1], 'mention', 'mentions') + (o[2] ? ' and ' + plural(o[2], 'book', 'books') : '') + ', when the database started.' : line(o[1], o[2]);
+              return h('li', { key: o[0] }, longDate(o[0]) + ': ' + txt);
+            }))));
       }
       vals.newIndex = h(React.Fragment, null, h('div', { style: nmono }, "What's new"),
         h('h1', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: 'clamp(32px,6vw,46px)', lineHeight: 1.06, margin: '10px 0 8px' } }, "What's new"),
