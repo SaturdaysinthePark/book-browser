@@ -204,7 +204,8 @@ export function renderLlmsFull(s) {
 
 // W: what's new — the latest import batches, by day. r: the newest RECENT days in full,
 // [day, new books, mentions, [[sourceKey, [mentionedKey, …]], …]] (sources with the most mentions first); o: the
-// days before them as [day, mentions, new books]. Only books and mentions still in the data count.
+// days before them as [day, mentions, new books, [[sourceKey, mentions], …]]. Only books and mentions still in the
+// data count.
 const RECENT = 4;
 export function recentChanges(db, NODES) {
   const day = t => String(t || '').slice(0, 10), days = {}, at = d => (days[d] = days[d] || { b: 0, m: 0, src: {} });
@@ -216,11 +217,12 @@ export function recentChanges(db, NODES) {
   }
   const order = Object.keys(days).filter(d => days[d].m).sort().reverse();
   const title = k => NODES[k][0];
+  const sources = d => Object.entries(days[d].src)
+    .sort(([a, x], [b, y]) => y.length - x.length || title(a).localeCompare(title(b)) || (a < b ? -1 : 1));
   return {
-    r: order.slice(0, RECENT).map(d => [d, days[d].b, days[d].m, Object.entries(days[d].src)
-      .sort(([a, x], [b, y]) => y.length - x.length || title(a).localeCompare(title(b)) || (a < b ? -1 : 1))
+    r: order.slice(0, RECENT).map(d => [d, days[d].b, days[d].m, sources(d)
       .map(([k, l]) => [k, l.slice().sort((a, b) => title(a).localeCompare(title(b)) || (a < b ? -1 : 1))])]),
-    o: order.slice(RECENT).map(d => [d, days[d].m, days[d].b]),
+    o: order.slice(RECENT).map(d => [d, days[d].m, days[d].b, sources(d).map(([k, l]) => [k, l.length])]),
   };
 }
 

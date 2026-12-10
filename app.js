@@ -1476,7 +1476,7 @@
     if (window.BookJumprChanges || this._changesLoading) return;
     this._changesLoading = true;
     var self = this, sc = document.createElement('script');
-    sc.src = '/changelog-data.js?v=1';
+    sc.src = '/changelog-data.js?v=2';
     sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { r: [], o: [] }; self.forceUpdate(); };
     document.body.appendChild(sc);
   };
@@ -2344,7 +2344,7 @@
     if (page === 'new' && all.length) {
       var W = window.BookJumprChanges, byId = this.books || {}, nmono = { fontFamily: "'IBM Plex Mono',monospace", fontSize: '10.5px', letterSpacing: '.18em', textTransform: 'uppercase', color: 'var(--mut)' };
       var longDate = function (d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }); };
-      var plural = function (n, one, many) { return n + ' ' + (n === 1 ? one : many); };
+      var plural = function (n, one, many) { return n.toLocaleString('en-US') + ' ' + (n === 1 ? one : many); };
       var line = function (nm, nb) { return plural(nm, 'mention', 'mentions') + ' added' + (nb ? ', ' + plural(nb, 'new book', 'new books') : '') + '.'; };
       var bl = function (k, bold) {
         var b = byId[k]; if (!b) return null;
@@ -2372,7 +2372,18 @@
         if (W.o.length) nbody.push(h('section', { key: 'older', style: { marginTop: '40px' } },
           h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '28px', margin: '0 0 8px' } }, 'Earlier'),
           h('ul', { style: { listStyle: 'none', padding: 0, margin: 0, fontFamily: "'IBM Plex Mono',monospace", fontSize: '12.5px', lineHeight: 1.9 } },
-            W.o.map(function (o) { return h('li', { key: o[0] }, longDate(o[0]) + ': ' + line(o[1], o[2])); }))));
+            W.o.map(function (o, i) {
+              // the oldest day is when the database was created: everything collected before went in at once
+              var txt = i === W.o.length - 1 ? 'the first ' + plural(o[1], 'mention', 'mentions') + (o[2] ? ' and ' + plural(o[2], 'book', 'books') : '') + ', when the database started.' : line(o[1], o[2]);
+              // each earlier day opens to the books added that day (collapsed: in the page, out of the way)
+              return h('li', { key: o[0] }, h('details', null,
+                h('summary', { style: { cursor: 'pointer' } }, longDate(o[0]) + ': ' + txt),
+                h('ul', { style: { listStyle: 'none', padding: '4px 0 10px 18px', margin: 0, fontFamily: 'inherit' } }, (o[3] || []).filter(function (x) { return byId[x[0]]; }).map(function (x) {
+                  var b = byId[x[0]];
+                  return h('li', { key: x[0], style: { fontFamily: 'Helvetica,Arial,sans-serif', fontSize: '15px', lineHeight: 1.7 } },
+                    bl(x[0], true), b.author ? ' by ' + b.author : '', ' mentions ' + plural(x[1], 'book', 'books'));
+                }))));
+            }))));
       }
       vals.newIndex = h(React.Fragment, null, h('div', { style: nmono }, "What's new"),
         h('h1', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: 'clamp(32px,6vw,46px)', lineHeight: 1.06, margin: '10px 0 8px' } }, "What's new"),

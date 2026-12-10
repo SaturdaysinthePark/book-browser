@@ -12,8 +12,9 @@
 //   I: { key: [mentioningKey, …] }                              A: { authorSlug: [name, [key, …]] }
 //   G: { key: imageHash }  — books with their own preview card at /og/<key>.png (tools/render-og.mjs)
 //   L: { key: [other titles] }  — alternate titles, emitted as the Book's alternateName
-//   W: { r: [[day, newBooks, mentions, [[sourceKey, [mentionedKey, …]], …]], …], o: [[day, mentions, newBooks], …] }
-//      — what's new, by the day books were added (the /new page)
+//   W: { r: [[day, newBooks, mentions, [[sourceKey, [mentionedKey, …]], …]], …],
+//        o: [[day, mentions, newBooks, [[sourceKey, mentions], …]], …] }
+//      — what's new, by the day books were added (the /new page); the last day in o is the database's first load
 // Routes mirror P._routeFromHash in app.js.
 
 import { authorIndex, letterFromSlug } from './authors.js';
@@ -314,7 +315,10 @@ function authorsPage(D, letterSlug) {
 
 // 'December 2, 2026' from '2026-12-02'
 export const longDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
-const batchLine = (nm, nb) => `${plural(nm, 'mention', 'mentions')} added${nb ? `, ${plural(nb, 'new book', 'new books')}` : ''}.`;
+const nplural = (n, one, many) => n.toLocaleString('en-US') + ' ' + (n === 1 ? one : many);
+const batchLine = (nm, nb) => `${nplural(nm, 'mention', 'mentions')} added${nb ? `, ${nplural(nb, 'new book', 'new books')}` : ''}.`;
+// the oldest day is when the database was created: everything collected before went in at once
+const firstLine = (nm, nb) => `the first ${nplural(nm, 'mention', 'mentions')}${nb ? ` and ${nplural(nb, 'book', 'books')}` : ''}, when the database started.`;
 
 // /new: what's been added lately, by day, so new books have a page linking to them
 function newPage(D) {
@@ -329,7 +333,8 @@ function newPage(D) {
       '<p>The books and mentions added to BookJumpr lately, by the day they went in. Each line is a book and the books it mentions.</p>',
       ...W.r.flatMap(([d, nb, nm, src]) => [`<h2>${esc(longDate(d))}</h2>`, `<p>${batchLine(nm, nb)}</p>`, '<ul>',
         ...src.map(([k, l]) => `<li>${link(D, k)}${byline(D, k)} mentions ${names(l.map((m) => link(D, m)), l.length)}</li>`), '</ul>']),
-      ...(W.o.length ? ['<h2>Earlier</h2>', '<ul>', ...W.o.map(([d, nm, nb]) => `<li>${esc(longDate(d))}: ${batchLine(nm, nb)}</li>`), '</ul>'] : []),
+      ...(W.o.length ? ['<h2>Earlier</h2>', '<ul>', ...W.o.map(([d, nm, nb, src], i) => `<li><details><summary>${esc(longDate(d))}: ${i === W.o.length - 1 ? firstLine(nm, nb) : batchLine(nm, nb)}</summary><ul>${
+        (src || []).filter(([k]) => D.B[k]).map(([k, n]) => `<li>${link(D, k)}${byline(D, k)} mentions ${nplural(n, 'book', 'books')}</li>`).join('')}</ul></details></li>`), '</ul>'] : []),
       '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>.</p>'],
     ld: [{ '@type': 'CollectionPage', name: "What's new on BookJumpr", url: `${SITE}/new`, ...(last ? { dateModified: last[0] } : {}) }, crumbs(crumb)],
   };
