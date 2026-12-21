@@ -232,12 +232,12 @@ function main() {
     var list = [], k = 0;
     lines.forEach(function (ln, li) { var xx = padX; ln.forEach(function (wd) { list.push({ s: wd.s, x: xx, y: head + li * lh + fs * 0.82, w: wd.w, k: k++ }); xx += wd.w + spc; }); });
     // the run of words that spells the named book (case, hyphens and punctuation don't matter)
-    var target = norm(PATH[hp.named].t), hl = [];
+    var target = norm(hp.hl || PATH[hp.named].t), hl = [];
     for (var i = 0; i < list.length && !hl.length; i++) { var acc = ''; for (var j = i; j < list.length && acc.length < target.length; j++) { acc += norm(list[j].s); if (acc === target) hl = list.slice(i, j + 1); } }
     if (!hl.length) {
       // the line may name the book loosely ("…Rasselas or Gulliver", "…his book called "A Voyage round the world""):
       // take the longest run of words that follows the title's words in order (each a word, or the start of one)
-      var tws = PATH[hp.named].t.split(/\s+/).map(norm).filter(Boolean), stop = { a: 1, an: 1, the: 1, of: 1, and: 1 }, best = [];
+      var tws = (hp.hl || PATH[hp.named].t).split(/\s+/).map(norm).filter(Boolean), stop = { a: 1, an: 1, the: 1, of: 1, and: 1 }, best = [];
       for (var i2 = 0; i2 < list.length; i2++) {
         var ti = 0, run = [];
         for (var j2 = i2; j2 < list.length; j2++) {
@@ -664,6 +664,26 @@ function main() {
       }
     }
 
+    // ===== optional caption over the wall (F.caption): a paper card at the top, b6.6–11.6 =====
+    if (F.caption && b >= 6.6 && b < 11.8) {
+      var cIn = spr(b, 6.7, 1.4), cOut = eio(b, 11.0, 11.7), cA = clamp(cIn * 1.5, 0, 1) * (1 - cOut);
+      if (cA > 0) {
+        var cfs = V ? 66 : 58, cMax = V ? 860 : 1300, cWords = F.caption.split(' '), cLines = [], cur2 = [];
+        var cFont = function (w) { return (F.captionAccent && F.captionAccent.indexOf(w) >= 0 ? 'italic ' : '') + cfs + 'px ' + SERIF; };
+        var cW = function (ws) { return ws.reduce(function (a, w) { return a + tw(w, cFont(w)); }, 0) + tw(' ', cfs + 'px ' + SERIF) * (ws.length - 1); };
+        cWords.forEach(function (w) { if (cur2.length && cW(cur2.concat([w])) > cMax) { cLines.push(cur2); cur2 = []; } cur2.push(w); });
+        if (cur2.length) cLines.push(cur2);
+        var clh = cfs * 1.22, padX = V ? 54 : 48, padY = V ? 40 : 34, boxW = Math.max.apply(null, cLines.map(cW)) + padX * 2, boxH = cLines.length * clh + padY * 2 - (clh - cfs) ;
+        var cyTop = (V ? 230 : 120) + (1 - cIn) * -40;
+        c.save(); c.globalAlpha = cA; rr(cx - boxW / 2, cyTop, boxW, boxH, 28); c.fillStyle = PAPER; c.fill(); c.lineWidth = 3; c.strokeStyle = INK; c.stroke(); c.restore();
+        var sp2 = tw(' ', cfs + 'px ' + SERIF);
+        cLines.forEach(function (ln, li) {
+          var x = cx - cW(ln) / 2, y = cyTop + padY + cfs * 0.82 + li * clh;
+          ln.forEach(function (w) { var hot = F.captionAccent && F.captionAccent.indexOf(w) >= 0; text(w, x, y, cFont(w), hot ? RUST : INK, 'left', cA); x += tw(w, cFont(w)) + sp2; });
+        });
+      }
+    }
+
     // ===== 5 · the end card (b35.9–40) =====
     if (b >= (TN + 5.9)) {
       mark(LOCK.mx, LOCK.my, LOCK.u, 1, spr(b, (TN + 6.1), 1.0), eio(b, (TN + 5.9), (TN + 6.5)));
@@ -671,6 +691,10 @@ function main() {
       for (var j = 0; j < s4.length; j++) { var la = spr(b, (TN + 6.3) + j * 0.08, 1.4); text(s4[j], x4, LOCK.wy + (1 - la) * LOCK.fs * 0.45, font, INK, 'left', clamp(la * 1.6, 0, 1)); x4 += tw(s4[j], font); }
       var ua = spr(b, (TN + 7.4), 1.5);
       text(F.end, cx, LOCK.y + (V ? 200 : 200) + (1 - ua) * 26, '500 ' + (V ? 44 : 42) + 'px ' + MONO, RUST, 'center', clamp(ua * 1.4, 0, 1), '0.06em');
+      if (F.endLine) {   // optional line above the logo
+        var ea = spr(b, (TN + 6.0), 1.5);
+        text(F.endLine, cx, LOCK.my - (V ? 150 : 130) + (1 - ea) * 30, (V ? 74 : 72) + 'px ' + SERIF, INK, 'center', clamp(ea * 1.4, 0, 1));
+      }
     }
 
     // ===== the little book's journey, scene by scene =====

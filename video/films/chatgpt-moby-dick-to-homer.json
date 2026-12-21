@@ -1,0 +1,35 @@
+{
+  "question": "Since launching BookJumpr, hundreds of readers have been making connections.",
+  "accent": "connections.",
+  "caption": "One reader on ChatGPT followed Moby-Dick all the way back to Homer.",
+  "captionAccent": [
+    "Moby-Dick",
+    "Homer."
+  ],
+  "endLine": "What connections will you find?",
+  "path": [
+    "herman-melville/moby-dick",
+    "thomas-hobbes/leviathan",
+    "plato/the-republic",
+    "homer/iliad"
+  ],
+  "end": "bookjumpr.com",
+  "layout": "stage",
+  "excerpts": [
+    [
+      "By art is created that great Leviathan, called a Commonwealth or State",
+      "which is but an artificial man."
+    ],
+    [
+      "I am at the point of believing this my labour, as uselesse, and the Common-wealth of Plato"
+    ],
+    [
+      "You know the first lines of the Iliad, in which the poet says that Chryses prayed Agamemnon to release his daughter"
+    ]
+  ],
+  "highlight": [
+    null,
+    "Common-wealth of Plato",
+    null
+  ]
+}
