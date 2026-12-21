@@ -31,9 +31,9 @@
     "Common-wealth of Plato",
     null
   ],
-  "bpm": 90,
+  "bpm": 100,
   "hold": 4,
-  "captionHold": 4,
+  "captionHold": 3.5,
   "captionCenter": true,
   "captionPop": 0.3,
   "questionPop": 0.42,
