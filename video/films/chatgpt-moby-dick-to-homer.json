@@ -14,22 +14,28 @@
     "homer/iliad"
   ],
   "end": "bookjumpr.com",
-  "layout": "stage",
+  "layout": "chain",
   "excerpts": [
     [
-      "By art is created that great Leviathan, called a Commonwealth or State",
-      "which is but an artificial man."
+      "By art is created that great Leviathan"
     ],
     [
-      "I am at the point of believing this my labour, as uselesse, and the Common-wealth of Plato"
+      "and the Common-wealth of Plato"
     ],
     [
-      "You know the first lines of the Iliad, in which the poet says that Chryses prayed Agamemnon to release his daughter"
+      "You know the first lines of the Iliad"
     ]
   ],
   "highlight": [
     null,
     "Common-wealth of Plato",
     null
-  ]
+  ],
+  "bpm": 90,
+  "hold": 4,
+  "captionHold": 4,
+  "captionCenter": true,
+  "captionPop": 0.3,
+  "questionPop": 0.42,
+  "wordmark": "BookJumpr.com"
 }

@@ -83,7 +83,9 @@ const wall = Object.keys(deg).filter(k => NODES[k] && NODES[k][4] && !/harry pot
 
 const out = {
   name: NAME, question: CFG.question, accent: CFG.accent || null, end: CFG.end || 'bookjumpr.com',
-  caption: CFG.caption || null, captionAccent: CFG.captionAccent || null, endLine: CFG.endLine || null, layout: CFG.layout || (FANS ? 'fan' : 'chain'),
+  caption: CFG.caption || null, captionAccent: CFG.captionAccent || null, endLine: CFG.endLine || null,
+  // optional pacing and end-card knobs (see video/README.md)
+  ...Object.fromEntries(['hold', 'captionHold', 'captionCenter', 'captionPop', 'questionPop', 'wordmark', 'bpm'].filter(k => CFG[k] != null).map(k => [k, CFG[k]])), layout: CFG.layout || (FANS ? 'fan' : 'chain'),
   palette: regCol, misc: MISC, torus: W.guides.torus,
   path: PATH.map(k => ({ ...book(k), star: idx(k) })), hops, fans, wall, stars
 };
