@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log(e.message));await p.goto('file://'+__dirname+'/page.html?who='+(process.argv[3]||'quixote'));await p.screenshot({path:process.argv[2]||'q.png'});await b.close()})()
