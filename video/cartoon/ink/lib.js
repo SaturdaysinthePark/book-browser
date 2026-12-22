@@ -17,3 +17,6 @@ let cid=0;function clip(d,f,a){const id='c'+cid++;const c=el('clipPath',{id},svg
 // scatter short brush marks inside a shape; dir(x,y) gives the angle in degrees
 function marks(d,n,dir,len,w,c,op){probe.setAttribute('d',d);const b=probe.getBBox(),S=[];let g=0;while(S.length<n&&g++<n*20){const p=svg.createSVGPoint();p.x=rr(b.x,b.x+b.width);p.y=rr(b.y,b.y+b.height);if(probe.isPointInFill(p))S.push([p.x,p.y])}
  for(const [x,y] of S){const a=(dir(x,y)+rr(-9,9))*Math.PI/180,l=rr(len[0],len[1]),q=rr(-.12,.12)*l;const dx=Math.cos(a)*l/2,dy=Math.sin(a)*l/2;ink(`M${x-dx} ${y-dy}Q${x-dy/l*q*2} ${y+dx/l*q*2} ${x+dx} ${y+dy}`,rr(w[0],w[1]),{c,op})}}
+
+// start a named layer: everything drawn after this goes into it, until the next LAY. bake.cjs renders each to its own PNG.
+function LAY(name,transform){cur=el('g',Object.assign({'data-l':name},transform?{transform}:{}),svg);return cur}

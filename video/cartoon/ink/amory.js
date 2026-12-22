@@ -1,6 +1,7 @@
 // Amory Blaine, This Side of Paradise: New York at dusk, about 1919
 const NV='#2b3b86',HS='#5470d0';
 // ---------- the city, defocused
+LAY('bg');
 G({filter:'url(#b1)'},()=>{
  fill('M0 0H1080V1300H0Z','url(#dusk)');el('circle',{cx:250,cy:800,r:300,fill:'url(#glow)'});el('circle',{cx:250,cy:800,r:70,fill:'#fff0cf'});
  const T=[[0,560,130,1],[110,760,110,0],[205,430,120,1],[310,640,100,0],[690,520,110,0],[770,250,130,1],[880,600,110,0],[970,400,130,1]];
@@ -11,6 +12,7 @@ G({filter:'url(#b1)'},()=>{
  fill('M0 1180H1080V1920H0Z','#3a1c3c');
 });
 G({style:'mix-blend-mode:soft-light',opacity:.55},()=>el('rect',{width:1080,height:1920,filter:'url(#paint)'}));
+LAY('chair');
 // ---------- wingback chair, slightly soft
 G({filter:'url(#b3)'},()=>{
  const ch='M60 1930C40 1500 60 1130 128 960C96 850 130 720 240 690C330 600 440 580 540 580C640 580 750 600 840 690C950 720 984 850 952 960C1020 1130 1040 1500 1020 1930Z';
@@ -19,6 +21,7 @@ G({filter:'url(#b3)'},()=>{
  ink('M60 1930C40 1500 60 1130 128 960C96 850 130 720 240 690C330 600 440 580 540 580',12,{c:'#2c0a22'});ink(MX('M60 1930C40 1500 60 1130 128 960C96 850 130 720 240 690C330 600 440 580 540 580'),12,{c:'#2c0a22'});
  ink2('M128 960C190 1000 220 1100 226 1260',8,{c:'#2c0a22'});ink2('M240 690C280 760 270 880 226 1000',7,{c:'#2c0a22'});
 });
+LAY('body');
 // ---------- jacket and shirt
 const jk='M410 1040C310 1082 180 1104 116 1210C62 1320 50 1600 40 1930H1040C1030 1600 1018 1320 964 1210C900 1104 770 1082 670 1040Z';
 fill(jk,BLK);
@@ -44,7 +47,7 @@ const tie='M438 1058C448 1140 440 1200 456 1290C446 1330 440 1370 444 1420L506 1
 fill(tie,K);clip(tie,()=>marks(tie,16,()=>92,[40,110],[3,6],'#d97a58'));const tr='M642 1058C628 1130 640 1180 622 1250C628 1290 632 1310 628 1350L570 1340C576 1306 584 1286 586 1252C596 1180 588 1140 600 1096Z';fill(tr,K);clip(tr,()=>marks(tr,14,()=>88,[40,110],[3,6],HS));
 const col='M456 968C430 992 414 1024 410 1062L500 1136L538 1112C500 1080 466 1030 456 968Z';fill(col,'#fff8f4');fill(MX(col),'#c3bbe2');ink2('M456 968C430 992 414 1024 410 1062L500 1136L538 1112C500 1080 466 1030 456 968',8,{t0:.4,t1:.4});
 // ---------- head, tipped over the page
-G({transform:'translate(0 46) rotate(-5 540 940)'},()=>{
+LAY('head','translate(0 46) rotate(-5 540 940)');{
  const ear='M404 660C376 640 358 664 364 704C370 744 388 768 408 758Z';fill(ear,SK);fill(MX(ear),SKd);ink2('M406 662C376 640 358 664 364 704C370 744 388 768 408 758',7);ink2('M394 678C378 674 376 706 388 730',4);
  const face='M404 560C398 620 402 680 408 736C410 790 416 836 438 866L486 912C506 930 574 930 594 912L642 866C664 836 670 790 672 736C678 680 682 620 676 560C670 470 600 440 540 440C480 440 410 470 404 560Z';
  fill(face,SK);
@@ -54,13 +57,10 @@ G({transform:'translate(0 46) rotate(-5 540 940)'},()=>{
   G({filter:'url(#b1)'},()=>{el('ellipse',{cx:452,cy:768,rx:40,ry:24,fill:'#e8483f',opacity:.34});el('ellipse',{cx:616,cy:764,rx:32,ry:22,fill:'#a02840',opacity:.3});el('ellipse',{cx:550,cy:800,rx:22,ry:16,fill:'#e8483f',opacity:.45});el('ellipse',{cx:478,cy:716,rx:36,ry:12,fill:'#a03a50',opacity:.28});el('ellipse',{cx:604,cy:716,rx:36,ry:12,fill:'#7d2340',opacity:.28})});
  });
  ink('M402 640C400 690 402 760 411 806C418 846 436 866 486 912C504 926 524 927 544 926',9);ink('M678 640C680 690 678 760 669 806C662 846 644 866 594 912C576 926 556 927 536 926',9);
- // eyes: heavy lids, down on the page
- const eye=(w,u,l,ix,iy)=>{fill(w,'#f3e8f6');clip(w,()=>{el('circle',{cx:ix,cy:iy,r:13,fill:'#2a4a7c'});el('circle',{cx:ix,cy:iy,r:7.5,fill:K});el('circle',{cx:ix-4,cy:iy-3,r:2.8,fill:'#fff'})});ink(u,11,{fat:.5,t0:.25,t1:.2});ink(l,3)};
- eye('M444 694C464 680 498 682 518 700C500 712 464 712 444 694Z','M526 706C506 684 468 678 440 695','M452 703C470 714 498 713 512 704',484,700);
- eye('M562 700C582 682 616 680 636 694C616 712 580 712 562 700Z','M554 706C574 684 612 678 640 695','M568 704C582 713 610 714 628 703',598,700);
  ink('M440 672C464 658 498 660 520 678',3.4);ink('M560 678C582 660 616 658 640 672',3.4);
- // brows
- fill('M424 640C446 612 486 608 524 630C522 638 519 643 515 648C486 632 452 630 424 640Z',K);fill('M558 624C590 594 634 590 660 616C630 610 598 614 566 642C562 636 560 630 558 624Z',K);
+LAY('browL','translate(0 46) rotate(-5 540 940)');
+ fill('M424 640C446 612 486 608 524 630C522 638 519 643 515 648C486 632 452 630 424 640Z',K);LAY('browR','translate(0 46) rotate(-5 540 940)');fill('M558 624C590 594 634 590 660 616C630 610 598 614 566 642C562 636 560 630 558 624Z',K);
+LAY('face2','translate(0 46) rotate(-5 540 940)');
  // nose, mouth
  fill('M552 690C562 734 572 768 580 794C574 812 560 814 546 814C556 780 552 730 552 690Z',SKd);
  ink('M556 682C562 730 572 764 582 790C586 808 572 816 558 812',5.5,{fat:.75});ink('M514 794C506 806 512 816 526 812',4.6);ink('M526 814C534 822 546 822 556 814',5);
@@ -72,16 +72,10 @@ G({transform:'translate(0 46) rotate(-5 540 940)'},()=>{
   for(const s of['M476 470C500 408 556 380 620 390','M494 486C536 452 596 438 660 460'])ink(s,4,{c:'#c9d6ff',fat:.35,t0:.02,t1:.02})});
  fill('M556 494C596 500 622 536 612 592C602 560 578 532 534 508Z',K);ink('M540 500C574 516 592 548 588 604',5);ink('M452 468C462 440 460 420 452 392',4,{c:HS});ink('M600 338C626 316 656 318 676 332',5);ink('M470 356C462 338 470 324 486 318',4.6);
  // cigarette
- fill('M578 858L684 896L680 910L574 872Z','#fff6ec');fill('M578 858L604 867L600 881L574 872Z','#d99a52');ink('M578 858L684 896',4.5,{t0:.7,t1:.7});ink('M574 872L680 910',5.5,{t0:.7,t1:.7});fill('M682 894C694 898 696 908 690 916L678 910Z','#ff6a35');el('circle',{cx:690,cy:905,r:30,fill:'url(#glow)',style:'mix-blend-mode:screen'});
-});
-G({filter:'url(#b3)',opacity:.75,transform:'translate(0 46)'},()=>{for(const [s,w] of[['M694 838C740 780 668 730 720 660C770 590 700 540 748 460C790 390 740 320 780 230',20],['M700 834C716 770 700 740 738 690C800 610 740 560 790 500C830 440 800 380 840 300',9]])ink(s,w,{c:'#fbeefa',fat:.6,t0:.15,t1:.02})});
+ fill('M578 858L684 896L680 910L574 872Z','#fff6ec');fill('M578 858L604 867L600 881L574 872Z','#d99a52');ink('M578 858L684 896',4.5,{t0:.7,t1:.7});ink('M574 872L680 910',5.5,{t0:.7,t1:.7});fill('M682 894C694 898 696 908 690 916L678 910Z','#ff6a35');}
 // ---------- the book
-G({transform:'rotate(2.5 540 1700) translate(0 24)'},()=>{
+{LAY('book','rotate(2.5 540 1700) translate(0 24)');
  heldBook({col:'#e0702a',dark:'#b04f1c',spine:'#7a2f12',lines:[['A PORTRAIT',1598,28],['OF THE ARTIST',1632,25],['AS A YOUNG',1666,28],['MAN',1700,30],['James Joyce',1738,22,1]]});
- G({style:`--b:${SKd};--f:${SK};--d:${SKd};--c:#fff3ea;--s:#d97f55`},()=>hand(1));
- G({style:`--b:#a8494f;--f:${SKd};--d:#a8494f;--c:#b9b1de;--s:#3f56b8`,transform:'translate(1080 14) scale(-1 1)'},()=>hand(1));
-});
-// ---------- light + finish
-fill('M0 0H1080V1920H0Z','url(#vig)');
-el('ellipse',{cx:110,cy:850,rx:470,ry:640,fill:'url(#glow)',opacity:.45,style:'mix-blend-mode:soft-light'});
-G({style:'mix-blend-mode:overlay',opacity:.22},()=>el('rect',{width:1080,height:1920,filter:'url(#grain)'}));
+ LAY('handL','rotate(2.5 540 1700) translate(0 24)'); G({style:`--b:${SKd};--f:${SK};--d:${SKd};--c:#fff3ea;--s:#d97f55`},()=>hand(1));
+ LAY('handR','rotate(2.5 540 1700) translate(0 24)'); G({style:`--b:#a8494f;--f:${SKd};--d:#a8494f;--c:#b9b1de;--s:#3f56b8`,transform:'translate(1080 14) scale(-1 1)'},()=>hand(1));
+}

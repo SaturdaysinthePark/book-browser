@@ -1,3 +1,7 @@
+> **Current film (Dec 2026):** `video/cartoon/ink/`. Four readers drawn as brush ink in the browser, split into layers and animated on a canvas.
+> Build: `cd video/cartoon/ink && node bake.cjs && node render.cjs` (about 7 minutes) -> `video/out/paradise-to-quixote-cartoon.mp4`.
+> Timings are the `T` object at the top of `film.js`. Where this differs from the prompt below, the film wins: it goes in through each opened cover to an ink plate of the next reader, back out through all four, then the line-up, the network and the logo.
+
 # BookJumpr cartoon short: the prompt (v2)
 
 A cartoon cut of a BookJumpr chain: a reader holds a book, the book names another book, and the camera
