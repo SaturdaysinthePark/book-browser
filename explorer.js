@@ -301,7 +301,7 @@
   P.explorerTrail = function (curId) {
     var self = this, next = this._vNext(), t = ((next ? this._trail : this._xTrail) || []).filter(function (id) { return self.books[id]; });
     if (t.length < 2) return null;
-    var kids = [h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
+    var kids = [h('svg', { key: 'i', className: 'ic', 'aria-hidden': true }, h('use', { href: '#i-trail' })), h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
     t.forEach(function (id, i) {
       if (i) kids.push(h('svg', { key: 'h' + i, className: 'hop', viewBox: '0 0 26 14' }, h('path', { d: 'M2 12 Q13 -2 24 12' })));
       kids.push(h('button', { key: id, className: id === curId ? 'cur' : '', title: self.books[id].title, 'aria-label': self.books[id].title,
