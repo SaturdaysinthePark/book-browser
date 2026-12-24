@@ -151,6 +151,21 @@ the references and prompt patterns behind the decisions.
   - Fan lines now run right up to the pill edges, and the separate in/out endpoint dots are gone.
 - **Home:** variant B (the canvas you can pan in any direction) is now the default; `?home=a` is the endless shelf.
 
+## Vintage paperback covers (Dec 2026)
+
+Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML`, the `.cv` block in `index.html`).
+
+- **Less on them:** no black outlines, a big oval with the year (or the hopping-book logo when there is none; BC years fit),
+  a readable author, joining words on a small line of their own, and the genre mark in ink and cream. Books with no genre are yellow.
+- **Three versions by width** (container queries): large (130px+), medium (subtitle dropped, surname only), small (≤56px, mark only,
+  because a title always sits beside those). The phone shelves have no title beside the cover, so theirs are 72px wide.
+- **Paper and wear** (`textures/`): card grain, dry-ink flecks on the bands only, and a rubbed spine edge. Each book starts the tiles at
+  its own offset. Wear grows with how many books mention it: scuffs at 5, softer corners at 20, a second rubbed edge at 50.
+- **The wall is in colour.** Nothing repaints while it moves; `?wall=ink` keeps the old black covers and spotlight.
+- **Performance lesson:** the textures cost almost nothing. Clipping each cover's rounded corners (`overflow:hidden` + `border-radius`)
+  was what slowed the wall, so the bands and textures carry the corner radius themselves. Don't add clipping back.
+- Not redrawn yet: the share cards in `og/` and `social-preview.png` still show the old covers.
+
 ## Next steps (not done)
 
 - Colour or cluster the network by community (`analysis/communities.json`). Consider WebGL points if real phones still struggle.

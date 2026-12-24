@@ -42,6 +42,7 @@ Netlify provide.
 | `data/` | Human-readable CSV mirror of the database (refreshed on every build) |
 | `inbox/` | Drop-zone for JSON import batches (`batch.example.json` is a template) |
 | `docs/DATA-PIPELINE.md` | **Full guide** to adding/managing books & references |
+| `textures/` | Paper grain, dry-ink flecks, scuffs and the rubbed spine edge laid over every cover (see `P.coverHTML`) |
 | `favicon.svg` | Tab icon (the arc-and-book motif) |
 | `vendor/` | React 18.3.1 + ReactDOM 18.3.1 (UMD), vendored so the site is fully offline / CDN-free |
 | `_design/` | The original Claude Design source files, kept for reference |
@@ -50,7 +51,7 @@ Netlify provide.
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
   (`?home=b` 2D canvas, pan any direction — the default · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
-  `?wall=dark` for the charcoal wall). See `docs/ui-ux-overhaul.md`.
+  `?wall=dark` for the charcoal wall, `?wall=ink` for black covers that light up near the cursor). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /
   "Mentioned by"; tabs and swipeable cover shelves on phones). "Zoom out" morphs the fan into the network.

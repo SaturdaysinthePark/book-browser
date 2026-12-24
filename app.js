@@ -583,14 +583,14 @@
     this._pulseTimer = setTimeout(tick, 5000);
   };
 
-  // Cover tilt: one delegated pointer listener drives a small 3D tilt + moving sheen on whichever
-  // [data-tilt] card is under a fine pointer (writes --rx/--ry/--mx; CSS does the rest). Touch and
+  // Cover tilt: one delegated pointer listener drives a small 3D tilt on whichever
+  // [data-tilt] card is under a fine pointer (writes --rx/--ry; CSS does the rest). Touch and
   // reduced-motion users get the plain card.
   P._startTilt = function () {
     if (typeof matchMedia === 'undefined' || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var cur = null, raf = 0, ev = null;
-    var reset = function (el) { el.classList.remove('is-tilting'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); el.style.removeProperty('--mx'); };
+    var reset = function (el) { el.classList.remove('is-tilting'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); };
     var apply = function () {
       raf = 0;
       var el = ev && ev.target && ev.target.closest ? ev.target.closest('[data-tilt]') : null;
@@ -603,7 +603,6 @@
       el.classList.add('is-tilting');
       el.style.setProperty('--ry', ((px - 0.5) * 12).toFixed(2));
       el.style.setProperty('--rx', ((0.5 - py) * 9).toFixed(2));
-      el.style.setProperty('--mx', (px * 140 - 20).toFixed(1) + '%');
     };
     document.addEventListener('pointermove', function (e) { ev = e; if (!raf) raf = requestAnimationFrame(apply); }, { passive: true });
     document.addEventListener('pointerleave', function () { if (cur) reset(cur); cur = null; });
@@ -812,7 +811,7 @@
   };
 
   // Genre icons as SVG markup strings (48×48 box). `ink` paints the glyph, `hole` its cut-outs —
-  // covers pass hole='currentColor' so the cut-outs track the live band colour (see .cv-bot in CSS).
+  // covers pass 'currentColor' / 'var(--hole)' so the mark can flip to cream on an ink band (see .cv-mk in CSS).
   P.mark2 = function (name, size, ink, hole) {
     var kids = [];
     var esc = function (v) { return String(v).replace(/"/g, '&quot;'); };
@@ -961,33 +960,91 @@
   };
 
   // ---------- covers ----------
-  // One size-agnostic Penguin tri-band cover (band / oval plate / title · rule · author / band +
-  // genre mark). Every size is in container units (cqi) against .cv, so the same markup renders
-  // crisply from a 52px search thumbnail to the 210px book-page hero — see the .cv CSS block in
-  // index.html. Band colour = color-mix(genre colour, ink) by --lit (0 = ink, 1 = full colour),
-  // which the home wall's spotlight drives per cover; everywhere else --lit defaults to 1.
-  // Returned as an HTML string (cached per book) so the imperative home wall (home.js) and the
-  // React pages share exactly one renderer.
-  P.coverHTML = function (b) {
+  // A worn vintage paperback: colour band / cream panel / colour band, no outlines. The oval holds the year
+  // (or the hopping-book logo when there is none), the panel the title and author, the foot the genre mark in
+  // ink and cream. Everything is in container units (cqi) against .cv, on a 200-unit-wide drawing, so 2 units
+  // = 1cqi. CSS picks one of three versions by the cover's width (see the .cv block in index.html):
+  //   large  (130px+)  full title and author
+  //   medium           title without its subtitle, author's surname
+  //   small  (≤56px)   bands and mark only — a title always sits beside those
+  // Wear: every cover has card grain, dry-ink flecks and a rubbed spine edge (textures/). Flecks
+  // deepen with how many books mention it; scuffs join in at 5 (.w1), softened corners at 20 (.w2), a second
+  // rubbed edge at 50 (.w3).
+  // Band colour is still mixed from ink by --lit (?wall=ink, the classic home), so 0 = ink, 1 = genre colour.
+  // Returned as an HTML string (cached per book) so the home wall (home.js) and the React pages share one
+  // renderer. The wall asks for `mediumOnly`: its covers never reach the large size.
+  P.COVER_COLORS = { 'FICTION': '#e2652a', 'POETRY & EPICS': '#a5489b', 'DRAMA & PLAYS': '#cf3a2b', 'CRIME & MYSTERY': '#2f7d4f', 'HORROR': '#4b4257',
+    'ADVENTURE & TRAVEL': '#d9487c', 'BIOGRAPHY & MEMOIR': '#2d56a6', 'PHILOSOPHY': '#3b8791', 'ESSAYS & JOURNALISM': '#7a4a86', 'MISC': '#e3b93c' };
+  P.coverColor = function (g) { return this.COVER_COLORS[g.name] || g.color; };
+  // Greedy line-breaking at the largest size (in units) where every line fits; `k` = average capital width in em.
+  P._cvFit = function (text, w, h, zmax, zmin, k, lh, maxLines) {
+    var words = String(text).toUpperCase().split(/\s+/).filter(Boolean), z = zmax, lines, cur, i, n;
+    var wide = function (l) { return l.length * z * k > w; };
+    for (;; z -= 1) {
+      lines = []; cur = '';
+      for (i = 0; i < words.length; i++) {
+        n = cur ? cur + ' ' + words[i] : words[i];
+        if (!cur || !wide(n)) cur = n; else { lines.push(cur); cur = words[i]; }
+      }
+      if (cur) lines.push(cur);
+      if (!lines.some(wide) && lines.length * z * lh <= h && lines.length <= (maxLines || 9)) return { z: z, lines: lines, fits: true };
+      if (z <= zmin) break;
+    }
+    // Too long even at the smallest size: cut the overlong lines, then the overflow.
+    var per = Math.max(2, Math.floor(w / (z * k))), max = Math.max(1, Math.min(maxLines || 9, Math.floor(h / (z * lh))));
+    lines = lines.map(function (l) { return l.length > per ? l.slice(0, per - 1) + '…' : l; });
+    if (lines.length > max) { lines = lines.slice(0, max); lines[max - 1] = lines[max - 1].slice(0, per - 1).replace(/[ ,:;…]+$/, '') + '…'; }
+    return { z: z, lines: lines, fits: false };
+  };
+  // A title as [text, size] lines. A joining word in the middle gets a small line of its own (WAR / and / PEACE).
+  P._cvTitle = function (title, w, h, zmax, zmin) {
+    var t = String(title).toUpperCase().replace(/'/g, '’'), K = 0.7, LH = 1.18;
+    var m = t.length > 11 && /^(.{3,}?) (OF THE|OF|AND THE|AND|FOR|IN THE|OR) (.{3,})$/.exec(t), f, a, b;
+    if (m) for (var z = zmax; z > zmin + 3; z--) {
+      a = this._cvFit(m[1], w, 1e4, z, z, K, LH); b = this._cvFit(m[3], w, 1e4, z, z, K, LH);
+      var n = a.lines.length + b.lines.length;
+      if (a.fits && b.fits && n <= 3 && (n * LH + 0.8) * z <= h) {
+        var at = function (l) { return [l, z]; };
+        return a.lines.map(at).concat([[m[2], z * 0.68]], b.lines.map(at));
+      }
+    }
+    f = this._cvFit(t, w, h, zmax, zmin, K, LH);
+    return f.lines.map(function (l) { return [l, f.z]; });
+  };
+  P._cvShortTitle = function (t) { var s = String(t).split(/[:;(]/)[0].trim(); return s.length > 2 ? s : String(t); };
+  P._cvSurname = function (a) {
+    if (!a || a === 'Anonymous') return '';
+    var w = a.split(/,| and | & /)[0].trim().split(/\s+/);
+    while (w.length > 1 && /^(jr|sr|ii|iii|iv)\.?$/i.test(w[w.length - 1])) w.pop();
+    var n = w.length, pre = n > 2 && /^(Du|Van|Von|Le|La|El|Al|De|Da|Di|St\.?|le)$/.test(w[n - 2]);   // Du Bois, Le Guin, but Cervantes, Goethe
+    return (pre ? w[n - 2] + ' ' : '') + w[n - 1];
+  };
+  P.coverHTML = function (b, mediumOnly) {
     var cache = this._cvHtml || (this._cvHtml = {});
-    var key = b.id + ':' + (b.genre || '');
+    var key = b.id + ':' + (b.genre || '') + (mediumOnly ? ':m' : '');
     if (cache[key]) return cache[key];
-    var g = this.genreOf(b);
+    var g = this.genreOf(b), named = (b.in && b.in.length) || 0, H = this.hash(b.id);
     var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
-    // Title scale: 6 length buckets → font size (cqi) + line clamp. Author: 4 buckets, ≤2 lines.
-    var len = b.title.length;
-    var ts = len < 10 ? [10.6, 2] : len < 18 ? [9.6, 3] : len < 28 ? [8.5, 4] : len < 40 ? [7.5, 5] : len < 60 ? [6.6, 6] : [5.8, 6];
-    var au = b.author && b.author !== 'Anonymous' ? b.author : (b.author || '');
-    var alen = au.length;
-    var as = alen < 14 ? [6.2, 1] : alen < 22 ? [5.7, 2] : alen < 32 ? [5.2, 2] : [4.7, 2];
-    var style = g.name === 'MISC' ? '' : ' style="--bandc:' + g.color + '"';
-    var html = '<div class="cv"' + style + '><div class="cv-in">'
-      + '<div class="cv-b cv-top"><i class="cv-plate"></i></div>'
-      + '<div class="cv-m"><div class="cv-t" style="--ts:' + ts[0] + ';--tl:' + ts[1] + '">' + esc(b.title) + '</div>'
-      + (au ? '<i class="cv-rule"></i><div class="cv-a" style="--as:' + as[0] + ';--al:' + as[1] + '">' + esc(au) + '</div>' : '')
-      + '</div>'
-      + '<div class="cv-b cv-bot">' + this.mark2(g.mark, 0, '#f7f5f0', 'currentColor') + '</div>'
-      + '<i class="cv-fx"></i></div></div>';
+    var q = function (u) { return +(u / 2).toFixed(2) + 'cqi'; };   // drawing units → cqi
+    var line = function (l) { return '<span style="font-size:' + q(l[1]) + '">' + esc(l[0]) + '</span>'; };
+    var block = function (cls, title, author) {
+      return '<span class="' + cls + '"><span class="cv-t">' + title.map(line).join('') + '</span>' + (author.length ? '<span class="cv-a">' + author.map(line).join('') + '</span>' : '') + '</span>';
+    };
+    var html = '', sn = this._cvSurname(b.author), f;
+    if (!mediumOnly) {
+      f = this._cvFit(b.author || 'Anonymous', 168, 40, 18, 10, 0.7, 1.18, 2);
+      html += block('cv-lg', this._cvTitle(b.title, 176, 78, 26, 11), f.lines.map(function (l) { return [l, f.z]; }));
+    }
+    html += block('cv-md', this._cvTitle(this._cvShortTitle(b.title), 172, sn ? 96 : 130, 32, 12), sn ? [[sn.toUpperCase(), Math.min(21, Math.floor(170 / (sn.length * 0.74)))]] : []);
+    var wear = Math.min(1, Math.log(1 + named) / Math.log(51));   // 0 = never mentioned … 1 = by 50+ books
+    var style = '--bandc:' + this.coverColor(g) + ';--ink-a:' + (0.72 + 0.28 * wear).toFixed(2) + ';--scuff-a:' + Math.pow(wear, 1.25).toFixed(2)
+      + ';--tx:' + -(H % 300) + 'px ' + -((H >>> 9) % 300) + 'px;--rub:' + -((H >>> 5) % 640) + 'cqi';
+    var y = b.year || 0;
+    html = '<div class="cv' + (named >= 5 ? ' w1' : '') + (named >= 50 ? ' w2 w3' : named >= 20 ? ' w2' : '') + '" style="' + style + '"><div class="cv-in">'
+      + '<div class="cv-b cv-top"><span class="cv-ov' + (y < 0 ? ' bc' : '') + '">' + (y ? (y < 0 ? -y + ' BC' : y)
+        : '<svg viewBox="0 -4 60 32" aria-hidden="true"><path d="M4 24Q28-14 48 14" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4 6" stroke-linecap="round"/><circle cx="4" cy="24" r="4.500" fill="currentColor"/><rect x="42" y="6" width="12" height="17" fill="none" stroke="currentColor" stroke-width="3.600" transform="rotate(28 48 14)"/></svg>')
+      + '</span></div><div class="cv-m">' + html + '</div><div class="cv-b cv-bot"></div>'
+      + '<i class="cv-mk">' + this.mark2(g.name === 'MISC' ? 'book' : g.mark, 0, 'currentColor', 'var(--hole)') + '</i></div></div>';
     cache[key] = html;
     return html;
   };
@@ -1728,7 +1785,7 @@
     var v = null;
     try { v = new URLSearchParams(location.search).get('home'); } catch (e) {}
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
-    try { this._wallDark = new URLSearchParams(location.search).get('wall') === 'dark'; } catch (e) {}
+    try { var wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq === 'ink'; } catch (e) {}
     // Variant B (the infinite canvas you can pan in any direction) is the default home;
     // ?home=a is the endless shelf, ?home=c the shelf rows, ?home=classic the static wall.
     if (v == null || v === '') v = 'b';
@@ -1801,7 +1858,8 @@
       root: this._hxStageEl, scope: this._hxRootEl, variant: v, reduced: reduced, dark: !!this._wallDark,
       pool: this._hxPool(), seq: v === 'b' ? this._hxSeq() : null,
       rows: v === 'c' ? this._hxRows(this.state.chipSeed || 0) : null,
-      html: function (id) { return self.coverHTML(self.books[id]); },
+      html: function (id) { return self.coverHTML(self.books[id], true); },
+      ink: !!this._wallInk,
       neighbors: function (id) { var b = self.books[id]; return b ? b.out.concat(b.in) : []; },
       onOpen: function (id, el) { self.goBook(id, el); },
       onEngage: function () { self.setState({ hxEngaged: true, hxCompact: v !== 'c' }); }
@@ -2158,7 +2216,7 @@
         .sort(function (a, b2) { return self.hash(seedC + '~' + a.id) - self.hash(seedC + '~' + b2.id); }).slice(0, nChips)
         .map(function (b) { return { label: b.title, go: function () { self.goBook(b.id); } }; });
       var st = this.state;
-      vals.hxClass = 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
+      vals.hxClass = 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (this._wallInk ? ' wall-ink' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
       vals.hxIntro = m ? 'The books mentioned inside other books — pick one and jump.'
         : 'BookJumpr is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration.';
       vals.hxHint = hv === 'b' ? (m ? 'Drag anywhere' : 'Drag or scroll anywhere') : hv === 'c' ? 'Scroll to spin the shelves' : 'Scroll the shelves';

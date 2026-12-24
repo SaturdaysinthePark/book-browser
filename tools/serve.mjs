@@ -14,7 +14,7 @@ import { renderPage } from '../netlify/seo/render.js';
 
 const ROOT = path.resolve('.'), PORT = Number(process.argv[2]) || 8917;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css',
-  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.mp4': 'video/mp4' };
+  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.mp4': 'video/mp4' };
 
 http.createServer((req, res) => {
   const url = new URL(req.url, 'http://localhost');

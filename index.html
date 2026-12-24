@@ -34,7 +34,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f7f5f0;--ink:#141414;--accent:#9c3d22;--card:#fdfcfa;--mut:rgba(20,20,20,.55);--inbound:#2f5590;
   /* motion tokens — one vocabulary for every transition on the site */
@@ -49,34 +49,59 @@ a:hover{color:var(--accent);}
 input:focus{outline:none;}
 /* text inputs: a quiet ink ring on focus (clicking into a field still matches :focus-visible) */
 input:focus-visible{outline:none;box-shadow:0 4px 0 rgba(20,20,20,.9),0 0 0 4px rgba(20,20,20,.14) !important;}
-/* ---------- Penguin tri-band cover (rendered by P.coverHTML in app.js) ----------
-   Everything is sized in cqi against .cv, so one component scales from thumbnail to hero.
+/* ---------- Vintage paperback cover (rendered by P.coverHTML in app.js) ----------
+   Everything is sized in cqi against .cv, so one component scales from thumbnail to hero; the container
+   queries below swap between the large, medium and small versions.
    --lit (0..1) mixes the band from ink to the genre colour; registered so it can transition. */
 @property --lit{syntax:'<number>';inherits:true;initial-value:1;}
 .cv-host{display:block;}
-.cv{container-type:inline-size;position:relative;aspect-ratio:2/3;width:100%;transition:--lit .35s ease;}
-.cv-in{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;text-align:center;
-  --band:color-mix(in oklab,var(--bandc,#141414) calc(var(--lit) * 100%),#141414);
-  background:var(--cream);border:max(1px,1.3cqi) solid var(--ink);border-radius:.9cqi 2.4cqi 2.4cqi .9cqi;}
-.cv-b{flex:none;display:flex;align-items:center;justify-content:center;background:var(--band);}
-.cv-top{height:26%;border-bottom:max(1px,1.1cqi) solid var(--ink);}
-.cv-bot{height:24%;border-top:max(1px,1.1cqi) solid var(--ink);color:var(--band);}
-.cv-bot svg{width:27cqi;height:27cqi;display:block;}
-.cv-plate{display:block;width:24cqi;height:10.5cqi;border-radius:50%/48%;background:var(--cream);box-shadow:inset 0 0 0 max(.5px,.55cqi) rgba(20,20,20,.18);}
-.cv-m{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4.2cqi;padding:3cqi 7cqi;overflow:hidden;
-  background:radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.45),transparent 60%);}
-.cv-t{font-family:'Gill Sans','Gill Sans MT',Cabin,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;
-  font-size:calc(var(--ts) * 1cqi);line-height:1.14;color:var(--ink);text-wrap:balance;
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--tl);overflow:hidden;overflow-wrap:anywhere;}
-.cv-rule{display:block;flex:none;width:16cqi;height:max(1px,1.5cqi);border-radius:1cqi;background:var(--band);}
-.cv-a{font-family:'IBM Plex Mono',monospace;font-size:calc(var(--as) * 1cqi);letter-spacing:.08em;text-transform:uppercase;line-height:1.3;color:rgba(20,20,20,.72);
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--al);overflow:hidden;text-wrap:balance;}
-/* paper: a soft hinge shadow + highlight down the spine edge, and a sheen that follows the pointer (--mx) */
-.cv-fx{position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(90deg,rgba(0,0,0,.20) 0,rgba(0,0,0,.04) 2.4cqi,rgba(255,255,255,.16) 3.4cqi,transparent 6.5cqi),
-    linear-gradient(105deg,transparent calc(var(--mx,-40%) - 22%),rgba(255,255,255,.22) var(--mx,-40%),transparent calc(var(--mx,-40%) + 22%));}
-@container (max-width:74px){.cv-a,.cv-rule{display:none;}.cv-m{padding:2cqi 4cqi;}}
-/* tilt: JS (P._tilt) writes --rx/--ry/--mx on [data-tilt] hosts under a fine pointer */
+.cv{container-type:inline-size;position:relative;aspect-ratio:5/8;width:100%;transition:--lit .35s ease;}
+.cv-in{--top:28.75%;--bot:29.375%;--cvink:#1b1916;--cvcream:#f3e9cf;
+  --band:color-mix(in oklab,var(--bandc,#e3b93c) calc(var(--lit) * 100%),var(--cvink));
+  --hole:color-mix(in oklab,var(--cvcream) calc(var(--lit) * 100%),var(--cvink));
+  --tl:1.2cqi;--tr:2cqi;--br:2cqi;--bl:1.2cqi;   /* corners; the bands and textures repeat them instead of being clipped, which made the wall slow */
+  position:absolute;inset:0;text-align:center;background:var(--cvcream);color:var(--cvink);border-radius:var(--tl) var(--tr) var(--br) var(--bl);
+  font-family:Cabin,'Gill Sans','Gill Sans MT','Helvetica Neue',Helvetica,Arial,sans-serif;
+  box-shadow:0 .5px 1px rgba(50,35,15,.4),0 2cqi 5cqi rgba(50,35,15,.2);}
+.cv.w2 .cv-in{--tl:2cqi;--tr:6cqi;--br:5cqi;--bl:2cqi;}
+.cv.w3 .cv-in{--tl:3cqi;--tr:8cqi;--br:9cqi;--bl:4cqi;}
+.cv-b{position:absolute;left:0;right:0;background:var(--band);}
+.cv-top{top:0;height:var(--top);border-radius:var(--tl) var(--tr) 0 0;display:flex;align-items:center;justify-content:center;}
+.cv-bot{bottom:0;height:var(--bot);border-radius:0 0 var(--br) var(--bl);}
+.cv-ov{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:52cqi;height:28.5cqi;border-radius:50%;background:var(--cvcream);
+  box-shadow:-1.5cqi 1.5cqi 0 .4cqi var(--cvink);font-weight:700;font-size:11.5cqi;letter-spacing:.06em;text-indent:.06em;line-height:1;}
+.cv-ov.bc{font-size:9.5cqi;}
+.cv-ov svg{width:26cqi;height:14cqi;display:block;}
+.cv-m{position:absolute;left:0;right:0;top:var(--top);bottom:var(--bot);}
+.cv-lg,.cv-md{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6cqi;}
+.cv-md{display:none;gap:4cqi;}
+.cv-t,.cv-a{display:block;}
+.cv-t span,.cv-a span{display:block;white-space:nowrap;line-height:1.18;letter-spacing:.05em;text-indent:.05em;}
+.cv-t{font-weight:700;}
+.cv-a{font-weight:400;}
+/* the genre mark: ink with cream cut-outs; on an ink band (--lit 0) it flips to cream with ink cut-outs */
+.cv-mk{position:absolute;left:50%;top:85.3%;width:33cqi;height:33cqi;transform:translate(-50%,-50%);
+  color:color-mix(in oklab,var(--cvink) calc(var(--lit) * 100%),var(--cvcream));}
+.cv-mk svg{display:block;width:100%;height:100%;}
+/* print and wear (textures/): card grain over everything, dry-ink flecks and scuffs on the bands only so the
+   lettering stays clean, and a rubbed spine edge. Each book starts the tiles at its own offset (--tx, --rub). */
+.cv-in::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:3;pointer-events:none;
+  background:url(/textures/rub.svg) 0 var(--rub,0)/6cqi 640cqi repeat-y,url(/textures/paper.webp) var(--tx,0 0)/128px;opacity:.9;}
+.cv-b::before,.cv.w1 .cv-b::after{content:'';position:absolute;inset:0;border-radius:inherit;z-index:2;pointer-events:none;background:url(/textures/ink.webp) var(--tx,0 0)/210px;opacity:var(--ink-a,.72);}
+.cv.w1 .cv-b::after{background-image:url(/textures/scuff.webp);background-size:300px;opacity:var(--scuff-a,0);}
+.cv.w3 .cv-in::after{content:'';position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:var(--tr) var(--tl) var(--bl) var(--br);transform:scaleX(-1);background:url(/textures/rub.svg) 0 calc(var(--rub,0cqi) - 200cqi)/5cqi 640cqi repeat-y;opacity:.8;}
+@container (max-width:129.9px){
+  .cv-in{--top:26.25%;--bot:26.25%;}
+  .cv-lg{display:none;}.cv-md{display:flex;}
+  .cv-mk{top:86.9%;width:30cqi;height:30cqi;}
+}
+@container (max-width:56px){
+  .cv-in{--top:20%;--bot:20%;}
+  .cv-ov,.cv-m{display:none;}
+  .cv-mk{top:50%;width:62cqi;height:62cqi;color:var(--cvink);--hole:var(--cvcream);}
+  .cv.w1 .cv-b::after{display:none;}
+}
+/* tilt: JS (P._tilt) writes --rx/--ry on [data-tilt] hosts under a fine pointer */
 [data-tilt] .cv{transform:perspective(700px) rotateX(calc(var(--rx,0) * 1deg)) rotateY(calc(var(--ry,0) * 1deg));transition:--lit .35s ease,transform .5s var(--ease-out);will-change:transform;}
 [data-tilt].is-tilting .cv{transition:--lit .35s ease,transform .08s linear;}
 @media (prefers-reduced-motion:reduce){.cv,[data-tilt] .cv{transition:none;transform:none;}}
@@ -148,13 +173,14 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .ob-cap{max-width:440px;margin:22px auto 0;text-align:center;font-size:14.5px;line-height:1.6;color:var(--mut);text-wrap:pretty;}
 .ob-attr{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;color:var(--mut);margin-top:12px;}
 /* procedural tri-band cover (mirrors app.js triCover): band / cream blob / title / author / band */
-.ob-cv{display:flex;flex-direction:column;aspect-ratio:2/3;background:#f2ecdd;border:1.5px solid var(--ink);overflow:hidden;box-sizing:border-box;}
-.ob-cv-b{background:var(--band,#c4682e);height:26%;flex:none;display:flex;align-items:center;justify-content:center;border-bottom:1.5px solid var(--ink);}
-.ob-cv-b.bot{height:24%;border-bottom:none;border-top:1.5px solid var(--ink);}
-.ob-cv-blob{width:40%;height:42%;background:#f2ecdd;border-radius:50% / 48%;}
+.ob-cv{display:flex;flex-direction:column;aspect-ratio:5/8;background:#f3e9cf;border-radius:1px 2px 2px 1px;box-shadow:0 .5px 1px rgba(50,35,15,.4),0 3px 7px rgba(50,35,15,.2);overflow:hidden;}
+.ob-cv-b{position:relative;background:var(--band,#e2652a);height:28%;flex:none;display:flex;align-items:center;justify-content:center;}
+.ob-cv-b::after{content:'';position:absolute;inset:0;background:url(/textures/ink.webp) 0 0/210px;opacity:.8;}
+.ob-cv-b.bot{height:28%;}
+.ob-cv-blob{width:52%;height:62%;background:#f3e9cf;border-radius:50%;box-shadow:-1px 1px 0 .3px #1b1916;}
 .ob-cv-m{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px 4px;overflow:hidden;text-align:center;}
-.ob-cv-t{font-family:Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:7px;line-height:1.12;color:var(--ink);}
-.ob-cv-a{font-family:'IBM Plex Mono',monospace;font-size:5px;letter-spacing:.04em;text-transform:uppercase;opacity:.7;color:var(--ink);}
+.ob-cv-t{font-family:Cabin,'Gill Sans',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:7.5px;line-height:1.12;color:var(--ink);}
+.ob-cv-a{font-family:Cabin,'Gill Sans',Helvetica,Arial,sans-serif;font-size:6px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);}
 @media (max-width:560px){
   .ob-book{grid-template-columns:1fr;max-width:100%;}
   .ob-page.l{border-right:none;border-bottom:1px solid rgba(20,20,20,.16);background:none;}
@@ -181,8 +207,10 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .hw-doodles{right:-420px;bottom:-420px;background-size:420px 420px;}
 /* depth: a soft tray shadow at the edges so the paper reads as a surface the covers sit above */
 .hx-stage::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:2;box-shadow:inset 0 0 120px rgba(var(--shade-rgb),.22);}
-.hw-slot{position:absolute;left:0;top:0;width:var(--cw);will-change:transform;--lit:0;}
+.hw-slot{position:absolute;left:0;top:0;width:var(--cw);will-change:transform;}
+.wall-ink .hw-slot{--lit:0;}
 .hw-slot .cv{transition:none;}
+.hw-slot .cv-in{box-shadow:none;}
 .hw-card{border-radius:3px;box-shadow:0 0 0 1px rgba(242,236,221,.16),0 12px 26px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.3);transition:transform .32s var(--ease-spring),box-shadow .3s var(--ease-out);cursor:pointer;}
 .hw-slot.is-hot{z-index:4;}
 .hw-slot.is-hot .hw-card{transform:translateY(-8px) scale(1.07);box-shadow:0 0 0 1px rgba(242,236,221,.2),0 26px 44px rgba(0,0,0,.55),0 4px 8px rgba(0,0,0,.3);}
@@ -194,8 +222,9 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .hx.is-compact .hx-vignette{opacity:0;}
 .hx-c .hx-vignette{display:none;}
 .hx-c .hx-card{box-shadow:0 0 0 6px var(--wall),0 30px 60px rgba(0,0,0,.5);}
-/* default: ink covers on graph paper. ?wall=dark — the charcoal wall with cream doodles */
-.hx:not(.wall-dark) .hw-card{box-shadow:0 14px 26px rgba(70,50,25,.24),0 2px 5px rgba(40,30,15,.22);}
+/* default: covers in colour on graph paper. ?wall=ink — black covers that light up near the cursor;
+   ?wall=dark — the charcoal wall with cream doodles */
+.hx:not(.wall-dark) .hw-card{box-shadow:0 7px 15px rgba(70,50,25,.3);}
 .hx:not(.wall-dark) .hw-slot.is-hot .hw-card{box-shadow:0 28px 46px rgba(70,50,25,.32),0 4px 8px rgba(40,30,15,.2);}
 .hx:not(.wall-dark) .hw-arcs path{stroke:var(--accent);opacity:.9;}
 .hx:not(.wall-dark) .hw-arcs circle{fill:var(--accent);}
@@ -314,7 +343,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 /* ---------- Book page ---------- */
 .bk .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
 .bk-hero{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"cv head" "cv body";column-gap:48px;align-items:start;}
-.bk-cv{grid-area:cv;filter:drop-shadow(10px 10px 0 rgba(20,20,20,.12));}
+.bk-cv{grid-area:cv;}
 .bk-head{grid-area:head;align-self:end;}
 .bk-body{grid-area:body;}
 .bk-h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(32px,5.4vw,52px);line-height:1.04;margin:10px 0 10px;text-wrap:balance;}
@@ -423,7 +452,6 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
   .bk-h1{font-size:30px;margin:6px 0 6px;}
   .bk-by{font-size:11.5px;}
   .bk-syn{font-size:15.5px;margin:18px 0 18px;}
-  .bk-cv{filter:drop-shadow(6px 6px 0 rgba(20,20,20,.12));}
   .bk .sec-h h2{font-size:27px;}
   .bk .sec-h .cap{display:none;}
   .bk-ng,.bk-sec{margin-top:46px;}
@@ -483,7 +511,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .bjx-side{border-left:1.5px solid var(--ink);background:var(--card);padding:22px 24px 40px;display:flex;flex-direction:column;gap:18px;
   position:sticky;top:var(--hdr-h);align-self:start;min-height:calc(100dvh - var(--hdr-h));max-height:calc(100dvh - var(--hdr-h));overflow:auto;box-sizing:border-box;}
 .bjx-head{display:flex;gap:16px;align-items:flex-start;}
-.bjx-hcv{flex:none;width:84px;filter:drop-shadow(5px 5px 0 rgba(20,20,20,.12));}
+.bjx-hcv{flex:none;width:84px;}
 .bjx-hmeta{min-width:0;}
 .bjx-hmeta h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;line-height:1.05;margin:6px 0 6px;text-wrap:balance;}
 .bjx-hmeta .by{font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(20,20,20,.7);}
@@ -735,7 +763,7 @@ a.bjx-fcv{display:block;}
 .stars-page .bjx-fkey{bottom:calc(64px + env(safe-area-inset-bottom));}
 .bkp-page{padding:14px 16px 40px;display:block;}
 .bkp-head{display:grid;grid-template-columns:62px minmax(0,1fr) 108px;gap:12px;align-items:start;}
-.bkp-cv0{width:62px;filter:drop-shadow(4px 4px 0 rgba(20,20,20,.12));}
+.bkp-cv0{width:62px;}
 .bkp-meta{min-width:0;}
 .bkp-meta h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:24px;line-height:1.02;margin:3px 0 4px;text-wrap:balance;}
 .bkp-meta .by{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:rgba(20,20,20,.7);}
@@ -755,11 +783,11 @@ a.bjx-fcv{display:block;}
 .bkp-lines .ng-e{stroke-width:1.1;}
 .bkp-lines .ng-flow{stroke-width:1.5;stroke-dasharray:2 8;}
 .bkp-eg.is-hot .ng-e{stroke-width:2 !important;}
-.bkp-row{position:relative;z-index:1;display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding:0 16px;padding:4px 16px 6px;scrollbar-width:none;min-height:88px;align-items:center;}
+.bkp-row{position:relative;z-index:1;display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding:0 16px;padding:4px 16px 6px;scrollbar-width:none;min-height:125px;align-items:center;}
 .bkp-row::-webkit-scrollbar{display:none;}
 /* a short shelf centres under/over the pill; auto margins only take spare room, so a long one still scrolls from the left */
 .bkp-row>:first-child{margin-left:auto;}.bkp-row>:last-child{margin-right:auto;}
-.bkp-cv{position:relative;flex:none;width:52px;padding:0;border:none;background:none;scroll-snap-align:start;cursor:pointer;transition:transform .25s var(--ease-spring),opacity .2s;
+.bkp-cv{position:relative;flex:none;width:72px;padding:0;border:none;background:none;scroll-snap-align:start;cursor:pointer;transition:transform .25s var(--ease-spring),opacity .2s;
   opacity:0;animation:ngIn .4s var(--ease-out) forwards;animation-delay:calc(min(var(--i), 10) * 28ms + 120ms);}
 .bkp-cv.is-hot{transform:translateY(-4px) scale(1.08);}
 .bkp-row.out .bkp-cv.is-hot{transform:translateY(4px) scale(1.08);}
@@ -1626,7 +1654,7 @@ html,body{height:100%;}
         <div class="ob-doors-lbl">Named on these pages ↓</div>
         <div class="ob-doors">
           <a class="ob-door" href="/anonymous/a-thousand-and-one-nights">
-            <span class="ob-cv" style="--band:#c4682e;">
+            <span class="ob-cv" style="--band:#e2652a;">
               <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
               <span class="ob-cv-m"><span class="ob-cv-t">A Thousand and One Nights</span><span class="ob-cv-a">Anonymous</span></span>
               <span class="ob-cv-b bot"></span>
@@ -1635,7 +1663,7 @@ html,body{height:100%;}
             <span class="ob-door-a">Anonymous</span>
           </a>
           <a class="ob-door" href="/natsume-soseki/the-miner">
-            <span class="ob-cv" style="--band:#c4682e;">
+            <span class="ob-cv" style="--band:#e2652a;">
               <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
               <span class="ob-cv-m"><span class="ob-cv-t">The Miner</span><span class="ob-cv-a">Natsume S&#333;seki</span></span>
               <span class="ob-cv-b bot"></span>
@@ -1644,7 +1672,7 @@ html,body{height:100%;}
             <span class="ob-door-a">Natsume S&#333;seki</span>
           </a>
           <a class="ob-door" href="/natsume-soseki/poppies">
-            <span class="ob-cv" style="--band:#c4682e;">
+            <span class="ob-cv" style="--band:#e2652a;">
               <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
               <span class="ob-cv-m"><span class="ob-cv-t">Poppies</span><span class="ob-cv-a">Natsume S&#333;seki</span></span>
               <span class="ob-cv-b bot"></span>
