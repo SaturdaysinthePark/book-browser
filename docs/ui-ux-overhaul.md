@@ -161,7 +161,8 @@ Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML
   because a title always sits beside those). The phone shelves have no title beside the cover, so theirs are 72px wide.
 - **Paper and wear** (`textures/`): card grain, dry-ink flecks on the bands only, and a rubbed spine edge. Each book starts the tiles at
   its own offset. Wear grows with how many books mention it: scuffs at 5, softer corners at 20, a second rubbed edge at 50.
-- **The wall is in colour.** Nothing repaints while it moves; `?wall=ink` keeps the old black covers and spotlight.
+- **The wall is ink by default:** covers stay black and light up near the cursor (or mid-screen while scrolling on touch), which makes
+  the linked books stand out. `?wall=colour` shows everything in colour; nothing repaints there, so it is the faster of the two on phones.
 - **Performance lesson:** the textures cost almost nothing. Clipping each cover's rounded corners (`overflow:hidden` + `border-radius`)
   was what slowed the wall, so the bands and textures carry the corner radius themselves. Don't add clipping back.
 - Not redrawn yet: the share cards in `og/` and `social-preview.png` still show the old covers.

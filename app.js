@@ -44,7 +44,7 @@
   // Authors are matched on the key's author segment (catches future imports); books by full key.
   var HOME_HIDE = {
     authors: {
-      'adolph-hitler': 1,       // hate propaganda
+      'adolf-hitler': 1,        // hate propaganda
       'joseph-goebbels': 1,
       'marquis-de-sade': 1      // explicit erotica
     },
@@ -970,7 +970,7 @@
   // Wear: every cover has card grain, dry-ink flecks and a rubbed spine edge (textures/). Flecks
   // deepen with how many books mention it; scuffs join in at 5 (.w1), softened corners at 20 (.w2), a second
   // rubbed edge at 50 (.w3).
-  // Band colour is still mixed from ink by --lit (?wall=ink, the classic home), so 0 = ink, 1 = genre colour.
+  // Band colour is still mixed from ink by --lit (the home walls), so 0 = ink, 1 = genre colour.
   // Returned as an HTML string (cached per book) so the home wall (home.js) and the React pages share one
   // renderer. The wall asks for `mediumOnly`: its covers never reach the large size.
   P.COVER_COLORS = { 'FICTION': '#e2652a', 'POETRY & EPICS': '#a5489b', 'DRAMA & PLAYS': '#cf3a2b', 'CRIME & MYSTERY': '#2f7d4f', 'HORROR': '#4b4257',
@@ -1785,7 +1785,7 @@
     var v = null;
     try { v = new URLSearchParams(location.search).get('home'); } catch (e) {}
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
-    try { var wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq === 'ink'; } catch (e) {}
+    try { var wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
     // Variant B (the infinite canvas you can pan in any direction) is the default home;
     // ?home=a is the endless shelf, ?home=c the shelf rows, ?home=classic the static wall.
     if (v == null || v === '') v = 'b';

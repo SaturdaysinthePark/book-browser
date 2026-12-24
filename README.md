@@ -51,7 +51,7 @@ Netlify provide.
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
   (`?home=b` 2D canvas, pan any direction — the default · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
-  `?wall=dark` for the charcoal wall, `?wall=ink` for black covers that light up near the cursor). See `docs/ui-ux-overhaul.md`.
+  `?wall=dark` for the charcoal wall, `?wall=colour` for every cover in colour). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /
   "Mentioned by"; tabs and swipeable cover shelves on phones). "Zoom out" morphs the fan into the network.

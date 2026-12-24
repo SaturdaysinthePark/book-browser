@@ -16,7 +16,7 @@
  * slow tour of the whole catalogue and scrolling back shows the same books), Lenis-style
  * smoothing (pos eases toward target), drag with release inertia (velocity from the last
  * ~100ms, friction 0.94/frame, dt-normalised), and the colour spotlight: on the ink
- * wall (?wall=ink) covers stay black and light up to their genre colour near the cursor (fine pointers) or as they sweep through the
+ * wall (the default; ?wall=colour turns it off) covers stay black and light up to their genre colour near the cursor (fine pointers) or as they sweep through the
  * middle of the screen while scrolling (touch). The drift starts on the first interaction (or after
  * 12s). Under prefers-reduced-motion there is no drift,
  * smoothing or inertia, and the loop sleeps whenever nothing moves.
@@ -282,7 +282,7 @@
 
   // Spotlight: ease each visible cover's --lit toward its target (pointer distance on desktop,
   // scroll-energy × centre band on touch; hovered + B-neighbour covers are fully lit).
-  // Only the ink wall (?wall=ink) needs it: in colour, nothing repaints while the wall moves.
+  // Only the ink wall needs it: with ?wall=colour nothing repaints while the wall moves.
   P._spot = function (k) {
     if (!this.ink) return false;
     var W = this.W, H = this.H, cw2 = this.cw / 2, ch2 = this.ch / 2;
@@ -311,7 +311,8 @@
       if (Math.abs(s.lit - t) > 0.004) any = true;
       // Contrast curve: half-mixed ink/colour reads muddy, so covers commit quickly to one or the other.
       var c = clamp((s.lit - 0.12) / 0.7, 0, 1); c = c * c * (3 - 2 * c);
-      if (Math.abs(c - s.litSet) > 0.015 || (c === 0 && s.litSet !== 0) || (c === 1 && s.litSet !== 1)) {
+      // Every new value repaints that cover, so touch screens (where the wall is moving) take coarser steps.
+      if (Math.abs(c - s.litSet) > (this.fine ? 0.015 : 0.16) || (c === 0 && s.litSet !== 0) || (c === 1 && s.litSet !== 1)) {
         var val = c;
         s.el.style.setProperty('--lit', val.toFixed(3));
         s.litSet = val;

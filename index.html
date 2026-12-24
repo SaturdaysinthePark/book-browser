@@ -58,7 +58,8 @@ input:focus-visible{outline:none;box-shadow:0 4px 0 rgba(20,20,20,.9),0 0 0 4px 
 .cv{container-type:inline-size;position:relative;aspect-ratio:5/8;width:100%;transition:--lit .35s ease;}
 .cv-in{--top:28.75%;--bot:29.375%;--cvink:#1b1916;--cvcream:#f3e9cf;
   --band:color-mix(in oklab,var(--bandc,#e3b93c) calc(var(--lit) * 100%),var(--cvink));
-  --hole:color-mix(in oklab,var(--cvcream) calc(var(--lit) * 100%),var(--cvink));
+  --flip:clamp(0%,calc((var(--lit) - .45) * 1000%),100%);   /* the mark swaps over quickly: half-way is grey on grey */
+  --hole:color-mix(in oklab,var(--cvcream) var(--flip),var(--cvink));
   --tl:1.2cqi;--tr:2cqi;--br:2cqi;--bl:1.2cqi;   /* corners; the bands and textures repeat them instead of being clipped, which made the wall slow */
   position:absolute;inset:0;text-align:center;background:var(--cvcream);color:var(--cvink);border-radius:var(--tl) var(--tr) var(--br) var(--bl);
   font-family:Cabin,'Gill Sans','Gill Sans MT','Helvetica Neue',Helvetica,Arial,sans-serif;
@@ -81,7 +82,7 @@ input:focus-visible{outline:none;box-shadow:0 4px 0 rgba(20,20,20,.9),0 0 0 4px 
 .cv-a{font-weight:400;}
 /* the genre mark: ink with cream cut-outs; on an ink band (--lit 0) it flips to cream with ink cut-outs */
 .cv-mk{position:absolute;left:50%;top:85.3%;width:33cqi;height:33cqi;transform:translate(-50%,-50%);
-  color:color-mix(in oklab,var(--cvink) calc(var(--lit) * 100%),var(--cvcream));}
+  color:color-mix(in oklab,var(--cvink) var(--flip),var(--cvcream));}
 .cv-mk svg{display:block;width:100%;height:100%;}
 /* print and wear (textures/): card grain over everything, dry-ink flecks and scuffs on the bands only so the
    lettering stays clean, and a rubbed spine edge. Each book starts the tiles at its own offset (--tx, --rub). */
@@ -222,7 +223,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .hx.is-compact .hx-vignette{opacity:0;}
 .hx-c .hx-vignette{display:none;}
 .hx-c .hx-card{box-shadow:0 0 0 6px var(--wall),0 30px 60px rgba(0,0,0,.5);}
-/* default: covers in colour on graph paper. ?wall=ink — black covers that light up near the cursor;
+/* default: ink covers on graph paper that light up near the cursor. ?wall=colour — all in colour;
    ?wall=dark — the charcoal wall with cream doodles */
 .hx:not(.wall-dark) .hw-card{box-shadow:0 7px 15px rgba(70,50,25,.3);}
 .hx:not(.wall-dark) .hw-slot.is-hot .hw-card{box-shadow:0 28px 46px rgba(70,50,25,.32),0 4px 8px rgba(40,30,15,.2);}
