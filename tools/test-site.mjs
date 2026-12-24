@@ -2,6 +2,7 @@
 // without errors, clicks navigate in place (no reload), back/forward work, old #/ links are rewritten, and
 // ⌘/Ctrl-click opens a new tab. Needs Playwright + Chromium (run from the repo root):
 //   node tools/test-site.mjs [baseURL]      (default http://localhost:8917 — run `npm run serve` first)
+import fs from 'node:fs';
 import { chromium } from '/opt/node-tools/node_modules/playwright/index.mjs';
 
 const BASE = (process.argv[2] || 'http://localhost:8917').replace(/\/+$/, '');
@@ -110,6 +111,36 @@ console.log('\nThe classic book page (?v=classic)');
   await page.close();
 }
 
+console.log('\nHome wall');
+{
+  // every jump on the home wall is still a mention in the database, with its line
+  const w = {}; for (const f of ['bookjumpr-notes.js', 'bookjumpr-data.js', 'wall.js']) new Function('window', 'document', fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'))(w, {});
+  const M = w.BookJumprData.MENTIONS, notes = new Map(w.BookJumprNotes.NOTES), flat = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const bad = w.BJDoorWall.JUMPS.filter(([a, b, line, title]) => { const i = M.findIndex((m) => m[0] === a && m[1] === b); return i < 0 || !line.includes(title) || !flat(notes.get(i) || '').includes(flat(line)); });
+  ok(bad.length === 0, `${w.BJDoorWall.JUMPS.length} home jumps match the database${bad.length ? ': not ' + bad.map((j) => j[0] + ' > ' + j[1]).join(', ') : ''}`);
+  const papers = await Promise.all([['/', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'light-chalkboard']].map(async ([u, want]) => {
+    const p = await open(u), cls = await p.locator('.hx-d').getAttribute('class'); await p.close(); return cls.includes('paper-' + want + ' ') || cls.endsWith('paper-' + want) ? '' : `${u}: ${cls}`;
+  }));
+  ok(!papers.some(Boolean), `?paper= picks the paper ${papers.filter(Boolean).join(' ')}`);
+  const page = await open('/'); await page.waitForTimeout(6500); await mark(page);
+  const titles = await page.evaluate(() => [...document.querySelectorAll('.dw-bk')].filter((e) => e.style.visibility !== 'hidden').map((e) => ({ id: e.getAttribute('href'), t: [...e.querySelectorAll('.cv-t')].some((t) => t.offsetHeight > 0) })));
+  ok(titles.length > 20 && titles.every((x) => x.t) && new Set(titles.map((x) => x.id)).size === titles.length, `${titles.length} covers on the wall, each with its title, none twice`);
+  ok(await page.evaluate(() => [...document.querySelectorAll('.dw-bk')].some((e) => e.style.getPropertyValue('--lit') === '1')), 'a jump has lit books on the wall');
+  await page.locator('input[aria-label="Search a book"]').focus(); await page.keyboard.press('Enter'); await page.waitForTimeout(1200);
+  ok(/^\/[^/]+\/[^/]+$/.test(path(page)) && (await noReload(page)), `Enter in the empty search opens the suggested book → ${path(page)}`);
+  await page.goBack(); await page.waitForTimeout(2500);
+  const spot = await page.evaluate(() => { const e = [...document.querySelectorAll('.dw-bk')].map((x) => [x.getAttribute('href'), x.getBoundingClientRect()]).find(([, r]) => r.top > 260 && r.bottom < innerHeight - 10 && r.left > 5 && r.left < 160 && r.width > 90); return { id: e[0], x: e[1].left + e[1].width / 2, y: e[1].top + e[1].height / 2 }; });
+  await page.mouse.move(spot.x, spot.y); await page.waitForTimeout(700);
+  ok(/mentioned/.test(await page.locator('.dw-f').innerText()), 'pointing at a book describes it in the middle');
+  await page.mouse.down(); await page.mouse.move(spot.x + 120, spot.y + 60, { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(300);
+  ok(path(page) === '/', 'dragging the wall does not open a book');
+  await page.waitForTimeout(1200);
+  const now = await page.evaluate(() => { const e = [...document.querySelectorAll('.dw-bk')].map((x) => [x.getAttribute('href'), x.getBoundingClientRect()]).find(([, r]) => r.top > 200 && r.bottom < innerHeight - 10 && r.left > 5 && r.left < 200 && r.width > 90); return { id: e[0], x: e[1].left + e[1].width / 2, y: e[1].top + e[1].height / 2 }; });
+  await page.mouse.click(now.x, now.y); await page.waitForTimeout(1200);
+  ok(path(page) === now.id && (await noReload(page)), `a click opens the book → ${path(page)}`);
+  await page.close();
+}
+
 console.log('\nHeader, search, stats and about');
 {
   const page = await open('/haruki-murakami/norwegian-wood');
@@ -165,7 +196,7 @@ console.log('\nHeader, search, stats and about');
   await page.locator('a.ob-door').first().click(); await page.waitForTimeout(1200);
   ok(path(page) === '/anonymous/a-thousand-and-one-nights' && (await noReload(page)), `about page book link → ${path(page)}`);
   await page.goto(BASE + '/'); await page.waitForTimeout(1500); await mark(page);
-  const box = page.locator('input[placeholder^="Search"]').first();
+  const box = page.locator('input[aria-label="Search a book"]').first();
   await page.mouse.move(5, 5);   // a resting pointer over a suggestion would pick that row on Enter
   await box.fill('kafka'); await box.press('Enter'); await page.waitForTimeout(1200);
   ok(/^\/(search\/kafka|franz-kafka\/.+|haruki-murakami\/kafka-on-the-shore)$/.test(path(page)) && (await noReload(page)), `search "kafka" + Enter → ${path(page)}`);

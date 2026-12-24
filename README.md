@@ -33,7 +33,8 @@ Netlify provide.
 | `atlas.js` | Canvas star-map renderer: the **Atlas** (`?net=v3`) and the Explorer+ mini-map / full view — lazy-loaded |
 | `atlas-data.js` | Atlas layout (books grouped by Louvain community) — **generated** by `npm run bj:atlas` |
 | `stars-data.js` | Genre-continent layout (Explorer+, and the starting arrangement for the network starfield) — **generated** by `npm run bj:stars` |
-| `home.js` | The interactive home-wall engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
+| `wall.js` | The home page: a wall of books around the words, with jumps between them, on hand-drawn paper — imperative, transforms only |
+| `home.js` | The older home walls' engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
 | `bookjumpr-data.js` | The dataset the site loads — **generated** from the database by `npm run bj:build` (don't hand-edit) |
 | `bookjumpr-notes.js` | Mention quotes/context, lazy-loaded on book pages — **generated** by `npm run bj:build` |
 | `bookjumpr.db` | SQLite database — the **source of truth** for books & mentions |
@@ -50,7 +51,7 @@ Netlify provide.
 ## Screens
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
-  (`?home=b` 2D canvas, pan any direction — the default · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
+  (`?paper=pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is light chalkboard · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
   `?wall=dark` for the charcoal wall, `?wall=colour` for every cover in colour). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /

@@ -431,6 +431,10 @@
     var nowStats = this.state.route.page === 'stats', wasStats = prevState.route.page === 'stats';
     if (nowStats && !wasStats) this._setupStatsReveal();
     else if (!nowStats && wasStats) this._teardownStatsReveal();
+    if (this._hw && this._hw.find) {      // the home wall gathers the books that match the search, and follows its box when a phone moves it
+      if (prevState.q !== this.state.q) { var hq = this.state.q.trim(); this._hw.find(hq.length > 1 ? this.matches(hq).slice(0, 8).map(function (b) { return b.id; }) : null); }
+      if (prevState.hxTyping !== this.state.hxTyping) this._hw.settle();
+    }
     if (this.state.route.page === 'book') this._loadNotes();
     if (this.state.route.page === 'new') this._loadChanges();
     if (prevState.route !== this.state.route) { this._settleSmil(); var hd = document.querySelector('.bj-hdr'); if (hd) hd.classList.remove('hdr-hide'); }
@@ -1928,11 +1932,16 @@
     var v = null;
     try { v = new URLSearchParams(location.search).get('home'); } catch (e) {}
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
-    try { var wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
-    // Variant B (the infinite canvas you can pan in any direction) is the default home;
-    // ?home=a is the endless shelf, ?home=c the shelf rows, ?home=classic the static wall.
-    if (v == null || v === '') v = 'b';
-    this._hv = (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
+    var wq = null;
+    try { wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
+    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn paper: light chalkboard, or
+    // ?paper=pale-blue | chalkboard | duck-egg | slate-blue.
+    // The older homes (home.js): ?home=b the infinite canvas (also what ?wall=dark|colour show), ?home=a the endless
+    // shelf, ?home=c the shelf rows, ?home=classic the static wall.
+    if (v == null || v === '') v = (wq || !window.BJDoorWall) ? 'b' : 'd';
+    this._hv = v === 'd' && window.BJDoorWall ? 'd' : (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
+    try { var pq = (new URLSearchParams(location.search).get('paper') || '').toLowerCase().replace(/[^a-z]/g, ''); } catch (e) {}
+    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue' }[pq] || 'light-chalkboard';
     return this._hv;
   };
   // A deep, varied pool for the walls: the same curated selection the classic wall uses
@@ -1993,8 +2002,20 @@
     return outRows;
   };
   P._mountHomeWall = function () {
-    if (this._hw || !this._hxStageEl || !this._hxRootEl || !window.BJHomeWall) return;
+    if (this._hw || !this._hxStageEl || !this._hxRootEl) return;
     var self = this, v = this._homeVariant();
+    if (v === 'd') {
+      this._hw = new window.BJDoorWall({
+        root: this._hxRootEl, stage: this._hxStageEl, pool: this._hxPool(),
+        reduced: typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches,
+        html: function (id, big) { return self.coverHTML(self.books[id], !big); },     // covers 130px and wider use the large layout
+        color: function (id) { return self.coverColor(self.genreOf(self.books[id])); },
+        book: function (id) { var b = self.books[id]; return b && self._homeOk(id) ? { title: b.title, author: b.author, named: b.in.length } : null; },
+        onOpen: function (id, el) { self.goBook(id, el); }
+      });
+      return;
+    }
+    if (!window.BJHomeWall) return;
     if (this.state.hxCompact || this.state.hxEngaged) this.setState({ hxCompact: false, hxEngaged: false });
     var reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
     this._hw = new window.BJHomeWall({
@@ -2078,7 +2099,8 @@
     // floating address bar. Every other page keeps the paper background.
     var hv = page === 'home' ? this._homeVariant() : null;
     if (typeof document !== 'undefined') {
-      var homeBg = page === 'home' ? (hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
+      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72' }[this._paper]
+        : hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
       document.documentElement.style.background = homeBg;
       if (document.body) document.body.style.background = homeBg;
       var tcMeta = document.querySelector('meta[name="theme-color"]');
@@ -2087,7 +2109,7 @@
 
     var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };
     var vals = {
-      pgHome: page === 'home' && !hv, pgHomeX: !!hv, pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
+      pgHome: page === 'home' && !hv, pgHomeX: !!hv && hv !== 'd', pgHomeD: hv === 'd', pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
       pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
       pgNetMap: page === 'network' && this._netMode() === 'map', pgExplorer: page === 'network' && this._netExplorer(),
       pgAtlas: page === 'network' && this._netMode() === 'atlas', pgStars: page === 'network' && this._netMode() === 'stars',
@@ -2143,7 +2165,11 @@
         var n = (self._sugg || []).length, i = self.state.sugIdx == null ? -1 : self.state.sugIdx;
         if (e.key === 'ArrowDown' && n) { e.preventDefault(); self.setState({ sugIdx: (i + 1) % n }); return; }
         if (e.key === 'ArrowUp' && n) { e.preventDefault(); self.setState({ sugIdx: i <= 0 ? n - 1 : i - 1 }); return; }
-        if (e.key === 'Enter') { if (i >= 0 && i < n) self._sugg[i].pick(); else self.submitSearch(); }
+        if (e.key === 'Enter') {
+          if (i >= 0 && i < n) self._sugg[i].pick();
+          else if (!self.state.q.trim() && self._hw && self._hw.suggestion && self.state.suggestFor === 'home') self.goBook(self._hw.suggestion);   // the title the empty box suggests
+          else self.submitSearch();
+        }
         if (e.key === 'Escape') self.setState({ suggestFor: null, sugIdx: -1 });
       },
       onFocusHome: function () { self.setState({ suggestFor: 'home' }); },
@@ -2353,12 +2379,12 @@
         .sort(function (a, b2) { return self.hash(seedC + '~' + a.id) - self.hash(seedC + '~' + b2.id); }).slice(0, nChips)
         .map(function (b) { return { label: b.title, go: function () { self.goBook(b.id); } }; });
       var st = this.state;
-      vals.hxClass = 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (this._wallInk ? ' wall-ink' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
+      vals.hxClass = hv === 'd' ? 'hx hx-d paper-' + this._paper + (st.hxTyping ? ' is-typing' : '') : 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (this._wallInk ? ' wall-ink' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
       vals.hxIntro = m ? 'The books mentioned inside other books — pick one and jump.'
         : 'BookJumpr is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration.';
       vals.hxHint = hv === 'b' ? (m ? 'Drag anywhere' : 'Drag or scroll anywhere') : hv === 'c' ? 'Scroll to spin the shelves' : 'Scroll the shelves';
       vals.hxExpand = function () { self.setState({ hxCompact: false }); if (self._hw) self._hw.resetEngage(); };
-      vals.onFocusHx = function () { self.setState({ suggestFor: 'home', hxTyping: true, hxCompact: m && hv !== 'c' ? true : self.state.hxCompact }); };
+      vals.onFocusHx = function () { self.setState({ suggestFor: 'home', hxTyping: true, hxCompact: m && hv !== 'c' && hv !== 'd' ? true : self.state.hxCompact }); };
       vals.onBlurHx = function () { setTimeout(function () { self.setState({ suggestFor: null, hxTyping: false }); }, 120); };
       vals.hxShowSwitch = !!this._hvCompare; vals.hxSw0 = ''; vals.hxSwA = hv === 'a' ? 'on' : ''; vals.hxSwB = hv === 'b' ? 'on' : ''; vals.hxSwC = hv === 'c' ? 'on' : '';
     }
