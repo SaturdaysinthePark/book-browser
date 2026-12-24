@@ -194,6 +194,5 @@ paper side, three well-known books on the dark side, and "Three others" to swap 
 - **Jumps** (`JUMPS` in `wall.js`, each checked against the database by `test-site.mjs`): a lit book's mention hops out of it to its own
   place. The next jump starts from a book that is still lit; older ones fade. Landing spots are spread out and flights keep off the words.
 - **No jump while the wall moves,** while someone points at a book or types. Typing gathers the matching books on the wall.
-- **Paper:** hand-drawn grid and doodles, smooth so that only the covers have texture. A soft chalkboard green with dark lettering
-  (cream stops being readable on anything paler than light chalkboard); `?paper=` for the others.
+- **Paper:** hand-drawn grid and doodles, smooth so that only the covers have texture. Light chalkboard; `?paper=` for the others.
 - **Quiet by default:** the loop sleeps between jumps, and the slow breath waits for the first touch (or 12s). Reduced motion has neither.

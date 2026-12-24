@@ -1934,14 +1934,14 @@
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
     var wq = null;
     try { wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
-    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn paper: a soft chalkboard green, or
-    // ?paper=light-chalkboard | pale-blue | chalkboard | duck-egg | slate-blue.
+    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn paper: light chalkboard, or
+    // ?paper=pale-blue | chalkboard | duck-egg | slate-blue.
     // The older homes (home.js): ?home=b the infinite canvas (also what ?wall=dark|colour show), ?home=a the endless
     // shelf, ?home=c the shelf rows, ?home=classic the static wall.
     if (v == null || v === '') v = (wq || !window.BJDoorWall) ? 'b' : 'd';
     this._hv = v === 'd' && window.BJDoorWall ? 'd' : (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
     try { var pq = (new URLSearchParams(location.search).get('paper') || '').toLowerCase().replace(/[^a-z]/g, ''); } catch (e) {}
-    this._paper = { lightchalkboard: 'light-chalkboard', light: 'light-chalkboard', paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue' }[pq] || 'soft-chalkboard';
+    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue' }[pq] || 'light-chalkboard';
     return this._hv;
   };
   // A deep, varied pool for the walls: the same curated selection the classic wall uses
@@ -2099,7 +2099,7 @@
     // floating address bar. Every other page keeps the paper background.
     var hv = page === 'home' ? this._homeVariant() : null;
     if (typeof document !== 'undefined') {
-      var homeBg = page === 'home' ? (hv === 'd' ? { 'soft-chalkboard': '#667f73', 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72' }[this._paper]
+      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72' }[this._paper]
         : hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
       document.documentElement.style.background = homeBg;
       if (document.body) document.body.style.background = homeBg;
