@@ -447,7 +447,7 @@
     var f = this._xCur(), mi = this._xMini;
     if (mi) { var cur = mi.focus >= 0 ? mi.keys[mi.focus] : null; if (cur !== f) mi.setFocus(f); }
     var sm = this._stars;
-    if (sm && r.page === 'network' && !this._xMorphing) { var sc = sm.focus >= 0 ? sm.keys[sm.focus] : null, want = r.focus || null; if (sc !== want) sm.setFocus(want); }
+    if (sm && r.page === 'network' && !this._xMorphing) { var sc = sm.focus >= 0 ? sm.keys[sm.focus] : null, want = r.focus || null; if (sm.setShape) sm.setShape(this._grShape(), this._grRoot()); if (sc !== want) sm.setFocus(want); }
   };
   P.explorerFull = function () {
     var self = this, st = this.state, books = this.books, sel = st.xSel && books[st.xSel] ? books[st.xSel] : null;
@@ -1017,11 +1017,104 @@
     this._labRaf = requestAnimationFrame(step);
   };
   P.labMap = function (focus) {
+    if (this._graphOn()) return this.graphPage(focus);
     var self = this, view = this._labView();
     var switcher = h('div', { key: 'sw', className: 'lab-switch', role: 'tablist' }, this._labViews().map(function (v) {
       return h('button', { key: v[0], role: 'tab', 'aria-selected': view === v[0] ? 'true' : 'false', className: view === v[0] ? 'on' : '', onClick: function () { self.labSetView(v[0]); } }, v[1]);
     }));
     return this.starMap(focus, view, switcher);
+  };
+
+  // ---------- the network page: one graph, six shapes (graph.js draws it; graph-data.js says where the dots sit) ----------
+  var SHAPES = [['map', 'Genres', 'Genres'], ['whole', 'Whole network', 'Whole'], ['rings', 'Around a book', 'Around'], ['wheel', 'Genre wheel', 'Wheel'], ['time', 'Through time', 'Time'], ['influence', 'Influence', 'Influence']];
+  var plainTitle = function (t) { var s = String(t || '').split(/: | \(/)[0]; if (s.length < 3) s = t; return s.length > 34 ? s.slice(0, 32).replace(/[\s,;-]+$/, '') + '…' : s; };
+  P._grShape = function () {
+    var v = this.state.xView; if (!v && this._q) v = this._q('view');
+    return SHAPES.some(function (s) { return s[0] === v; }) ? v : 'map';
+  };
+  // the middle of "around a book": the chosen book, or the last one that was
+  P._grRoot = function () { var f = this.state.route.focus; if (f && this.books[f]) this._grLast = f; return this._grLast || (this.books['miguel-de-cervantes/don-quixote'] ? 'miguel-de-cervantes/don-quixote' : Object.keys(this.books)[0]); };
+  P._grText = function (s) {
+    var books = this.books, n = function (x) { return x.toLocaleString('en-US'); };
+    if (s === 'rings') {
+      var id = this._grRoot(), seen = {}, two = 0, one, b = books[id]; seen[id] = 1; var near = function (k) { var o = []; books[k].out.concat(books[k].in).forEach(function (x) { if (books[x] && !seen[x]) { seen[x] = 1; o.push(x); } }); return o; };
+      one = near(id); one.forEach(function (k) { two += near(k).length; });
+      return ['Around ' + plainTitle(b.title), n(one.length) + (one.length === 1 ? ' book is' : ' books are') + ' one jump away, ' + n(two) + ' are two. Choose any book to put it in the middle.'];
+    }
+    return {
+      map: ['Books by genre', 'Neighbours share a genre. Choose a book to see where its mentions go. It never ends: keep dragging.'],
+      whole: ['Every book, every mention', 'Bursts are books that mention dozens of others. The specks round the edge aren’t linked to the rest yet.'],
+      wheel: ['Genres talking to each other', 'Each line is a mention. Three in four cross from one genre to another.'],
+      time: ['Books look back', 'Above the line, books with a known year. Below it, undated ones, under the newest book they’re linked to.'],
+      influence: ['Who gets mentioned, who does the mentioning', 'Higher: mentioned by more books. Further right: mentions more books.']
+    }[s];
+  };
+  P._grInset = function () {
+    var el = this._grHost; if (!el) return { l: 0, t: 0, r: 0, b: 0 };
+    var R = el.getBoundingClientRect(), s = this._grShape(), sm = R.width < 760, bot = 0, side = 0, q = function (c) { var e = document.querySelector(c); return e ? e.getBoundingClientRect() : null; }, sw = q('.gr-shapes'), cd = q('.gr-card'), cp = q('.gr-cap');
+    if (cd) { if (sm) bot = R.bottom - cd.top; else side = R.right - cd.left; } else if (sm && cp) bot = R.bottom - cp.top;
+    var i = { l: sm ? 8 : 24, t: (sw ? sw.bottom - R.top : 60) + (sm ? 10 : 14), r: side + (sm ? 8 : 24), b: bot + (sm ? 10 : 18) };
+    if (s === 'influence') { i.l += sm ? 52 : 74; i.r += sm ? 10 : 70; i.t += sm ? 24 : 48; i.b += sm ? 66 : 92; if (!sm) i.l = Math.max(i.l, 330); }
+    if (s === 'wheel') { i.t += 12; i.b += 12; if (sm) { i.l += 4; i.r += 4; } }
+    return i;
+  };
+  P._grRef = function () {
+    var self = this;
+    return this._grFn || (this._grFn = function (el) {
+      if (self._stars) { self._stars.destroy(); self._stars = null; window.__stars = null; }
+      self._grHost = el; if (!el) return;
+      var books = self.books, B = [], L = [], at = {}, dark = false; try { dark = localStorage.getItem('bj-graph-dark') === '1'; } catch (e) { /* private window */ }
+      Object.keys(books).forEach(function (k) { var b = books[k]; at[k] = B.length; B.push({ id: k, short: plainTitle(b.title), year: +b.year || 0, genre: self.xGenreKey(k), quiet: !self._homeOk(k) }); });
+      B.forEach(function (x, i) { books[x.id].out.forEach(function (k) { if (at[k] != null) L.push(i, at[k]); }); });
+      var f = self.state.route.focus;
+      self._stars = window.__stars = new window.BJGraph({
+        host: el, data: window.BookJumprGraph, books: B, links: L, dark: dark, reduced: reducedMotion(),
+        genres: self.GEN3.map(function (g) { return { key: g.name, name: self.xGenreLabel(g.name), color: g.name === 'MISC' ? '#a8a092' : g.color }; }),
+        shape: self._grShape(), root: self._grRoot(), focus: f && books[f] ? f : null,
+        inset: function () { return self._grInset(); },
+        keepOut: function () { var r = el.getBoundingClientRect(); return [].map.call(document.querySelectorAll('.gr-cap, .gr-tools, .gr-card'), function (x) { var b = x.getBoundingClientRect(); return [b.left - r.left - 4, b.right - r.left + 4, b.top - r.top - 4, b.bottom - r.top + 4]; }); },
+        onPick: function (k) { if (self.state.grFrom && k) { self.grPath(self.state.grFrom, k); return; } if (!k && self.state.grPath) { self.setState({ grPath: null }); self._stars.setPath(null); return; } self.setState({ grPath: null, grFrom: null }); self.mapFocus(k); },
+        onOpen: function (k) { self.xOpenBook(k); },
+        tip: function (k) { var b = books[k], g = self.xGenreKey(k), e = document.createElement('i'), t = function (s) { e.textContent = s; return e.innerHTML; }, y = self.yearLabel(b.year); return '<b>' + t(b.title) + '</b><span>' + t([b.author, y].filter(Boolean).join(', ')) + '</span><span class="g"><i style="background:' + self.xGenreColor(g) + '"></i>' + t(self.xGenreLabel(g)) + '</span>' + (b.out.length ? '<span class="o">mentions ' + b.out.length + '</span>' : '') + (b.in.length ? '<span class="n">mentioned by ' + b.in.length + '</span>' : ''); }
+      });
+    });
+  };
+  P.grPath = function (a, b) { var p = this._stars ? this._stars.pathTo(a, b) : [], self = this; this.setState({ grFrom: null, grPath: { a: a, b: b, ids: p }, xFq: '' }, function () { if (self._stars) self._stars.setPath(p); }); };
+  // the chosen book, or the chain between two: beside the graph on wide screens, a card at the foot on phones
+  P._grCard = function (sel, sm) {
+    var self = this, st = this.state, books = this.books, p = st.grPath, x = function (f) { return h('button', { key: 'x', className: 'bjx-fx gr-x', 'aria-label': 'Close', title: 'Close (Esc)', onClick: f }, '×'); };
+    if (p) {
+      var close = function () { self.setState({ grPath: null }); if (self._stars) self._stars.setPath(null); };
+      var L = p.ids.map(function (id, i) { var nx = p.ids[i + 1]; return h('li', { key: id }, h('button', { onClick: function () { self.setState({ grPath: null }); self.mapFocus(id); if (self._stars) self._stars.setPath(null); } }, h('span', { className: 'cv' }, self.cover(books[id])), h('span', { className: 'tx' }, h('b', null, books[id].title), h('span', null, books[id].author || ''))), nx ? h('i', { className: books[id].out.indexOf(nx) >= 0 ? 'o' : 'n' }, books[id].out.indexOf(nx) >= 0 ? '↓ mentions' : '↑ is mentioned by') : null); });
+      return h('aside', { className: 'gr-card path' }, x(close), h('h3', null, p.ids.length ? (p.ids.length - 1) + (p.ids.length === 2 ? ' jump' : ' jumps') : 'No path yet'), p.ids.length ? h('ol', null, L) : h('p', null, 'Nothing links these two books so far.'));
+    }
+    if (!sel) return null;
+    var open = this._linkGo(function () { self.xOpenBook(sel.id); }), v = this._grShape(), from = st.grFrom === sel.id;
+    var acts = h('div', { className: 'gr-acts' },
+      h('a', { className: 'pill solid', href: '/' + sel.id, onClick: open }, 'Open book'),
+      h('button', { className: 'pill' + (from ? ' on' : ''), 'aria-pressed': from ? 'true' : 'false', onClick: function () { self.setState({ grFrom: from ? null : sel.id }, function () { if (!from) { var i = document.querySelector('.gr .atlas-input'); if (i && !sm) i.focus(); } }); } }, from ? 'Now choose a book' : 'Path to another'),
+      v === 'rings' ? null : h('button', { className: 'pill', onClick: function () { self.grSet('rings'); } }, 'Put in the middle'));
+    var rank = function (a, b) { return books[b].in.length + books[b].out.length - books[a].in.length - books[a].out.length; };
+    var list = function (d, t) { var ids = sel[d].filter(function (k) { return books[k]; }).sort(rank); return ids.length ? h('div', { key: d, className: 'gr-list ' + d }, h('h4', null, h('i'), t + ' ' + ids.length + (ids.length === 1 ? ' book' : ' books')), sm ? null : ids.slice(0, 5).map(function (k) { return h('button', { key: k, onClick: function () { self.mapFocus(k); } }, h('span', { className: 'cv' }, self.cover(books[k])), h('span', { className: 'tx' }, h('b', null, books[k].title), h('span', null, books[k].author || ''))); }), !sm && ids.length > 5 ? h('a', { href: '/' + sel.id, onClick: open }, 'All ' + ids.length) : null) : null; };
+    return h('aside', { className: 'gr-card' }, x(function () { self.setState({ grFrom: null }); self.mapFocus(null); }),
+      h('div', { className: 'gr-hd' }, h('a', { className: 'cv', href: '/' + sel.id, onClick: open, 'aria-label': 'Open ' + sel.title }, this.cover(sel)), h('div', null, h('h3', null, sel.title), h('p', null, [sel.author, this.yearLabel(sel.year)].filter(Boolean).join(', ')))),
+      sm ? h('div', { className: 'gr-both' }, list('out', 'Mentions'), list('in', 'Mentioned by')) : null, acts, sm ? null : list('out', 'Mentions'), sm ? null : list('in', 'Mentioned by'));
+  };
+  P.grSet = function (v) { if (this.state.grPath && v === 'rings') { this.setState({ grPath: null }); if (this._stars) this._stars.setPath(null); } this.setState({ xView: v }); };
+  P.graphPage = function (focus) {
+    var self = this, sel = focus && this.books[focus] ? this.books[focus] : null, v = this._grShape(), sm = (this.state.vw || window.innerWidth) < 760, m = function () { return self._stars; }, dark = this.state.grDark, t = this._grText(v), card = this._grCard(sel, sm);
+    if (dark == null) { try { dark = localStorage.getItem('bj-graph-dark') === '1'; } catch (e) { dark = false; } }
+    var from = this.state.grFrom && this.books[this.state.grFrom];
+    return h('div', { className: 'bjx-full bjx-stars gr' + (dark ? ' dark' : '') + (card ? ' has-card' : '') },
+      h('div', { key: 'map', className: 'gr-map', ref: this._grRef() }),
+      h('div', { className: 'bjx-fbar' }, this.mapSearch(from ? 'Path from ' + plainTitle(from.title) + ' to…' : null, from ? function (id) { self.grPath(from.id, id); } : null)),
+      h('div', { className: 'gr-shapes', role: 'tablist', 'aria-label': 'Shape of the network' }, SHAPES.map(function (s) { return h('button', { key: s[0], role: 'tab', 'aria-selected': v === s[0] ? 'true' : 'false', className: v === s[0] ? 'on' : '', onClick: function (e) { if (sm) e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' }); self.grSet(s[0]); } }, sm ? s[2] : s[1]); })),
+      card ? null : h('div', { className: 'gr-cap', 'aria-live': 'polite' }, h('h2', null, t[0]), h('p', null, t[1])),
+      h('div', { className: 'gr-tools' },
+        h('button', { onClick: function () { if (m()) m().zoomBy(1.6); }, 'aria-label': 'Zoom in', className: 'z' }, '+'), h('button', { onClick: function () { if (m()) m().zoomBy(1 / 1.6); }, 'aria-label': 'Zoom out', className: 'z' }, '−'),
+        h('button', { onClick: function () { if (m()) m().fit(); }, className: 'fit' }, 'Fit'),
+        h('button', { 'aria-label': dark ? 'Light background' : 'Dark background', title: dark ? 'Light background' : 'Dark background', 'aria-pressed': dark ? 'true' : 'false', onClick: function () { try { localStorage.setItem('bj-graph-dark', dark ? '0' : '1'); } catch (e) { /* private window */ } self.setState({ grDark: !dark }); if (m()) m().setDark(!dark); } }, '◐')),
+      card);
   };
 
   // The selected book's card on a map view (stars, and the lab views): cover, counts, Open, and a corner × to close.
@@ -1040,11 +1133,11 @@
           h('button', { className: 'pill solid', onClick: function () { if (o.open) o.open(sel.id); else self.xOpenBook(sel.id); } }, 'Open book →'))));
   };
   // "Search by book or author…" for the map views; picking one selects it (mapFocus).
-  P.mapSearch = function () {
+  P.mapSearch = function (hint, go) {
     var self = this, q = this.state.xFq || '', sugg = q.trim() ? this.matches(q).slice(0, 7) : [], vw = this.state.vw || window.innerWidth;
-    var find = function (id) { self.setState({ xFq: '' }); self.mapFocus(id); };
+    var find = function (id) { self.setState({ xFq: '', grPath: null }); if (go) go(id); else self.mapFocus(id); };
     return h('div', { className: 'atlas-q' },
-      h('input', { className: 'atlas-input', placeholder: vw < 340 ? 'Search…' : vw < 430 ? 'Book or author…' : 'Search by book or author…', value: q, 'aria-label': 'Search the map by book or author',
+      h('input', { className: 'atlas-input', placeholder: hint ? hint : vw < 340 ? 'Search…' : vw < 430 ? 'Book or author…' : 'Search by book or author…', value: q, 'aria-label': 'Search the map by book or author',
         onChange: function (e) { self.setState({ xFq: e.target.value }); },
         onKeyDown: function (e) { if (e.key === 'Enter' && sugg[0]) find(sugg[0].id); if (e.key === 'Escape') self.setState({ xFq: '' }); } }),
       sugg.length ? h('div', { className: 'sg-pop atlas-sg' }, sugg.map(function (x) {
@@ -1190,8 +1283,8 @@
     var m = this._stars;
     if (!m) { L.remove(); this._xMorphing = false; return; }
     if (m.focus < 0 || m.keys[m.focus] !== id) m.setFocus(id, false);
-    m.canvas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 520, delay: 220, easing: EASE, fill: 'backwards' });
-    var chrome = document.querySelectorAll('.bjx-stars .bjx-fbar, .bjx-stars .lab-switch, .bjx-stars .bjx-fkey, .bjx-stars .bjx-fcard');
+    (m.setShape ? m.host : m.canvas).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 520, delay: 220, easing: EASE, fill: 'backwards' });
+    var chrome = document.querySelectorAll('.bjx-stars .bjx-fbar, .bjx-stars .lab-switch, .bjx-stars .bjx-fkey, .bjx-stars .bjx-fcard, .gr-shapes, .gr-cap, .gr-tools, .gr-card');
     [].forEach.call(chrome, function (el) { el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 560, fill: 'backwards' }); });
     var SH = 260, D = 640, last = 0;
     items.forEach(function (it, j) {
@@ -1230,7 +1323,7 @@
     [id].concat(b.out, b.in).forEach(function (k) { if (!pts[k]) { var p = self._xStarPt(m, k); if (p) pts[k] = p; } });
     var L = this._xMorphLayer(), cr = m.canvas.getBoundingClientRect(), snap = document.createElement('canvas');
     snap.width = m.canvas.width; snap.height = m.canvas.height;
-    snap.getContext('2d').drawImage(m.canvas, 0, 0);
+    snap.getContext('2d').drawImage(m.snap ? m.snap() : m.canvas, 0, 0);
     snap.className = 'bjx-msnap';
     Object.assign(snap.style, box(cr));
     L.appendChild(snap);

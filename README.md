@@ -30,6 +30,7 @@ Netlify provide.
 | `explorer.js` | The network **Explorer** (`?net=v2`): fan-to-fan navigation built on the book page's neighbourhood — lazy-loaded |
 | `network-regions.js` | "Reading neighbourhoods" for the Explorer's entry — **generated** by `npm run bj:regions` (Louvain) |
 | `layouts-data.js` | Point layouts for the network page (the starfield, Influence, Petals) — **generated** by `npm run bj:layouts` |
+| `graph.js`, `graph-data.js` | The network page: one WebGL graph in six shapes, and where its dots sit (the second is **generated** by `npm run bj:shapes`, after `bj:layouts`) |
 | `atlas.js` | Canvas star-map renderer: the **Atlas** (`?net=v3`) and the Explorer+ mini-map / full view — lazy-loaded |
 | `atlas-data.js` | Atlas layout (books grouped by Louvain community) — **generated** by `npm run bj:atlas` |
 | `stars-data.js` | Genre-continent layout (Explorer+, and the starting arrangement for the network starfield) — **generated** by `npm run bj:stars` |
@@ -58,10 +59,11 @@ Netlify provide.
   "Mentioned by"; tabs and swipeable cover shelves on phones). "Zoom out" morphs the fan into the network.
 - **Search** — ranked results (with an as-you-type suggestion dropdown); ⌘F / Ctrl+F jumps to the search box
 - **Stats** — the 30 most name-dropped books and the 30 most name-dropped authors
-- **Network** — every book as a star on one even starfield whose edges join, so it pans forever; genres are
-  territories, one-off mentions are faint dust, stars lean toward the mouse. Select a star for its in/out links,
-  "Open →" morphs it back into its book page. **Influence** (switch, top right) is a binned chart — x = books it
-  mentions, y = books that mention it — and the stars travel between the two views.
+- **Network** — every book a dot, every mention a line, in six shapes the same dots travel between: **Genres** (territories
+  on a surface whose edges join, so it pans forever), **Whole network**, **Around a book** (rings by number of jumps),
+  **Genre wheel**, **Through time** and **Influence** (x = books it mentions, y = books that mention it). Choosing a book
+  draws its mentions out (rust) and in (blue) with arrows; "Path to another" finds the chain between two books.
+  `?view=whole|rings|wheel|time|influence` opens on a shape. Browsers without WebGL2 get the older star map.
 - **Query flags:** `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
   Petals layout to the network switcher; `?net=v2` / `v3` / `v4` / `map` — the earlier network comparisons
   (Explorer, Atlas, Explorer+, classic constellation).

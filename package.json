@@ -20,7 +20,8 @@
     "bj:regions": "node --no-warnings tools/build-regions.mjs",
     "bj:atlas": "node --no-warnings tools/build-atlas.mjs",
     "bj:stars": "node --no-warnings tools/build-stars.mjs",
-    "bj:layouts": "node --no-warnings tools/build-layouts.mjs"
+    "bj:layouts": "node --no-warnings tools/build-layouts.mjs",
+    "bj:shapes": "node --no-warnings tools/build-graph.mjs"
   },
   "engines": {
     "node": ">=22.5"

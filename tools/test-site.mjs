@@ -43,6 +43,29 @@ for (const p of ['/network', '/network/haruki-murakami/norwegian-wood', '/networ
   await page.close();
 }
 {
+  // the network page: six shapes of one graph
+  const page = await open('/network'); await page.waitForSelector('.gr-over'); await page.waitForTimeout(800); await mark(page);
+  const G = (f, a) => page.evaluate(new Function('a', 'var g = window.__stars; return (' + f + ')(g, a);'), a), tab = async (i) => { await page.locator('.gr-shapes button').nth(i).click(); await page.waitForTimeout(1900); };
+  ok((await G('(g) => g.N')) === (await page.evaluate(() => Object.keys(window.BookJumprData.NODES).length)), 'network: every book is on the graph');
+  const seen = []; for (const i of [1, 2, 3, 4, 5, 0]) { await tab(i); seen.push(await G('(g) => g.shape + (g.x.every(isFinite) && g.y.every(isFinite) && !g.mor ? "" : "!")')); }
+  ok(seen.join() === 'whole,rings,wheel,time,influence,map', `the six shapes: ${seen.join(', ')}`);
+  const inView = 'function (g) { var n = 0; for (var i = 0; i < g.N; i++) { var x = g.sx(g._x(i)), y = g.sy(g._y(i)); if (x > 0 && x < g.W && y > 0 && y < g.H0) n++; } return n; }';
+  const n0 = await G(inView); await G('(g) => { g.v = { k: g.v.k, x: g.v.x + 41000, y: g.v.y - 29000 }; g.draw(); }'); await page.waitForTimeout(300);
+  ok((await G(inView)) > n0 * 0.5, 'the genre map never runs out, however far it is dragged');
+  await page.locator('.atlas-input').fill('Don Quixote'); await page.waitForTimeout(400); await page.locator('.atlas-sg button').first().click(); await page.waitForTimeout(1500);
+  const dq = path(page).slice('/network/'.length), B = await page.evaluate((k) => { const M = window.BookJumprData.MENTIONS; return [new Set(M.filter((m) => m[0] === k).map((m) => m[1])).size, new Set(M.filter((m) => m[1] === k).map((m) => m[0])).size]; }, dq);
+  ok((await G('(g) => g.H')) === B[0] + B[1] && (await page.locator('.gr-card').innerText()).includes(`Mentions ${B[0]} books`), `choosing a book draws its ${B[0]} mentions out and ${B[1]} in`);
+  await page.getByText('Path to another').click(); await page.locator('.atlas-input').fill('The Hobbit'); await page.waitForTimeout(400); await page.locator('.atlas-sg button').first().click(); await page.waitForTimeout(1200);
+  const real = await page.evaluate(() => { const g = window.__stars, p = (g.path || []).map((i) => g.keys[i]), M = window.BookJumprData.MENTIONS; return p.length > 1 && p.every((k, i) => !i || M.some((m) => (m[0] === k && m[1] === p[i - 1]) || (m[1] === k && m[0] === p[i - 1]))); });
+  ok(real && (await page.locator('.gr-card li').count()) > 1, 'the path between two books is made of real mentions');
+  await page.keyboard.press('Escape'); await page.locator('.gr-map').click({ position: { x: 5, y: 5 }, trial: true }).catch(() => {}); await page.evaluate(() => document.activeElement.blur()); await page.keyboard.press('Escape'); await page.keyboard.press('Escape'); await page.waitForTimeout(400);
+  ok(path(page) === '/network' && (await page.locator('.gr-card').count()) === 0 && (await noReload(page)), 'Esc clears the path, then the book');
+  await page.close();
+  const old = await ctx.newPage(); await old.addInitScript(() => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, o) { return t === 'webgl2' ? null : g.call(this, t, o); }; });
+  await old.goto(BASE + '/network'); await old.waitForTimeout(2500);
+  ok((await old.locator('.lab-switch').count()) === 1 && (await old.locator('.bjx-full-map canvas').count()) > 0, 'a browser without WebGL2 still gets the older map'); await old.close();
+}
+{
   const page = await open('/nobody/nothing-at-all');
   ok(/isn.t in the network/i.test(await page.evaluate(() => document.body.innerText)) && /torn out/.test(await h1(page)), '/nobody/nothing-at-all shows the torn-out page');
   const trio = () => page.locator('.ms-books a').evaluateAll((a) => a.map((x) => x.getAttribute('href')).join(' '));

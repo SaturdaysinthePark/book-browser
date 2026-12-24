@@ -837,6 +837,70 @@ a.bjx-fcv{display:block;}
   .net-switch.v-switch{display:none;}
 }
 
+/* ---------- The network page (explorer.js graphPage, graph.js) ---------- */
+.gr{--pn:rgba(247,245,240,.9);}
+.gr.dark{--paper:#2d4038;--ink:#fbf4e2;--card:#24352e;--mut:rgba(251,244,226,.75);--pn:rgba(45,64,56,.9);color:var(--ink);}
+.stars-page .gr{background:var(--paper);}
+.gr-map{position:absolute;inset:0;overflow:hidden;}
+.gr-map canvas{position:absolute;inset:0;width:100%;height:100%;}
+.gr-over{cursor:grab;touch-action:none;}
+.gr-tip{position:absolute;left:0;top:0;z-index:3;pointer-events:none;max-width:270px;background:var(--card);color:var(--ink);border:1.5px solid var(--ink);border-radius:10px;padding:8px 11px;font:13.5px/1.35 Cabin,sans-serif;}
+.gr-tip b{display:block;font:400 19px/1.1 'Instrument Serif',serif;margin-bottom:2px;}
+.gr-tip span{display:block;}
+.gr-tip .g i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;}
+.gr-tip .o,.gr-list.out h4{color:#a83a1c;}.gr-tip .n,.gr-list.in h4{color:#29549e;}
+.gr.dark .gr-tip .o,.gr.dark .gr-list.out h4,.gr.dark .gr-card li>i.o{color:#fa9e6b;}.gr.dark .gr-tip .n,.gr.dark .gr-list.in h4,.gr.dark .gr-card li>i.n{color:#99c2ff;}
+.gr .bjx-fbar{right:auto;width:270px;}
+.gr .atlas-q{min-width:0;}
+.gr .atlas-input{color:var(--ink);background:var(--card);}
+.gr-shapes{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:6;display:flex;gap:2px;padding:3px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);}
+.gr-shapes button{border:0;background:none;border-radius:999px;height:40px;padding:0 14px;font:14.5px Cabin,sans-serif;color:var(--ink);cursor:pointer;white-space:nowrap;}
+.gr-shapes button:hover{background:rgba(128,120,100,.16);}
+.gr-shapes button.on{background:var(--ink);color:var(--paper);}
+.gr-cap{position:absolute;left:16px;bottom:16px;z-index:4;max-width:270px;padding:8px 12px;border-radius:12px;background:var(--pn);pointer-events:none;}
+.gr-cap h2{font:400 24px/1.05 'Instrument Serif',serif;margin:0 0 4px;}
+.gr-cap p{font:14px/1.4 Cabin,sans-serif;margin:0;color:var(--ink);opacity:.82;}
+.gr-tools{position:absolute;right:16px;bottom:16px;z-index:5;display:flex;flex-direction:column;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);overflow:hidden;transition:right .25s ease;}
+.gr-tools button{border:0;background:none;width:42px;height:42px;font:15px Cabin,sans-serif;color:var(--ink);cursor:pointer;}
+.gr-tools button:hover{background:rgba(128,120,100,.16);}
+.gr-card{position:absolute;right:16px;top:14px;z-index:8;width:308px;max-height:calc(100% - 28px);box-sizing:border-box;overflow:auto;background:var(--card);color:var(--ink);border:1.5px solid var(--ink);border-radius:14px;padding:16px;animation:grIn .25s ease-out;}
+@keyframes grIn{from{opacity:0;transform:translateY(8px);}}
+.gr .gr-x{top:8px;right:8px;box-shadow:none;z-index:2;background:var(--card);color:var(--ink);border-color:transparent;}
+.gr-card h3{font:400 25px/1.05 'Instrument Serif',serif;margin:0 26px 4px 0;overflow-wrap:anywhere;}
+.gr-card p{font:14px/1.35 Cabin,sans-serif;margin:0;}
+.gr-hd{display:flex;gap:13px;align-items:flex-start;}.gr-hd .cv{flex:none;width:66px;display:block;}.gr-hd>div{min-width:0;}
+.gr-acts{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 4px;}
+
+.gr-acts .pill{justify-content:center;font:14px Cabin,sans-serif;letter-spacing:0;text-transform:none;padding:9px 13px;border:1.5px solid var(--ink);border-radius:999px;background:none;color:var(--ink);cursor:pointer;text-decoration:none;box-shadow:none;}
+.gr-acts .pill.solid,.gr-acts .pill.on{background:var(--ink);color:var(--paper);}
+.gr-list h4{display:flex;align-items:center;gap:9px;font:600 14px Cabin,sans-serif;margin:14px 0 6px;}
+.gr-list h4 i{width:24px;border-top:2.5px dashed currentColor;}
+.gr-card .cv{pointer-events:none;}
+.gr-hd a.cv{pointer-events:auto;}
+.gr-list button,.gr-card li button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:5px 4px;border-radius:8px;text-align:left;color:var(--ink);cursor:pointer;font:13px/1.25 Cabin,sans-serif;}
+.gr-list button:hover,.gr-card li button:hover{background:rgba(128,120,100,.14);}
+.gr-list .cv,.gr-card li .cv{flex:none;width:26px;}.gr-list .tx,.gr-card li .tx{min-width:0;}.gr-list b,.gr-card li b{display:block;font:400 17px/1.1 'Instrument Serif',serif;}
+.gr-list>a{display:inline-block;font:14px Cabin,sans-serif;color:var(--ink);margin:4px;}
+.gr-card ol{list-style:none;margin:8px 0 0;padding:0;}
+.gr-card li>i{display:block;font:600 13px Cabin,sans-serif;margin:2px 0 2px 40px;}.gr-card li>i.o{color:#a83a1c;}.gr-card li>i.n{color:#29549e;}
+@media (min-width:760px){.gr.has-card .gr-tools{right:340px;}}
+@media (min-width:760px) and (max-width:1239px){.gr-shapes{top:68px;left:16px;transform:none;}}
+@media (min-width:1240px){.gr.has-card .gr-shapes{left:calc(50% - 20px);}}
+@media (max-width:759px){
+  .gr .bjx-fbar{left:12px;right:64px;top:10px;width:auto;}
+  .gr-shapes{top:62px;left:0;right:0;transform:none;border-radius:0;border:0;background:none;padding:0 12px;gap:6px;overflow-x:auto;scrollbar-width:none;}
+  .gr-shapes::-webkit-scrollbar{display:none;}
+  .gr-shapes button{flex:none;height:40px;border:1.5px solid var(--ink);background:var(--card);padding:0 14px;}
+  .gr-cap{left:0;right:0;bottom:0;max-width:none;border-radius:0;padding:8px 14px calc(12px + env(safe-area-inset-bottom));}
+  .gr-cap h2{font-size:21px;}.gr-cap p{font-size:13.5px;}
+  .gr-tools{top:10px;right:12px;bottom:auto;border-radius:999px;}.gr-tools .z,.gr-tools button:last-child{display:none;}.gr-tools button{width:44px;height:41px;}
+  .gr-card{left:10px;right:10px;top:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;max-height:46%;padding:12px 14px;}
+  .gr-card h3{font-size:21px;}.gr-hd .cv{width:44px;}
+  .gr-both{display:flex;gap:16px;flex-wrap:wrap;}.gr-both h4{margin:8px 0 0;}
+  .gr-acts{flex-wrap:nowrap;margin:10px 0 0;}.gr-acts .pill{padding:10px 11px;font-size:13px;flex:1;text-align:center;white-space:nowrap;}
+}
+@media (prefers-reduced-motion:reduce){.gr-card{animation:none;}}
+
 /* ---------- The book page: the cover in the middle, linked covers around it, trails of dots (explorer.js, shStage) ---------- */
 .bkn-page.wide{grid-template-columns:minmax(0,1fr) 400px;}
 .sh-top .bkn-zoom{font:inherit;font-size:14px;}
@@ -1832,6 +1896,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=2"></script>
-<script src="/app.js?v=24"></script>
+<script src="/app.js?v=25"></script>
 </body>
 </html>
