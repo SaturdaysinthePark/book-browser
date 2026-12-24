@@ -940,14 +940,14 @@ a.bjx-fcv{display:block;}
 .st-tabs{margin:0 0 18px;max-width:460px;position:static;}
 .st-tabs button{flex:1;min-height:44px;border:none;background:none;border-radius:999px;padding:0 6px;font:inherit;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer;}
 .st-tabs button.on{background:var(--ink);color:var(--paper);}
-.st-pod,.st-list,.cp-both,.cp-sug{list-style:none;margin:0;padding:0;}
-.st-pod{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,4vw,52px);padding:22px 0 28px;}
-.st-pod li{flex:0 1 134px;min-width:0;order:2;align-self:flex-start;}.st-pod .p1{flex-basis:178px;order:1;}.st-pod .p2{order:0;margin-top:70px;}.st-pod .p3{margin-top:70px;}
-.st-pod a{display:block;color:inherit;text-decoration:none;text-align:center;}
-.st-pod .cv{transition:translate .3s var(--ease-out);}.st-pod a:hover .cv,.cp-cv:hover .cv{translate:0 -8px;}
-.st-pod b{display:block;margin-top:14px;font-size:16px;line-height:1.2;}
+.st-top,.st-list,.cp-both,.cp-sug{list-style:none;margin:0;padding:0;}
+.st-top{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,3vw,36px);padding:20px 0 30px;}
+.st-top li{min-width:0;}
+.st-top a{display:flex;flex-direction:column;height:100%;max-width:168px;color:inherit;text-decoration:none;}
+.st-top .cv{transition:translate .3s var(--ease-out);}.st-top a:hover .cv,.cp-cv:hover .cv{translate:0 -8px;}
+.st-top b{display:block;margin-top:14px;font-size:16px;line-height:1.2;}
 .st-page .by,.cp .by{display:block;font-size:14px;line-height:1.35;opacity:.68;}
-.st-pod .n{display:block;margin-top:6px;font-family:'Instrument Serif',serif;font-size:26px;line-height:1.1;}
+.st-top .n{display:block;margin-top:auto;padding-top:6px;font-family:'Instrument Serif',serif;font-size:26px;line-height:1.1;}
 .st-list{border-top:1.5px solid var(--ink);}
 .st-list li{border-bottom:1px solid rgba(20,20,20,.15);}
 .st-list a{display:grid;grid-template-columns:30px 34px minmax(0,300px) minmax(0,1fr) 40px;align-items:center;gap:14px;min-height:68px;color:inherit;text-decoration:none;}
@@ -990,8 +990,9 @@ a.bjx-fcv{display:block;}
   .st-tile .n{font-size:22px;}
   .st-tile .l{font-size:8px;letter-spacing:.06em;margin-top:4px;line-height:1.3;}
   .st-tabs button{flex:1 1 auto;font-size:14px;white-space:nowrap;}
-  .st-pod{gap:12px;padding:12px 0 20px;}.st-pod li{flex-basis:98px;}.st-pod .p1{flex-basis:126px;}.st-pod .p2,.st-pod .p3{margin-top:45px;}
-  .st-pod b{font-size:15px;margin-top:10px;}.st-page .st-pod .by{font-size:13px;}.st-pod .n{font-size:21px;}
+  .st-top{display:flex;gap:14px;padding:12px 24px 22px;margin:0 -24px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:24px;scrollbar-width:none;}.st-top::-webkit-scrollbar{display:none;}
+  .st-top li{flex:0 0 112px;scroll-snap-align:start;}
+  .st-top b{font-size:15px;margin-top:10px;}.st-page .st-top .by{font-size:13px;}.st-top .n{font-size:21px;}
   .st-list a{grid-template-columns:24px 32px minmax(0,1fr) 34px;grid-template-rows:auto auto;gap:4px 11px;padding:9px 0;box-sizing:border-box;}
   .st-list .rk,.st-list .c,.st-list .n{grid-row:1/3;}.st-list .rk{grid-column:1;}.st-list .c{grid-column:2;}.st-list .n{grid-column:4;}
   .st-list .t{grid-area:1/3;}.st-list .bar{grid-area:2/3;height:8px;}.st-list .by{font-size:13px;}
@@ -1195,7 +1196,7 @@ html,body{height:100%;}
 <symbol id="i-stats" viewBox="0 0 48 48"><rect x="5.0" y="26" width="8.6" height="12" rx="1" fill="currentColor"/><path d="M5.8 31 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="15.2" y="18" width="8.6" height="20" rx="1" fill="currentColor"/><path d="M16.0 23 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="25.4" y="11" width="8.6" height="27" rx="1" fill="currentColor"/><path d="M26.2 16 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="35.599999999999994" y="4" width="8.6" height="34" rx="1" fill="currentColor"/><path d="M36.4 9 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="40" width="44" height="3.2" rx="1.5" fill="currentColor"/></symbol>
 <symbol id="i-about" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="3" fill="currentColor"/><rect x="8" y="14" width="11" height="13" rx="1" style="fill:var(--cut)"/><circle cx="13.5" cy="18.6" r="2.6" fill="currentColor"/><path d="M9.500 26 A4 4 0 0 1 17.500 26 Z" fill="currentColor"/><path d="M24 17 H40 M24 23 H36 M8 33 H40" fill="none" style="stroke:var(--cut)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-shuffle" viewBox="0 0 48 48"><g transform="rotate(-10 18 28)"><rect x="5" y="15" width="26" height="26" rx="5" fill="currentColor"/><circle cx="11.5" cy="21.5" r="2.4" style="fill:var(--cut)"/><circle cx="18" cy="28" r="2.4" style="fill:var(--cut)"/><circle cx="24.5" cy="34.5" r="2.4" style="fill:var(--cut)"/><circle cx="24.5" cy="21.5" r="2.4" style="fill:var(--cut)"/><circle cx="11.5" cy="34.5" r="2.4" style="fill:var(--cut)"/></g><g transform="rotate(16 36 13)"><rect x="28" y="5" width="16" height="16" rx="3.5" fill="currentColor"/><circle cx="32.5" cy="9.5" r="1.8" style="fill:var(--cut)"/><circle cx="39.5" cy="16.5" r="1.8" style="fill:var(--cut)"/></g></symbol>
-<symbol id="i-trail" viewBox="0 0 48 48"><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(9 30) rotate(40) scale(0.92 .84)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(23 37) rotate(40) scale(-0.92 .84)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(24 13) rotate(40) scale(0.92 .84)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(38 20) rotate(40) scale(-0.92 .84)"/></symbol>
+<symbol id="i-trail" viewBox="0 0 48 48"><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(6.9 34.2) rotate(45) scale(0.83 0.74)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(22.1 32.8) rotate(45) scale(-0.83 0.74)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(23.6 17.5) rotate(45) scale(0.83 0.74)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(38.8 16.1) rotate(45) scale(-0.83 0.74)"/></symbol>
 </defs></svg>
 <div id="app">
 <!-- seo:start — generated by tools/build-seo.mjs; hidden once the app runs -->
@@ -1849,6 +1850,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=2"></script>
-<script src="/app.js?v=20"></script>
+<script src="/app.js?v=21"></script>
 </body>
 </html>

@@ -1685,7 +1685,7 @@
     };
     return this._stats;
   };
-  // Stats page body: three tabs, each with a podium for its top three and one long list with bars.
+  // Stats page body: three tabs, each with its top five as a row of covers and one long list with bars.
   P.statsBody = function () {
     var self = this, D = this.statsData();
     var TABS = [
@@ -1711,13 +1711,13 @@
       })),
       h('div', { id: 'st-panel', role: 'tabpanel', 'aria-labelledby': 'st-tab-' + cur[0], key: cur[0] },
         h('p', { className: 'st-cap' }, cur[2]),
-        h('ol', { className: 'st-pod' }, L.slice(0, 3).map(function (r, i) {
-          return h('li', { key: r.key, className: 'p' + (i + 1) },
+        h('ol', { className: 'st-top' }, L.slice(0, 5).map(function (r) {
+          return h('li', { key: r.key },
             h('a', { href: r.href, onClick: self._linkGo(r.go) }, self.cover(r.cv), h('b', null, r.title), h('span', { className: 'by' }, r.by), h('span', { className: 'n' }, units(r.n))));
         })),
-        h('ol', { className: 'st-list', start: 4 }, L.slice(3, shown).map(function (r, i) {
+        h('ol', { className: 'st-list', start: 6 }, L.slice(5, shown).map(function (r, i) {
           return h('li', { key: r.key }, h('a', { href: r.href, onClick: self._linkGo(r.go) },
-            h('span', { className: 'rk' }, i + 4), h('span', { className: 'c' }, self.cover(r.cv)),
+            h('span', { className: 'rk' }, i + 6), h('span', { className: 'c' }, self.cover(r.cv)),
             h('span', { className: 't' }, h('b', null, r.title), h('span', { className: 'by' }, r.by)),
             h('span', { className: 'bar', 'aria-hidden': true }, h('i', { 'data-statbar': '', style: { width: (r.n / max * 100) + '%' } })),
             h('span', { className: 'n', 'aria-label': units(r.n) }, r.n)));
