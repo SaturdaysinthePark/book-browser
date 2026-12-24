@@ -177,3 +177,11 @@ Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML
 
 Any book or author address we don't have shows a torn page (`P.missingPage` in `app.js`, `.ms` in `index.html`): a search box on the
 paper side, three well-known books on the dark side, and "Three others" to swap them. The edge function still answers 404 + noindex.
+
+## Stats tabs, head to head and icons (Dec 2026)
+
+- **Stats** (`P.statsBody`): Books, Authors and Name-droppers (books that mention the most others) as tabs at every width. Each has a
+  podium for its top three, then one list with small covers and bars, 30 long, with "Show 50 more".
+- **Head to head** (`P.comparePage`, `/compare` or `/compare/<key>/vs/<key>`): any two books, their mentions by the century of the book
+  doing the mentioning, and the books that mention both. Opens on *Iliad* or *The Odyssey*. Unlisted: no links to it, and noindex.
+- **Icons:** one set of `<symbol>`s at the top of `index.html` (map, stats, about, shuffle, trail), solid ink with cut-outs.

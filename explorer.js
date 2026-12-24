@@ -273,7 +273,7 @@
         h('div', { className: 'eyebrow' }, 'The network'),
         h('h2', null, 'Pick a star to see the book'),
         h('p', null, 'Every dot is a book; every line is one book mentioning another. Click a dot to see its links, then open its page.')));
-      var top = (this.statsData ? this.statsData().byBook : []).slice(0, 5);
+      var top = (this.statsData ? this.statsData().books : []).slice(0, 5).map(function (r) { return r.cv; });
       if (top.length) kids.push(h('div', { key: 'start', className: 'bjx-slist' },
         h('div', { className: 'eyebrow' }, 'Start with'), top.map(function (b) { return row(b.id); })));
       return h('aside', { className: 'bjx-side bjx-mapside' }, kids);

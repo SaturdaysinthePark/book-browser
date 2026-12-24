@@ -47,6 +47,8 @@ function routeOf(pathname) {
   if (!p || p === 'index.html') return { page: 'home' };
   if (p.startsWith('search/')) return { page: 'search', q: p.slice(7) };
   if (p === 'stats') return { page: 'stats' };
+  if (p === 'compare') return { page: 'compare', a: 'homer/iliad', b: 'homer/the-odyssey' };   // COMPARE[0] in app.js
+  if (p.startsWith('compare/')) { const [a, b] = p.slice(8).split('/vs/'); return { page: 'compare', a, b }; }
   if (p === 'network') return { page: 'network' };
   if (p.startsWith('network/')) return { page: 'network', focus: p.slice(8) };
   if (p === 'about') return { page: 'about' };
@@ -352,6 +354,16 @@ function networkPage(D, focus) {
   };
 }
 
+// Head to head: any two books. Unlisted for now (no links, noindex): there is a page for every pair.
+function comparePage(D, a, b) {
+  const t = `${D.B[a][0]} or ${D.B[b][0]}?`, n = (k) => plural((D.I[k] || []).length, 'book', 'books');
+  return {
+    title: `${t} Which is mentioned more | BookJumpr`, desc: `${D.B[a][0]} is mentioned in ${n(a)} and ${D.B[b][0]} in ${n(b)}. Compare any two books on BookJumpr.`,
+    canonical: null, ogType: 'website', noindex: true,
+    body: ['<nav><a href="/">BookJumpr</a></nav>', `<h1>${esc(t)}</h1>`, `<ul>${[a, b].map((k) => `<li>${link(D, k)}${byline(D, k)}: mentioned in ${n(k)}</li>`).join('')}</ul>`], ld: [],
+  };
+}
+
 function notFound() {
   return {
     status: 404, title: 'Not found — BookJumpr', desc: 'That page isn’t in BookJumpr’s network.', canonical: null, ogType: 'website', noindex: true,
@@ -364,6 +376,7 @@ function pageFor(D, r) {
     case 'book': return D.B[r.id] ? bookPage(D, r.id) : notFound();
     case 'author': return D.A[r.slug] ? authorPage(D, r.slug) : notFound();
     case 'stats': return statsPage(D);
+    case 'compare': return D.B[r.a] && D.B[r.b] ? comparePage(D, r.a, r.b) : notFound();
     case 'about': return aboutPage(D);
     case 'new': return newPage(D);
     case 'authors': return authorsPage(D, r.letter);

@@ -75,6 +75,9 @@ for (const [path, re] of [['/about', /^About BookJumpr/], ['/stats', /most name-
 {
   const { status, html } = await get('/search/kafka');
   ok(status === 200 && /noindex/.test(robots(html) || '') && !canonical(html), `/search/kafka: ${status}, noindex, no canonical`);
+  for (const [p, want] of [['/compare', 200], ['/compare/leo-tolstoy/anna-karenina/vs/gustave-flaubert/madame-bovary', 200], ['/compare/homer/iliad/vs/nobody/nothing', 404], ['/compare/homer/iliad', 404]]) {
+    const c = await get(p); ok(c.status === want && /noindex/.test(robots(c.html) || ''), `${p}: ${c.status}, noindex`);
+  }
   const nw = await get('/network');
   ok(nw.status === 200 && /noindex/.test(robots(nw.html) || '') && canonical(nw.html) === `${SITE}/network`, `/network: ${nw.status}, noindex (a map, almost no text), canonical /network`);
   const n = await get('/network/haruki-murakami/norwegian-wood');

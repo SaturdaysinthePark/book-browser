@@ -42,6 +42,18 @@
   // Books kept OFF the home screen (walls, shelf rows, suggestion chips). They stay in the data,
   // search, book pages and the network — this only governs what the front door shows unprompted.
   // Authors are matched on the key's author segment (catches future imports); books by full key.
+  // Head to head (/compare, or /compare/<key>/vs/<key>): the first pair is the default, "Another pair" walks the rest.
+  // netlify/seo/render.js reads the same addresses.
+  var COMPARE = [
+    ['homer/iliad', 'homer/the-odyssey'], ['emily-bronte/wuthering-heights', 'charlotte-bronte/jane-eyre'],
+    ['leo-tolstoy/anna-karenina', 'gustave-flaubert/madame-bovary'], ['william-shakespeare/hamlet', 'miguel-de-cervantes/don-quixote'],
+    ['daniel-defoe/robinson-crusoe', 'herman-melville/moby-dick'], ['fyodor-dostoevsky/crime-and-punishment', 'fyodor-dostoevsky/the-brothers-karamazov'],
+    ['john-milton/paradise-lost', 'dante-alighieri/the-divine-comedy']
+  ];
+  function comparePair(p) {
+    var k = p ? p.split('/vs/') : COMPARE[0];
+    return { page: 'compare', a: k[0], b: k[1] || '' };
+  }
   var HOME_HIDE = {
     authors: {
       'adolf-hitler': 1,        // hate propaganda
@@ -1087,6 +1099,7 @@
     if (!hh) return { page: 'home' };
     if (hh.indexOf('search/') === 0) return { page: 'search', q: hh.slice(7) };
     if (hh === 'stats') return { page: 'stats' };
+    if (hh === 'compare' || hh.indexOf('compare/') === 0) return comparePair(hh.slice(8));
     if (hh === 'network') return { page: 'network' };
     if (hh.indexOf('network/') === 0) return { page: 'network', focus: hh.slice(8) };
     if (hh === 'about') return { page: 'about' };
@@ -1145,6 +1158,7 @@
       window.scrollTo(0, 0);
     });
   };
+  P.goCompare = function (a, b) { this.navigate({ page: 'compare', a: a, b: b }, '#/compare/' + a + '/vs/' + b); };
   // A click handler for an <a href> to an app route: plain clicks navigate in place (fn), modified clicks
   // (⌘/Ctrl/Shift — new tab or window) are left to the browser.
   P._linkGo = function (fn) {
@@ -1631,7 +1645,7 @@
   P.trailEl = function (curId) {
     var self = this, t = (this._trail || []).filter(function (id) { return self.books[id]; });
     if (t.length < 2) return null;
-    var kids = [h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
+    var kids = [h('svg', { key: 'i', className: 'ic', 'aria-hidden': true }, h('use', { href: '#i-trail' })), h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
     t.forEach(function (id, i) {
       if (i) kids.push(h('svg', { key: 'h' + i, className: 'hop', viewBox: '0 0 26 14' }, h('path', { d: 'M2 12 Q13 -2 24 12' })));
       kids.push(h('button', { key: id, className: id === curId ? 'cur' : '', title: self.books[id].title, 'aria-label': self.books[id].title,
@@ -1641,25 +1655,121 @@
   };
 
   // ---------- stats ----------
+  // The three lists behind the stats tabs, longest first: { key, title, by, n, cv: the book whose cover stands for it, href, go }.
   P.statsData = function () {
     if (this._stats) return this._stats;
-    var byBook = this.all.filter(function (b) { return b.in.length > 0; })
-      .sort(function (a, b) { return b.in.length - a.in.length || a.title.localeCompare(b.title); }).slice(0, 30);
+    var self = this, byN = function (x, y) { return y.n - x.n || x.title.localeCompare(y.title); };
+    var bookRow = function (n) {
+      return function (b) { return { key: b.id, title: b.title, by: b.author, n: n(b), cv: b, href: '/' + b.id, go: function (e) { self.goBook(b.id, e && e.currentTarget); } }; };
+    };
     var authors = {};
-    for (var i = 0; i < this.all.length; i++) {
-      var b = this.all[i];
+    this.all.forEach(function (b) {
       // Anonymous isn't a real single author (Beowulf, the folk tales, etc. are unrelated works),
-      // so exclude it from the authors leaderboard — its books still rank in "Most mentioned books".
-      if (!b.author || b.author === 'Anonymous' || !b.in.length) continue;
-      if (!authors[b.author]) authors[b.author] = { count: 0, works: {} };
-      authors[b.author].count += b.in.length;
-      authors[b.author].works[b.title] = true;
-    }
-    var byAuthor = Object.keys(authors).map(function (name) {
-      return [name, { count: authors[name].count, works: { size: Object.keys(authors[name].works).length } }];
-    }).sort(function (a, b) { return b[1].count - a[1].count || a[0].localeCompare(b[0]); }).slice(0, 30);
-    this._stats = { byBook: byBook, byAuthor: byAuthor };
+      // so exclude it from the authors list — its books still rank under Books.
+      if (!b.author || b.author === 'Anonymous' || !b.in.length) return;
+      var a = authors[b.author] || (authors[b.author] = { n: 0, works: {}, top: b });
+      a.n += b.in.length; a.works[b.title] = 1;
+      if (b.in.length > a.top.in.length) a.top = b;
+    });
+    this._stats = {
+      books: this.all.filter(function (b) { return b.in.length; }).map(bookRow(function (b) { return b.in.length; })).sort(byN),
+      authors: Object.keys(authors).map(function (name) {
+        var a = authors[name], w = Object.keys(a.works).length, slug = self.authorSlug(name);
+        return { key: slug, title: name, by: w + (w === 1 ? ' work' : ' works'), n: a.n, cv: a.top, href: '/' + slug, go: function () { self.goAuthor(slug); } };
+      }).sort(byN),
+      droppers: this.all.filter(function (b) { return b.out.length; }).map(bookRow(function (b) { return b.out.length; })).sort(byN)
+    };
     return this._stats;
+  };
+  // Stats page body: three tabs, each with a podium for its top three and one long list with bars.
+  P.statsBody = function () {
+    var self = this, D = this.statsData();
+    var TABS = [
+      ['books', 'Books', 'The number of books that mention each one.', ' book', ' books'],
+      ['authors', 'Authors', 'All the mentions of each author’s books, added up. The cover is the one mentioned most.', ' mention', ' mentions'],
+      ['droppers', 'Name-droppers', 'The other way round: books that mention the most other books.', ' book', ' books']
+    ];
+    var cur = TABS.filter(function (t) { return t[0] === self.state.statsTab; })[0] || TABS[0];
+    var L = D[cur[0]], shown = Math.min(L.length, this.state.statsMore || 30), max = L.length ? L[0].n : 1;
+    var units = function (n) { return n + (n === 1 ? cur[3] : cur[4]); };
+    var pick = function (k) { self.setState({ statsTab: k, statsMore: 30 }); };
+    var onKey = function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var i = (TABS.indexOf(cur) + d + 3) % 3, el = e.currentTarget.children[i];
+      pick(TABS[i][0]); if (el) el.focus();
+    };
+    return h(React.Fragment, null,
+      h('div', { className: 'bkn-tabs st-tabs', role: 'tablist', 'aria-label': 'Which list', onKeyDown: onKey }, TABS.map(function (t) {
+        var on = t === cur;
+        return h('button', { key: t[0], id: 'st-tab-' + t[0], role: 'tab', type: 'button', 'aria-selected': on, 'aria-controls': 'st-panel', tabIndex: on ? 0 : -1, className: on ? 'on' : '', onClick: function () { pick(t[0]); } }, t[1]);
+      })),
+      h('div', { id: 'st-panel', role: 'tabpanel', 'aria-labelledby': 'st-tab-' + cur[0], key: cur[0] },
+        h('p', { className: 'st-cap' }, cur[2]),
+        h('ol', { className: 'st-pod' }, L.slice(0, 3).map(function (r, i) {
+          return h('li', { key: r.key, className: 'p' + (i + 1) },
+            h('a', { href: r.href, onClick: self._linkGo(r.go) }, self.cover(r.cv), h('b', null, r.title), h('span', { className: 'by' }, r.by), h('span', { className: 'n' }, units(r.n))));
+        })),
+        h('ol', { className: 'st-list', start: 4 }, L.slice(3, shown).map(function (r, i) {
+          return h('li', { key: r.key }, h('a', { href: r.href, onClick: self._linkGo(r.go) },
+            h('span', { className: 'rk' }, i + 4), h('span', { className: 'c' }, self.cover(r.cv)),
+            h('span', { className: 't' }, h('b', null, r.title), h('span', { className: 'by' }, r.by)),
+            h('span', { className: 'bar', 'aria-hidden': true }, h('i', { 'data-statbar': '', style: { width: (r.n / max * 100) + '%' } })),
+            h('span', { className: 'n', 'aria-label': units(r.n) }, r.n)));
+        })),
+        shown < L.length ? h('button', { type: 'button', className: 'st-more', onClick: function () { self.setState({ statsMore: shown + 50 }); } }, 'Show 50 more') : null));
+  };
+
+  // ---------- head to head: /compare ----------
+  P.comparePage = function (ka, kb) {
+    var self = this, books = this.books, pair = [books[ka], books[kb]], st = this.state.cmp || {};
+    var ERAS = [['Before 1800', -1e9, 1800], ['1800s', 1800, 1900], ['1900s', 1900, 2000], ['2000s', 2000, 1e9]];
+    var count = function (b, e) { return b.in.filter(function (id) { var y = books[id].year; return e ? y && y >= e[1] && y < e[2] : !y; }).length; };
+    var rows = ERAS.map(function (e) { return [e[0], count(pair[0], e), count(pair[1], e)]; });
+    var nd = [count(pair[0]), count(pair[1])]; if (nd[0] || nd[1]) rows.push(['No date', nd[0], nd[1]]);
+    var max = Math.max.apply(null, rows.map(function (r) { return Math.max(r[1], r[2]); }).concat(1));
+    var inB = {}; pair[1].in.forEach(function (id) { inB[id] = 1; });
+    var both = pair[0].in.filter(function (id) { return inB[id]; }).sort(function (x, y) { return (books[x].year || 9999) - (books[y].year || 9999); });
+    var n = [pair[0].in.length, pair[1].in.length], d = n[0] - n[1], win = d > 0 ? 0 : 1;
+    var verdict = !n[0] && !n[1] ? 'No book here mentions either one yet.' : !d ? 'A tie: ' + n[0] + (n[0] === 1 ? ' book mentions' : ' books mention') + ' each.'
+      : pair[win].title + ' wins. It’s mentioned in ' + n[win] + (n[win] === 1 ? ' book' : ' books') + ', against ' + (n[1 - win] || 'none') + '.';
+    var choose = function (side, id) { self.setState({ cmp: null }); self.goCompare(side ? ka : id, side ? id : kb); };
+    var side = function (b, s) {
+      var open = st.side === s && st.q, res = open ? self.matches(st.q).filter(function (x) { return x.id !== ka && x.id !== kb; }).slice(0, 6) : [];
+      return h('div', { className: 'cp-side s' + s },
+        h('a', { className: 'cp-cv', key: b.id, href: '/' + b.id, 'aria-label': 'Open ' + b.title, onClick: self._linkGo(function (e) { self.goBook(b.id, e && e.currentTarget); }) }, self.cover(b)),
+        h('div', { className: 'cp-n' }, n[s]),
+        h('form', { className: 'cp-pick', onSubmit: function (e) { e.preventDefault(); if (res[0]) choose(s, res[0].id); } },
+          h('input', { type: 'search', 'aria-label': 'Swap ' + b.title + ' for another book', placeholder: 'Swap this book', autoComplete: 'off', value: st.side === s ? st.q : '',
+            onChange: function (e) { self.setState({ cmp: { side: s, q: e.target.value } }); },
+            onKeyDown: function (e) { if (e.key === 'Escape') self.setState({ cmp: null }); } }),
+          open ? h('ul', { className: 'cp-sug' }, res.length ? res.map(function (r) {
+            return h('li', { key: r.id }, h('button', { type: 'button', onClick: function () { choose(s, r.id); } }, h('b', null, r.title), h('span', null, r.author || 'author unknown'), h('i', null, r.in.length)));
+          }) : h('li', { className: 'none' }, 'No book by that name.')) : null));
+    };
+    var next = function () {
+      var at = -1; COMPARE.forEach(function (c, i) { if (c[0] === ka && c[1] === kb) at = i; });
+      for (var i = 1; i <= COMPARE.length; i++) { var c = COMPARE[(at + i) % COMPARE.length]; if (books[c[0]] && books[c[1]]) { self.setState({ cmp: null }); self.goCompare(c[0], c[1]); return; } }
+    };
+    return h('div', { className: 'cp' },
+      h('h1', null, pair[0].title + ' or ' + pair[1].title + '?'),
+      h('p', { className: 'cp-v', 'aria-live': 'polite' }, verdict),
+      h('div', { className: 'cp-pair' }, side(pair[0], 0), side(pair[1], 1)),
+      h('button', { type: 'button', className: 'st-more', onClick: next }, 'Another pair'),
+      h('h2', null, 'When the books that mention them were written'),
+      h('table', { className: 'cp-eras' },
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, pair[0].title), h('th', { scope: 'col' }, h('span', { className: 'vh' }, 'Period')), h('th', { scope: 'col' }, pair[1].title))),
+        h('tbody', null, rows.map(function (r) {
+          var cell = function (v, s) { return h('td', { className: 's' + s }, h('span', null, h('b', null, v), h('i', { 'aria-hidden': true, style: { width: 'calc((100% - 34px) * ' + (v / max).toFixed(3) + ')' } }))); };
+          return h('tr', { key: r[0] }, cell(r[1], 0), h('th', { scope: 'row' }, r[0]), cell(r[2], 1));
+        }))),
+      h('h2', null, both.length ? both.length + (both.length === 1 ? ' book mentions both' : ' books mention both') : 'No book here mentions both'),
+      both.length ? h('ul', { className: 'cp-both' }, both.map(function (id) {
+        var b = books[id];
+        return h('li', { key: id }, h('a', { href: '/' + id, onClick: self._linkGo(function (e) { self.goBook(id, e && e.currentTarget); }) }, h('span', { className: 'c' }, self.cover(b)),
+          h('span', null, h('b', null, b.title), h('span', { className: 'by' }, [b.author, self.yearLabel(b.year)].filter(Boolean).join(', ')))));
+      })) : null);
   };
 
   // ---------- network tab: lazy-loaded engine ----------
@@ -1736,7 +1846,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=28'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=29'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1795,13 +1905,13 @@
     if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=28'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=29'], function () { self.forceUpdate(); self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=28'] : ['network-regions.js?v=2', 'explorer.js?v=28'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=29'] : ['network-regions.js?v=2', 'explorer.js?v=28'];
     if (this._vLab()) srcs.push('layouts-data.js?v=8');
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
@@ -2004,7 +2114,6 @@
       bookHero: { display: 'grid', gridTemplateColumns: m ? '1fr' : mid ? '180px minmax(0,1fr)' : '210px minmax(0,1fr) 340px', gap: m ? '28px' : '44px', alignItems: 'start' },
       coverWrap: { boxShadow: '10px 10px 0 rgba(20,20,20,.12)', maxWidth: m ? '180px' : 'none' },
       graphPanel: { border: '1.5px solid var(--ink)', borderRadius: '18px', background: 'var(--card)', padding: '18px 18px 10px', gridColumn: mid && !m ? '1 / -1' : 'auto', maxWidth: mid && !m ? '540px' : 'none' },
-      statsCols: { display: 'grid', gridTemplateColumns: vw < 900 ? '1fr' : '1fr 1fr', gap: '44px 56px', alignItems: 'start' },
       shuffleChips: function () {
         if (hv) {
           var seedX = (self.state.chipSeed || 0) + 1;
@@ -2072,7 +2181,7 @@
     var iconBtn = function (size, op) {
       return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
     };
-    vals.shuffleBtn = iconBtn(m ? 44 : 26, m ? 0.55 : 0.45);
+    vals.shuffleBtn = iconBtn(m ? 44 : 32, 0.8);
     // Mobile hero: 1 chip with the shuffle inline beside it, no "rabbit holes" label.
     vals.isMobile = m; vals.notMobile = !m;
     vals.chipsRow = m
@@ -2108,7 +2217,7 @@
     vals.homeIconsRow = m
       ? { display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '16px' }
       : { display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '30px' };
-    vals.homeNavBtn = iconBtn(m ? 44 : 32, 0.4);
+    vals.homeNavBtn = iconBtn(m ? 44 : 34, 0.8);
     // Active-route indication: desktop text nav gets an underline + accent color, mobile icon
     // nav gets full opacity + an ink border (matching its own hover treatment at rest).
     var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
@@ -2121,7 +2230,7 @@
     // color) already exists on the base object with a different value — never introduce a key here
     // that's absent from the other branch, or React's style diffing will unset it instead of
     // resetting it (that's what caused icons to get stuck with a visible border after a few clicks).
-    var hdrNavBtnBase = Object.assign({}, iconBtn(m ? 40 : 34, 0.6), { color: 'var(--ink)', flex: 'none' });
+    var hdrNavBtnBase = Object.assign({}, iconBtn(m ? 40 : 34, 0.85), { color: 'var(--ink)', flex: 'none' });
     var hdrNavBtnActive = { opacity: 1, color: 'var(--accent)' };
     vals.hdrNavBtnNetwork = vals.pgNetwork ? Object.assign({}, hdrNavBtnBase, hdrNavBtnActive) : hdrNavBtnBase;
     vals.hdrNavBtnStats = vals.pgStats ? Object.assign({}, hdrNavBtnBase, hdrNavBtnActive) : hdrNavBtnBase;
@@ -2131,11 +2240,6 @@
     // Book/Author/Search/Stats/About all share this top padding — on mobile the fixed 52px left too
     // much dead space between the sticky header and the page eyebrow, so it's trimmed there only.
     vals.pagePad = 'padding:' + (m ? '28px' : '52px') + ' 24px 90px;';
-    vals.statTitle = m
-      ? { fontSize: '14.5px', fontWeight: 700, flex: 1, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }
-      : { fontSize: '14.5px', fontWeight: 700 };
-    vals.statCapBook = m ? { display: 'none' } : { fontFamily: "'IBM Plex Mono', monospace", fontSize: '10px', textTransform: 'uppercase', opacity: 0.55 };
-    vals.statCapWorks = m ? { display: 'none' } : { fontFamily: "'IBM Plex Mono', monospace", fontSize: '10px', opacity: 0.55 };
 
     // suggestions
     // Up to two matching authors lead the list, then books fill the rest (7 rows total).
@@ -2517,36 +2621,7 @@
           + (res.length || !sa.length ? res.length + (res.length === 1 ? ' book' : ' books') : '');
     }
 
-    // stats page: on narrow screens the two lists become Books / Authors tabs
-    var stNarrow = vw < 900, stTab = this.state.statsTab === 'authors' ? 'authors' : 'books';
-    vals.statsTabs = stNarrow;
-    vals.statsShowBooks = !stNarrow || stTab === 'books';
-    vals.statsShowAuthors = !stNarrow || stTab === 'authors';
-    vals.statsTabBooksCls = stTab === 'books' ? 'on' : ''; vals.statsTabAuthorsCls = stTab === 'authors' ? 'on' : '';
-    vals.statsTabBooks = function () { self.setState({ statsTab: 'books' }); };
-    vals.statsTabAuthors = function () { self.setState({ statsTab: 'authors' }); };
-    // stats page
-    if (page === 'stats' && all.length) {
-      var sd = this.statsData();
-      var byBook = sd.byBook, byAuthor = sd.byAuthor;
-      var max = byBook.length ? byBook[0].in.length : 1;
-      vals.topBooks = byBook.map(function (b, i) {
-        return {
-          rank: String(i + 1).padStart(2, '0'), title: b.title, author: self.authorEl(b.author, true), count: b.in.length,
-          bar: { height: '100%', width: (b.in.length / max * 100) + '%', background: 'var(--accent)', borderRadius: 3 },
-          href: '/' + b.id, go: self._linkGo(function () { self.goBook(b.id); })
-        };
-      });
-      vals.topAuthors = byAuthor.map(function (entry, i) {
-        var name = entry[0], d = entry[1];
-        var aslug = self.authorSlug(name);
-        return {
-          rank: String(i + 1).padStart(2, '0'), name: name, count: d.count,
-          works: d.works.size + (d.works.size === 1 ? ' work' : ' works'),
-          href: '/' + aslug, go: self._linkGo(function () { self.goAuthor(aslug); })
-        };
-      });
-    } else { vals.topBooks = vals.topBooks || []; vals.topAuthors = vals.topAuthors || []; }
+    vals.statsBody = page === 'stats' && all.length ? this.statsBody() : null;
 
     // network page: mount the constellation canvas engine into the route host via a STABLE ref
     // (created once, reused every render) so React only fires it on real mount/unmount — not on
@@ -2610,7 +2685,10 @@
       else { this._loadExplorer(); vals.explorer = h('div', { className: 'bjx-loading' }, 'Opening the explorer…'); }
     } else vals.explorer = null;
     // an address we have nothing for
-    vals.pgMissing = !!this.state.ready && ((page === 'book' && !books[route.id]) || (page === 'author' && !!vals.a_none));
+    vals.pgMissing = !!this.state.ready && ((page === 'book' && !books[route.id]) || (page === 'author' && !!vals.a_none) ||
+      (page === 'compare' && !(books[route.a] && books[route.b])));
+    vals.pgCompare = page === 'compare' && !!this.state.ready && !vals.pgMissing;
+    vals.compare = vals.pgCompare ? this.comparePage(route.a, route.b) : null;
     vals.missing = vals.pgMissing ? this.missingPage() : null;
     if (vals.pgMissing) vals.pgBook = vals.pgBookNext = vals.pgAuthor = false;
 
@@ -2624,6 +2702,7 @@
         author: (vals.a_name || 'Author') + ': books, and the books they mention | BookJumpr',
         search: '“' + (route.q || '') + '” — Search — BookJumpr',
         stats: 'The most name-dropped books: which books are mentioned most in other books | BookJumpr',
+        compare: (vals.pgCompare ? books[route.a].title + ' or ' + books[route.b].title + '?' : 'Head to head') + ' Which is mentioned more | BookJumpr',
         network: 'The network of books mentioned in books — BookJumpr',
         about: 'About BookJumpr: how it maps the books mentioned inside other books',
         'new': "What's new on BookJumpr: the latest books and mentions added",
@@ -2635,7 +2714,7 @@
       document.title = this._arrival.path === location.pathname && page !== 'search' && this._arrival.title ? this._arrival.title : (titleMap[page] || titleMap.home);
       // keep the canonical URL in step with the address bar (the edge function sets it for the first page loaded)
       var can = document.querySelector('link[rel="canonical"]');
-      if (can && /^(home|book|author|authors|stats|about|network|new)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
+      if (can && /^(home|book|author|authors|stats|about|network|new|compare)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
     }
 
     return vals;

@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f5f0;--ink:#141414;--accent:#9c3d22;--card:#fdfcfa;--mut:rgba(20,20,20,.55);--inbound:#2f5590;
+:root{--cut:var(--paper);--paper:#f7f5f0;--ink:#141414;--accent:#9c3d22;--card:#fdfcfa;--mut:rgba(20,20,20,.55);--inbound:#2f5590;
   /* motion tokens — one vocabulary for every transition on the site */
   --ease-out:cubic-bezier(.2,.7,.2,1);--ease-in-out:cubic-bezier(.65,0,.35,1);
   --ease-spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1);
@@ -263,7 +263,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .bj-hdr{transition:transform .3s var(--ease-out);}
 .bj-hdr.hdr-hide{transform:translateY(-100%);}
 .hx-search input{width:100%;height:54px;border:1.5px solid var(--ink);border-radius:999px;padding:0 54px 0 24px;font-size:16px;background:var(--paper);color:var(--ink);font-family:inherit;box-sizing:border-box;box-shadow:0 4px 0 rgba(20,20,20,.9);transition:height .55s var(--ease-out),box-shadow .3s;-webkit-user-select:text;user-select:text;}
-.hx-shuf{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:999px;border:1.5px solid transparent;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:.55;color:var(--ink);transition:opacity .2s,border-color .2s,transform .4s var(--ease-spring);}
+.hx-shuf{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:999px;border:1.5px solid transparent;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:.85;color:var(--ink);transition:opacity .2s,border-color .2s,transform .4s var(--ease-spring);}
 .hx-shuf:hover{opacity:1;border-color:var(--ink);}
 .hx-shuf:active{transform:translateY(-50%) rotate(180deg);}
 .hx-sugg{position:absolute;top:calc(100% + 10px);left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.35);overflow:hidden;z-index:20;text-align:left;}
@@ -293,10 +293,12 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 
 .hx-nav{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;z-index:7;display:flex;gap:2px;padding:3px;background:rgba(253,252,250,.94);border:1.5px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 rgba(0,0,0,.6);}
 /* corner nav: icon pills that pop open to icon + label on hover / keyboard focus */
-.hx-nav button{height:38px;min-width:38px;padding:0 11px;border-radius:999px;border:none;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);opacity:.7;
+.hx-nav button{height:38px;min-width:38px;padding:0 11px;border-radius:999px;border:none;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);opacity:.9;
   font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
   transition:background .2s ease,color .2s ease,opacity .2s ease,transform .45s var(--ease-spring);}
 .hx-nav button svg{flex:none;}
+.hx-nav button{--cut:var(--card);}.hx-nav button:hover,.hx-nav button:focus-visible{--cut:var(--ink);}
+.ic{display:block;width:23px;height:23px;overflow:visible;}
 .hx-nav .lbl{display:inline-block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;margin-left:0;
   transition:max-width .5s var(--ease-spring),opacity .2s ease,margin .5s var(--ease-spring);}
 .hx-nav button:hover,.hx-nav button:focus-visible{opacity:1;background:var(--ink);color:var(--paper);transform:scale(1.06);outline:none;}
@@ -423,6 +425,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .trail button{flex:none;width:26px;padding:0;border:none;background:none;cursor:pointer;transition:transform .25s var(--ease-spring);}
 .trail button:hover{transform:translateY(-3px);}
 .trail button.cur{width:30px;}
+.trail .ic{flex:none;width:26px;height:26px;margin-right:9px;}
 .trail .hop{flex:none;width:26px;height:14px;}
 .trail .hop path{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-dasharray:2 2.6;opacity:.6;}
 
@@ -872,16 +875,55 @@ a.bjx-fcv{display:block;}
 /* stats: three compact tiles on one line; Books / Authors tabs on narrow screens */
 .st-h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(30px,5vw,46px);line-height:1.02;margin:0 0 6px;}
 .st-lede{font-size:15px;opacity:.7;max-width:540px;margin:0 0 22px;}
-.st-h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;margin:0 0 4px;}
-.st-cap{font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.6;margin-bottom:14px;}
+.st-cap{font-size:15px;opacity:.72;margin:0 0 6px;}
 .st-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:640px;margin-bottom:30px;}
 .st-tile{border:1.5px solid var(--ink);border-radius:14px;background:var(--card);padding:12px 16px;min-width:0;}
 .st-tile .n{font-family:'Instrument Serif',serif;font-size:30px;line-height:1;}
 .st-tile .l{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:6px;}
-.st-tabs{margin:0 0 14px;max-width:420px;position:static;box-shadow:0 2px 0 rgba(20,20,20,.9);}
-.st-tabs button{padding:7px 6px !important;}
-.st-tabs button{flex:1;border:none;background:none;border-radius:999px;padding:9px 6px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink);cursor:pointer;}
+.st-tabs{margin:0 0 18px;max-width:460px;position:static;}
+.st-tabs button{flex:1;min-height:44px;border:none;background:none;border-radius:999px;padding:0 6px;font:inherit;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer;}
 .st-tabs button.on{background:var(--ink);color:var(--paper);}
+.st-pod,.st-list,.cp-both,.cp-sug{list-style:none;margin:0;padding:0;}
+.st-pod{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,4vw,52px);padding:22px 0 28px;}
+.st-pod li{flex:0 1 134px;min-width:0;order:2;align-self:flex-start;}.st-pod .p1{flex-basis:178px;order:1;}.st-pod .p2{order:0;margin-top:70px;}.st-pod .p3{margin-top:70px;}
+.st-pod a{display:block;color:inherit;text-decoration:none;text-align:center;}
+.st-pod .cv{transition:translate .3s var(--ease-out);}.st-pod a:hover .cv,.cp-cv:hover .cv{translate:0 -8px;}
+.st-pod b{display:block;margin-top:14px;font-size:16px;line-height:1.2;}
+.st-page .by,.cp .by{display:block;font-size:14px;line-height:1.35;opacity:.68;}
+.st-pod .n{display:block;margin-top:6px;font-family:'Instrument Serif',serif;font-size:26px;line-height:1.1;}
+.st-list{border-top:1.5px solid var(--ink);}
+.st-list li{border-bottom:1px solid rgba(20,20,20,.15);}
+.st-list a{display:grid;grid-template-columns:30px 34px minmax(0,300px) minmax(0,1fr) 40px;align-items:center;gap:14px;min-height:68px;color:inherit;text-decoration:none;}
+.st-list a:hover b,.cp-both a:hover b{text-decoration:underline;text-underline-offset:3px;}
+.st-list .rk{opacity:.6;font-variant-numeric:tabular-nums;}
+.st-list .t b{display:block;font-size:16px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.st-list .by{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.st-list .bar{display:block;height:12px;}.st-list .bar i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0;}
+.st-list .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;}
+.st-more{display:block;margin:26px auto 0;min-height:48px;padding:0 26px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;}
+.st-more:hover{background:var(--ink);color:var(--paper);}
+/* head to head (P.comparePage) */
+.cp h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.02;margin:0 0 10px;text-align:center;text-wrap:balance;}
+.cp h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:27px;line-height:1.1;margin:52px 0 16px;text-align:center;text-wrap:balance;}
+.cp-v{margin:0 auto;font-size:17px;text-align:center;text-wrap:balance;}
+.cp-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(18px,8vw,90px);margin-top:32px;}
+.cp-side{position:relative;text-align:center;}.cp-cv{display:block;max-width:190px;margin:0 auto;}.cp-cv .cv{transition:translate .3s var(--ease-out);}
+.cp-n{font-family:'Instrument Serif',serif;font-size:64px;line-height:1;margin:18px 0 12px;}
+.cp-pick{position:relative;margin:0;}
+.cp-pick input{width:100%;height:48px;box-sizing:border-box;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);padding:0 18px;font:inherit;font-size:16px;color:var(--ink);-webkit-appearance:none;appearance:none;}
+.cp-sug{position:absolute;z-index:8;top:54px;left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 8px 22px rgba(20,20,20,.16);}
+.cp-sug button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;width:100%;min-height:52px;padding:8px 16px;border:none;border-bottom:1px solid rgba(20,20,20,.12);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;}
+.cp-sug button:hover,.cp-sug button:focus-visible{background:var(--cream);}
+.cp-sug button b{font-size:15px;line-height:1.2;}.cp-sug button span{font-size:13px;opacity:.68;grid-column:1;}.cp-sug button i{font-style:normal;font-size:14px;grid-area:1/2;}
+.cp-sug .none{padding:14px 16px;font-size:15px;}
+.cp-eras{width:100%;border-collapse:collapse;table-layout:fixed;}
+.cp-eras th{font-weight:400;font-size:15px;padding:7px 4px;}.cp-eras thead th{font-weight:700;vertical-align:bottom;}.cp-eras thead th:nth-child(1){text-align:right;}.cp-eras thead th:nth-child(3){text-align:left;}.cp-eras thead th:nth-child(2){width:104px;}
+.cp-eras td{padding:7px 0;}.cp-eras td span{display:flex;align-items:center;gap:10px;}.cp-eras td.s0 span{justify-content:flex-end;}.cp-eras td.s1 span{flex-direction:row-reverse;justify-content:flex-end;}
+.cp-eras i{display:block;height:18px;background:var(--accent);border-radius:4px 0 0 4px;transition:width .45s var(--ease-out);}.cp-eras .s1 i{background:var(--inbound);border-radius:0 4px 4px 0;}
+.cp .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.cp-both{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 26px;}
+.cp-both a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:center;min-height:66px;color:inherit;text-decoration:none;}
+.cp-both b{display:block;font-size:16px;line-height:1.25;}
 @media (max-width:639px){
   .st-page{padding-top:16px !important;}
   .st-h1{font-size:28px;margin-bottom:4px;}
@@ -890,7 +932,14 @@ a.bjx-fcv{display:block;}
   .st-tile{padding:9px 10px;border-radius:12px;}
   .st-tile .n{font-size:22px;}
   .st-tile .l{font-size:8px;letter-spacing:.06em;margin-top:4px;line-height:1.3;}
-  .st-tabs + div .st-h2{display:none;}   /* the tab already names the list */
+  .st-tabs button{flex:1 1 auto;font-size:14px;white-space:nowrap;}
+  .st-pod{gap:12px;padding:12px 0 20px;}.st-pod li{flex-basis:98px;}.st-pod .p1{flex-basis:126px;}.st-pod .p2,.st-pod .p3{margin-top:45px;}
+  .st-pod b{font-size:15px;margin-top:10px;}.st-page .st-pod .by{font-size:13px;}.st-pod .n{font-size:21px;}
+  .st-list a{grid-template-columns:24px 32px minmax(0,1fr) 34px;grid-template-rows:auto auto;gap:4px 11px;padding:9px 0;box-sizing:border-box;}
+  .st-list .rk,.st-list .c,.st-list .n{grid-row:1/3;}.st-list .rk{grid-column:1;}.st-list .c{grid-column:2;}.st-list .n{grid-column:4;}
+  .st-list .t{grid-area:1/3;}.st-list .bar{grid-area:2/3;height:8px;}.st-list .by{font-size:13px;}
+  .cp-cv{max-width:148px;}.cp-n{font-size:50px;}.cp h2{margin-top:40px;}
+  .cp-pick input{padding:0 14px;}.cp-side.s0 .cp-sug{right:auto;width:min(84vw,320px);}.cp-side.s1 .cp-sug{left:auto;width:min(84vw,320px);}
 }
 
 /* Map / Explorer switcher (only with ?net=) */
@@ -1083,6 +1132,14 @@ html,body{height:100%;}
 </script>
 </head>
 <body>
+<!-- Icons, 48 x 48: solid ink with cut-outs in --cut (the colour behind the button). Use: <svg class="ic"><use href="#i-map"></use></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-map" viewBox="0 0 48 48"><path d="M10 34 L20 12 L38 20 L32 38 Z M20 12 L32 38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="34" r="4.5" fill="currentColor"/><circle cx="20" cy="12" r="5.5" fill="currentColor"/><circle cx="38" cy="20" r="4" fill="currentColor"/><circle cx="32" cy="38" r="6" fill="currentColor"/><circle cx="32" cy="38" r="2.2" style="fill:var(--cut)"/></symbol>
+<symbol id="i-stats" viewBox="0 0 48 48"><rect x="5.0" y="26" width="8.6" height="12" rx="1" fill="currentColor"/><path d="M5.8 31 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="15.2" y="18" width="8.6" height="20" rx="1" fill="currentColor"/><path d="M16.0 23 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="25.4" y="11" width="8.6" height="27" rx="1" fill="currentColor"/><path d="M26.2 16 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="35.599999999999994" y="4" width="8.6" height="34" rx="1" fill="currentColor"/><path d="M36.4 9 h7" fill="none" style="stroke:var(--cut)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="40" width="44" height="3.2" rx="1.5" fill="currentColor"/></symbol>
+<symbol id="i-about" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="3" fill="currentColor"/><rect x="8" y="14" width="11" height="13" rx="1" style="fill:var(--cut)"/><circle cx="13.5" cy="18.6" r="2.6" fill="currentColor"/><path d="M9.500 26 A4 4 0 0 1 17.500 26 Z" fill="currentColor"/><path d="M24 17 H40 M24 23 H36 M8 33 H40" fill="none" style="stroke:var(--cut)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shuffle" viewBox="0 0 48 48"><g transform="rotate(-10 18 28)"><rect x="5" y="15" width="26" height="26" rx="5" fill="currentColor"/><circle cx="11.5" cy="21.5" r="2.4" style="fill:var(--cut)"/><circle cx="18" cy="28" r="2.4" style="fill:var(--cut)"/><circle cx="24.5" cy="34.5" r="2.4" style="fill:var(--cut)"/><circle cx="24.5" cy="21.5" r="2.4" style="fill:var(--cut)"/><circle cx="11.5" cy="34.5" r="2.4" style="fill:var(--cut)"/></g><g transform="rotate(16 36 13)"><rect x="28" y="5" width="16" height="16" rx="3.5" fill="currentColor"/><circle cx="32.5" cy="9.5" r="1.8" style="fill:var(--cut)"/><circle cx="39.5" cy="16.5" r="1.8" style="fill:var(--cut)"/></g></symbol>
+<symbol id="i-trail" viewBox="0 0 48 48"><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(7 33) rotate(48) scale(0.62 .62)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(17 42) rotate(48) scale(-0.62 .62)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(19 21) rotate(48) scale(0.62 .62)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(29 30) rotate(48) scale(-0.62 .62)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(31 9) rotate(48) scale(0.62 .62)"/><path d="M-5 -10 C-5 -16 5 -16 5 -9 C5 -4 3 -1 3 2 H-3 C-3 -2 -5 -5 -5 -10 Z M-3 5 H3 V8 Q0 12 -3 8 Z" fill="currentColor" transform="translate(41 18) rotate(48) scale(-0.62 .62)"/></symbol>
+</defs></svg>
 <div id="app">
 <!-- seo:start — generated by tools/build-seo.mjs; hidden once the app runs -->
 <div class="bj-seo">
@@ -1184,13 +1241,13 @@ html,body{height:100%;}
       <sc-if value="{{ navIcons }}" hint-placeholder-val="{{ false }}">
         <div style="display:flex;gap:2px;">
           <button onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ hdrNavBtnNetwork }}" style-hover="opacity:1;color:var(--accent);">
-            <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="3" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="8" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="13" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><line x1="4.2" y1="10.4" x2="6.9" y2="5.7" stroke="currentColor" stroke-width="1.5"></line><line x1="9.5" y1="5.4" x2="11.7" y2="9.6" stroke="currentColor" stroke-width="1.5"></line></svg>
+            <svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg>
           </button>
           <button onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ hdrNavBtnStats }}" style-hover="opacity:1;color:var(--accent);">
-            <svg width="15" height="15" viewBox="0 0 16 16"><rect x="2" y="9" width="3" height="5" fill="currentColor"></rect><rect x="6.5" y="5" width="3" height="9" fill="currentColor"></rect><rect x="11" y="2" width="3" height="12" fill="currentColor"></rect></svg>
+            <svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg>
           </button>
           <button onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ hdrNavBtnAbout }}" style-hover="opacity:1;color:var(--accent);">
-            <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle><text x="8" y="11" text-anchor="middle" font-size="8.5" font-family="Helvetica, Arial, sans-serif" font-weight="bold" fill="currentColor">?</text></svg>
+            <svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg>
           </button>
         </div>
       </sc-if>
@@ -1256,7 +1313,7 @@ html,body{height:100%;}
             <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:30px;">
               <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);">Rabbit holes to fall into</span>
               <button onClick="{{ shuffleChips }}" title="Shuffle suggestions" style="{{ shuffleBtn }}" style-hover="opacity:1;border-color:var(--ink);">
-                <svg width="14" height="14" viewBox="0 0 16 16"><path d="M1.5 4.5 H5 L11 11.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><path d="M1.5 11.5 H5 L11 4.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><polygon points="12.4,2.4 16,4.5 12.4,6.6" fill="currentColor"></polygon><polygon points="12.4,9.4 16,11.5 12.4,13.6" fill="currentColor"></polygon></svg>
+                <svg class="ic" aria-hidden="true"><use href="#i-shuffle"></use></svg>
               </button>
             </div>
           </sc-if>
@@ -1266,19 +1323,19 @@ html,body{height:100%;}
             </sc-for>
             <sc-if value="{{ isMobile }}">
               <button onClick="{{ shuffleChips }}" title="Shuffle suggestions" style="{{ shuffleBtn }}" style-hover="opacity:1;border-color:var(--ink);">
-                <svg width="14" height="14" viewBox="0 0 16 16"><path d="M1.5 4.5 H5 L11 11.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><path d="M1.5 11.5 H5 L11 4.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><polygon points="12.4,2.4 16,4.5 12.4,6.6" fill="currentColor"></polygon><polygon points="12.4,9.4 16,11.5 12.4,13.6" fill="currentColor"></polygon></svg>
+                <svg class="ic" aria-hidden="true"><use href="#i-shuffle"></use></svg>
               </button>
             </sc-if>
           </div>
           <div style="{{ homeIconsRow }}">
             <button onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
-              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="3" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="8" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="13" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><line x1="4.2" y1="10.4" x2="6.9" y2="5.7" stroke="currentColor" stroke-width="1.5"></line><line x1="9.5" y1="5.4" x2="11.7" y2="9.6" stroke="currentColor" stroke-width="1.5"></line></svg>
+              <svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg>
             </button>
             <button onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
-              <svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="9" width="3" height="5" fill="currentColor"></rect><rect x="6.5" y="5" width="3" height="9" fill="currentColor"></rect><rect x="11" y="2" width="3" height="12" fill="currentColor"></rect></svg>
+              <svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg>
             </button>
             <button onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
-              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle><text x="8" y="11" text-anchor="middle" font-size="8.5" font-family="Helvetica, Arial, sans-serif" font-weight="bold" fill="currentColor">?</text></svg>
+              <svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg>
             </button>
           </div>
         </div>
@@ -1322,7 +1379,7 @@ html,body{height:100%;}
               <div class="hx-search">
                 <input value="{{ q }}" onChange="{{ onQ }}" onKeyDown="{{ onKey }}" onFocus="{{ onFocusHx }}" onBlur="{{ onBlurHx }}" placeholder="{{ homePlaceholder }}" aria-label="Search a book"></input>
                 <button class="hx-shuf" onClick="{{ shuffleChips }}" title="Shuffle the shelves" aria-label="Shuffle the shelves">
-                  <svg width="16" height="16" viewBox="0 0 16 16"><path d="M1.5 4.5 H5 L11 11.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><path d="M1.5 11.5 H5 L11 4.5 H13" fill="none" stroke="currentColor" stroke-width="1.6"></path><polygon points="12.4,2.4 16,4.5 12.4,6.6" fill="currentColor"></polygon><polygon points="12.4,9.4 16,11.5 12.4,13.6" fill="currentColor"></polygon></svg>
+                  <svg class="ic" aria-hidden="true"><use href="#i-shuffle"></use></svg>
                 </button>
                 <sc-if value="{{ showHomeSuggest }}" hint-placeholder-val="{{ false }}">
                   <div class="hx-sugg sg-pop" data-hx-sugg="1">
@@ -1345,9 +1402,9 @@ html,body{height:100%;}
         </div>
       </div>
       <div class="hx-nav">
-        <button onClick="{{ goNetwork }}" aria-label="Network"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="3" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="8" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="13" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle><line x1="4.2" y1="10.4" x2="6.9" y2="5.7" stroke="currentColor" stroke-width="1.5"></line><line x1="9.5" y1="5.4" x2="11.7" y2="9.6" stroke="currentColor" stroke-width="1.5"></line></svg><span class="lbl">Network</span></button>
-        <button onClick="{{ goStats }}" aria-label="Stats"><svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="9" width="3" height="5" fill="currentColor"></rect><rect x="6.5" y="5" width="3" height="9" fill="currentColor"></rect><rect x="11" y="2" width="3" height="12" fill="currentColor"></rect></svg><span class="lbl">Stats</span></button>
-        <button onClick="{{ goAbout }}" aria-label="About"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle><text x="8" y="11" text-anchor="middle" font-size="8.5" font-family="Helvetica, Arial, sans-serif" font-weight="bold" fill="currentColor">?</text></svg><span class="lbl">About</span></button>
+        <button onClick="{{ goNetwork }}" aria-label="Network"><svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg><span class="lbl">Network</span></button>
+        <button onClick="{{ goStats }}" aria-label="Stats"><svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg><span class="lbl">Stats</span></button>
+        <button onClick="{{ goAbout }}" aria-label="About"><svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg><span class="lbl">About</span></button>
       </div>
       <div class="hx-hint"><i></i>{{ hxHint }}</div>
       <sc-if value="{{ hxShowSwitch }}" hint-placeholder-val="{{ false }}">
@@ -1536,52 +1593,11 @@ html,body{height:100%;}
           <div class="l">mentions logged</div>
         </div>
       </div>
-      <sc-if value="{{ statsTabs }}" hint-placeholder-val="{{ false }}">
-        <div class="bkn-tabs st-tabs" role="tablist">
-          <button role="tab" onClick="{{ statsTabBooks }}" class="{{ statsTabBooksCls }}">Books</button>
-          <button role="tab" onClick="{{ statsTabAuthors }}" class="{{ statsTabAuthorsCls }}">Authors</button>
-        </div>
-      </sc-if>
-      <div style="{{ statsCols }}">
-        <sc-if value="{{ statsShowBooks }}" hint-placeholder-val="{{ true }}">
-        <div>
-          <h2 class="st-h2">Most mentioned books</h2>
-          <div class="st-cap">by number of books that mention them</div>
-          <div style="border-top:1.5px solid var(--ink);">
-            <sc-for list="{{ topBooks }}" as="tb" hint-placeholder-count="8">
-              <a href="{{ tb.href }}" onClick="{{ tb.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
-                <div style="display:flex;align-items:baseline;gap:12px;">
-                  <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;">{{ tb.rank }}</span>
-                  <span style="{{ statTitle }}">{{ tb.title }}</span>
-                  <span style="{{ statCapBook }}">{{ tb.author }}</span>
-                  <span style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:12px;">&times;{{ tb.count }}</span>
-                </div>
-                <div style="height:6px;background:rgba(20,20,20,.08);border-radius:3px;margin:8px 0 0 34px;overflow:hidden;">
-                  <div data-statbar style="{{ tb.bar }}"></div>
-                </div>
-              </a>
-            </sc-for>
-          </div>
-        </div>
-        </sc-if>
-        <sc-if value="{{ statsShowAuthors }}" hint-placeholder-val="{{ true }}">
-        <div>
-          <h2 class="st-h2">Most mentioned authors</h2>
-          <div class="st-cap">by total mentions of their works</div>
-          <div style="border-top:1.5px solid var(--ink);">
-            <sc-for list="{{ topAuthors }}" as="ta" hint-placeholder-count="8">
-              <a href="{{ ta.href }}" onClick="{{ ta.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
-                <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;">{{ ta.rank }}</span>
-                <span style="{{ statTitle }}">{{ ta.name }}</span>
-                <span style="{{ statCapWorks }}">{{ ta.works }}</span>
-                <span style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:12px;">&times;{{ ta.count }}</span>
-              </a>
-            </sc-for>
-          </div>
-        </div>
-        </sc-if>
-      </div>
+      {{ statsBody }}
     </div>
+  </sc-if>
+  <sc-if value="{{ pgCompare }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Head to head" style="max-width:900px;margin:0 auto;{{ pagePad }}">{{ compare }}</div>
   </sc-if>
 
   <sc-if value="{{ pgMissing }}" hint-placeholder-val="{{ false }}">
