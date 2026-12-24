@@ -25,7 +25,7 @@ export const SITE = 'https://bookjumpr.com';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const jsonLd = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
-const yearLabel = (y) => (!y ? '' : y < 0 ? 'c. ' + -y + ' BC' : String(y));
+const yearLabel = (y) => (!y ? '' : y < 0 ? 'c. ' + -y + ' BC' : y < 1000 ? 'c. AD ' + y : String(y));
 const known = (a) => !!a && a !== 'Anonymous';
 const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many);
 // "A, B and C" / "A, B, C and 4 more"

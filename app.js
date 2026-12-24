@@ -690,7 +690,7 @@
     this._covers = {};
   };
 
-  P.yearLabel = function (y) { if (!y) return ''; return y < 0 ? 'c. ' + (-y) + ' BC' : String(y); };
+  P.yearLabel = function (y) { if (!y) return ''; return y < 0 ? 'c. ' + (-y) + ' BC' : y < 1000 ? 'c. AD ' + y : String(y); };
 
   // ---------- genre system ----------
   P.GEN3 = [
@@ -1034,7 +1034,7 @@
       + ';--tx:' + -(H % 300) + 'px ' + -((H >>> 9) % 300) + 'px;--rub:' + -((H >>> 5) % 640) + 'cqi';
     var y = b.year || 0;
     html = '<div class="cv' + (named >= 5 ? ' w1' : '') + (named >= 50 ? ' w2 w3' : named >= 20 ? ' w2' : '') + '" style="' + style + '"><div class="cv-in">'
-      + '<div class="cv-b cv-top"><span class="cv-ov' + (y < 0 ? ' bc' : '') + '">' + (y ? (y < 0 ? -y + ' BC' : y)
+      + '<div class="cv-b cv-top"><span class="cv-ov' + (y && y < 1000 ? ' bc' : '') + '">' + (y ? (y < 0 ? -y + ' BC' : y < 1000 ? 'AD ' + y : y)
         : '<svg viewBox="0 -4 60 32" aria-hidden="true"><path d="M4 24Q28-14 48 14" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4 6" stroke-linecap="round"/><circle cx="4" cy="24" r="4.500" fill="currentColor"/><rect x="42" y="6" width="12" height="17" fill="none" stroke="currentColor" stroke-width="3.600" transform="rotate(28 48 14)"/></svg>')
       + '</span></div><div class="cv-m">' + html + '</div><div class="cv-b cv-bot"></div>'
       + '<i class="cv-mk">' + this.mark2(g.name === 'MISC' ? 'book' : g.mark, 0, 'currentColor', 'var(--hole)') + '</i></div></div>';
@@ -1835,7 +1835,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=32'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=33'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1876,7 +1876,7 @@
     return this._grOn;
   };
   P._mapSrcs = function () {
-    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=2']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=1']);
+    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=3']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=2']);
     return (window.BJAtlas ? [] : ['atlas.js?v=14']).concat(window.BookJumprStars ? [] : ['stars-data.js?v=4'], !this._vLab() || window.BookJumprLayouts ? [] : ['layouts-data.js?v=9']);
   };
   P._xMapReady = function () { return this._graphOn() ? !!(window.BJGraph && window.BookJumprGraph) : !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
@@ -1900,15 +1900,15 @@
     if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=32'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=33'], function () { self.forceUpdate(); self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=4', 'explorer.js?v=32'] : ['network-regions.js?v=2', 'explorer.js?v=32'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=4', 'explorer.js?v=33'] : ['network-regions.js?v=2', 'explorer.js?v=33'];
     if (this._vLab()) srcs.push('layouts-data.js?v=9');
-    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=32']);
+    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=33']);
     if (!srcs.length) return;
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };

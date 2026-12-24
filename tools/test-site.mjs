@@ -44,6 +44,16 @@ for (const p of ['/network', '/network/haruki-murakami/norwegian-wood', '/networ
 }
 {
   // the network page: six shapes of one graph
+  const fresh = await browser.newContext({ viewport: { width: 1440, height: 900 } }), first = await fresh.newPage(); await first.goto(BASE + '/network'); await first.waitForSelector('.gr-cap.demo');
+  ok(/Red lines go to the \d+ books/.test(await first.locator('.gr-cap').innerText()) && (await first.evaluate(() => window.__stars.H)) > 50 && path(first) === '/network', 'a first visit opens with one book lit and says what the lines mean');
+  await first.getByText('Look around').click(); await first.waitForTimeout(300); const calm = await first.evaluate(() => window.__stars.H);
+  await first.locator('.gr-luck').click(); await first.waitForTimeout(700); const r1 = path(first); await first.locator('.gr-luck').click(); await first.waitForTimeout(700);
+  ok(calm === 0 && r1 !== '/network' && path(first) !== r1, `"Surprise me" shows a book, then a different one: ${r1.slice(9)}, ${path(first).slice(9)}`);
+  const v0 = await first.evaluate(() => { const v = window.__stars.v; return [v.k, v.x]; }); await first.mouse.move(600, 500); await first.locator('.gr-shapes button').nth(1).click(); await first.waitForTimeout(1900);
+  const k0 = await first.evaluate(() => window.__stars.v.k); await first.mouse.move(600, 500); await first.mouse.wheel(0, 90); await first.waitForTimeout(150); const k1 = await first.evaluate(() => window.__stars.v.k); await first.keyboard.down('Control'); await first.mouse.wheel(0, -90); await first.keyboard.up('Control'); await first.waitForTimeout(150);
+  ok(v0.length === 2 && k0 === k1 && (await first.evaluate(() => window.__stars.v.k)) > k1, 'scrolling moves the graph and Ctrl + scroll zooms, in every shape');
+  await first.reload(); await first.goto(BASE + '/network'); await first.waitForSelector('.gr-over'); await first.waitForTimeout(1500);
+  ok((await first.locator('.gr-cap.demo').count()) === 0, 'the welcome shows once'); await fresh.close();
   const page = await open('/network'); await page.waitForSelector('.gr-over'); await page.waitForTimeout(800); await mark(page);
   const G = (f, a) => page.evaluate(new Function('a', 'var g = window.__stars; return (' + f + ')(g, a);'), a), tab = async (i) => { await page.locator('.gr-shapes button').nth(i).click(); await page.waitForTimeout(1900); };
   ok((await G('(g) => g.N')) === (await page.evaluate(() => Object.keys(window.BookJumprData.NODES).length)), 'network: every book is on the graph');
