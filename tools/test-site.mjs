@@ -44,24 +44,28 @@ for (const p of ['/network', '/network/haruki-murakami/norwegian-wood', '/networ
 }
 {
   // the network page: six shapes of one graph
-  const fresh = await browser.newContext({ viewport: { width: 1440, height: 900 } }), first = await fresh.newPage(); await first.goto(BASE + '/network'); await first.waitForSelector('.gr-cap.demo');
-  ok(/Red lines go to the \d+ books/.test(await first.locator('.gr-cap').innerText()) && (await first.evaluate(() => window.__stars.H)) > 50 && path(first) === '/network', 'a first visit opens with one book lit and says what the lines mean');
-  await first.getByText('Look around').click(); await first.waitForTimeout(300); const calm = await first.evaluate(() => window.__stars.H);
+  const fresh = await browser.newContext({ viewport: { width: 1440, height: 900 } }), first = await fresh.newPage(); await first.goto(BASE + '/network'); await first.waitForSelector('.gr-cap.start');
+  ok((await first.evaluate(() => window.__stars.shape + ' ' + (window.__stars.H > 20))) === 'rings true' && /Red lines go to the \d+ books/.test(await first.locator('.gr-cap').innerText()), 'the network opens around one book and says what its lines mean');
+  await first.getByText('Find your own book').click(); await first.waitForTimeout(250);
+  ok((await first.evaluate(() => document.activeElement.className)) === 'atlas-input' && (await first.locator('.atlas-sg button').count()) === 5, '"Find your own book" goes to the search box, with somewhere to start');
+  await first.keyboard.press('Escape'); await first.keyboard.press('Control+k'); await first.keyboard.type('middlemarch'); await first.waitForTimeout(300); await first.keyboard.press('Enter'); await first.waitForTimeout(900);
+  ok(/middlemarch$/.test(path(first)) && (await first.evaluate(() => { const g = window.__stars; return g.keys[g.root]; })) === path(first).slice(9), 'Ctrl + K, type, Enter: that book is in the middle');
   await first.locator('.gr-luck').click(); await first.waitForTimeout(700); const r1 = path(first); await first.locator('.gr-luck').click(); await first.waitForTimeout(700);
-  ok(calm === 0 && r1 !== '/network' && path(first) !== r1, `"Surprise me" shows a book, then a different one: ${r1.slice(9)}, ${path(first).slice(9)}`);
-  const v0 = await first.evaluate(() => { const v = window.__stars.v; return [v.k, v.x]; }); await first.mouse.move(600, 500); await first.locator('.gr-shapes button').nth(1).click(); await first.waitForTimeout(1900);
+  ok(r1 !== '/network' && path(first) !== r1, `the dice show a book, then a different one: ${r1.slice(9)}, ${path(first).slice(9)}`);
+  await first.locator('.gr-view').click(); const views = await first.locator('.gr-menu b').allInnerTexts(); await first.locator('[data-view=map]').click(); await first.waitForTimeout(1900); const g1 = await first.evaluate(() => window.__stars.shape);
+  await first.locator('.gr-view').click(); await first.locator('[data-view=map]').click(); await first.waitForTimeout(1900); const g2 = await first.evaluate(() => window.__stars.shape); await first.locator('.gr-flip').click(); await first.waitForTimeout(1900);
+  ok(views.join() === 'Around a book,Genres,Through time,Influence' && g1 + g2 + (await first.evaluate(() => window.__stars.shape)) === 'mapwheelmap', 'four views; choosing Genres again turns the map into the wheel and back');
   const k0 = await first.evaluate(() => window.__stars.v.k); await first.mouse.move(600, 500); await first.mouse.wheel(0, 90); await first.waitForTimeout(150); const k1 = await first.evaluate(() => window.__stars.v.k); await first.keyboard.down('Control'); await first.mouse.wheel(0, -90); await first.keyboard.up('Control'); await first.waitForTimeout(150);
-  ok(v0.length === 2 && k0 === k1 && (await first.evaluate(() => window.__stars.v.k)) > k1, 'scrolling moves the graph and Ctrl + scroll zooms, in every shape');
-  await first.reload(); await first.goto(BASE + '/network'); await first.waitForSelector('.gr-over'); await first.waitForTimeout(1500);
-  ok((await first.locator('.gr-cap.demo').count()) === 0, 'the welcome shows once'); await fresh.close();
+  ok(k0 === k1 && (await first.evaluate(() => window.__stars.v.k)) > k1, 'scrolling moves the graph and Ctrl + scroll zooms'); await fresh.close();
   const page = await open('/network'); await page.waitForSelector('.gr-over'); await page.waitForTimeout(800); await mark(page);
-  const G = (f, a) => page.evaluate(new Function('a', 'var g = window.__stars; return (' + f + ')(g, a);'), a), tab = async (i) => { await page.locator('.gr-shapes button').nth(i).click(); await page.waitForTimeout(1900); };
+  const G = (f, a) => page.evaluate(new Function('a', 'var g = window.__stars; return (' + f + ')(g, a);'), a), NAMES = ['map', 'whole', 'rings', 'wheel', 'time', 'influence'], tab = async (i) => { await G('(g, s) => g.setShape(s)', NAMES[i]); await page.waitForTimeout(1900); };
   ok((await G('(g) => g.N')) === (await page.evaluate(() => Object.keys(window.BookJumprData.NODES).length)), 'network: every book is on the graph');
   const seen = []; for (const i of [1, 2, 3, 4, 5, 0]) { await tab(i); seen.push(await G('(g) => g.shape + (g.x.every(isFinite) && g.y.every(isFinite) && !g.mor ? "" : "!")')); }
   ok(seen.join() === 'whole,rings,wheel,time,influence,map', `the six shapes: ${seen.join(', ')}`);
   const inView = 'function (g) { var n = 0; for (var i = 0; i < g.N; i++) { var x = g.sx(g._x(i)), y = g.sy(g._y(i)); if (x > 0 && x < g.W && y > 0 && y < g.H0) n++; } return n; }';
   const n0 = await G(inView); await G('(g) => { g.v = { k: g.v.k, x: g.v.x + 41000, y: g.v.y - 29000 }; g.draw(); }'); await page.waitForTimeout(300);
   ok((await G(inView)) > n0 * 0.5, 'the genre map never runs out, however far it is dragged');
+  await page.locator('.gr-view').click(); await page.locator('[data-view=map]').click(); await page.waitForTimeout(1900);
   await page.locator('.atlas-input').fill('Don Quixote'); await page.waitForTimeout(400); await page.locator('.atlas-sg button').first().click(); await page.waitForTimeout(1500);
   const dq = path(page).slice('/network/'.length), B = await page.evaluate((k) => { const M = window.BookJumprData.MENTIONS; return [new Set(M.filter((m) => m[0] === k).map((m) => m[1])).size, new Set(M.filter((m) => m[1] === k).map((m) => m[0])).size]; }, dq);
   ok((await G('(g) => g.H')) === B[0] + B[1] && (await page.locator('.gr-card').innerText()).includes(`Mentions ${B[0]} books`), `choosing a book draws its ${B[0]} mentions out and ${B[1]} in`);

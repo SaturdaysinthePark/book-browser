@@ -850,26 +850,47 @@ a.bjx-fcv{display:block;}
 .gr-tip .g i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;}
 .gr-tip .o,.gr-list.out h4{color:#a83a1c;}.gr-tip .n,.gr-list.in h4{color:#29549e;}
 .gr.dark .gr-tip .o,.gr.dark .gr-list.out h4,.gr.dark .gr-card li>i.o{color:#fa9e6b;}.gr.dark .gr-tip .n,.gr.dark .gr-list.in h4,.gr.dark .gr-card li>i.n{color:#99c2ff;}
-.gr .bjx-fbar{right:auto;width:270px;}
-.gr .atlas-q{min-width:0;}
-.gr .atlas-input{color:var(--ink);background:var(--card);}
-.gr-shapes{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:6;display:flex;gap:2px;padding:3px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);}
-.gr-shapes button{border:0;background:none;border-radius:999px;height:40px;padding:0 14px;font:14.5px Cabin,sans-serif;color:var(--ink);cursor:pointer;white-space:nowrap;}
-.gr-shapes button:hover{background:rgba(128,120,100,.16);}
-.gr-shapes button.on{background:var(--ink);color:var(--paper);}
+/* one bar: find a book, or let the dice pick; then how to look at it */
+.gr.bjx-full .gr-bar.bjx-fbar{z-index:9;}
+.gr-bar.bjx-fbar{left:50%;right:auto;top:16px;transform:translateX(-50%);z-index:9;width:min(680px,calc(100% - 32px));box-sizing:border-box;flex-wrap:nowrap;gap:0;height:54px;padding:4px;background:var(--card);border:1.5px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);}
+.gr-bar .atlas-q,.bjx-fbar.gr-bar .atlas-q{position:static;flex:1;min-width:0;max-width:none;width:auto;display:flex;align-items:center;}
+.gr .vi{width:22px;height:22px;flex:none;}
+.gr-bar .atlas-q>.vi{margin:0 0 0 14px;}
+.gr-bar .atlas-input{flex:1;min-width:0;height:44px;border:0;box-shadow:none;background:none;color:var(--ink);padding:0 10px;font:17px Cabin,sans-serif;outline:none;}
+.gr-bar .atlas-input:focus,.gr-bar .atlas-input:focus-visible{box-shadow:none;outline:none;border:0;}
+.gr-bar .atlas-input::placeholder{color:var(--mut);}
+.gr-bar:focus-within{box-shadow:0 3px 0 var(--ink),0 0 0 4px rgba(196,104,46,.28);}
+.gr-bar kbd{flex:none;font:13px Cabin,sans-serif;color:var(--mut);border:1px solid currentColor;border-radius:6px;padding:3px 7px;margin-right:10px;opacity:.8;}
+.gr-bar .atlas-input:focus+kbd{display:none;}
+.gr-bar .atlas-sg{top:calc(100% + 9px);z-index:12;}
+.gr-try{padding:12px 16px 8px;font:14px Cabin,sans-serif;color:var(--mut);}
+.gr-bar .sg-pop .a,.gr-bar .sg-pop .s{font:13.5px Cabin,sans-serif;letter-spacing:0;text-transform:none;}.gr-bar .sg-pop .s{margin-left:auto;}
+.gr-luck,.gr-flip,.gr-view{flex:none;display:flex;align-items:center;justify-content:center;gap:9px;height:44px;border:0;border-radius:999px;background:none;color:var(--ink);font:15.5px Cabin,sans-serif;cursor:pointer;}
+.gr-luck,.gr-flip{width:44px;}
+.gr-luck .ic{width:27px;height:27px;transition:transform .35s cubic-bezier(.3,1.5,.5,1);}
+.gr-view{padding:0 15px 0 13px;margin-left:4px;background:var(--ink);color:var(--paper);white-space:nowrap;}
+.gr-view i{width:7px;height:7px;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s ease;}
+.gr-view.open i{transform:translateY(2px) rotate(225deg);}
+.gr-flip{margin-left:4px;}
+@media (hover:hover){.gr-luck:hover,.gr-flip:hover{background:rgba(128,120,100,.18);}.gr-luck:hover .ic{transform:rotate(-24deg);}}
+.gr-shut{position:absolute;inset:0;z-index:8;}
+.gr-menu{position:absolute;right:0;top:calc(100% + 9px);width:min(370px,100%);box-sizing:border-box;padding:6px;background:var(--card);border:1.5px solid var(--ink);border-radius:18px;box-shadow:0 18px 40px rgba(20,20,20,.18);animation:grIn .18s ease-out;}
+.gr-menu button{display:flex;align-items:center;gap:14px;width:100%;padding:10px 13px;border:0;border-radius:13px;background:none;color:var(--ink);text-align:left;cursor:pointer;}
+.gr-menu .vi{width:30px;height:30px;}
+.gr-menu b{display:block;font:400 21px/1.1 'Instrument Serif',serif;}.gr-menu small{display:block;font:14px/1.3 Cabin,sans-serif;opacity:.75;margin-top:2px;}
+.gr-menu button.on{background:var(--ink);color:var(--paper);}
+.gr-menu button:not(.on):hover,.gr-menu button:not(.on):focus-visible{background:rgba(128,120,100,.16);}
 .gr-cap{position:absolute;left:16px;bottom:16px;z-index:4;max-width:270px;padding:8px 12px;border-radius:12px;background:var(--pn);pointer-events:none;}
 .gr-cap h2{font:400 24px/1.05 'Instrument Serif',serif;margin:0 0 4px;}
 .gr-cap p{font:14px/1.4 Cabin,sans-serif;margin:0;color:var(--ink);opacity:.82;}
 .gr-tools{position:absolute;right:16px;bottom:16px;z-index:5;display:flex;flex-direction:column;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);overflow:hidden;transition:right .25s ease;}
 .gr-tools button{border:0;background:none;width:42px;height:42px;font:15px Cabin,sans-serif;color:var(--ink);cursor:pointer;}
 .gr-tools button:hover{background:rgba(128,120,100,.16);}
-.gr-cap.demo{pointer-events:auto;background:var(--card);border:1.5px solid var(--ink);max-width:310px;padding:14px 16px;animation:grIn .3s ease-out;}
-.gr-cap.demo .gr-acts{margin:12px 0 0;}
+.gr-cap.start{pointer-events:auto;background:var(--card);border:1.5px solid var(--ink);max-width:320px;padding:14px 16px;border-radius:16px;}
+.gr-cap.start h2{font-size:28px;}.gr-cap.start .gr-acts{margin:12px 0 0;}
 .gr-cap b.o{color:#a83a1c;}.gr-cap b.n{color:#29549e;}.gr.dark .gr-cap b.o{color:#fa9e6b;}.gr.dark .gr-cap b.n{color:#99c2ff;}
 .gr-cap .how{margin-top:6px;font-size:13px;opacity:.65;}
-.gr-luck{position:absolute;left:16px;top:70px;z-index:6;display:flex;align-items:center;gap:7px;height:42px;padding:0 16px 0 11px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);font:14.5px Cabin,sans-serif;cursor:pointer;}
-.gr-luck .ic{width:24px;height:24px;transition:transform .35s cubic-bezier(.3,1.5,.5,1);}
-.gr-luck:hover{background:var(--ink);color:var(--paper);}.gr-luck:hover .ic{transform:rotate(-24deg);}
+.gr-syn{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:12px !important;}
 .gr-card{position:absolute;right:16px;top:14px;z-index:8;width:308px;max-height:calc(100% - 28px);box-sizing:border-box;overflow:auto;background:var(--card);color:var(--ink);border:1.5px solid var(--ink);border-radius:14px;padding:16px;animation:grIn .25s ease-out;}
 @keyframes grIn{from{opacity:0;transform:translateY(8px);}}
 .gr .gr-x{top:8px;right:8px;box-shadow:none;z-index:2;background:var(--card);color:var(--ink);border-color:transparent;}
@@ -891,25 +912,23 @@ a.bjx-fcv{display:block;}
 .gr-card ol{list-style:none;margin:8px 0 0;padding:0;}
 .gr-card li>i{display:block;font:600 13px Cabin,sans-serif;margin:2px 0 2px 40px;}.gr-card li>i.o{color:#a83a1c;}.gr-card li>i.n{color:#29549e;}
 @media (min-width:760px){.gr.has-card .gr-tools{right:340px;}}
-@media (min-width:760px) and (max-width:1239px){.gr-luck{top:14px;left:300px;}.gr-shapes{top:68px;left:16px;transform:none;}}
-@media (min-width:1240px){.gr.has-card .gr-shapes{left:calc(50% - 20px);}}
+@media (min-width:760px){.gr.has-card .gr-bar{left:calc((100% - 324px)/2);width:min(680px,calc(100% - 356px));}}
 @media (max-width:759px){
-  .gr .bjx-fbar{left:12px;right:116px;top:10px;width:auto;}
-  .gr-luck{top:10px;left:auto;right:64px;width:44px;height:44px;padding:0;justify-content:center;}.gr-luck span{display:none;}
-  .gr-shapes{top:62px;left:0;right:0;transform:none;border-radius:0;border:0;background:none;padding:0 12px;gap:6px;overflow-x:auto;scrollbar-width:none;}
-  .gr-shapes::-webkit-scrollbar{display:none;}
-  .gr-shapes button{flex:none;height:40px;border:1.5px solid var(--ink);background:var(--card);padding:0 14px;}
+  .gr-bar.bjx-fbar{top:10px;width:calc(100% - 20px);height:52px;padding:3px;}
+  .gr-bar kbd{display:none;}.gr-bar .atlas-q>.vi{margin-left:11px;}.gr-bar .atlas-input{padding:0 6px;font-size:16px;}
+  .gr-luck,.gr-flip{width:42px;}.gr-view{padding:0 12px 0 10px;gap:7px;margin-left:2px;font-size:15px;}
   .gr-cap{left:0;right:0;bottom:0;max-width:none;border-radius:0;padding:8px 14px calc(12px + env(safe-area-inset-bottom));}
-  .gr-cap.demo{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:none;border-radius:14px;padding:13px 15px;}
-  .gr-cap h2{font-size:21px;}.gr-cap p{font-size:13.5px;}
-  .gr-tools{top:10px;right:12px;bottom:auto;border-radius:999px;}.gr-tools .z,.gr-tools button:last-child{display:none;}.gr-tools button{width:44px;height:41px;}
+  .gr-cap.start{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:none;border-radius:14px;padding:12px 14px;}
+  .gr-cap h2{font-size:21px;}.gr-cap.start h2{font-size:24px;}.gr-cap p{font-size:14px;}
+  .gr-tools{top:74px;right:10px;bottom:auto;opacity:0;pointer-events:none;transition:opacity .2s ease;}.gr-map.moved~.gr-tools{opacity:1;pointer-events:auto;}
+  .gr-tools .z,.gr-tools button:last-child{display:none;}.gr-tools button{width:44px;height:44px;}
   .gr-card{left:10px;right:10px;top:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;max-height:46%;padding:12px 14px;}
   .gr-card h3{font-size:21px;}.gr-hd .cv{width:44px;}
   .gr-both{display:flex;gap:16px;flex-wrap:wrap;}.gr-both h4{margin:8px 0 0;}
   .gr-acts{flex-wrap:nowrap;margin:10px 0 0;}.gr-acts .pill{padding:10px 11px;font-size:13px;flex:1;text-align:center;white-space:nowrap;}
 }
-@media (hover:none){.gr-acts .pill:not(.solid):not(.on):hover,.gr-luck:hover{background:var(--card);color:var(--ink);}}
-@media (prefers-reduced-motion:reduce){.gr-card,.gr-cap.demo{animation:none;}.gr-luck .ic{transition:none;}}
+@media (hover:none){.gr-acts .pill:not(.solid):not(.on):hover{background:var(--card);color:var(--ink);}}
+@media (prefers-reduced-motion:reduce){.gr-card,.gr-menu{animation:none;}.gr-luck .ic{transition:none;}}
 
 /* ---------- The book page: the cover in the middle, linked covers around it, trails of dots (explorer.js, shStage) ---------- */
 .bkn-page.wide{grid-template-columns:minmax(0,1fr) 400px;}
@@ -1906,6 +1925,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=2"></script>
-<script src="/app.js?v=27"></script>
+<script src="/app.js?v=28"></script>
 </body>
 </html>
