@@ -1885,8 +1885,8 @@
     this._xMapLoading = true;
     var self = this, srcs = [];
     if (!window.BJAtlas) srcs.push('atlas.js?v=14');
-    if (!window.BookJumprStars) srcs.push('stars-data.js?v=3');
-    if (this._vLab() && !window.BookJumprLayouts) srcs.push('layouts-data.js?v=8');
+    if (!window.BookJumprStars) srcs.push('stars-data.js?v=4');
+    if (this._vLab() && !window.BookJumprLayouts) srcs.push('layouts-data.js?v=9');
     this._xLoadSrcs(srcs, function () { self.forceUpdate(); });
   };
   P._loadBookExplorer = function () {
@@ -1900,8 +1900,8 @@
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=30'] : ['network-regions.js?v=2', 'explorer.js?v=30'];
-    if (this._vLab()) srcs.push('layouts-data.js?v=8');
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=4', 'explorer.js?v=30'] : ['network-regions.js?v=2', 'explorer.js?v=30'];
+    if (this._vLab()) srcs.push('layouts-data.js?v=9');
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
     srcs.forEach(function (src) {
