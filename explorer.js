@@ -1039,13 +1039,13 @@
     if (s === 'rings') {
       var id = this._grRoot(), seen = {}, two = 0, one, b = books[id]; seen[id] = 1; var near = function (k) { var o = []; books[k].out.concat(books[k].in).forEach(function (x) { if (books[x] && !seen[x]) { seen[x] = 1; o.push(x); } }); return o; };
       one = near(id); one.forEach(function (k) { two += near(k).length; });
-      return ['Around ' + plainTitle(b.title), n(one.length) + (one.length === 1 ? ' book is' : ' books are') + ' one jump away, ' + n(two) + ' are two. Choose any book to put it in the middle.'];
+      return ['Around ' + plainTitle(b.title), n(one.length) + (one.length === 1 ? ' book is' : ' books are') + ' one jump away, ' + n(two) + ' are two. ' + ((this.state.vw || window.innerWidth) < 760 ? 'Tap any book to put it in the middle.' : 'Point at a book to see the way back, or choose it to put it in the middle.')];
     }
     return {
       map: ['Books by genre', 'Neighbours share a genre. Choose a book to see where its mentions go. It never ends: keep dragging.'],
       whole: ['Every book, every mention', 'Bursts are books that mention dozens of others. The specks round the edge aren’t linked to the rest yet.'],
       wheel: ['Genres talking to each other', 'Each line is a mention. Three in four cross from one genre to another.'],
-      time: ['Books look back', 'Above the line, books with a known year. Below it, undated ones, under the newest book they’re linked to.'],
+      time: ['Books look back', 'Every arc is a book reaching back to an older one. The pale books under the line have no year yet, so they wait beneath the newest book they’re linked to.'],
       influence: ['Who gets mentioned, who does the mentioning', 'Higher: mentioned by more books. Further right: mentions more books.']
     }[s];
   };
@@ -1095,7 +1095,7 @@
       h('button', { className: 'pill' + (from ? ' on' : ''), 'aria-pressed': from ? 'true' : 'false', onClick: function () { self.setState({ grFrom: from ? null : sel.id }, function () { if (!from) { var i = document.querySelector('.gr .atlas-input'); if (i && !sm) i.focus(); } }); } }, from ? 'Now choose a book' : 'Path to another'),
       v === 'rings' ? null : h('button', { className: 'pill', onClick: function () { self.grSet('rings'); } }, 'Put in the middle'));
     var rank = function (a, b) { return books[b].in.length + books[b].out.length - books[a].in.length - books[a].out.length; };
-    var list = function (d, t) { var ids = sel[d].filter(function (k) { return books[k]; }).sort(rank); return ids.length ? h('div', { key: d, className: 'gr-list ' + d }, h('h4', null, h('i'), t + ' ' + ids.length + (ids.length === 1 ? ' book' : ' books')), sm ? null : ids.slice(0, 5).map(function (k) { return h('button', { key: k, onClick: function () { self.mapFocus(k); } }, h('span', { className: 'cv' }, self.cover(books[k])), h('span', { className: 'tx' }, h('b', null, books[k].title), h('span', null, books[k].author || ''))); }), !sm && ids.length > 5 ? h('a', { href: '/' + sel.id, onClick: open }, 'All ' + ids.length) : null) : null; };
+    var list = function (d, t) { var ids = sel[d].filter(function (k) { return books[k]; }).sort(rank); return ids.length ? h('div', { key: d, className: 'gr-list ' + d }, h('h4', null, h('i'), t + ' ' + ids.length + (ids.length === 1 ? ' book' : ' books')), sm ? null : ids.slice(0, 5).map(function (k) { return h('button', { key: k, onMouseEnter: function () { if (self._stars) self._stars.peek(k); }, onMouseLeave: function () { if (self._stars) self._stars.peek(null); }, onClick: function () { self.mapFocus(k); } }, h('span', { className: 'cv' }, self.cover(books[k])), h('span', { className: 'tx' }, h('b', null, books[k].title), h('span', null, books[k].author || ''))); }), !sm && ids.length > 5 ? h('a', { href: '/' + sel.id, onClick: open }, 'All ' + ids.length) : null) : null; };
     return h('aside', { className: 'gr-card' }, x(function () { self.setState({ grFrom: null }); self.mapFocus(null); }),
       h('div', { className: 'gr-hd' }, h('a', { className: 'cv', href: '/' + sel.id, onClick: open, 'aria-label': 'Open ' + sel.title }, this.cover(sel)), h('div', null, h('h3', null, sel.title), h('p', null, [sel.author, this.yearLabel(sel.year)].filter(Boolean).join(', ')))),
       sm ? h('div', { className: 'gr-both' }, list('out', 'Mentions'), list('in', 'Mentioned by')) : null, acts, sm ? null : list('out', 'Mentions'), sm ? null : list('in', 'Mentioned by'));
@@ -1108,7 +1108,7 @@
     return h('div', { className: 'bjx-full bjx-stars gr' + (dark ? ' dark' : '') + (card ? ' has-card' : '') },
       h('div', { key: 'map', className: 'gr-map', ref: this._grRef() }),
       h('div', { className: 'bjx-fbar' }, this.mapSearch(from ? 'Path from ' + plainTitle(from.title) + ' to…' : null, from ? function (id) { self.grPath(from.id, id); } : null)),
-      h('div', { className: 'gr-shapes', role: 'tablist', 'aria-label': 'Shape of the network' }, SHAPES.map(function (s) { return h('button', { key: s[0], role: 'tab', 'aria-selected': v === s[0] ? 'true' : 'false', className: v === s[0] ? 'on' : '', onClick: function (e) { if (sm) e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' }); self.grSet(s[0]); } }, sm ? s[2] : s[1]); })),
+      h('div', { className: 'gr-shapes', role: 'tablist', 'aria-label': 'Shape of the network', ref: this._grTabs || (this._grTabs = function (el) { var on = el && el.querySelector('.on'); if (on) el.scrollLeft = on.offsetLeft - (el.clientWidth - on.offsetWidth) / 2; }) }, SHAPES.map(function (s) { return h('button', { key: s[0], role: 'tab', 'aria-selected': v === s[0] ? 'true' : 'false', className: v === s[0] ? 'on' : '', onClick: function (e) { if (sm) e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' }); self.grSet(s[0]); } }, sm ? s[2] : s[1]); })),
       card ? null : h('div', { className: 'gr-cap', 'aria-live': 'polite' }, h('h2', null, t[0]), h('p', null, t[1])),
       h('div', { className: 'gr-tools' },
         h('button', { onClick: function () { if (m()) m().zoomBy(1.6); }, 'aria-label': 'Zoom in', className: 'z' }, '+'), h('button', { onClick: function () { if (m()) m().zoomBy(1 / 1.6); }, 'aria-label': 'Zoom out', className: 'z' }, '−'),
