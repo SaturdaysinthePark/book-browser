@@ -509,16 +509,11 @@
     // Stash each final value on a JS expando (_statTarget), NOT a data-* attribute — React strips
     // unknown attributes on re-render, which would wipe a not-yet-revealed item's target; it never
     // touches expando properties.
-    var els = [].slice.call(document.querySelectorAll('[data-statnum],[data-statbar]'));
+    var els = [].slice.call(document.querySelectorAll('[data-statbar]'));
     els.forEach(function (el) {
-      if (el.hasAttribute('data-statnum')) {
-        var t = parseInt(el.textContent, 10);
-        if (isFinite(t)) { el._statTarget = t; el.textContent = '0'; }
-      } else {
-        el._statTarget = el.style.width || '0%';
-        el.style.transition = 'none';
-        el.style.width = '0%';
-      }
+      el._statTarget = el.style.width || '0%';
+      el.style.transition = 'none';
+      el.style.width = '0%';
     });
 
     // No IntersectionObserver (old browser) → just reveal everything now.
@@ -537,33 +532,15 @@
   };
 
   P._revealStat = function (el) {
-    var self = this;
-    if (el.hasAttribute('data-statnum')) {                 // count-up
-      var target = el._statTarget;
-      if (!isFinite(target)) return;
-      var start = null, DUR = 900;
-      var step = function (t) {
-        if (start === null) start = t;
-        var p = Math.min((t - start) / DUR, 1);
-        el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3)))); // easeOutCubic
-        if (p < 1) self._statsRafs.push(requestAnimationFrame(step));
-        else el.textContent = String(target);
-      };
-      self._statsRafs.push(requestAnimationFrame(step));
-    } else {                                                // bar grow
-      var w = el._statTarget || '0%';
-      void el.offsetWidth; // force reflow so the 0-width start is committed before we play
-      el.style.transition = 'width .7s cubic-bezier(.2,.7,.2,1)';
-      el.style.width = w;
-      self._statsTimeouts.push(setTimeout(function () { el.style.transition = ''; }, 900));
-    }
+    void el.offsetWidth; // force reflow so the 0-width start is committed before we play
+    el.style.transition = 'width .7s cubic-bezier(.2,.7,.2,1)';
+    el.style.width = el._statTarget || '0%';
+    this._statsTimeouts.push(setTimeout(function () { el.style.transition = ''; }, 900));
   };
 
   P._teardownStatsReveal = function () {
     if (this._statsObserver) { this._statsObserver.disconnect(); this._statsObserver = null; }
-    (this._statsRafs || []).forEach(function (id) { cancelAnimationFrame(id); });
     (this._statsTimeouts || []).forEach(clearTimeout);
-    this._statsRafs = [];
     this._statsTimeouts = [];
   };
 
@@ -1691,7 +1668,7 @@
     var TABS = [
       ['books', 'Books', 'The number of books that mention each one.', ' book', ' books'],
       ['authors', 'Authors', 'All the mentions of each author’s books, added up. The cover is the one mentioned most.', ' mention', ' mentions'],
-      ['droppers', 'Name-droppers', 'The other way round: books that mention the most other books.', ' book', ' books']
+      ['droppers', 'Biggest mentioners', 'The other way round: books that mention the most other books.', ' book', ' books']
     ];
     var cur = TABS.filter(function (t) { return t[0] === self.state.statsTab; })[0] || TABS[0];
     var L = D[cur[0]], shown = Math.min(L.length, this.state.statsMore || 30), max = L.length ? L[0].n : 1;
@@ -1705,12 +1682,13 @@
       pick(TABS[i][0]); if (el) el.focus();
     };
     return h(React.Fragment, null,
-      h('div', { className: 'bkn-tabs st-tabs', role: 'tablist', 'aria-label': 'Which list', onKeyDown: onKey }, TABS.map(function (t) {
+      h('div', { className: 'st-head' }, h('div', { className: 'st-tabs', role: 'tablist', 'aria-label': 'Which list', onKeyDown: onKey }, TABS.map(function (t) {
         var on = t === cur;
-        return h('button', { key: t[0], id: 'st-tab-' + t[0], role: 'tab', type: 'button', 'aria-selected': on, 'aria-controls': 'st-panel', tabIndex: on ? 0 : -1, className: on ? 'on' : '', onClick: function () { pick(t[0]); } }, t[1]);
+        return h('button', { key: t[0], id: 'st-tab-' + t[0], role: 'tab', type: 'button', 'aria-selected': on, 'aria-controls': 'st-panel', tabIndex: on ? 0 : -1, className: on ? 'on' : '', onClick: function () { pick(t[0]); }, 'aria-label': t[1] }, t[0] === 'droppers' ? [h('span', { key: 'l', className: 'lg' }, t[1]), h('span', { key: 's', className: 'sm' }, 'Mentioners')] : t[1]);
       })),
+        h('p', { className: 'st-sum' }, h('b', null, (this.totalLinks || 0).toLocaleString('en-US')), ' mentions logged from ', h('b', null, Object.keys(this.books).filter(function (k) { return self.books[k].isSource; }).length.toLocaleString('en-US')), ' books')),
       h('div', { id: 'st-panel', role: 'tabpanel', 'aria-labelledby': 'st-tab-' + cur[0], key: cur[0] },
-        h('p', { className: 'st-cap' }, cur[2]),
+        h('p', { className: 'vh' }, cur[2]),
         h('ol', { className: 'st-top' }, L.slice(0, 5).map(function (r) {
           return h('li', { key: r.key },
             h('a', { href: r.href, onClick: self._linkGo(r.go) }, self.cover(r.cv), h('b', null, r.title), h('span', { className: 'by' }, r.by), h('span', { className: 'n' }, units(r.n))));
@@ -2175,9 +2153,7 @@
       onFocusHome: function () { self.setState({ suggestFor: 'home' }); },
       onFocusHeader: function () { self.setState({ suggestFor: 'header' }); },
       onBlur: function () { setTimeout(function () { self.setState({ suggestFor: null }); }, 120); },
-      st_links: this.totalLinks || 0,
-      st_books: all.length,
-      st_sources: all.filter(function (b) { return b.isSource; }).length
+      st_links: this.totalLinks || 0
     };
 
     // Mobile: shorter placeholder that fits the narrow input; full copy on desktop.

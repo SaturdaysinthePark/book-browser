@@ -180,7 +180,8 @@ paper side, three well-known books on the dark side, and "Three others" to swap 
 
 ## Stats tabs, head to head and icons (Dec 2026)
 
-- **Stats** (`P.statsBody`): Books, Authors and Name-droppers (books that mention the most others) as tabs at every width. Each has a
+- **Stats** (`P.statsBody`): Books, Authors and Biggest mentioners (books that mention the most others) are the heading: three large tabs, with the
+  totals at the end of the row. The page's `h1` is there for screen readers and search engines only. Each has a
   row of covers for its top five (swiped sideways on phones), then one list with small covers and bars, 30 long, with "Show 50 more".
 - **Head to head** (`P.comparePage`, `/compare` or `/compare/<key>/vs/<key>`): any two books, their mentions by the century of the book
   doing the mentioning, and the books that mention both. Opens on *Iliad* or *The Odyssey*. Unlisted: no links to it, and noindex.
