@@ -59,7 +59,7 @@ Netlify provide.
   "Mentioned by"; tabs and swipeable cover shelves on phones). "Zoom out" morphs the fan into the network.
 - **Search** — ranked results (with an as-you-type suggestion dropdown); ⌘F / Ctrl+F jumps to the search box
 - **Stats** — the 30 most name-dropped books and the 30 most name-dropped authors
-- **Network** — every book a dot, every mention a line. One bar: search (⌘K / Ctrl+K), the dice (a random well-linked book)
+- **Network** — every book a dot, every mention a line. One bar: search (⌘K on a Mac, Ctrl+F elsewhere; K and F both work on either), the dice (a random well-linked book)
   and "Change view". Five views the same dots travel between: **Around a book** (where it opens; one book, two jumps out),
   **Map** (genre territories, pans forever), **Genre wheel**, **Through time** and **Influence**
   (x = books it mentions, y = books that mention it). Choosing a book draws its mentions out (rust) and in (blue) with

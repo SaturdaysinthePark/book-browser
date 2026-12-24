@@ -1145,7 +1145,7 @@
           else if (e.key === 'Enter' && L[at]) go(L[at].id);
           else if (e.key === 'Escape') { e.stopPropagation(); if (q) self.setState({ xFq: '', grAt: null }); else e.target.blur(); }
         } }),
-      h('kbd', { 'aria-hidden': 'true' }, (/Mac/.test(navigator.platform || navigator.userAgent) ? '⌘' : 'Ctrl ') + 'K'),
+      h('kbd', { 'aria-hidden': 'true' }, /Mac/.test(navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl + F'),
       L.length ? h('div', { className: 'sg-pop atlas-sg' }, typed ? null : h('div', { className: 'gr-try' }, trail.length ? 'Pick up where you were, or try' : 'Try one of these'), L.map(function (x, n) {
         return h('button', { key: x.id, className: n === at ? 'on' : '', tabIndex: -1, onMouseDown: function (e) { e.preventDefault(); go(x.id); }, onMouseEnter: function () { if (at !== n) self.setState({ grAt: n }); } },
           h('span', { className: 'sg-cv' }, self.cover(x)), h('span', { className: 'sg-t' }, h('span', { className: 't' }, x.title), h('span', { className: 'a' }, x.author || '')), x.in.length ? h('span', { className: 's' }, 'in ' + x.in.length + (x.in.length === 1 ? ' book' : ' books')) : null);
