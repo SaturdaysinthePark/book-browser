@@ -1026,12 +1026,13 @@
   };
 
   // ---------- the network page: one graph, six shapes (graph.js draws it; graph-data.js says where the dots sit) ----------
-  // [shape, name, short name, what it shows]; genres come two ways, and "whole" is only reached at ?view=whole
+  // [shape, name, short name, what it shows]; "whole" is only reached at ?view=whole
   var SHAPES = [['rings', 'Around a book', 'Around', 'One book in the middle, and everything a jump or two away'],
-    ['map', 'Genres', 'Genres', 'Every book, side by side with its own kind'],
+    ['map', 'Map', 'Map', 'Every book, grouped by genre. Drag it for ever'],
+    ['wheel', 'Genre wheel', 'Wheel', 'Which genres mention each other'],
     ['time', 'Through time', 'Time', 'Every book in the year it came out'],
     ['influence', 'Influence', 'Influence', 'Who gets mentioned, and who does the mentioning']];
-  var ALSO = { wheel: 1, whole: 1 };
+  var ALSO = { whole: 1 };
   // small pictures of the views
   var VIEW_ICON = {
     rings: [['circle', { cx: 12, cy: 12, r: 2.6, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 12, cy: 12, r: 8.5, strokeDasharray: '2.4 2.9' }]],
@@ -1125,9 +1126,6 @@
     this.setState({ grPath: null }); if (this._stars && this._stars.path) this._stars.setPath(null); this.mapFocus(k);
   };
   P.grSet = function (v) {
-    var now = this._grShape(), genres = { map: 1, wheel: 1 };
-    if (v === 'map') v = genres[now] ? (now === 'map' ? 'wheel' : 'map') : this._grGenre || 'map';   // choosing Genres again turns it over
-    if (genres[v]) this._grGenre = v;
     if (this.state.grPath && v === 'rings') { this.setState({ grPath: null }); if (this._stars) this._stars.setPath(null); }
     this.setState({ xView: v, grMenu: false });
   };
@@ -1156,20 +1154,19 @@
   P.graphPage = function (focus) {
     var self = this, sel = focus && this.books[focus] ? this.books[focus] : null, v = this._grShape(), sm = (this.state.vw || window.innerWidth) < 760, m = function () { return self._stars; }, dark = this.state.grDark, t = this._grText(v), card = this._grCard(sel, sm);
     if (dark == null) { try { dark = localStorage.getItem('bj-graph-dark') === '1'; } catch (e) { dark = false; } }
-    var from = this.state.grFrom && this.books[this.state.grFrom], mouse = typeof matchMedia !== 'undefined' && !matchMedia('(pointer: coarse)').matches, menu = this.state.grMenu, genre = v === 'map' || v === 'wheel';
+    var from = this.state.grFrom && this.books[this.state.grFrom], mouse = typeof matchMedia !== 'undefined' && !matchMedia('(pointer: coarse)').matches, menu = this.state.grMenu;
     var start = v === 'rings' ? this.books[this._grRoot()] : null, find = function () { var i = document.querySelector('.gr .atlas-input'); if (i) i.focus(); };
     var both = start && start.out.length && start.in.length, books = function (n) { return n + (n === 1 ? ' book' : ' books'); };
     var cap = start ? h('div', { key: 'start', className: 'gr-cap start' }, h('h2', null, plainTitle(start.title)),
       h('p', null, start.out.length ? h('span', null, h('b', { className: 'o' }, 'Red lines'), ' go to the ' + books(start.out.length) + ' it mentions.') : null, both ? ' ' : null, start.in.length ? h('span', null, h('b', { className: 'n' }, 'Blue lines'), ' come from the ' + books(start.in.length) + ' that mention' + (start.in.length === 1 ? 's' : '') + ' it.') : null),
       h('div', { className: 'gr-acts' }, h('button', { className: 'pill solid', onClick: find }, 'Find your own book'), h('button', { className: 'pill', onClick: function () { self.xOpenBook(start.id); } }, 'Open this one'))) :
       h('div', { key: 'cap', className: 'gr-cap', 'aria-live': 'polite' }, h('h2', null, t[0]), h('p', null, t[1]), mouse && !sm ? h('p', { className: 'how' }, 'Scroll or drag to move. ' + (/Mac/.test(navigator.platform || navigator.userAgent) ? '⌘' : 'Ctrl') + ' + scroll, or pinch, to zoom.') : null);
-    var cur = SHAPES.filter(function (s) { return s[0] === (v === 'wheel' ? 'map' : v); })[0] || ['whole', 'Whole network', 'Whole'], other = v === 'map' ? 'wheel' : 'map';
+    var cur = SHAPES.filter(function (s) { return s[0] === v; })[0] || ['whole', 'Whole network', 'Whole'];
     var bar = h('div', { className: 'gr-bar bjx-fbar' }, this.grSearch(from),
       h('button', { className: 'gr-luck', onClick: function () { self.grSurprise(); }, 'aria-label': 'Surprise me: show a book at random', title: 'Surprise me' }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' }))),
       h('button', { className: 'gr-view' + (menu ? ' open' : ''), 'aria-haspopup': 'menu', 'aria-expanded': menu ? 'true' : 'false', title: 'Change view', onClick: function () { self.setState({ grMenu: !menu }); }, onKeyDown: function (e) { if (e.key === 'Escape' && menu) { e.stopPropagation(); self.setState({ grMenu: false }); } } }, viewIcon(v), h('span', null, sm ? cur[2] : cur[1]), h('i', { 'aria-hidden': 'true' })),
-      genre ? h('button', { className: 'gr-flip', onClick: function () { self.grSet('map'); }, title: v === 'map' ? 'Show as a wheel' : 'Show as a map', 'aria-label': v === 'map' ? 'Show genres as a wheel' : 'Show genres as a map' }, viewIcon(other)) : null,
       menu ? h('div', { className: 'gr-menu', role: 'menu', 'aria-label': 'Change view', onKeyDown: function (e) { var b = [].slice.call(e.currentTarget.querySelectorAll('button')), n = b.indexOf(document.activeElement); if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); b[(n + (e.key === 'ArrowDown' ? 1 : -1) + b.length) % b.length].focus(); } if (e.key === 'Escape') { e.stopPropagation(); self.setState({ grMenu: false }); } } }, SHAPES.map(function (s) {
-        var on = s[0] === cur[0]; return h('button', { key: s[0], role: 'menuitemradio', 'aria-checked': on ? 'true' : 'false', className: on ? 'on' : '', 'data-view': s[0], onClick: function () { self.grSet(s[0]); } }, viewIcon(s[0] === 'map' && self._grGenre ? self._grGenre : s[0]), h('span', null, h('b', null, s[1]), h('small', null, s[0] === 'map' && genre ? 'Press again to see it as a ' + (v === 'map' ? 'wheel' : 'map') : s[3])));
+        var on = s[0] === cur[0]; return h('button', { key: s[0], role: 'menuitemradio', 'aria-checked': on ? 'true' : 'false', className: on ? 'on' : '', 'data-view': s[0], onClick: function () { self.grSet(s[0]); } }, viewIcon(s[0]), h('span', null, h('b', null, s[1]), h('small', null, s[3])));
       })) : null);
     return h('div', { className: 'bjx-full bjx-stars gr' + (dark ? ' dark' : '') + (card ? ' has-card' : '') },
       h('div', { key: 'map', className: 'gr-map', ref: this._grRef() }),
