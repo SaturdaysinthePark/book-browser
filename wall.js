@@ -185,18 +185,25 @@
     q.el.style.transition = ms ? '--lit ' + ms + 'ms ease-in-out' : 'none'; q.el.style.setProperty('--lit', v); q.lit = v;
     clearTimeout(q.zt); if (v) q.el.style.zIndex = 1; else q.zt = setTimeout(function () { q.el.style.zIndex = ''; }, ms || 0);
   };
-  // Put another book in a place, fading between the two covers. If that book is already somewhere on the wall they trade places.
+  // Put another book in a place. If that book is already somewhere on the wall they trade places.
   W._swap = function (q, id) {
     if (q.id === id) return;
-    var o = this.at[id], old = q.id, still = this.still, ghost = function (c) {
-      if (still || c.el.style.visibility === 'hidden') return;
-      var g = c.inn.cloneNode(true); g.classList.add('gh'); c.el.appendChild(g);
-      var a = g.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 900, easing: 'ease-in-out', fill: 'forwards' }); a.onfinish = a.oncancel = function () { g.remove(); };
-    };
-    ghost(q); if (o && o !== q) ghost(o);
-    if (o && o !== q) { delete this.at[id]; this._face(o, old); }
-    else { this.queue = this.queue.filter(function (x) { return x !== id; }); this.queue.push(old); }
-    this._face(q, id); if (o && o !== q) this.at[old] = o;
+    var o = this.at[id], old = q.id;
+    if (!o) { this.queue = this.queue.filter(function (x) { return x !== id; }); this.queue.push(old); }
+    [[q, id], [o, old]].forEach(function (p) { if (p[0]) { p[0].id = p[1]; p[0].el.href = '/' + p[1]; } });
+    delete this.at[old]; this.at[id] = q; if (o) this.at[old] = o;
+    this._turn(o ? [q, o] : [q]);
+  };
+  // The covers fade out, change in the same frame and fade in, so that no book is ever seen in two places.
+  W._turn = function (cells) {
+    var self = this, list = this.turning = this.turning || [], show = function (q) { q.inn.innerHTML = self.o.html(q.id, self.cw >= 130); };
+    if (this.still) { cells.forEach(show); return; }
+    cells.forEach(function (q) { if (list.indexOf(q) < 0) { list.push(q); q.fade = q.inn.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-in', fill: 'forwards' }); } });
+    clearTimeout(this.turnT);
+    this.turnT = setTimeout(function () {
+      self.turning = []; if (self.dead) return;
+      list.forEach(function (q) { show(q); q.fade.cancel(); q.inn.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: 'ease-out' }); });
+    }, 320);
   };
   W._place = function (q, t) {
     var LX = this.LX, LY = this.LY, cw = this.cw, y = mod(q.by + this.sy, LY) - this.stepY * 0.6, gx = mod(q.bx + this.sx + cw, LX) - cw;
@@ -344,6 +351,7 @@
     if (u >= 1) {      // the wall's own copy lights up underneath first, then the flying one goes: no flicker
       if (!f.end) { f.end = 1; this._light(f.b, 1); return; }
       if (f.end++ < 4) return;
+      if (f.hop.moved) this._fade(f.hop, 500);      // the wall moved under it: it lands, and its trail goes
       this.fly.style.opacity = 0; this.lit.push(f.b); this.flight = this.plan = null; this.next = t + REST;
       this._later(function () { if (!self.busy && !self.flight && !self.plan && !self.dim) self._ready(); }, 1300);
     }
@@ -435,7 +443,7 @@
 
   // ---------- input ----------
   W._moved = function () {      // no jump until the wall has been still for a moment; the trails bow out
-    var self = this; this.quiet = performance.now(); if (!this.flight) this.hops.slice().forEach(function (h) { self._fade(h, 500); }); if (this.pt) this._point(null); this._wake();
+    var self = this; this.quiet = performance.now(); this.hops.slice().forEach(function (h) { if (self.flight && h === self.flight.hop) h.moved = 1; else self._fade(h, 500); }); if (this.pt) this._point(null); this._wake();
   };
   W._listen = function () {
     var self = this, R = this.root, S = this.stage, on = this.on = [], add = function (t, e, f, o) { t.addEventListener(e, f, o); on.push([t, e, f, o]); };
@@ -472,7 +480,7 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!self.dead) self.settle(); });
   };
   W.destroy = function () {
-    this.dead = true; cancelAnimationFrame(this.raf); clearTimeout(this.nap); clearTimeout(this.hintT); clearTimeout(this.idle); clearTimeout(this.ptT); clearTimeout(this.rz); this.timers.forEach(clearTimeout);
+    this.dead = true; cancelAnimationFrame(this.raf); clearTimeout(this.nap); clearTimeout(this.hintT); clearTimeout(this.idle); clearTimeout(this.ptT); clearTimeout(this.rz); clearTimeout(this.turnT); this.timers.forEach(clearTimeout);
     this.on.forEach(function (l) { l[0].removeEventListener(l[1], l[2], l[3]); }); this.stage.innerHTML = '';
   };
 

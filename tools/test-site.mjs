@@ -126,6 +126,19 @@ console.log('\nHome wall');
   const titles = await page.evaluate(() => [...document.querySelectorAll('.dw-bk')].filter((e) => e.style.visibility !== 'hidden').map((e) => ({ id: e.getAttribute('href'), t: [...e.querySelectorAll('.cv-t')].some((t) => t.offsetHeight > 0) })));
   ok(titles.length > 20 && titles.every((x) => x.t) && new Set(titles.map((x) => x.id)).size === titles.length, `${titles.length} covers on the wall, each with its title, none twice`);
   ok(await page.evaluate(() => [...document.querySelectorAll('.dw-bk')].some((e) => e.style.getPropertyValue('--lit') === '1')), 'a jump has lit books on the wall');
+  // what is painted, not only the links: while books trade places no title may show twice
+  const twice = await page.evaluate(() => new Promise((done) => {
+    const bad = new Set(), t0 = performance.now(); let most = 0;
+    const look = () => {
+      const seen = new Set(); let n = 0;
+      document.querySelectorAll('.dw-bk').forEach((e) => {
+        if (e.style.visibility === 'hidden') return;
+        e.querySelectorAll('.dw-in').forEach((i) => { if (+getComputedStyle(i).opacity < 0.05) return; const k = i.querySelector('.cv').textContent; n++; if (seen.has(k)) bad.add(k); seen.add(k); });
+      });
+      most = Math.max(most, n); if (performance.now() - t0 < 12000) setTimeout(look, 60); else done({ bad: [...bad], most });
+    }; look();
+  }));
+  ok(twice.most > 20 && !twice.bad.length, `no book is seen twice while jumps run${twice.bad.length ? ': ' + twice.bad.join(', ') : ''}`);
   await page.locator('input[aria-label="Search a book"]').focus(); await page.keyboard.press('Enter'); await page.waitForTimeout(1200);
   ok(/^\/[^/]+\/[^/]+$/.test(path(page)) && (await noReload(page)), `Enter in the empty search opens the suggested book → ${path(page)}`);
   await page.goBack(); await page.waitForTimeout(2500);
