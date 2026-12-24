@@ -51,7 +51,7 @@ Netlify provide.
 ## Screens
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
-  (`?paper=pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is light chalkboard · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
+  (`?paper=light-chalkboard`, `pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is a soft chalkboard green · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
   `?wall=dark` for the charcoal wall, `?wall=colour` for every cover in colour). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /

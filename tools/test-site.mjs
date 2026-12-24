@@ -118,7 +118,7 @@ console.log('\nHome wall');
   const M = w.BookJumprData.MENTIONS, notes = new Map(w.BookJumprNotes.NOTES), flat = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const bad = w.BJDoorWall.JUMPS.filter(([a, b, line, title]) => { const i = M.findIndex((m) => m[0] === a && m[1] === b); return i < 0 || !line.includes(title) || !flat(notes.get(i) || '').includes(flat(line)); });
   ok(bad.length === 0, `${w.BJDoorWall.JUMPS.length} home jumps match the database${bad.length ? ': not ' + bad.map((j) => j[0] + ' > ' + j[1]).join(', ') : ''}`);
-  const papers = await Promise.all([['/', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'light-chalkboard']].map(async ([u, want]) => {
+  const papers = await Promise.all([['/', 'soft-chalkboard'], ['/?paper=light-chalkboard', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'soft-chalkboard']].map(async ([u, want]) => {
     const p = await open(u), cls = await p.locator('.hx-d').getAttribute('class'); await p.close(); return cls.includes('paper-' + want + ' ') || cls.endsWith('paper-' + want) ? '' : `${u}: ${cls}`;
   }));
   ok(!papers.some(Boolean), `?paper= picks the paper ${papers.filter(Boolean).join(' ')}`);
