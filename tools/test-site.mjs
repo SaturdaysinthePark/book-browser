@@ -43,7 +43,15 @@ for (const p of ['/network', '/network/haruki-murakami/norwegian-wood', '/networ
 }
 {
   const page = await open('/nobody/nothing-at-all');
-  ok(/isn.t in the network/i.test(await page.evaluate(() => document.body.innerText)), '/nobody/nothing-at-all shows "That book isn’t in the network yet"');
+  ok(/isn.t in the network/i.test(await page.evaluate(() => document.body.innerText)) && /torn out/.test(await h1(page)), '/nobody/nothing-at-all shows the torn-out page');
+  const trio = () => page.locator('.ms-books a').evaluateAll((a) => a.map((x) => x.getAttribute('href')).join(' '));
+  const first = await trio();
+  await page.locator('.ms button').click(); await page.waitForTimeout(300);
+  ok(first.split(' ').length === 3 && (await trio()) !== first, '"Three others" swaps its three books');
+  await page.locator('.ms input').fill('Moby-Dick'); await page.locator('.ms input').press('Enter'); await page.waitForTimeout(1200);
+  ok(path(page) === '/herman-melville/moby-dick', `its search box finds a book → ${path(page)}`);
+  await page.goto(BASE + '/nobody-at-all'); await page.waitForTimeout(1200);
+  ok(/torn out/.test(await h1(page)), 'an unknown author shows it too');
   await page.close();
 }
 

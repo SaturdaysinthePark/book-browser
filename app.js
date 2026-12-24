@@ -1348,6 +1348,39 @@
     auth.sort(function (x, y) { return rank(x) - rank(y); });
     return starts.concat(incl, auth);
   };
+  // ---------- page not found ----------
+  // Any book or author address we don't have: a torn page with a search box, and three well-known books on the dark
+  // side (another three on each press). The torn edge is one hand-seeded line, drawn down the page or, on phones, across it.
+  P.TEAR_V = '36 0L41 5L34 13L34 19L25 30L26 35L37 42L39 49L41 61L44 66L44 73L37 81L50 89L55 97L60 106L60 113L47 118L48 124L42 136L42 148L48 153L58 164L51 174L51 186L54 194L51 206L48 215L49 225L53 231L53 241L53 247L50 254L55 263L61 268L67 279L64 289L74 300L69 305L74 313L60 320L64 326L61 331L66 343L70 350L63 362L63 371L69 378L57 385L62 395L68 405L58 415L55 424L52 433L57 442L55 449L53 458L51 467L51 477L45 488L55 500L51 507L55 517L49 523L38 530L43 541L40 550L33 557L41 564L53 569L56 576L60 586L55 591L48 597L54 607L56 616L64 626L69 635L68 645L66 655L62 665L44 676L41 683L40 688L39 695L25 706L28 718L20 729L16 736L16 745L24 755L28 764L31 776L32 783L37 792L38 797L35 804L31 816L38 822L33 831L35 840L33 850L37 857L36 869L48 877L38 888L45 900';
+  P.TEAR_H = '0 27L12 24L20 25L26 26L37 17L49 22L61 14L71 13L76 19L82 18L87 21L93 28L98 30L104 27L113 24L120 20L127 26L133 17L142 28L153 28L164 37L176 21L186 23L195 31L204 32L212 35L221 31L228 31L240 32L245 30L250 33L262 37L274 33L279 26L286 31L294 30L306 30L317 29L327 34L338 30L348 18L359 26L364 18L371 19L376 22L388 24L398 32L409 30L417 30L427 33L439 38L448 36L456 40L466 40L471 40L483 40L493 40L500 40L508 34L518 32L528 34L540 33L548 37L559 34L571 40L582 40L592 40L600 40L612 40L617 36L622 36L631 22L639 30L650 31L660 28L667 17L675 14L685 10L696 9L701 14L713 28L719 38L728 35L735 28L741 27L749 33L757 33L766 37L772 35L777 37L784 30L789 26L798 39L800 24';
+  P.missingPage = function () {
+    var self = this, books = this.books, n = this.state.missN || 0;
+    if (!this._missIds) {   // the 45 best-known wall books, in a new order each visit
+      this._missIds = this._ensureWallPool().slice(0, 45).map(function (x) { return x.id || x; });
+      for (var i = this._missIds.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = this._missIds[i]; this._missIds[i] = this._missIds[j]; this._missIds[j] = t; }
+    }
+    var L = this._missIds.length, trio = [0, 1, 2].map(function (k) { return self._missIds[(n * 3 + k) % L]; });
+    var tear = function (cls, w, ht, line, close) {
+      return h('svg', { className: 'ms-tear ' + cls, viewBox: '0 0 ' + w + ' ' + ht, preserveAspectRatio: 'none', 'aria-hidden': true },
+        h('path', { d: 'M' + line + close, fill: '#d8caa8', transform: cls === 'v' ? 'translate(7 0)' : 'translate(0 6)' }), h('path', { d: 'M' + line + close, className: 'pg' }));
+    };
+    return h('div', { className: 'ms' },
+      h('div', { className: 'ms-page' },
+        h('h1', null, 'This page was torn out.'),
+        h('p', null, 'That book or author isn’t in the network yet. Try another title, or open one of these.'),
+        h('form', { role: 'search', onSubmit: function (e) {
+          e.preventDefault();
+          var q = e.currentTarget.querySelector('input').value;
+          if (q.trim()) self.setState({ q: q, sugIdx: -1 }, function () { self.submitSearch(); });
+        } }, h('input', { type: 'search', name: 'q', 'aria-label': 'Search a book or an author', placeholder: 'Search a book or an author', autoComplete: 'off', enterKeyHint: 'search' })),
+        h('div', { className: 'ms-lines', 'aria-hidden': true }, h('i'), h('i'), h('i'), h('i'), h('i'))),
+      tear('v', 90, 900, this.TEAR_V, 'L0 900L0 0Z'), tear('h', 800, 48, this.TEAR_H, 'L800 0L0 0Z'),
+      h('div', { className: 'ms-dark' },
+        h('div', { className: 'ms-books', key: n }, trio.map(function (id) {
+          return h('a', { key: id, href: '/' + id, 'aria-label': books[id].title, onClick: self._linkGo(function (e) { self.goBook(id, e && e.currentTarget); }) }, self.cover(books[id]));
+        })),
+        h('button', { type: 'button', onClick: function () { self.setState({ missN: n + 1 }); } }, 'Three others')));
+  };
   P.submitSearch = function () {
     var q = this.state.q.trim();
     if (!q) return;
@@ -2562,7 +2595,7 @@
       else if (!uiOk) this._loadExplorer();
       if (!uiOk) vals.bookNext = vals.starMap = h('div', { className: 'bjx-loading' }, 'Opening…');
       else {
-        vals.bookNext = vals.pgBookNext ? (books[route.id] ? this.bookNext(books[route.id]) : h('div', { className: 'bjx-empty' }, this.state.ready ? 'That book isn’t in the network yet.' : 'Opening the stacks…')) : null;
+        vals.bookNext = vals.pgBookNext ? (books[route.id] ? this.bookNext(books[route.id]) : h('div', { className: 'bjx-empty' }, 'Opening the stacks…')) : null;
         vals.starMap = vals.pgStars ? (this._vLab() && this.labMap ? this.labMap(route.focus) : this.starMap(route.focus)) : null;
       }
     } else vals.bookNext = vals.starMap = null;
@@ -2576,6 +2609,10 @@
       if (this._xReady()) vals.explorer = this.explorer(route.focus);
       else { this._loadExplorer(); vals.explorer = h('div', { className: 'bjx-loading' }, 'Opening the explorer…'); }
     } else vals.explorer = null;
+    // an address we have nothing for
+    vals.pgMissing = !!this.state.ready && ((page === 'book' && !books[route.id]) || (page === 'author' && !!vals.a_none));
+    vals.missing = vals.pgMissing ? this.missingPage() : null;
+    if (vals.pgMissing) vals.pgBook = vals.pgBookNext = vals.pgAuthor = false;
 
     // Per-route browser tab title (OG/social preview tags stay homepage-only by design —
     // this only ever affects document.title, never anything a link-unfurler reads).

@@ -355,7 +355,7 @@ function networkPage(D, focus) {
 function notFound() {
   return {
     status: 404, title: 'Not found — BookJumpr', desc: 'That page isn’t in BookJumpr’s network.', canonical: null, ogType: 'website', noindex: true,
-    body: ['<h1>Not found</h1>', '<p>That book or author isn’t in the network yet. <a href="/">Back to BookJumpr</a></p>'], ld: [],
+    body: ['<h1>This page was torn out.</h1>', '<p>That book or author isn’t in the network yet. <a href="/">Back to BookJumpr</a></p>'], ld: [],
   };
 }
 

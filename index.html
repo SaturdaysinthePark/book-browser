@@ -341,6 +341,39 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 }
 </style>
 <style>
+/* ---------- Page not found (P.missingPage) ---------- */
+.ms{position:relative;display:grid;grid-template-columns:54fr 46fr;min-height:max(600px,calc(100dvh - var(--hdr-h,70px)));background:#2e2a25;overflow:hidden;}
+.ms::before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;background:url(/textures/paper.webp) 0 0/128px;opacity:.5;}
+.ms-page{background:var(--paper);padding:clamp(40px,11vh,120px) 24px 60px max(24px,calc((100vw - 1240px) / 2));}
+.ms h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,5.2vw,68px);line-height:.98;margin:0 0 14px;max-width:7.2em;text-wrap:balance;}
+.ms p{font-size:18px;line-height:1.45;max-width:24em;margin:0 0 24px;}
+.ms input{width:100%;max-width:430px;height:54px;box-sizing:border-box;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);padding:0 24px;font:inherit;font-size:16px;color:var(--ink);box-shadow:0 4px 0 rgba(20,20,20,.9);-webkit-appearance:none;appearance:none;}
+.ms-lines{margin-top:42px;max-width:480px;}
+.ms-lines i{display:block;height:9px;margin-bottom:15px;background:rgba(20,20,20,.12);width:88%;}
+.ms-lines i:nth-child(2){width:96%;}.ms-lines i:nth-child(3){width:84%;}.ms-lines i:nth-child(4){width:92%;}.ms-lines i:nth-child(5){width:58%;}
+.ms-tear{position:absolute;z-index:1;}.ms-tear .pg{fill:var(--paper);}
+.ms-tear.v{top:0;height:100%;width:90px;left:calc(54% - 2px);}.ms-tear.h{display:none;}
+.ms-dark{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(48px,8vh,84px);padding:40px 24px 40px 84px;}
+.ms-books{display:flex;justify-content:center;width:100%;max-width:560px;}
+.ms-books a{flex:0 1 196px;min-width:0;margin:0 -10px;transition:translate .35s var(--ease-out);animation:msIn .5s var(--ease-out) backwards;}
+.ms-books a:nth-child(1){rotate:-9deg;margin-top:40px;}.ms-books a:nth-child(2){rotate:-1deg;animation-delay:.06s;}.ms-books a:nth-child(3){rotate:8deg;margin-top:48px;animation-delay:.12s;}
+.ms-books a:hover,.ms-books a:focus-visible{translate:0 -14px;}
+@keyframes msIn{from{opacity:0;transform:translateY(36px);}}
+.ms button{min-height:48px;padding:0 24px;border:none;border-radius:999px;background:var(--cream);color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer;}
+.ms button:hover{background:#fff;}
+.ms a:focus-visible,.ms button:focus-visible{outline:3px solid #f0cf7a;outline-offset:4px;}
+@media (max-width:767px){
+  .ms{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;}
+  .ms-page{padding:28px 20px 26px;}
+  .ms p{font-size:17px;margin-bottom:18px;}
+  .ms-lines{margin-top:28px;}.ms-lines i:nth-child(n+4){display:none;}.ms-lines i:nth-child(3){width:46%;}
+  .ms-tear.v{display:none;}.ms-tear.h{display:block;position:relative;grid-row:2;grid-column:1;align-self:start;width:100%;height:46px;margin-top:-1px;}
+  .ms-dark{grid-row:2;grid-column:1;padding:70px 20px 34px;gap:44px;}
+  .ms-books{max-width:400px;}.ms-books a{flex-basis:126px;margin:0 -6px;}.ms-books a:nth-child(1){margin-top:18px;}.ms-books a:nth-child(3){margin-top:22px;}
+}
+@media (prefers-reduced-motion:reduce){.ms-books a{animation:none;transition:none;}}
+</style>
+<style>
 /* ---------- Book page ---------- */
 .bk .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);}
 .bk-hero{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"cv head" "cv body";column-gap:48px;align-items:start;}
@@ -1437,9 +1470,6 @@ html,body{height:100%;}
         {{ a_story }}
         {{ a_netEl }}
       </sc-if>
-      <sc-if value="{{ a_none }}" hint-placeholder-val="{{ false }}">
-        <div style="border:1.5px dashed var(--ink);border-radius:16px;padding:34px;margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.7;opacity:.75;">No books on file for this author yet.</div>
-      </sc-if>
       <div style="margin-top:56px;"><a href="/authors" onClick="{{ goAuthors }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-decoration:none;" style-hover="color:var(--ink);">All authors A&ndash;Z &rarr;</a></div>
     </div>
   </sc-if>
@@ -1554,6 +1584,9 @@ html,body{height:100%;}
     </div>
   </sc-if>
 
+  <sc-if value="{{ pgMissing }}" hint-placeholder-val="{{ false }}">
+    <div data-screen-label="Not found">{{ missing }}</div>
+  </sc-if>
   <sc-if value="{{ pgBookNext }}" hint-placeholder-val="{{ false }}">
     <div data-screen-label="Book page" class="bjx bkn">{{ bookNext }}</div>
   </sc-if>

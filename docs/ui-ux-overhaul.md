@@ -172,3 +172,8 @@ Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML
 - Colour or cluster the network by community (`analysis/communities.json`). Consider WebGL points if real phones still struggle.
 - Bring the About page's CSS mini-covers onto `P.coverHTML`.
 - On B, a long press on touch could show the neighbour arcs that desktop gets on hover.
+
+## Page not found (Dec 2026)
+
+Any book or author address we don't have shows a torn page (`P.missingPage` in `app.js`, `.ms` in `index.html`): a search box on the
+paper side, three well-known books on the dark side, and "Three others" to swap them. The edge function still answers 404 + noindex.
