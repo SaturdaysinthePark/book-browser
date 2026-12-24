@@ -1,6 +1,6 @@
 # BookJumpr
 
-Last updated: 2026-12-02. Updated whenever books are added.
+Last updated: 2026-12-24. Updated whenever books are added.
 
 > BookJumpr (https://bookjumpr.com) is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration. 6,027 books, 8,850 mentions.
 
