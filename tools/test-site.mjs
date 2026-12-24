@@ -98,6 +98,47 @@ console.log('\nClicking around a book page');
   await tab.close(); await page.close();
 }
 
+console.log('\nThe book page: covers around the book');
+{
+  const w = {}; new Function('window', fs.readFileSync(new URL('../bookjumpr-data.js', import.meta.url), 'utf8'))(w);
+  const { NODES, MENTIONS } = w.BookJumprData, DQ = 'miguel-de-cervantes/don-quixote', NON = /^(HISTORY|BIOGRAPHY|PHILOSOPHY|PSYCHOLOGY|POLITICS|BUSINESS|ESSAYS|FOOD)/;
+  const into = new Set(MENTIONS.filter((m) => m[1] === DQ && m[0] !== DQ).map((m) => m[0]));
+  const page = await open('/' + DQ); await page.waitForTimeout(1500); await mark(page);
+  const ids = (sel = '.sh-b') => page.evaluate((q) => [...document.querySelectorAll(q)].map((e) => e.getAttribute('data-id')), sel);
+  const trails = await page.locator('.sh-trails g').count();
+  ok(trails > 4 && trails < 13, `a trail to each row, not to each book (${trails})`);
+  ok((await page.locator('.sh-l').allInnerTexts()).join('|').includes(`Mentioned in ${into.size} books`), `says how many mention it (${into.size})`);
+  const left = await ids('.sh-b[data-s="-1"]'), kind = left.map((id) => (NON.test(NODES[id][4] || '') ? 1 : 0));
+  ok(kind.join('') === [...kind].sort().join('') && kind.includes(1) && kind.includes(0), 'fiction comes before nonfiction, and both are there');
+  await page.locator('.sh-more').first().click(); await page.waitForTimeout(900);
+  const wall = await ids();
+  ok(wall.length === into.size && wall.every((id) => into.has(id)), `"See all" shows all ${wall.length}`);
+  await page.locator('.sh-bt:has-text("Oldest")').click(); await page.waitForTimeout(800);
+  const years = (await ids()).map((id) => NODES[id][2] || 9999);
+  ok(years.every((y, i) => !i || years[i - 1] <= y), 'Oldest sorts by year');
+  await page.locator('.sh-bt:has-text("Oldest")').click(); await page.waitForTimeout(800);
+  ok((await ids()).join() === wall.join(), 'choosing it again goes back to the usual order');
+  await page.locator('.sh-bt.back').click(); await page.waitForTimeout(900);
+  const b = page.locator('.sh-b').nth(1), href = await b.getAttribute('href');
+  await b.hover(); await page.waitForTimeout(300);
+  ok((await page.locator('.sh-go').getAttribute('href')) === href && (await page.locator('.sh-hot .mc-q').count()) > 0, 'pointing at a cover shows its line in the panel');
+  await b.click(); await page.waitForTimeout(1400);
+  ok(path(page) === href && (await noReload(page)) && (await page.locator('.sh-fly').count()) === 0 && (await page.locator('.sh-c').evaluate((e) => getComputedStyle(e).visibility)) === 'visible', `a click hops to it → ${path(page)}`);
+  await page.goBack(); await page.waitForTimeout(1200);
+  ok(path(page) === '/' + DQ && (await ids('.sh-b[data-s="-1"]')).join() === left.join(), 'back returns to the same covers');
+  await page.locator('.bkn-zoom').click(); await page.waitForTimeout(1800);
+  ok(path(page) === '/network/' + DQ, 'the map button opens the network on this book');
+  await page.close();
+  const ph = await ctx.newPage(); await ph.setViewportSize({ width: 390, height: 844 }); await ph.goto(BASE + '/donna-tartt/the-goldfinch'); await ph.waitForTimeout(2200); await mark(ph);
+  const c = ph.locator('.sh-b').nth(3), to = await c.getAttribute('href');
+  await c.click(); await ph.waitForTimeout(500);
+  ok(path(ph) === '/donna-tartt/the-goldfinch' && (await ph.locator('.sh-sheet').isVisible()), 'phone: the first tap shows the line');
+  await ph.locator('.sh-sheet .sh-go').click(); await ph.waitForTimeout(1500);
+  ok(path(ph) === to && (await noReload(ph)) && (await ph.locator('.sh-sheet').count()) === 0, `phone: its button jumps → ${path(ph)}`);
+  ok((await ph.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, 'phone: nothing runs off the side');
+  await ph.close();
+}
+
 console.log('\nThe classic book page (?v=classic)');
 {
   const page = await open('/haruki-murakami/norwegian-wood?v=classic');

@@ -1586,6 +1586,15 @@
   // A note as a React node: lines from the book render as a pull-quote, editors' notes ("Epigraph: …",
   // "Cited as …") as a caption;
   // the mentioned book's title is marked wherever it appears.
+  // A few notes describe a mention instead of quoting it ("Balzac essay: named", "Listed among the novels she teaches").
+  // Only clear cases count: anything that could be a line from the book is shown as one.
+  P.noteIsRemark = function (note) {
+    if (/^\s*((chapter )?epigraph\b|(Referenced|Cited|Mentioned|Alluded|Discussed|Quoted (by|with|from))\b|—)/i.test(note) &&
+      !/^\s*(referenced|cited|mentioned|alluded|discussed|quoted)/.test(note)) return true;   // lowercase = usually an excerpt
+    return /^\s*(([A-Z][\w’'.-]*( [A-Z][\w’'.-]*)? )?[Ee]ssay( ['‘(]|:| on\b| opens\b|;)|\((chapter )?epigraph)/.test(note) || /\((chapter )?epigraph\)\s*$/i.test(note) ||
+      /^\s*(named|listed|paired|grouped|compared|discussed|analy[sz]ed|cited|mentioned) (directly|among|alongside|with|as|to|at length|in the same)\b/i.test(note) ||
+      /[—-] (course )?reading list\s*$/.test(note) || /^\s*\[(Footnote )?\d+/.test(note) || /^\s*\S+\s*$/.test(note);
+  };
   P.noteEl = function (src, ment) {
     if (!this._notes) return h('div', { className: 'mc-q wait', 'aria-hidden': true });
     var note = this._notes[src + '|' + ment];
@@ -1599,9 +1608,7 @@
     var parts = note.split(new RegExp('(' + names.map(esc).join('|') + ')', 'i'));
     var kids = parts.map(function (p, i) { return i % 2 ? h('mark', { key: i }, p) : p; });
     if (translated) kids.push(h('sup', { key: 'tr', className: 'mc-tr' }, '*'), h('span', { key: 'trn', className: 'mc-trn' }, ' * auto-translated from the original'));
-    var editorial = /^\s*((chapter )?epigraph\b|(Referenced|Cited|Mentioned|Alluded|Discussed|Quoted (by|with|from))\b|—)/i.test(note) &&
-      !/^\s*(referenced|cited|mentioned|alluded|discussed|quoted)/.test(note);   // lowercase = an excerpt of the book itself
-    var quote = !editorial;
+    var quote = !this.noteIsRemark(note);
     return h('p', { className: 'mc-q ' + (quote ? 'quote' : 'ctx'), title: 'Click to expand', onClick: function (e) { e.currentTarget.classList.toggle('open'); } }, kids);
   };
 
@@ -1828,7 +1835,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=29'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=30'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1887,13 +1894,13 @@
     if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=29'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=30'], function () { self.forceUpdate(); self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=29'] : ['network-regions.js?v=2', 'explorer.js?v=28'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=30'] : ['network-regions.js?v=2', 'explorer.js?v=30'];
     if (this._vLab()) srcs.push('layouts-data.js?v=8');
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };

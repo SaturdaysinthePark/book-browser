@@ -197,3 +197,16 @@ paper side, three well-known books on the dark side, and "Three others" to swap 
 - **No jump while the wall moves,** while someone points at a book or types. Typing gathers the matching books on the wall.
 - **Paper:** hand-drawn grid and doodles, smooth so that only the covers have texture. Light chalkboard; `?paper=` for the others.
 - **Quiet by default:** the loop sleeps between jumps, and the slow breath waits for the first touch (or 12s). Reduced motion has neither.
+
+## The book page: covers around the book (Dec 2026)
+
+`shStage`, `shPlan`, `_shDraw`, `_shHop` in `explorer.js`; `.sh*` in `index.html`. Replaces the fan of pills (still in the older explorer) and the phone's two shelves.
+
+- **Layout** (`shPlan`): the cover in the middle; books that mention it on the left, books it mentions on the right. Almost all books are linked in
+  one direction only, so those slide over and use the whole stage. Up to three links are large covers with their titles.
+- **Scaling:** covers fill as many rows and columns as fit; the rest are behind a "See all" tile, which opens that side as a wall (Oldest, A to Z).
+- **Order** (`shOrder`): fiction, then nonfiction, then no genre, each by times mentioned. It isn't labelled anywhere. A shortened list keeps some nonfiction.
+- **Trails:** one to each row rather than one to each book, drawn from the covers' real positions. The row of the chosen book stands out.
+- **Jumping** (`_shHop`): the chosen cover hops to the middle and the old one slides to its place among the new links.
+- **Phones:** the cover and summary on top and a three-across wall below, or the book between two rows to swipe when it's linked both ways. The first tap shows the line, the second jumps.
+- **Lines that are notes** ("Balzac essay: named") are set in plain type: `noteIsRemark` in `app.js`.
