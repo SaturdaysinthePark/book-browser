@@ -203,6 +203,19 @@ console.log('\nHome wall');
   const papers = await Promise.all([['/', 'cream'], ['/?paper=light-chalkboard', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'cream']].map(async ([u, want]) => {
     const p = await open(u), cls = await p.locator('.hx-d').getAttribute('class'); await p.close(); return cls.includes('paper-' + want + ' ') || cls.endsWith('paper-' + want) ? '' : `${u}: ${cls}`;
   }));
+  // watch the wall for three jumps: no cover may fade to nothing or change in plain sight just before one lands on it,
+  // and the book that lands must be the one that was flying
+  const jw = await open('/'); await jw.waitForSelector('.dw-bk'); await jw.waitForTimeout(2600);
+  const seen = await jw.evaluate(() => new Promise((done) => {
+    const t0 = performance.now(), R = { jumps: 0, blinks: 0, wrong: [] }, txt = (e) => (e && e.querySelector('.cv') ? e.querySelector('.cv').textContent.trim() : ''); let name = '', at = null;
+    const f = (t) => {
+      const fly = document.querySelector('.dw-fly'), up = +fly.style.opacity > 0; document.querySelectorAll('.dw-bk .dw-in').forEach((e) => { if (+getComputedStyle(e).opacity < 0.9) R.blinks++; });
+      if (up) { name = txt(fly); at = fly.getBoundingClientRect(); }
+      else if (name) { R.jumps++; const x = at.left + at.width / 2, y = at.top + at.height / 2, c = [...document.querySelectorAll('.dw-bk')].find((q) => { const r = q.getBoundingClientRect(); return Math.abs(r.left + r.width / 2 - x) < 6 && Math.abs(r.top + r.height / 2 - y) < 6; }); if (!c || txt(c) !== name) R.wrong.push(name + ' → ' + txt(c)); name = ''; }
+      if (R.jumps < 3 && t - t0 < 26000) requestAnimationFrame(f); else done(R);
+    }; requestAnimationFrame(f);
+  })); await jw.close();
+  ok(seen.jumps >= 2 && !seen.blinks && !seen.wrong.length, `home: ${seen.jumps} jumps, no cover blinks and each lands as itself ${seen.wrong.join('; ')}`);
   const hp = await open('/'), ground = () => hp.evaluate(() => getComputedStyle(document.body).backgroundColor), g0 = await ground(); await hp.locator('[aria-label="Stats"]:visible').first().click(); await hp.waitForTimeout(900);
   ok(g0 === (await ground()) && path(hp) === '/stats', `the home page and the other pages share one background, ${g0}`); await hp.close();
   ok(!papers.some(Boolean), `?paper= picks the paper ${papers.filter(Boolean).join(' ')}`);

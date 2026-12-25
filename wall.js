@@ -145,7 +145,10 @@
 
     // Books come from the pool in order (best known first) and are never on show twice.
     var layer = el('dw-layer', st), pool = o.pool; this.cells = []; this.at = {};
-    var order = shuffled(pool.slice(0, Math.max(nc * nr, 96))), spare = pool.slice(order.length);
+    var want = Math.max(nc * nr, 96), first = [], known = {}; pool.forEach(function (id) { known[id] = 1; });
+    this.jumps.forEach(function (j) { [j[0], j[1]].forEach(function (id) { if (known[id] === 1 && first.length < nc * nr * 0.7) { known[id] = 2; first.push(id); } }); });
+    var rest = pool.filter(function (id) { return known[id] === 1; }), seats = shuffled(first.concat(rest.slice(0, Math.max(0, nc * nr - first.length))));      // the books that jump are in the wall from the start
+    var order = seats.concat(shuffled(rest.slice(nc * nr - first.length, want - first.length))), spare = rest.slice(Math.max(0, want - first.length));
     this.queue = order.slice(nc * nr).concat(spare);
     for (var c = 0, n = 0; c < nc; c++) for (var r = 0; r < nr; r++) {
       if (n >= order.length) break;
@@ -185,6 +188,8 @@
     q.el.style.transition = ms ? '--lit ' + ms + 'ms ease-in-out' : 'none'; q.el.style.setProperty('--lit', v); q.lit = v;
     clearTimeout(q.zt); if (v) q.el.style.zIndex = 1; else q.zt = setTimeout(function () { q.el.style.zIndex = ''; }, ms || 0);
   };
+  // the next book waiting that isn't on the wall
+  W._spare = function () { for (var i = 0; i < this.queue.length; i++) if (!this.at[this.queue[i]]) return this.queue[i]; return this.queue[0]; };
   // Put another book in a place. If that book is already somewhere on the wall they trade places.
   W._swap = function (q, id) {
     if (q.id === id) return;
@@ -194,16 +199,15 @@
     delete this.at[old]; this.at[id] = q; if (o) this.at[old] = o;
     this._turn(o ? [q, o] : [q]);
   };
-  // The covers fade out, change in the same frame and fade in, so that no book is ever seen in two places.
+  // One cover dissolves into the next: the old one lies on top and fades, so the page never shows through.
   W._turn = function (cells) {
-    var self = this, list = this.turning = this.turning || [], show = function (q) { q.inn.innerHTML = self.o.html(q.id, self.cw >= 130); };
-    if (this.still) { cells.forEach(show); return; }
-    cells.forEach(function (q) { if (list.indexOf(q) < 0) { list.push(q); q.fade = q.inn.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-in', fill: 'forwards' }); } });
-    clearTimeout(this.turnT);
-    this.turnT = setTimeout(function () {
-      self.turning = []; if (self.dead) return;
-      list.forEach(function (q) { show(q); q.fade.cancel(); q.inn.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: 'ease-out' }); });
-    }, 320);
+    var self = this;
+    cells.forEach(function (q) {
+      var old = q.inn.lastElementChild; [].slice.call(q.inn.children, 0, -1).forEach(function (e) { e.remove(); });
+      q.inn.innerHTML = self.o.html(q.id, self.cw >= 130); if (self.still || !old || !q.inn.animate) return;
+      var top = el('dw-was', q.inn); top.appendChild(old);
+      top.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 900, easing: 'ease-in-out', fill: 'forwards' }).onfinish = function () { top.remove(); };
+    });
   };
   W._place = function (q, t) {
     var LX = this.LX, LY = this.LY, cw = this.cw, y = mod(q.by + this.sy, LY) - this.stepY * 0.6, gx = mod(q.bx + this.sx + cw, LX) - cw;
@@ -272,16 +276,16 @@
   };
   // Where the next book lands. It should open up a new part of the wall: far from every lit book, in a new direction from the
   // trails already leaving this one, on another side of the words if it can — and its flight stays off lit covers and the words.
-  W._pick = function (a) {
+  W._pick = function (a, id) {
     var self = this, cw = this.cw, ch = this.ch, cx = this.cx, cy = this.cy, pw = this.pw / 2, ph = this.ph / 2, n = this.narrow, best = null;
     var lit = this.lit.filter(function (q) { return q !== a; }), far = function (p, q) { return hypot((p.x - q.x) / cw, (p.y - q.y) / ch); };
     var side = function (q) { return Math.atan2((q.y - cy) / self.vh, (q.x - cx) / self.vw); }, turn = function (m, k) { var d = Math.abs(m - k) % 6.2832; return Math.min(d, 6.2832 - d); };
     var live = this.hops.filter(function (h) { return !h.out; }), gone = live.filter(function (h) { return h.a === a || h.b === a; }).map(function (h) { var o = h.a === a ? h.b : h.a; return Math.atan2(o.y - a.y, o.x - a.x); });
     var NEAR = n ? 1.25 : 2.4, WANT = n ? 2.4 : 4.3, SPREAD = n ? 2 : 3.4, WORDS = n ? 9 : 4, CLEAR = 3;
     this.cells.forEach(function (b) {
-      if (b === a || lit.indexOf(b) >= 0 || !self._safe(b)) return;
-      var d = far(b, a); if (d < NEAR || (n && (a.y - cy) * (b.y - cy) < 0)) return;       // phones: a jump never crosses the words
-      var s = Math.random() * 0.8 + (Math.abs(b.x - cx) < pw + cw * 0.5 ? Math.max(0, ph + ch * 0.56 - Math.abs(b.y - cy)) * 0.12 : 0);
+      if (b === a || lit.indexOf(b) >= 0 || !self._safe(b)) return; var home = id && b.id === id;
+      var d = far(b, a); if (d < (home ? NEAR * 0.75 : NEAR) || (n && (a.y - cy) * (b.y - cy) < 0)) return;       // phones: a jump never crosses the words
+      var s = Math.random() * 0.8 - (home ? 7 : 0) + (Math.abs(b.x - cx) < pw + cw * 0.5 ? Math.max(0, ph + ch * 0.56 - Math.abs(b.y - cy)) * 0.12 : 0);
       lit.forEach(function (q) { s += Math.max(0, SPREAD - far(b, q)) * 3 + Math.max(0, 1.1 - turn(side(b), side(q))) * 1.2; });
       var g = Math.atan2(b.y - a.y, b.x - a.x); gone.forEach(function (o) { s += Math.max(0, 1 - turn(g, o)) * 3.5; });
       s += Math.abs(d - WANT) * 0.7 + (Math.abs(b.x - a.x) < cw * 1.05 ? 2.5 : 0) + Math.max(0, Math.abs(b.y - a.y) / (Math.abs(b.x - a.x) + 1) - 1.1) * 2.2;
@@ -299,7 +303,7 @@
       live.forEach(function (h) { for (var k = 1; k < 16; k++) { var p = self._path(k / 16, h.a, h.b, h.l); if (Math.abs(p[0] - b.x) < cw / 2 + 8 && Math.abs(p[1] - b.y) < ch / 2 + 8) { s += 6; break; } } });
       if (!best || s < best[0]) best = [s, b, lift];
     });
-    this.cost = best ? best[0] : 99; if (best) best[1].lift = best[2]; return best && best[1];
+    this.cost = best ? best[0] + (id && best[1].id === id ? 7 : 0) : 99; if (best) best[1].lift = best[2]; return best && best[1];
   };
   // Which jump comes next: from the book that has just landed if it mentions another, else from one still lit, else a new start.
   W._edge = function (fresh0) {
@@ -316,29 +320,35 @@
     if (performance.now() < (this.rest || 0) || !this.jumps.length) return false;
     var self = this, E = this._edge(fresh0), a = E.a, b, shown = [this.at[E.j[1]], a ? null : this.at[E.j[0]]].filter(function (q) { return q && q.lit; }); this.fresh = !a;
     if (shown.length) { shown.forEach(function (q) { self._drop(q); }); this.rest = performance.now() + 2300; return false; }      // it is still lit from an earlier jump
-    if (!a) {
-      var top = null, spots = shuffled(this.cells.filter(function (q) { return !q.lit && self._safe(q); })).slice(0, 9);
-      spots.forEach(function (q) { self._pick(q); var c = self.cost + (self.src === q ? 4 : 0); if (self.cost < 99 && (!top || c < top[0])) top = [c, q]; });
-      if (!top) return false; a = top[1]; this._swap(a, E.j[0]);
+    if (!a) {      // a new start: from a book already on the wall that has somewhere to go
+      var top = null, can = this.jumps.filter(function (j, i) { j.i = i; var q = self.at[j[0]], z = self.at[j[1]]; return !self.done[i] && q && !q.lit && !(z && z.lit) && self._safe(q); });
+      shuffled(can).slice(0, 10).forEach(function (j) { var q = self.at[j[0]]; self._pick(q, j[1]); var c = self.cost + (self.src === q ? 4 : 0) - (can.filter(function (k) { return k[0] === j[0]; }).length > 1 ? 2 : 0); if (self.cost < 99 && (!top || c < top[0])) top = [c, q, j]; });
+      if (top) { a = top[1]; E.j = top[2]; }
+      else {
+        shuffled(this.cells.filter(function (q) { return !q.lit && self._safe(q); })).slice(0, 9).forEach(function (q) { self._pick(q); var c = self.cost + (self.src === q ? 4 : 0); if (self.cost < 99 && (!top || c < top[0])) top = [c, q]; });
+        if (!top) return false; a = top[1]; this._swap(a, E.j[0]);
+      }
     }
-    b = this._pick(a);
+    b = this._pick(a, E.j[1]);
     if (!this.fresh && (!b || this.cost > 16)) {      // boxed in: let the other lit books go and look again; failing that, start somewhere roomier
       this.lit.filter(function (q) { return q !== a; }).forEach(function (q) { self._drop(q); }); this.hops.slice().forEach(function (h) { self._fade(h, 900); });
-      b = this._pick(a); if (!b || this.cost > 16) return this._ready(true);      // this book stays lit until the new one lights up
+      b = this._pick(a, E.j[1]); if (!b || this.cost > 16) return this._ready(true);      // this book stays lit until the new one lights up
     }
     if (!b) return false;
-    this._swap(b, E.j[1]); this.src = a; this.plan = b; this.jump = E.j; return true;
+    this.src = a; this.plan = b; this.jump = E.j; return true;
   };
   W._go = function (t) {
     var J = this.jump, self = this;
-    if (!this.plan || !this._safe(this.plan) || !this._safe(this.src) || this.plan.id !== J[1] || this.src.id !== J[0]) { this.plan = null; this.next = t + (this._ready() ? 950 : 600); return; }
+    if (!this.plan || !this._safe(this.plan) || !this._safe(this.src) || this.src.id !== J[0] || (this.at[J[1]] && this.at[J[1]].lit)) { this.plan = null; this.next = t + (this._ready() ? 950 : 600); return; }
     var a = this.src, b = this.plan;
     if (this.fresh) { this.fresh = false; this.lit.slice().forEach(function (q) { self._drop(q); }); this._light(a, 1, this.still ? 0 : 1100); this.lit.push(a); this.next = t + 1500; return; }
     var old = this.lit.filter(function (q) { return q !== a; }); while (old.length > (this.narrow ? 0 : 2)) this._drop(old.shift());
     var N = Math.max(5, Math.round(hypot(b.x - a.x, b.y - a.y) * 1.25 / 13)), u = [], s = '', g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
     for (var k = 1; k < N; k++) { u.push(k / N); s += '<circle r="3.3" opacity="0"/>'; } g.innerHTML = s; this.svg.appendChild(g);
     var hop = { a: a, b: b, g: g, u: u, at: 0, l: b.lift || 1 }; this.hops.push(hop);
-    this.flyIn.innerHTML = this.o.html(b.id, this.cw >= 130); this.done[J.i] = 1; this.flight = { a: a, b: b, hop: hop, t0: t, j: J };
+    this.flyIn.innerHTML = this.o.html(J[1], this.cw >= 130); this.done[J.i] = 1; this.flight = { a: a, b: b, hop: hop, t0: t, j: J };
+    // if that book is also somewhere else on the wall, another takes its seat there while everyone watches the jump
+    var twin = this.at[J[1]]; if (twin && twin !== b && this.queue.length) this._swap(twin, this._spare());
   };
   W._step = function (t) {
     var f = this.flight, u = Math.min(1, this.still ? 1 : (t - f.t0) / HOP), g = ease(u), p = this._path(g, f.a, f.b, f.hop.l), hump = Math.sin(Math.PI * g), self = this;
@@ -349,7 +359,11 @@
     }
     if (!f.said && g > 0.55) { f.said = 1; this.now = f.j; this._say(); }
     if (u >= 1) {      // the wall's own copy lights up underneath first, then the flying one goes: no flicker
-      if (!f.end) { f.end = 1; this._light(f.b, 1); return; }
+      if (!f.end) {
+        f.end = 1;
+        if (f.b.id !== f.j[1]) { var gone = f.b.id, o = this.at[f.j[1]]; this.queue = this.queue.filter(function (x) { return x !== f.j[1]; }); this._face(f.b, f.j[1]); if (!o) this.queue.push(gone); else if (o !== f.b) { o.id = null; this._face(o, gone); } }      // changed while covered
+        this._light(f.b, 1); return;
+      }
       if (f.end++ < 4) return;
       if (f.hop.moved) this._fade(f.hop, 500);      // the wall moved under it: it lands, and its trail goes
       this.fly.style.opacity = 0; this.lit.push(f.b); this.flight = this.plan = null; this.next = t + REST;
@@ -480,7 +494,7 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!self.dead) self.settle(); });
   };
   W.destroy = function () {
-    this.dead = true; cancelAnimationFrame(this.raf); clearTimeout(this.nap); clearTimeout(this.hintT); clearTimeout(this.idle); clearTimeout(this.ptT); clearTimeout(this.rz); clearTimeout(this.turnT); this.timers.forEach(clearTimeout);
+    this.dead = true; cancelAnimationFrame(this.raf); clearTimeout(this.nap); clearTimeout(this.hintT); clearTimeout(this.idle); clearTimeout(this.ptT); clearTimeout(this.rz); this.timers.forEach(clearTimeout);
     this.on.forEach(function (l) { l[0].removeEventListener(l[1], l[2], l[3]); }); this.stage.innerHTML = '';
   };
 
