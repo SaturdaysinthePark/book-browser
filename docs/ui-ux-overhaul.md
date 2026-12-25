@@ -165,7 +165,7 @@ Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML
   the linked books stand out. `?wall=colour` shows everything in colour; nothing repaints there, so it is the faster of the two on phones.
 - **Performance lesson:** the textures cost almost nothing. Clipping each cover's rounded corners (`overflow:hidden` + `border-radius`)
   was what slowed the wall, so the bands and textures carry the corner radius themselves. Don't add clipping back.
-- Not redrawn yet: the share cards in `og/` and `social-preview.png` still show the old covers.
+- The share cards (`og/`, `social-preview.png`) are drawn from these same covers by `tools/render-og.mjs`; bump its `CARD_VERSION` when the covers change.
 
 ## Next steps (not done)
 

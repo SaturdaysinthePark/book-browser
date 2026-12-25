@@ -33,7 +33,7 @@ console.log('Homepage /');
   ok(/href="\/miguel-de-cervantes\/don-quixote"/.test(block(html)), 'crawler text links to book pages');
   const org = ld(html).flatMap((x) => x['@graph'] || [x]).find((x) => x['@type'] === 'Organization');
   ok(org && org.sameAs && org.sameAs.length === 3, `Organization lists its profiles: ${(org && org.sameAs || []).join(', ')}`);
-  ok(ogImage(html) === `${SITE}/social-preview.png?v=2`, `share image: the site card`);
+  ok(ogImage(html) === `${SITE}/social-preview.png?v=3`, `share image: the site card`);
 }
 
 console.log('\nBook page /haruki-murakami/norwegian-wood');
@@ -52,9 +52,11 @@ console.log('\nBook page /haruki-murakami/norwegian-wood');
   ok(/<h2>Norwegian Wood and other books<\/h2>/.test(block(html)) && /mentions 9 books/.test(block(html)), 'book pages carry the "… and other books" write-up');
   ok(!robots(html), 'indexable (no robots noindex)');
   const img = ogImage(html) || '';
-  ok(/^https:\/\/bookjumpr\.com\/og\/haruki-murakami\/norwegian-wood\.png\?v=[0-9a-f]{8}$/.test(img), `share image is the book's own card: ${img}`);
+  ok(/^https:\/\/bookjumpr\.com\/og\/haruki-murakami\/norwegian-wood\.jpg\?v=[0-9a-f]{8}$/.test(img), `share image is the book's own card: ${img}`);
+  const pic = await fetch(BASE + new URL(img).pathname), bytes = Buffer.from(await pic.arrayBuffer());
+  ok(pic.status === 200 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes.length < 300000, `and it's a real picture small enough to share (${Math.round(bytes.length / 1024)} KB)`);
   const r = await fetch(BASE + img.replace(SITE, ''));
-  ok(r.status === 200 && /image\/png/.test(r.headers.get('content-type') || ''), `…and it loads: ${r.status} ${r.headers.get('content-type')}`);
+  ok(r.status === 200 && /image\/jpeg/.test(r.headers.get('content-type') || ''), `…and it loads: ${r.status} ${r.headers.get('content-type')}`);
   await r.arrayBuffer();
 }
 

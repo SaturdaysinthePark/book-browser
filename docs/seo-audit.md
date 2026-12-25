@@ -84,7 +84,7 @@ All canonical/OG/sitemap/robots URLs point at `https://bookjumpr.com/` (the cust
 - **Headers** (`netlify.toml`): `X-Content-Type-Options`, `Referrer-Policy` and `Permissions-Policy` on every
   response; images cached for a day. Everything else keeps Netlify's revalidate-on-every-visit default, so a
   deploy shows up at once.
-- **Share image**: the fan-out card (`social-preview.png?v=2`), made by `tools/render-social-preview.mjs`.
+- **Share image**: the home page's wall and line (`social-preview.png?v=3`), made by `tools/render-og.mjs --site`.
 
 Still the biggest lever: real URLs for the app's book and author pages (`/author/book` instead of `#/author/book`)
 with a saved copy of each page's text, so search engines can index every book. That's a routing change to the app
@@ -133,9 +133,9 @@ so search engines can index each one. Nothing about how the app looks or navigat
 
 ## Per-book share images and social profiles
 
-- **A preview card per book** (`og/<author>/<title>.png`, ~890 of them, ~25KB each): every book that mentions another
-  gets its own 1200×630 card, with the title, author and mention count on the left and the book above up to five of the
-  books it mentions on the right. It's the same drawing as the site card (`tools/social-preview.html` with `&book=1`).
+- **A preview card per book** (`og/<author>/<title>.jpg`, about a thousand of them, ~50KB each): every book that mentions
+  another gets its own 1200×630 card: its title, author and mention count, its cover, and up to six of the best known books
+  it mentions. They're drawn from the site's own covers by `tools/share-card.js`, so they match the site.
   Render or refresh them with `npm run bj:og`, which only re-renders cards whose content changed and records what
   each one shows in `og/manifest.json`. Then run `npm run bj:build` so the edge function's data (`netlify/seo/data.js`,
   `G`) knows which books have a card. The edge function points `og:image`, `twitter:image` and the Book JSON-LD

@@ -98,7 +98,7 @@ export function seoContent(updated) {
   // short hash of the image so a re-rendered card gets a fresh URL (link previews are cached by URL)
   const edge = { B: {}, O: {}, I: {}, A: {}, G: {}, L: ALIASES };   // L: a book's other titles
   for (const k of Object.keys(NODES)) {
-    const f = `og/${k}.png`;
+    const f = `og/${k}.jpg`;
     if (fs.existsSync(f)) edge.G[k] = crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
   }
   // R: old book paths that now redirect, from each book's other titles (a merged-away duplicate's title is kept as one)
