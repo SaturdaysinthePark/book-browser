@@ -110,6 +110,11 @@ input:focus-visible{outline:none;box-shadow:0 4px 0 rgba(20,20,20,.9),0 0 0 4px 
 .vt-hero .cv{view-transition-name:bj-cover;}
 .vt-swap .vt-hero .cv{view-transition-name:none;}
 .bj-hdr{view-transition-name:bj-header;}
+/* going to and from the green home page, the ground fades over instead of snapping */
+html,body{transition:background-color .5s ease;}
+@media (prefers-reduced-motion:reduce){html,body{transition:none;}}
+[data-look=green-bar] .bj-hdr{background:#476055 !important;border-bottom-color:#33493f !important;color:#fbf4e2;--ink:#fbf4e2;--mut:rgba(251,244,226,.8);--accent:#ffc79a;--cut:#476055;}
+[data-look=green-bar] .bj-hdr :is(input,.sg-pop){--ink:#141414;--mut:rgba(20,20,20,.6);color:#141414;}
 ::view-transition-old(root){animation:vtOut .16s var(--ease-out) both;}
 ::view-transition-new(root){animation:vtIn .34s var(--ease-out) both;}
 ::view-transition-group(bj-cover){animation-duration:.46s;animation-timing-function:var(--ease-out);z-index:50;}
@@ -198,6 +203,7 @@ a.ob-door:hover .ob-cv{transform:translateY(-4px);}
 .hx-d.paper-chalkboard{--pa:#465f54;--pb:#33493f;--pl:#e9efe2;--po:.27;--pp:#f4c993;}
 .hx-d.paper-slate-blue{--pa:#5a7389;--pb:#465d72;--pl:#e6eff6;--pp:#fbcf9b;}
 .hx-d.paper-pale-blue{--pa:#d3dcde;--pb:#bccacd;--pl:#5a8596;--po:.42;--pf:#141414;--pp:#a8432a;--rim:transparent;--drop:rgba(20,16,8,.3);}
+.hx-d.paper-cream{--pa:#f7f5f0;--pb:#f1ede3;--pl:#6f8f80;--po:.36;--pf:#141414;--pp:#a8432a;--rim:transparent;--drop:rgba(20,16,8,.34);}
 .hx-d.paper-duck-egg{--pa:#c6dcd6;--pb:#abc8c0;--pl:#4f8a80;--po:.42;--pf:#141414;--pp:#a8432a;--rim:transparent;--drop:rgba(20,16,8,.3);}
 .hx.hx-d{background:radial-gradient(ellipse at 50% 50%,var(--pa) 0,var(--pa) 30%,var(--pb) 100%);}
 .hx-d .hx-stage::after{display:none;}
@@ -838,7 +844,7 @@ a.bjx-fcv{display:block;}
 }
 
 /* ---------- The network page (explorer.js graphPage, graph.js) ---------- */
-.gr{--pn:rgba(247,245,240,.9);}
+.gr{--pn:color-mix(in srgb,var(--paper) 90%,transparent);}
 .gr.dark{--paper:#2d4038;--ink:#fbf4e2;--card:#24352e;--mut:rgba(251,244,226,.75);--pn:rgba(45,64,56,.9);color:var(--ink);}
 .stars-page .gr{background:var(--paper);}
 .gr-map{position:absolute;inset:0;overflow:hidden;}
@@ -1924,6 +1930,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=2"></script>
-<script src="/app.js?v=30"></script>
+<script src="/app.js?v=31"></script>
 </body>
 </html>

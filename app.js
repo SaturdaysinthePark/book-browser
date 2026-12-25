@@ -1835,7 +1835,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=36'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=37'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1876,7 +1876,7 @@
     return this._grOn;
   };
   P._mapSrcs = function () {
-    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=5']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=2']);
+    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=2']);
     return (window.BJAtlas ? [] : ['atlas.js?v=14']).concat(window.BookJumprStars ? [] : ['stars-data.js?v=4'], !this._vLab() || window.BookJumprLayouts ? [] : ['layouts-data.js?v=9']);
   };
   P._xMapReady = function () { return this._graphOn() ? !!(window.BJGraph && window.BookJumprGraph) : !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
@@ -1900,15 +1900,15 @@
     if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=36'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=37'], function () { self.forceUpdate(); self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
     if (this._xReady() || this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=4', 'explorer.js?v=36'] : ['network-regions.js?v=2', 'explorer.js?v=36'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=4', 'explorer.js?v=37'] : ['network-regions.js?v=2', 'explorer.js?v=37'];
     if (this._vLab()) srcs.push('layouts-data.js?v=9');
-    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=36']);
+    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=37']);
     if (!srcs.length) return;
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
@@ -1934,7 +1934,7 @@
     if (v == null || v === '') v = (wq || !window.BJDoorWall) ? 'b' : 'd';
     this._hv = v === 'd' && window.BJDoorWall ? 'd' : (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
     try { var pq = (new URLSearchParams(location.search).get('paper') || '').toLowerCase().replace(/[^a-z]/g, ''); } catch (e) {}
-    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue' }[pq] || 'light-chalkboard';
+    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue', cream: 'cream' }[pq] || (/look=cream(&|$)/i.test(location.search) ? 'cream' : 'light-chalkboard');
     return this._hv;
   };
   // A deep, varied pool for the walls: the same curated selection the classic wall uses
@@ -2074,7 +2074,10 @@
     var accent = Pr.accent != null ? Pr.accent : '#9c3d22';
     if (typeof document !== 'undefined') {
       var r = document.documentElement.style;
-      r.setProperty('--paper', warm ? '#f7f5f0' : '#ffffff');
+      // ?look=green-bar | pale-green | oat | cream: ways to bring the green home page and the cream pages closer together
+      if (this._look === undefined) { var lk = String(this._q('look') || '').toLowerCase().replace(/[^a-z]/g, ''); this._look = { greenbar: 'green-bar', palegreen: 'pale-green', oat: 'oat', cream: 'cream' }[lk] || ''; if (this._look) document.documentElement.setAttribute('data-look', this._look); }
+      var paper = !warm ? '#ffffff' : this._look === 'pale-green' ? '#e6ede4' : this._look === 'oat' ? '#ebe2d0' : '#f7f5f0';
+      r.setProperty('--paper', paper);
       r.setProperty('--card', warm ? '#fdfcfa' : '#ffffff');
       r.setProperty('--accent', accent);
     }
@@ -2092,12 +2095,12 @@
     // floating address bar. Every other page keeps the paper background.
     var hv = page === 'home' ? this._homeVariant() : null;
     if (typeof document !== 'undefined') {
-      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72' }[this._paper]
+      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72', cream: '#f3f0e8' }[this._paper]
         : hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
       document.documentElement.style.background = homeBg;
       if (document.body) document.body.style.background = homeBg;
       var tcMeta = document.querySelector('meta[name="theme-color"]');
-      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : (warm ? '#f7f5f0' : '#ffffff'));
+      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : this._look === 'green-bar' ? '#476055' : paper);
     }
 
     var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };

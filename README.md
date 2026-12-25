@@ -65,7 +65,7 @@ Netlify provide.
   (x = books it mentions, y = books that mention it). Choosing a book draws its mentions out (rust) and in (blue) with
   arrows; "Path to another" finds the chain between two books. `?view=rings|map|wheel|time|influence` opens on a view, and
   `?view=whole` on the whole network, which isn't in the menu. Browsers without WebGL2 get the older star map.
-- **Query flags:** `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
+- **Query flags:** `?look=green-bar | pale-green | oat | cream` — page backgrounds being compared (stays on while you browse); `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
   Petals layout to the network switcher; `?net=v2` / `v3` / `v4` / `map` — the earlier network comparisons
   (Explorer, Atlas, Explorer+, classic constellation).
 - **About** — how the dataset works

@@ -1084,7 +1084,7 @@
       B.forEach(function (x, i) { books[x.id].out.forEach(function (k) { if (at[k] != null) L.push(i, at[k]); }); });
       var f = self.state.route.focus;
       self._stars = window.__stars = new window.BJGraph({
-        host: el, data: window.BookJumprGraph, books: B, links: L, dark: dark, reduced: reducedMotion(),
+        host: el, data: window.BookJumprGraph, books: B, links: L, dark: dark, reduced: reducedMotion(), paper: getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(),
         genres: self.GEN3.map(function (g) { return { key: g.name, name: self.xGenreLabel(g.name), color: g.name === 'MISC' ? '#a8a092' : g.color }; }),
         shape: self._grShape(), root: self._grRoot(), focus: f && books[f] ? f : null,
         inset: function () { return self._grInset(); },
