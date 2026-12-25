@@ -132,7 +132,7 @@
     var o = this.o, st = this.stage, vw = this.root.clientWidth || innerWidth, vh = this.root.clientHeight || innerHeight;
     st.innerHTML = '';
     this.vw = vw; this.vh = vh; this.narrow = vw < 640;
-    var cw = this.cw = Math.round(this.narrow ? Math.max(60, Math.min(88, vw * 0.162)) : Math.max(88, Math.min(128, vw * 0.0744)));
+    var cw = this.cw = Math.round(this.narrow ? Math.max(57, Math.min(88, vw * 0.149)) : Math.max(88, Math.min(128, vw * 0.0744)));
     this.ch = cw * 1.6; this.gap = Math.round(cw * 0.14); this.stepX = cw + this.gap; this.stepY = this.ch + this.gap;
     var nc = Math.ceil(vw / this.stepX) + 2; nc += nc % 2;                      // even, so the stagger meets itself where the wall wraps
     var nr = Math.ceil(vh / this.stepY) + 2;
@@ -159,17 +159,21 @@
     this.fly = el('dw-fly', st); this.flyShade = el('dw-shade', this.fly); this.flyIn = el('dw-in', this.fly);
     this.lit = []; this.hops = []; this.flight = this.plan = this.src = null; this.found = [];
     this._measure(); this.rx = this.RX; this.ry = this.RY;
-    if (this.narrow) this._seat();
+    this.rest0 = null; this.loose = false; if (this.narrow) this.sy = this._seat(0, 0)[1];
   };
-  // Phones: start the wall at the height that fits the most whole books around the words.
-  W._seat = function () {
-    var best = -1, at = 0, k, s;
-    for (k = 0; k < 24; k++) {
-      s = k / 24 * this.stepY; var n = 0;
-      for (var i = 0; i < this.cells.length; i++) { var q = this.cells[i], y = mod(q.by + s, this.LY) - this.stepY * 0.6; if (this._clearOf(q.bx, y, 4)) n += Math.max(0, Math.min(this.vh, y + this.ch / 2) - Math.max(0, y - this.ch / 2)) / this.ch; }
-      if (n > best + 0.01) { best = n; at = s; }
+  // Phones: six columns fit the screen, the words take the middle four, and a whole book stands on either side (.dw-panel in
+  // index.html is that wide). The place to rest nearest (px, py): columns lined up like that, at the height with the most books in view.
+  W._seat = function (px, py) {
+    var best = -1e9, at = py, k, i;
+    for (k = -12; k <= 12; k++) {
+      var s = py + k / 24 * this.stepY, n = -Math.abs(k) * 0.012;
+      for (i = 0; i < this.cells.length; i++) {
+        var q = this.cells[i], x = mod(q.bx + this.cw, this.LX) - this.cw, y = mod(q.by + s, this.LY) - this.stepY * 0.6;
+        if (this._clearOf(x, y, 4)) n += Math.max(0, Math.min(this.vh, y + this.ch / 2) - Math.max(0, y - this.ch / 2)) / this.ch * (x > -this.cw / 2 && x < this.vw + this.cw / 2 ? 1 : 0);
+      }
+      if (n > best) { best = n; at = s; }
     }
-    this.sy = at;
+    return [Math.round(px / this.stepX) * this.stepX, at];
   };
   // Does a whole cover here keep off the words and the search box?
   W._clearOf = function (x, y, m) {
@@ -237,7 +241,7 @@
     var dx = gx - this.cx, dy = y - this.cy, R = hypot(dx, dy) || 1, ux = dx / R, uy = dy / R;
     var r = Math.pow(Math.pow(Math.abs(dx / this.rx), 4) + Math.pow(Math.abs(dy / this.ry), 4), 0.25) || 0.001;
     // books shrink out of the way of the words; their neighbours lean aside a little
-    var x = gx + ux * (this.narrow ? 12 : 22) * sm(0.8, 1.1, r) * (1 - sm(1.1, 2.3, r)), s = sm(0.8, 1.14, r);
+    var x = gx + ux * (this.narrow ? 0 : 22) * sm(0.8, 1.1, r) * (1 - sm(1.1, 2.3, r)), s = sm(0.8, 1.14, r);
     if (this.narrow) {      // little room: a book is either there or not, and pops in and out quickly, so none is left half-shrunk
       var there = this._clearOf(x, y, q.v > 0.5 ? 3 : 6) ? 1 : 0;
       if (q.v == null || this.still) q.v = there; else if (Math.abs(there - q.v) > 0.01) { q.v += (there - q.v) * 0.24; this.busyFade = true; } else q.v = there;
@@ -263,6 +267,13 @@
     if (this.drag == null) {
       this.sy += this.vy * dt; this.sx += this.vx * dt; var f = Math.exp(-dt * 3.2); this.vy *= f; this.vx *= f;
       if (hypot(this.vx, this.vy) < 3) this.vx = this.vy = 0; else { this.quiet = t; moving = true; }
+      if (this.narrow && this.loose && !this.dim && hypot(this.vx, this.vy) < 70) {      // glide the last bit to a place with books all round
+        this.loose = false; this.vx = this.vy = 0; var to = this._seat(this.sx, this.sy); this.rest0 = { x: this.sx, y: this.sy, dx: to[0] - this.sx, dy: to[1] - this.sy, t: t };
+      }
+      if (this.rest0) {
+        var z = this.rest0, k = this.still ? 1 : Math.min(1, (t - z.t) / 620), e = 1 - Math.pow(1 - k, 3); this.sx = z.x + z.dx * e; this.sy = z.y + z.dy * e;
+        if (k < 1) { this.quiet = t; moving = true; } else this.rest0 = null;
+      }
     } else moving = true;
     var breathe = this.touched && !this.still ? 1 : 0; this.amp += (breathe - this.amp) * Math.min(1, dt * 1.5);
     if (t < (this.sizing || 0)) { this._measure(); moving = true; }
@@ -480,7 +491,7 @@
 
   // ---------- input ----------
   W._moved = function () {      // no jump until the wall has been still for a moment; the trails bow out
-    var self = this; this.quiet = performance.now(); this.hops.slice().forEach(function (h) { if (self.flight && h === self.flight.hop) h.moved = 1; else self._fade(h, 500); }); if (this.pt) this._point(null); this._wake();
+    var self = this; this.loose = true; this.rest0 = null; this.quiet = performance.now(); this.hops.slice().forEach(function (h) { if (self.flight && h === self.flight.hop) h.moved = 1; else self._fade(h, 500); }); if (this.pt) this._point(null); this._wake();
   };
   W._listen = function () {
     var self = this, R = this.root, S = this.stage, on = this.on = [], add = function (t, e, f, o) { t.addEventListener(e, f, o); on.push([t, e, f, o]); };

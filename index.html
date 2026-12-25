@@ -250,11 +250,11 @@ button{color:inherit;}
   .hx-d .hx-nav button::after,.dw-home::after{content:'';position:absolute;inset:-6px 0;}
   .dw-home{left:10px;top:calc(10px + env(safe-area-inset-top));background:var(--card);height:36px;padding:0 10px 1px;box-shadow:0 2px 0 rgba(0,0,0,.6);}.dw-home svg{width:30px;height:17px;}
   .dw-home span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}   /* the address bar says it; still read aloud */
-  .dw-panel{width:min(320px,calc(100% - 78px));}
-  .dw-h1{font-size:clamp(28px,8.5vw,36px);margin-bottom:8px;}.dw-u .dw-pen{height:11px;}
-  .dw-line{height:80px;margin-bottom:8px;}.dw-q{font-size:18px;line-height:1.3;}.dw-f{font-size:14px;margin-top:3px;}
-  .dw-search input{height:50px;font-size:17px;padding:0 58px 0 20px;}.dw-die{right:6px;top:3px;}
-  .dw-spark{right:-8px;top:-14px;width:32px;height:32px;}.dw-arrow{display:none;}
+  .dw-panel{width:min(calc(70% - 14px),394px);}   /* the middle four of six columns of books: see _seat in wall.js */
+  .dw-h1{font-size:clamp(27px,8.2vw,44px);margin-bottom:8px;}.dw-u .dw-pen{height:11px;}
+  .dw-line{height:94px;margin-bottom:8px;}.dw-q{font-size:18px;line-height:1.26;}.dw-f{font-size:14px;margin-top:3px;}
+  .dw-search input{height:50px;font-size:16px;padding:0 50px 0 18px;}.dw-die{right:6px;top:3px;}
+  .dw-spark{right:-6px;top:-21px;width:27px;height:27px;}.dw-arrow{display:none;}
   /* typing: the box rises clear of the keyboard and the words step aside */
   .hx-d.is-typing .dw-panel{top:calc(74px + env(safe-area-inset-top));transform:translate(-50%,0);width:calc(100% - 28px);}
   .hx-d.is-typing .dw-h1,.hx-d.is-typing .dw-line,.hx-d.is-typing .dw-spark{display:none;}
@@ -1874,7 +1874,7 @@ html,body{height:100%;}
      since these two files add ~1.2MB that every other route never uses. -->
 <!-- The application -->
 <script src="/home.js?v=5"></script>
-<script src="/wall.js?v=5"></script>
+<script src="/wall.js?v=6"></script>
 <script src="/app.js?v=36"></script>
 </body>
 </html>
