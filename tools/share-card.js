@@ -31,7 +31,10 @@
     var w = 138, step = 156, up = w * 1.6 + 18, s = '', n = 0, X = [-46, 110, 952, 1108];
     X.forEach(function (x, c) { var y0 = c === 1 ? -14 : c === 2 ? -78 : c ? -190 : -130; for (var r = 0; r < 4; r++) { var y = y0 + r * up; if (y > 630) break; var id = c === 1 && r === 1 ? A : c === 2 && r === 1 ? B : L[n++]; s += book(id, x, y, w, id === A || id === B ? 1 : 0); } });
     var p0 = [262, 300], p1 = [938, 236], f = function (u) { var a = 1 - u, q = [580, -150]; return [a * a * p0[0] + 2 * a * u * q[0] + u * u * p1[0], a * a * p0[1] + 2 * a * u * q[1] + u * u * p1[1]]; };
-    card.innerHTML = '<svg class="tr">' + dots(f, 52) + '</svg>' + s + '<div class="t" style="position:absolute;left:264px;width:672px;top:226px;text-align:center;font-size:104px;line-height:.98">Every book<br>is a door to<br>more books.</div>' + pen(396, 522, 408) + '<div style="position:absolute;left:0;right:0;top:556px;display:flex;justify-content:center"><div style="position:relative;width:330px;height:48px">' + logo(0, 0) + '</div></div>';
+    card.innerHTML = '<svg class="tr">' + dots(f, 52) + '</svg>' + s + '<svg style="position:absolute;left:541px;top:166px" width="118" height="114" viewBox="1 2 62 60"><path d="M15 16 C20 2 44 2 49 16" fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="4.6 4.9"/><use href="#i-logo" x="1" y="2" width="62" height="60"/></svg>' +
+      '<div class="t" style="position:absolute;left:264px;width:672px;top:296px;text-align:center;font-size:158px;line-height:1">BookJumpr</div>' +
+      '<div class="t" style="position:absolute;left:264px;width:672px;top:488px;text-align:center;font-size:50px;line-height:1.1;white-space:nowrap">Every book is a door to <span id="mb">more books.</span></div>';
+    var m = card.querySelector('#mb').getBoundingClientRect(), o = card.getBoundingClientRect(); card.insertAdjacentHTML('beforeend', pen(m.left - o.left - 4, 545, m.width + 4));
   };
 
   // one book: its name, its cover, and the best known of the books it mentions, on trails as on its page
