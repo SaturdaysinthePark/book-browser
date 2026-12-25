@@ -53,6 +53,10 @@ const clean = q => {
   return translated ? t + ' [auto-translated]' : t;
 };
 
+// what clean() took off, so the page can hand the app the line exactly as stored (rawNote in netlify/seo/render.js):
+// nothing, 1 for a straight pair of quotes, 2 for a curly one, or the whole line where it's anything else
+const trimmed = (raw, c) => (raw === c ? [] : raw === `"${c}"` ? [1] : raw === `“${c}”` ? [2] : [raw]);
+
 function load() {
   const ctx = { window: {} }; vm.createContext(ctx);
   for (const f of ['bookjumpr-data.js', 'bookjumpr-notes.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx);
@@ -124,7 +128,7 @@ export function seoContent(updated) {
   for (const [old, now] of Object.entries(JSON.parse(fs.readFileSync('tools/old-paths.json', 'utf8')))) if (!NODES[old] && NODES[now]) edge.R[old] = now;
   MENTIONS.forEach(([a, b], i) => {
     if (a === b || !NODES[a] || !NODES[b]) return;
-    if (!(edge.O[a] = edge.O[a] || []).some(([m]) => m === b)) edge.O[a].push([b, NOTES[i] ? clean(NOTES[i]) : '']);
+    if (!(edge.O[a] = edge.O[a] || []).some(([m]) => m === b)) edge.O[a].push([b, NOTES[i] ? clean(NOTES[i]) : '', ...(NOTES[i] ? trimmed(NOTES[i], clean(NOTES[i])) : [])]);
     if (!(edge.I[b] = edge.I[b] || []).includes(a)) edge.I[b].push(a);
   });
   // pages worth listing in the sitemap: the ones above the quality bar (netlify/seo/quality.js); the rest are

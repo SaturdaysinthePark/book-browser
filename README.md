@@ -36,7 +36,9 @@ Netlify provide.
 | `stars-data.js` | Genre-continent layout (Explorer+, and the starting arrangement for the network starfield) — **generated** by `npm run bj:stars` |
 | `wall.js` | The home page: a wall of books around the words, with jumps between them, on hand-drawn paper — imperative, transforms only |
 | `home.js` | The older home walls' engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
-| `bookjumpr-data.js` | The dataset the site loads — **generated** from the database by `npm run bj:build` (don't hand-edit) |
+| `bookjumpr-core.js` | What the site loads first: every book and mention in compact form, without synopses — **generated** by `npm run bj:build` |
+| `bookjumpr-syn.js`, `bookjumpr-notes.js` | The synopses and the lines, fetched after the visitor's first move — **generated** by `npm run bj:build` |
+| `bookjumpr-data.js` | The full dataset, read by the tools — **generated** from the database by `npm run bj:build` (don't hand-edit) |
 | `bookjumpr-notes.js` | Mention quotes/context, lazy-loaded on book pages — **generated** by `npm run bj:build` |
 | `bookjumpr.db` | SQLite database — the **source of truth** for books & mentions |
 | `tools/` | The data pipeline (CLI, build, validation, admin server) |

@@ -1862,14 +1862,15 @@ html,body{height:100%;}
 <!-- Vendored React 18 (UMD) — no CDN, works offline and over file:// -->
 <script src="/vendor/react.production.min.js"></script>
 <script src="/vendor/react-dom.production.min.js"></script>
-<!-- Data: exposes window.BookJumprData = { MENTIONS, META } -->
-<script src="/bookjumpr-data.js?v=5"></script>
+<!-- Data: window.BookJumprCore, every book and mention in compact form (tools/build.mjs). The synopses
+     (bookjumpr-syn.js) and the lines (bookjumpr-notes.js) are fetched later by app.js. -->
+<script src="/bookjumpr-core.js?v=1"></script>
 <!-- Network tab: constellation graph data (window.BookGraph) + engine (window.Constellation) —
      loaded lazily by app.js (P._loadConstellation) only when the #/network route is first hit,
      since these two files add ~1.2MB that every other route never uses. -->
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=4"></script>
-<script src="/app.js?v=35"></script>
+<script src="/app.js?v=36"></script>
 </body>
 </html>

@@ -194,7 +194,7 @@
     kids.push(this.bookHead(b, {
       eyebrow: next ? null : this._netMode && this._netMode() === 'atlas' ? 'Selected book' : 'In the middle',
       tag: next ? 'h1' : 'h2', coverCls: next ? 'vt-hero' : null }));
-    if (b.synopsis) kids.push(h('p', { key: 'syn', className: 'bjx-syn' }, b.synopsis));
+    if (this.synOf(b)) kids.push(h('p', { key: 'syn', className: 'bjx-syn' }, b.synopsis));
     kids.push(h('div', { key: 'act', className: 'bjx-act' },
       next ? h('button', { className: 'pill solid', onClick: function () { self.xZoomOut(b.id); } }, 'Zoom out to the map ⤢')
         : h('button', { className: 'pill solid', onClick: function (e) { self.goBook(b.id); } }, 'Open book page'),
@@ -281,7 +281,7 @@
     }
     kids.push(h('button', { key: 'x', className: 'bjx-sx', 'aria-label': 'Close', title: 'Close (Esc)', onClick: function () { self.mapFocus(null); } }, '×'));
     kids.push(this.bookHead(sel, { href: true }));
-    if (sel.synopsis) kids.push(h('p', { key: 'syn', className: 'bjx-syn' }, sel.synopsis));
+    if (this.synOf(sel)) kids.push(h('p', { key: 'syn', className: 'bjx-syn' }, sel.synopsis));
     var open = this._linkGo(function () { self.xOpenBook(sel.id); });
     kids.push(h('div', { key: 'act', className: 'bjx-act bjx-sact' },
       h('a', { className: 'pill solid bjx-open', href: '/' + sel.id, onClick: open }, 'Open book page →')));
@@ -674,7 +674,7 @@
   };
   // The line shown before anyone points at a book: the first cover on show that comes with a real quote.
   P.shFirst = function (b, p) {
-    var self = this, ids = p.items, N = this._notes || {}, note = function (it) { return N[it.s < 0 ? it.id + '|' + b.id : b.id + '|' + it.id] || ''; };
+    var self = this, ids = p.items, note = function (it) { return (it.s < 0 ? self._note(it.id, b.id) : self._note(b.id, it.id)) || ''; };
     var said = ids.filter(function (it) { var t = note(it); return t && !self.noteIsRemark(t); });
     var good = (said.length * 2 > ids.length && said.filter(function (it) { return note(it).length > 40; })[0]) || ids[0];
     return good ? good.id : null;
@@ -687,7 +687,7 @@
     if (g !== 'MISC') bits.push(this.xGenreLabel(g));
     var by = []; bits.forEach(function (x, i) { if (i) by.push(' · '); by.push(x); });
     return h(React.Fragment, null, h('h1', { className: b.title.length > 24 ? 'long' : b.title.length > 17 ? 'mid' : null }, b.title), h('div', { className: 'by' }, by),
-      b.synopsis ? h('p', { className: 'sh-syn' + (this.state.bkSyn === b.id ? ' open' : '') }, b.synopsis) : null);
+      this.synOf(b) ? h('p', { className: 'sh-syn' + (this.state.bkSyn === b.id ? ' open' : '') }, b.synopsis) : null);
   };
   // How two books connect, in the words of the one that does the mentioning.
   P.shLines = function (b, id) {
@@ -1116,7 +1116,7 @@
     var list = function (d, t) { var ids = sel[d].filter(function (k) { return books[k]; }).sort(rank); return ids.length ? h('div', { key: d, className: 'gr-list ' + d }, h('h4', null, h('i'), t + ' ' + ids.length + (ids.length === 1 ? ' book' : ' books')), sm ? null : ids.slice(0, 5).map(function (k) { return h('button', { key: k, onMouseEnter: function () { if (self._stars) self._stars.peek(k); }, onMouseLeave: function () { if (self._stars) self._stars.peek(null); }, onClick: function () { self.mapFocus(k); } }, h('span', { className: 'cv' }, self.cover(books[k])), h('span', { className: 'tx' }, h('b', null, books[k].title), h('span', null, books[k].author || ''))); }), !sm && ids.length > 5 ? h('a', { href: '/' + sel.id, onClick: open }, 'All ' + ids.length) : null) : null; };
     return h('aside', { className: 'gr-card' }, x(function () { self.setState({ grFrom: null }); self.mapFocus(null); }),
       h('div', { className: 'gr-hd' }, h('a', { className: 'cv', href: '/' + sel.id, onClick: open, 'aria-label': 'Open ' + sel.title }, this.cover(sel)), h('div', null, h('h3', null, sel.title), h('p', null, [sel.author, this.yearLabel(sel.year)].filter(Boolean).join(', ')))),
-      !sm && sel.synopsis ? h('p', { className: 'gr-syn' }, sel.synopsis) : null,
+      !sm && this.synOf(sel) ? h('p', { className: 'gr-syn' }, sel.synopsis) : null,
       sm ? h('div', { className: 'gr-both' }, list('out', 'Mentions'), list('in', 'Mentioned by')) : null, acts, sm ? null : list('out', 'Mentions'), sm ? null : list('in', 'Mentioned by'));
   };
   // a well-linked book you haven't just been shown

@@ -24,7 +24,25 @@
   var React = window.React;
   var ReactDOM = window.ReactDOM;
   var h = React.createElement;
-  var DATA = window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  var slugOf = function (t) {
+    return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  };
+  // The site loads bookjumpr-core.js (tools/build.mjs: columns, no synopses); this puts it back into the shape the rest
+  // of the file reads. bookjumpr-data.js, the full file, still works if that is what's on the page.
+  var CORE = window.BookJumprCore, CORE_KEYS = [];
+  var DATA = CORE ? (function (C) {
+    var NODES = {}, MENTIONS = [], au = C.S.map(function (a) { return slugOf(a) || 'anonymous'; }), i, j;
+    for (i = 0; i < C.T.length; i++) {
+      CORE_KEYS.push(C.X[i] || au[C.W[i]] + '/' + slugOf(C.T[i]));
+      NODES[CORE_KEYS[i]] = [C.T[i], C.S[C.W[i]], C.Y[i], C.D.charAt(i) === '1', C.G[C.H[i]]];
+    }
+    for (i = 0; i < C.M.length; i++) for (j = 1; j < C.M[i].length; j++) MENTIONS.push([CORE_KEYS[C.M[i][0]], CORE_KEYS[C.M[i][j]]]);
+    return { NODES: NODES, MENTIONS: MENTIONS, ALIASES: C.A };
+  })(CORE) : window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  // The served book page brings its own synopsis and lines (netlify/seo/render.js), so it is complete before the big
+  // files come: { k: key, s: synopsis, n: { "from|to": line } }.
+  var SEED = null;
+  try { SEED = JSON.parse(document.getElementById('bj-seed').textContent); } catch (e) { SEED = null; }
 
   // Home-page suggestion pool: hand-picked, widely-known popular fiction (kept short
   // so two mobile pills + the shuffle button stay on one row). Titles are resolved to
@@ -395,6 +413,7 @@
     this._startHeaderAutohide();
     this._startToTop();
     this._settleSmil();
+    this._armRest();
     if (this.state.route.page === 'book') this._loadNotes();
     if (this.state.route.page === 'new') this._loadChanges();
   };
@@ -672,7 +691,7 @@
       var id = ids[i], n = NODES[id];
       books[id] = {
         id: id, title: n[0], author: n[1] || '', year: n[2] || 0,
-        synopsis: n[3] || '', genre: n[4] || null, aliases: ALIASES[id] || [],
+        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], genre: n[4] || null, aliases: ALIASES[id] || [],
         out: [], in: [], isSource: false
       };
     }
@@ -684,6 +703,7 @@
       if (sb.out.indexOf(t) === -1) sb.out.push(t);
       if (tb.in.indexOf(s) === -1) tb.in.push(s);
     }
+    if (SEED && books[SEED.k]) books[SEED.k].synopsis = SEED.s || '';
     this.books = books;
     this.all = ids.map(function (id) { return books[id]; });
     this.totalLinks = MENTIONS.length;
@@ -1180,7 +1200,7 @@
     var self = this, books = this.books;
     return {
       book: function (id) { var b = books[id]; return b && { title: b.title, author: b.author, authorSlug: id.split('/')[0], year: b.year, mentionedBy: b.in, mentions: b.out, weight: b.in.length + b.out.length }; },
-      note: function (from, to) { return (self._notes && self._notes[from + '|' + to]) || ''; },
+      note: function (from, to) { return self._note(from, to) || ''; },
       hasPage: function (s) { return s !== 'anonymous'; }
     };
   };
@@ -1640,8 +1660,47 @@
   };
 
   // ---------- mention notes (lazy: bookjumpr-notes.js) ----------
+  // The line for a mention: '' when there is none, undefined while it isn't known yet.
+  P._note = function (src, ment) {
+    var key = src + '|' + ment;
+    if (this._notes) return this._notes[key] || '';
+    if (SEED && (src === SEED.k || ment === SEED.k)) return SEED.n[key] || '';
+  };
+  // The big files (lines and synopses) wait for the visitor's first move, so looking at a page doesn't fetch them and
+  // a click that follows finds them on their way.
+  P._armRest = function () {
+    if (this._restArmed) return;
+    this._restArmed = true;
+    var self = this, evs = ['pointerdown', 'touchstart', 'keydown', 'pointermove', 'wheel', 'scroll'];
+    var go = function (e) {
+      var pg = self.state.route.page;
+      if (pg !== 'book' && evs.indexOf(e.type) > 2) return;   // elsewhere: a press, not a passing cursor
+      evs.forEach(function (t) { window.removeEventListener(t, go, true); });
+      self._touched = true;
+      self._loadSyn(); self._loadNotes();
+    };
+    evs.forEach(function (t) { window.addEventListener(t, go, { capture: true, passive: true }); });
+  };
+  P._loadSyn = function () {
+    if (!CORE || this._synAsked) return;
+    this._synAsked = true;
+    var self = this, sc = document.createElement('script');
+    sc.src = '/bookjumpr-syn.js?v=1';
+    sc.onload = function () {
+      var S = window.BookJumprSyn, i, at = 0, b;
+      if (S && S.COUNT === CORE_KEYS.length) for (i = 0; i < S.S.length; i += 2) { at += S.S[i]; b = self.books[CORE_KEYS[at]]; if (b) b.synopsis = S.S[i + 1]; }
+      self._synDone = true;
+      self.forceUpdate();
+    };
+    sc.onerror = function () { self._synDone = true; self.forceUpdate(); };
+    document.body.appendChild(sc);
+  };
+  // A book's synopsis, fetching them all if it has one that isn't here yet.
+  P.synOf = function (b) { if (b.hasSyn && !b.synopsis) this._loadSyn(); return b.synopsis; };
   P._loadNotes = function () {
     if (this._notes || this._notesLoading) return;
+    var rt = this.state.route;
+    if (!this._touched && SEED && rt.page === 'book' && rt.id === SEED.k) return;   // this page has its lines already
     // book pages: let explorer.js (the page's UI) have the bandwidth first; the next render after it loads asks again
     if (this._vNext() && this.state.route.page === 'book' && !window.__BJ.explorerReady) return;
     this._notesLoading = true;
@@ -1669,8 +1728,8 @@
       /[—-] (course )?reading list\s*$/.test(note) || /^\s*\[(Footnote )?\d+/.test(note) || /^\s*\S+\s*$/.test(note);
   };
   P.noteEl = function (src, ment) {
-    if (!this._notes) return h('div', { className: 'mc-q wait', 'aria-hidden': true });
-    var note = this._notes[src + '|' + ment];
+    var note = this._note(src, ment);
+    if (note === undefined) return h('div', { className: 'mc-q wait', 'aria-hidden': true });
     if (!note) return null;
     var translated = /\*$/.test(note);   // trailing '*' = the quote is an auto-translation of the original language
     if (translated) note = note.slice(0, -1);
@@ -1908,7 +1967,7 @@
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=38'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=39'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1970,18 +2029,21 @@
   };
   P._loadBookExplorer = function () {
     var self = this;
-    if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
+    var libs = !this._graphOn();   // the network's own graph waits for the network page
+    if (window.__BJ.explorerReady) { if (libs) this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=38'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=39'], function () { self.forceUpdate(); if (libs) self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
-    if (this._xReady() || this._xLoading) return;
+    if (this._xReady()) return;
+    if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
+    if (this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=6', 'explorer.js?v=38'] : ['network-regions.js?v=2', 'explorer.js?v=38'];
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=6', 'explorer.js?v=39'] : ['network-regions.js?v=2', 'explorer.js?v=39'];
     if (this._vLab()) srcs.push('layouts-data.js?v=11');
-    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=38']);
+    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=39']);
     if (!srcs.length) return;
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
@@ -2461,7 +2523,7 @@
         vals.b_yearSuffix = yl ? '  ·  ' + yl : '';
         // Plain fallback used when the author isn't a clickable link (unknown/Anonymous).
         vals.b_byline = [b.author ? 'by ' + b.author : null, yl || null].filter(Boolean).join('  ·  ');
-        vals.b_synopsis = b.synopsis || 'No synopsis on file yet — but the trail doesn’t stop here. See what it’s connected to below.';
+        vals.b_synopsis = this.synOf(b) || (b.hasSyn && !this._synDone) ? b.synopsis : 'No synopsis on file yet — but the trail doesn’t stop here. See what it’s connected to below.';
         vals.cntOut = b.out.length; vals.cntIn = b.in.length;
         // the tab title, the same as the edge function's <title> (netlify/seo/render.js bookPage)
         var who = bHasAuthor ? b.title + ' by ' + b.author : b.title;

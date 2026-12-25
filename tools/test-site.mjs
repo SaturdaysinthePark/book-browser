@@ -58,6 +58,7 @@ for (const p of ['/network', '/network/haruki-murakami/norwegian-wood', '/networ
   const k0 = await first.evaluate(() => window.__stars.v.k); await first.mouse.move(600, 500); await first.mouse.wheel(0, 90); await first.waitForTimeout(150); const k1 = await first.evaluate(() => window.__stars.v.k); await first.keyboard.down('Control'); await first.mouse.wheel(0, -90); await first.keyboard.up('Control'); await first.waitForTimeout(150);
   ok(k0 === k1 && (await first.evaluate(() => window.__stars.v.k)) > k1, 'scrolling moves the graph and Ctrl + scroll zooms'); await fresh.close();
   const page = await open('/network'); await page.waitForSelector('.gr-over'); await page.waitForTimeout(800); await mark(page);
+  await page.addScriptTag({ url: BASE + '/bookjumpr-data.js' });   // the full list, to check the graph against; the page itself doesn't load it
   const G = (f, a) => page.evaluate(new Function('a', 'var g = window.__stars; return (' + f + ')(g, a);'), a), NAMES = ['map', 'whole', 'rings', 'wheel', 'time', 'influence'], tab = async (i) => { await G('(g, s) => g.setShape(s)', NAMES[i]); await page.waitForTimeout(1900); };
   ok((await G('(g) => g.N')) === (await page.evaluate(() => Object.keys(window.BookJumprData.NODES).length)), 'network: every book is on the graph');
   const seen = []; for (const i of [1, 2, 3, 4, 5, 0]) { await tab(i); seen.push(await G('(g) => g.shape + (g.x.every(isFinite) && g.y.every(isFinite) && !g.mor ? "" : "!")')); }
@@ -137,6 +138,24 @@ console.log('\nClicking around a book page');
   await tab.waitForLoadState(); await tab.waitForTimeout(1500);
   ok(path(page) === '/haruki-murakami/norwegian-wood' && path(tab) !== path(page) && (await h1(tab)).length > 0, `ctrl/⌘-click → new tab at ${path(tab)}`);
   await tab.close(); await page.close();
+}
+
+console.log('\nA first visit downloads only what it needs');
+{
+  const c = await browser.newContext({ viewport: { width: 1280, height: 800 } }), got = [], big = () => got.filter((u) => /bookjumpr-(data|syn|notes)|graph-data/.test(u)).join(', ');
+  const p = await c.newPage(); p.on('request', (r) => got.push(new URL(r.url()).pathname)); p.on('pageerror', (e) => errors.push('light load: ' + e.message));
+  await p.goto(BASE + '/'); await p.waitForTimeout(1500);
+  ok(got.includes('/bookjumpr-core.js') && !big(), `home loads the compact list and none of the big files ${big()}`);
+  got.length = 0; await p.goto(BASE + '/miguel-de-cervantes/don-quixote'); await p.waitForTimeout(2000);
+  const own = await p.evaluate(() => ({ syn: (document.querySelector('.sh-syn') || {}).textContent || '', line: (document.querySelector('.sh-hot .mc-q') || {}).textContent || '', wait: document.querySelectorAll('.mc-q.wait').length }));
+  ok(!big() && own.syn.length > 40 && own.line.length > 20 && !own.wait, `a book page is complete without them ${big()}`);
+  await p.mouse.move(300, 300); await p.mouse.move(320, 310); await p.waitForTimeout(1500);
+  ok(got.includes('/bookjumpr-notes.js') && got.includes('/bookjumpr-syn.js'), 'they arrive after the first move');
+  await p.evaluate(() => document.querySelector('.sh-b[data-id="herman-melville/moby-dick"], .sh-b').click()); await p.waitForTimeout(2500);
+  ok(await p.evaluate(() => !/don-quixote/.test(location.pathname) && document.querySelectorAll('.sh-hot .mc-q:not(.wait)').length > 0), 'a jump to another book has its line');
+  await p.goto(BASE + '/miguel-de-cervantes/don-quixote'); await p.waitForTimeout(1200); await p.locator('text=See it on the map').first().click(); await p.waitForTimeout(3000);
+  ok(await p.evaluate(() => /^\/network/.test(location.pathname) && !!document.querySelector('canvas')), 'and the network still opens from a book');
+  await c.close();
 }
 
 console.log('\nThe book page: covers around the book');
