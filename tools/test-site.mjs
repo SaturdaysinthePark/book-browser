@@ -152,6 +152,20 @@ console.log('\nThe home wall on a phone');
   const a = await look(); ok(a.n >= 24 && !a.ghosts && !a.over, `whole books only, none on the words (${JSON.stringify(a)})`);
   await p.mouse.move(200, 600); await p.mouse.down(); await p.mouse.move(150, 520, { steps: 6 }); await p.mouse.move(140, 470, { steps: 6 }); await p.waitForTimeout(150); await p.mouse.up(); await p.waitForTimeout(1500);
   const b = await look(); ok(b.n >= 20 && !b.ghosts && !b.over, `and the same after a drag (${JSON.stringify(b)})`);
+  const sides = [];      // books stand on both sides of the words, wherever the wall is left and whatever the phone
+  for (const [w, h] of [[402, 660], [360, 640], [430, 780]]) {
+    await p.setViewportSize({ width: w, height: h }); await p.goto(BASE + '/'); await p.waitForSelector('.dw-bk'); await p.waitForTimeout(2600);
+    for (const [dx, dy] of [[0, 0], [-47, -63], [90, 31]]) {
+      if (dx) { await p.mouse.move(200, 560); await p.mouse.down(); await p.mouse.move(200 + dx / 2, 560 + dy / 2, { steps: 4 }); await p.mouse.move(200 + dx, 560 + dy, { steps: 4 }); await p.waitForTimeout(120); await p.mouse.up(); await p.waitForTimeout(1300); }
+      sides.push(await p.evaluate(() => {
+        const W = ['.dw-h1', '.dw-search'].map((q) => document.querySelector(q).getBoundingClientRect()), t = W[0].top, u = W[1].bottom, l = W[1].left, r = W[1].right;
+        const B = [...document.querySelectorAll('.dw-bk')].filter((e) => e.style.visibility !== 'hidden' && +e.style.opacity > 0.9).map((e) => e.getBoundingClientRect()).filter((b) => b.bottom > t && b.top < u);
+        const seen = (b) => (Math.min(innerWidth, b.right) - Math.max(0, b.left)) / b.width; return Math.min(B.filter((b) => b.right <= l + 2 && seen(b) > 0.7).length, B.filter((b) => b.left >= r - 2 && seen(b) > 0.7).length);
+      }));
+    }
+  }
+  ok(sides.every((n) => n >= 2), `books on both sides of the words, at rest and after drags (${sides.join(' ')})`);
+  await p.setViewportSize({ width: 402, height: 660 }); await p.goto(BASE + '/'); await p.waitForTimeout(3500);
   ok(await p.evaluate(() => { const f = document.querySelector('.dw-fly'), l = [...document.querySelectorAll('.dw-bk')].find((e) => e._q.lit); return getComputedStyle(f).zIndex === '0' && (!l || +l.style.zIndex === 1); }), 'a jumping book starts out behind the one it leaves');
   await c.close();
 }
