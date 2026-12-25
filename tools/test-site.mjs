@@ -170,6 +170,12 @@ console.log('\nThe book page: covers around the book');
   await page.locator('.bkn-zoom').click(); await page.waitForTimeout(1800);
   ok(path(page) === '/network/' + DQ, 'the map button opens the network on this book');
   await page.close();
+  // every trail beside a book reaches a cover, also when the last row is short
+  const loose = []; for (const u of ['/italo-calvino/invisible-cities', '/herman-melville/moby-dick', '/donna-tartt/the-goldfinch', '/robert-keable/simon-called-peter', '/leo-tolstoy/anna-karenina']) {
+    const q = await open(u); await q.waitForTimeout(1800);
+    loose.push(...await q.evaluate(() => { const C = [...document.querySelectorAll('.sh-b, .sh-more')].map((e) => e.getBoundingClientRect()), out = []; document.querySelectorAll('.sh-trails g').forEach((g) => { const D = [...g.children].map((c) => c.getBoundingClientRect()); if (!D.length) return; const e = D[D.length - 1], x = e.left + e.width / 2, y = e.top + e.height / 2; const d = Math.min(...C.map((r) => Math.hypot(Math.max(r.left - x, 0, x - r.right), Math.max(r.top - y, 0, y - r.bottom)))); if (d > 16) out.push(location.pathname + ' ' + Math.round(d) + 'px'); }); return out; })); await q.close();
+  }
+  ok(!loose.length, `every trail on a book page reaches a book ${loose.join(', ')}`);
   const ph = await ctx.newPage(); await ph.setViewportSize({ width: 390, height: 844 }); await ph.goto(BASE + '/donna-tartt/the-goldfinch'); await ph.waitForTimeout(2200); await mark(ph);
   const c = ph.locator('.sh-b').nth(3), to = await c.getAttribute('href');
   await c.click(); await ph.waitForTimeout(500);
