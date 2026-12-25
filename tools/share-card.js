@@ -17,7 +17,7 @@
   #card .pen{position:absolute;overflow:visible;fill:none;stroke:#a8432a;stroke-linecap:round;}`;
   document.head.appendChild(css);
   var card = document.createElement('div'); card.id = 'card'; document.body.appendChild(card);
-  var logo = function (x, y, s) { return '<div class="logo" style="left:' + x + 'px;top:' + y + 'px;transform:scale(' + (s || 1) + ');transform-origin:0 0"><svg width="70" height="40" viewBox="0 -4 70 40"><path d="M4 30 Q30 -8 58 23" fill="none" stroke="#141414" stroke-width="2.4" stroke-dasharray="3 3.4"/><circle cx="4" cy="30" r="2.6"/><rect x="53" y="18" width="9" height="13" rx="1.4" transform="rotate(42 57 24)" fill="#f7f5f0" stroke="#141414" stroke-width="2.2"/></svg>BookJumpr.com</div>'; };
+  var logo = function (x, y, s) { return '<div class="logo" style="left:' + x + 'px;top:' + y + 'px;transform:scale(' + (s || 1) + ');transform-origin:0 0"><svg width="48" height="46" viewBox="1 2 62 60"><path d="M15 16 C20 2 44 2 49 16" fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="4.6 4.9"/><use href="#i-logo" x="1" y="2" width="62" height="60"/></svg>BookJumpr.com</div>'; };
   // quieter print than on the site: at this size the flecks only add noise (and file size)
   var book = function (id, x, y, w, lit) { var b = app.books[id]; return '<div class="bk" style="left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;--lit:' + (lit === 0 ? 0 : 1) + '">' + app.coverHTML(b) + '</div>'; };
   var dots = function (f, n) { var s = ''; for (var k = 0; k <= n; k++) { var p = f(k / n); s += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="3.6"/>'; } return s; };

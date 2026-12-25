@@ -34,7 +34,7 @@ console.log('Homepage /');
   ok(/href="\/miguel-de-cervantes\/don-quixote"/.test(block(html)), 'crawler text links to book pages');
   const org = ld(html).flatMap((x) => x['@graph'] || [x]).find((x) => x['@type'] === 'Organization');
   ok(org && org.sameAs && org.sameAs.length === 3, `Organization lists its profiles: ${(org && org.sameAs || []).join(', ')}`);
-  ok(ogImage(html) === `${SITE}/social-preview.png?v=3`, `share image: the site card`);
+  ok(ogImage(html) === `${SITE}/social-preview.png?v=4`, `share image: the site card`);
 }
 
 console.log('\nBook page /haruki-murakami/norwegian-wood');
