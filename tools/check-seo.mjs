@@ -4,6 +4,7 @@
 //   node tools/check-seo.mjs                                   (default http://localhost:8917 — run `npm run serve` first)
 //   node tools/check-seo.mjs https://deploy-preview-8--<site>.netlify.app
 // Exits non-zero if any check fails.
+import fs from 'node:fs';
 const BASE = (process.argv[2] || 'http://localhost:8917').replace(/\/+$/, '');
 const SITE = 'https://bookjumpr.com';
 let failed = 0;
@@ -33,7 +34,7 @@ console.log('Homepage /');
   ok(/href="\/miguel-de-cervantes\/don-quixote"/.test(block(html)), 'crawler text links to book pages');
   const org = ld(html).flatMap((x) => x['@graph'] || [x]).find((x) => x['@type'] === 'Organization');
   ok(org && org.sameAs && org.sameAs.length === 3, `Organization lists its profiles: ${(org && org.sameAs || []).join(', ')}`);
-  ok(ogImage(html) === `${SITE}/social-preview.png?v=2`, `share image: the site card`);
+  ok(ogImage(html) === `${SITE}/social-preview.png?v=3`, `share image: the site card`);
 }
 
 console.log('\nBook page /haruki-murakami/norwegian-wood');
@@ -52,9 +53,11 @@ console.log('\nBook page /haruki-murakami/norwegian-wood');
   ok(/<h2>Norwegian Wood and other books<\/h2>/.test(block(html)) && /mentions 9 books/.test(block(html)), 'book pages carry the "… and other books" write-up');
   ok(!robots(html), 'indexable (no robots noindex)');
   const img = ogImage(html) || '';
-  ok(/^https:\/\/bookjumpr\.com\/og\/haruki-murakami\/norwegian-wood\.png\?v=[0-9a-f]{8}$/.test(img), `share image is the book's own card: ${img}`);
+  ok(/^https:\/\/bookjumpr\.com\/og\/haruki-murakami\/norwegian-wood\.jpg\?v=[0-9a-f]{8}$/.test(img), `share image is the book's own card: ${img}`);
+  const pic = await fetch(BASE + new URL(img).pathname), bytes = Buffer.from(await pic.arrayBuffer());
+  ok(pic.status === 200 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes.length < 300000, `and it's a real picture small enough to share (${Math.round(bytes.length / 1024)} KB)`);
   const r = await fetch(BASE + img.replace(SITE, ''));
-  ok(r.status === 200 && /image\/png/.test(r.headers.get('content-type') || ''), `…and it loads: ${r.status} ${r.headers.get('content-type')}`);
+  ok(r.status === 200 && /image\/jpeg/.test(r.headers.get('content-type') || ''), `…and it loads: ${r.status} ${r.headers.get('content-type')}`);
   await r.arrayBuffer();
 }
 
@@ -75,6 +78,9 @@ for (const [path, re] of [['/about', /^About BookJumpr/], ['/stats', /most name-
 {
   const { status, html } = await get('/search/kafka');
   ok(status === 200 && /noindex/.test(robots(html) || '') && !canonical(html), `/search/kafka: ${status}, noindex, no canonical`);
+  for (const [p, want] of [['/compare', 200], ['/compare/leo-tolstoy/anna-karenina/vs/gustave-flaubert/madame-bovary', 200], ['/compare/homer/iliad/vs/nobody/nothing', 404], ['/compare/homer/iliad', 404]]) {
+    const c = await get(p); ok(c.status === want && /noindex/.test(robots(c.html) || ''), `${p}: ${c.status}, noindex`);
+  }
   const nw = await get('/network');
   ok(nw.status === 200 && /noindex/.test(robots(nw.html) || '') && canonical(nw.html) === `${SITE}/network`, `/network: ${nw.status}, noindex (a map, almost no text), canonical /network`);
   const n = await get('/network/haruki-murakami/norwegian-wood');
@@ -125,6 +131,12 @@ console.log('\nThin pages (netlify/seo/quality.js)');
 }
 
 console.log('\nMissing pages and old links');
+{
+  // every record that was folded into another forwards to the book it is now
+  const old = Object.entries(JSON.parse(fs.readFileSync('tools/old-paths.json', 'utf8'))), bad = [];
+  await Promise.all([0, 1, 2, 3].map(async (n) => { for (let i = n; i < old.length; i += 4) { const r = await fetch(BASE + '/' + old[i][0], { redirect: 'manual' }); if (r.status !== 301 || !(r.headers.get('location') || '').endsWith('/' + old[i][1])) bad.push(`${old[i][0]} ${r.status}`); } }));
+  ok(old.length > 100 && !bad.length, `${old.length} merged books forward to the right page ${bad.slice(0, 5).join(', ')}`);
+}
 for (const path of ['/nobody/nothing-at-all', '/nobody-at-all']) {
   const { status, html } = await get(path);
   ok(status === 404 && /noindex/.test(robots(html) || ''), `${path}: 404 + noindex (got ${status})`);

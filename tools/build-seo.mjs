@@ -98,7 +98,7 @@ export function seoContent(updated) {
   // short hash of the image so a re-rendered card gets a fresh URL (link previews are cached by URL)
   const edge = { B: {}, O: {}, I: {}, A: {}, G: {}, L: ALIASES };   // L: a book's other titles
   for (const k of Object.keys(NODES)) {
-    const f = `og/${k}.png`;
+    const f = `og/${k}.jpg`;
     if (fs.existsSync(f)) edge.G[k] = crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
   }
   // R: old book paths that now redirect, from each book's other titles (a merged-away duplicate's title is kept as one)
@@ -120,6 +120,8 @@ export function seoContent(updated) {
     edge.R[from] = to;
     for (const k of edge.A[to][1]) { const p = `${from}/${k.split('/')[1]}`; if (!NODES[p]) edge.R[p] = k; }
   }
+  // …and from every record that was folded into another (tools/old-paths.json, written when books are merged)
+  for (const [old, now] of Object.entries(JSON.parse(fs.readFileSync('tools/old-paths.json', 'utf8')))) if (!NODES[old] && NODES[now]) edge.R[old] = now;
   MENTIONS.forEach(([a, b], i) => {
     if (a === b || !NODES[a] || !NODES[b]) return;
     if (!(edge.O[a] = edge.O[a] || []).some(([m]) => m === b)) edge.O[a].push([b, NOTES[i] ? clean(NOTES[i]) : '']);

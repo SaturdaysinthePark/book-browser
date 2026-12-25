@@ -151,8 +151,61 @@ the references and prompt patterns behind the decisions.
   - Fan lines now run right up to the pill edges, and the separate in/out endpoint dots are gone.
 - **Home:** variant B (the canvas you can pan in any direction) is now the default; `?home=a` is the endless shelf.
 
+## Vintage paperback covers (Dec 2026)
+
+Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML`, the `.cv` block in `index.html`).
+
+- **Less on them:** no black outlines, a big oval with the year (or the hopping-book logo when there is none; BC years fit),
+  a readable author, joining words on a small line of their own, and the genre mark in ink and cream. Books with no genre are yellow.
+- **Three versions by width** (container queries): large (130px+), medium (subtitle dropped, surname only), small (≤56px, mark only,
+  because a title always sits beside those). The phone shelves have no title beside the cover, so theirs are 72px wide.
+- **Paper and wear** (`textures/`): card grain, dry-ink flecks on the bands only, and a rubbed spine edge. Each book starts the tiles at
+  its own offset. Wear grows with how many books mention it: scuffs at 5, softer corners at 20, a second rubbed edge at 50.
+- **The wall is ink by default:** covers stay black and light up near the cursor (or mid-screen while scrolling on touch), which makes
+  the linked books stand out. `?wall=colour` shows everything in colour; nothing repaints there, so it is the faster of the two on phones.
+- **Performance lesson:** the textures cost almost nothing. Clipping each cover's rounded corners (`overflow:hidden` + `border-radius`)
+  was what slowed the wall, so the bands and textures carry the corner radius themselves. Don't add clipping back.
+- The share cards (`og/`, `social-preview.png`) are drawn from these same covers by `tools/render-og.mjs`; bump its `CARD_VERSION` when the covers change.
+
 ## Next steps (not done)
 
 - Colour or cluster the network by community (`analysis/communities.json`). Consider WebGL points if real phones still struggle.
-- Bring the About page's CSS mini-covers onto `P.coverHTML`.
 - On B, a long press on touch could show the neighbour arcs that desktop gets on hover.
+
+## Page not found (Dec 2026)
+
+Any book or author address we don't have shows a torn page (`P.missingPage` in `app.js`, `.ms` in `index.html`): a search box on the
+paper side, three well-known books on the dark side, and "Three others" to swap them. The edge function still answers 404 + noindex.
+
+## Stats tabs, head to head and icons (Dec 2026)
+
+- **Stats** (`P.statsBody`): Books, Authors and Biggest mentioners (books that mention the most others) are the heading: three large tabs, with the
+  totals at the end of the row. The page's `h1` is there for screen readers and search engines only. Each has a
+  row of covers for its top five (swiped sideways on phones), then one list with small covers and bars, 30 long, with "Show 50 more".
+- **Head to head** (`P.comparePage`, `/compare` or `/compare/<key>/vs/<key>`): any two books, their mentions by the century of the book
+  doing the mentioning, and the books that mention both. Opens on *Iliad* or *The Odyssey*. Unlisted: no links to it, and noindex.
+- **Icons:** one set of `<symbol>`s at the top of `index.html` (map, stats, about, shuffle, trail), solid ink with cut-outs.
+
+## Home: a wall of books around the words (Dec 2026)
+
+`wall.js` (`BJDoorWall`), `.hx-d`/`.dw-*` in `index.html`; `_homeVariant()` returns `d`. The older homes stay at `?home=a|b|c|classic`.
+
+- **The words sit on the wall.** No card: headline, a line from a real book, search. Books shrink out of the way as they near them.
+- **Jumps** (`JUMPS` in `wall.js`, each checked against the database by `test-site.mjs`): a lit book's mention hops out of it to its own
+  place. The next jump starts from a book that is still lit; older ones fade. Landing spots are spread out and flights keep off the words.
+- **No jump while the wall moves,** while someone points at a book or types. Typing gathers the matching books on the wall.
+- **Paper:** hand-drawn grid and doodles, smooth so that only the covers have texture. Cream, the same as every other page, so nothing changes colour on the way in; `?paper=` for the others.
+- **Quiet by default:** the loop sleeps between jumps, and the slow breath waits for the first touch (or 12s). Reduced motion has neither.
+
+## The book page: covers around the book (Dec 2026)
+
+`shStage`, `shPlan`, `_shDraw`, `_shHop` in `explorer.js`; `.sh*` in `index.html`. Replaces the fan of pills (still in the older explorer) and the phone's two shelves.
+
+- **Layout** (`shPlan`): the cover in the middle; books that mention it on the left, books it mentions on the right. Almost all books are linked in
+  one direction only, so those slide over and use the whole stage. Up to three links are large covers with their titles.
+- **Scaling:** covers fill as many rows and columns as fit; the rest are behind a "See all" tile, which opens that side as a wall (Oldest, A to Z).
+- **Order** (`shOrder`): fiction, then nonfiction, then no genre, each by times mentioned. It isn't labelled anywhere. A shortened list keeps some nonfiction.
+- **Trails:** one to each row rather than one to each book, drawn from the covers' real positions. The row of the chosen book stands out.
+- **Jumping** (`_shHop`): the chosen cover hops to the middle and the old one slides to its place among the new links.
+- **Phones:** the cover and summary on top and a three-across wall below, or the book between two rows to swipe when it's linked both ways. The first tap shows the line, the second jumps.
+- **Lines that are notes** ("Balzac essay: named") are set in plain type: `noteIsRemark` in `app.js`.

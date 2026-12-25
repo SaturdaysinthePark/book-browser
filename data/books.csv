@@ -80,8 +80,8 @@ Treasure Island,Robert Louis Stevenson,1883,"Young Jim Hawkins finds a map to bu
 The Scarlet Letter,Nathaniel Hawthorne,1850,"In Puritan Boston, Hester Prynne bears a child out of wedlock and must wear a scarlet 'A', while the father's hidden guilt festers. A study of sin, shame, and hypocrisy in a rigid community."
 Vanity Fair,William Makepeace Thackeray,1848,A satirical panorama of English society following the amoral schemer Becky Sharp and the gentle Amelia Sedley through the Napoleonic era.
 Middlemarch,George Eliot,1871,A panoramic study of provincial English life centered on idealistic Dorothea Brooke and ambitious young doctor Tertius Lydgate as their aspirations collide with a narrow society.
-Villette,Charlotte Bronte,1853,"The reserved Englishwoman Lucy Snowe teaches at a boarding school in the foreign city of Villette, where she navigates loneliness, love, and her own guarded inner life."
-Wuthering Heights,Emily Bronte,1847,"On the Yorkshire moors, the fierce, doomed passion between Heathcliff and Catherine Earnshaw drives cycles of revenge across two families and generations."
+Villette,Charlotte Brontë,1853,"The reserved Englishwoman Lucy Snowe teaches at a boarding school in the foreign city of Villette, where she navigates loneliness, love, and her own guarded inner life."
+Wuthering Heights,Emily Brontë,1847,"On the Yorkshire moors, the fierce, doomed passion between Heathcliff and Catherine Earnshaw drives cycles of revenge across two families and generations."
 The Age of Innocence,Edith Wharton,1920,"In 1870s upper-crust New York, lawyer Newland Archer is torn between his conventional fiancee May Welland and her unconventional, European cousin the Countess Ellen Olenska."
 Gulliver's Travels,Jonathan Swift,1726,"The satirical voyages of ship's surgeon Lemuel Gulliver to the tiny Lilliputians, the giant Brobdingnagians, the flying island of Laputa, and the rational Houyhnhnms."
 Uncle Tom's Cabin,Harriet Beecher Stowe,1852,"The pious enslaved man Tom is sold south and endures the brutality of Simon Legree, while the Harris family flees toward freedom, in Stowe's landmark anti-slavery novel."
@@ -93,7 +93,7 @@ The Warden,Anthony Trollope,1855,"The first Barsetshire novel, in which the gent
 The Adventures of Sherlock Holmes,Arthur Conan Doyle,1892,"Twelve short cases in which the detective Sherlock Holmes and Dr. Watson unravel blackmail, disguise, and murder through observation and deduction. The stories that fixed the modern detective in the popular imagination."
 The Memoirs of Sherlock Holmes,Arthur Conan Doyle,1894,"A collection of Sherlock Holmes short stories, culminating in his fatal struggle with Professor Moriarty at the Reichenbach Falls."
 North and South,Elizabeth Gaskell,1855,"Margaret Hale, uprooted from the rural south of England to the grim industrial town of Milton, clashes with and gradually comes to understand mill-owner John Thornton amid strikes and social upheaval."
-The Tenant of Wildfell Hall,Anne Bronte,1848,"A mysterious young widow, Helen Graham, takes refuge at Wildfell Hall, and her secret diary reveals her flight from a dissolute, abusive husband."
+The Tenant of Wildfell Hall,Anne Brontë,1848,"A mysterious young widow, Helen Graham, takes refuge at Wildfell Hall, and her secret diary reveals her flight from a dissolute, abusive husband."
 Kidnapped,Robert Louis Stevenson,1886,Orphaned David Balfour is cheated of his inheritance and swept into the Jacobite Highlands alongside the dashing rebel Alan Breck. A chase across a vividly rendered 18th-century Scotland.
 Far from the Madding Crowd,Thomas Hardy,1874,"The independent farmer Bathsheba Everdene is courted by the steadfast shepherd Gabriel Oak, the obsessive Farmer Boldwood, and the reckless Sergeant Troy in the rural world of Weatherbury."
 Jude the Obscure,Thomas Hardy,1895,"The stonemason Jude Fawley yearns for the university at Christminster but is thwarted by class, an ill-made marriage, and his tragic love for his cousin Sue Bridehead."
@@ -114,8 +114,8 @@ The Return of the Native,Thomas Hardy,1878,"On the brooding expanse of Egdon Hea
 Lord Jim,Joseph Conrad,1900,A young officer abandons a sinking ship full of pilgrims and spends the rest of his life trying to outrun the shame of that one act. Marlow narrates his search for redemption in a remote Malay settlement.
 The Way We Live Now,Anthony Trollope,1875,"The mysterious financier Augustus Melmotte ascends to the heights of London society on a fortune of speculation and fraud, while the impoverished, scheming Carbury family and a corrupt literary world orbit his rise and fall."
 Ethan Frome,Edith Wharton,1911,"A poor, taciturn New England farmer trapped in a joyless marriage to his hypochondriac wife Zeena falls in love with her cousin Mattie, and their doomed passion ends in a shattering act of despair."
-Shirley,Charlotte Bronte,1849,"Set amid Luddite unrest in Yorkshire, the fortunes of mill-owner Robert Moore entwine with those of the gentle Caroline Helstone and the spirited heiress Shirley Keeldar."
-The Professor,Charlotte Bronte,1857,"The orphaned Englishman William Crimsworth makes his own way as a teacher in Brussels, where he falls in love with the poor but resolute pupil-teacher Frances Henri."
+Shirley,Charlotte Brontë,1849,"Set amid Luddite unrest in Yorkshire, the fortunes of mill-owner Robert Moore entwine with those of the gentle Caroline Helstone and the spirited heiress Shirley Keeldar."
+The Professor,Charlotte Brontë,1857,"The orphaned Englishman William Crimsworth makes his own way as a teacher in Brussels, where he falls in love with the poor but resolute pupil-teacher Frances Henri."
 A Connecticut Yankee in King Arthur's Court,Mark Twain,1889,A 19th-century Yankee is transported to King Arthur's Britain and tries to modernize it.
 The Prince and the Pauper,Mark Twain,1881,In Tudor England a pauper boy and Prince Edward swap places and each experiences the other's life.
 Three Men in a Boat,Jerome K. Jerome,1889,Three friends and a dog take a comic rowing holiday up the Thames from Kingston to Oxford.
@@ -134,31 +134,30 @@ Othello,William Shakespeare,1603,"A Moorish general, poisoned by his ensign's wh
 The Sorrows of Young Werther,Johann Wolfgang von Goethe,1774,A sensitive young man's hopeless love for a woman already betrothed drives him to despair and suicide.
 Tom Jones,Henry Fielding,1749,"A good-hearted foundling stumbles through scrapes, seductions, and the open road on his way to winning his beloved Sophia."
 Idylls of the King,Alfred Tennyson,1859,"Arthur's Round Table rises in glory and crumbles through Guinevere's betrayal, told in twelve linked verse tales."
-Iliad,Homer,0,"The wrath of Achilles turns the tide of the Trojan War through slaughter, grief, and the fall of Hector."
+Iliad,Homer,-750,"The wrath of Achilles turns the tide of the Trojan War through slaughter, grief, and the fall of Hector."
 King Lear,William Shakespeare,1606,An aging king divides his realm by his daughters' flattery and is driven mad by their cruelty.
 Marmion,Walter Scott,1808,"A tale of forgery, betrayed love, and knightly deceit that ends on the disastrous field of Flodden."
-Symposium,Plato,0,"At a drinking party, guests take turns praising love until Socrates reframes it as the soul's ascent toward beauty itself."
+Symposium,Plato,-385,"At a drinking party, guests take turns praising love until Socrates reframes it as the soul's ascent toward beauty itself."
 The Lady of the Lake,Walter Scott,1810,"Love, honor, and clan feud entangle a Highland maiden and a disguised king around the shores of Loch Katrine."
 An Essay Concerning Human Understanding,John Locke,1689,"The mind begins as a blank slate, and all our knowledge is written on it by experience."
 Faust,Johann Wolfgang von Goethe,1808,A restless scholar wagers his soul with Mephistopheles for boundless knowledge and earthly experience.
 Henry V,William Shakespeare,1599,A reformed young king rallies his outnumbered English army to improbable victory at Agincourt.
 Holy Living and Holy Dying,Jeremy Taylor,1650,A devotional handbook on ordering one's days in virtue and meeting death with a prepared soul.
-Humphry Clinker,Tobias Smollett,1771,"A crotchety squire and his household tour Britain, their clashing letters mapping the comedy of the road."
 Paul and Virginia,Bernardin de Saint-Pierre,1788,Two children raised in island innocence grow into a love that the wider world destroys.
-Phaedrus,Plato,0,"Strolling beyond the city walls, Socrates and Phaedrus debate love, the soul, and the true art of rhetoric."
+Phaedrus,Plato,-370,"Strolling beyond the city walls, Socrates and Phaedrus debate love, the soul, and the true art of rhetoric."
 Richard III,William Shakespeare,1593,"A deformed, silver-tongued duke murders his way to the English throne and reigns until conscience and Bosworth undo him."
 Rubáiyát of Omar Khayyám,Omar Khayyám,1859,A Persian astronomer's quatrains urge us to seize the wine and the passing hour before the grave claims us.
 Sartor Resartus,Thomas Carlyle,1836,A fictional German professor's 'philosophy of clothes' becomes a meditation on how all creeds and forms are garments the spirit wears.
 Tales of the Genii,James Ridley,1764,"Oriental fables, passed off as translations from the Persian, in which genii test mortals and reward virtue over vice."
-The Aeneid,Virgil,0,"A Trojan refugee, driven by fate and the gods, sails to Italy to found the race that will become Rome."
+The Aeneid,Virgil,-19,"A Trojan refugee, driven by fate and the gods, sails to Italy to found the race that will become Rome."
 The Christian Year,John Keble,1827,"Devotional poems for every Sunday and holy day of the Anglican calendar, turning the church's seasons into quiet meditation."
 The History of the Decline and Fall of the Roman Empire,Edward Gibbon,1776,"The vast, ironic chronicle of Rome's collapse across thirteen centuries, tracing the empire's ruin to barbarism and religion."
 The Italian,Ann Radcliffe,1797,"In the shadow of the Inquisition, two lovers are torn apart by a scheming monk with a guilty past."
 The Koran,Anonymous,0,"The revelations Muslims hold that Muhammad received from God, calling humankind to submission, judgment, and mercy."
-The Lord of the Rings,J R R Tolkien,1954,A hobbit inherits a ring of terrible power and carries it across Middle-earth to unmake it in the fire that forged it.
+The Lord of the Rings,J. R. R. Tolkien,1954,A hobbit inherits a ring of terrible power and carries it across Middle-earth to unmake it in the fire that forged it.
 The Raven,Edgar Allan Poe,1845,"A grieving lover, visited at midnight by a black bird that answers only 'Nevermore,' sinks toward madness."
 The Task,William Cowper,1785,"A poem that begins in jest with a sofa and wanders into praise of rural quiet, gardens, and the country over the town."
-Timaeus,Plato,0,"Plato's speaker recounts how a divine craftsman shaped the ordered cosmos, the world-soul, and time itself from eternal forms."
+Timaeus,Plato,-360,"Plato's speaker recounts how a divine craftsman shaped the ordered cosmos, the world-soul, and time itself from eternal forms."
 A Bend in the River,V. S. Naipaul,1979,An Indian trader builds a life at a town deep in a newly independent African country as it slides toward chaos.
 A Child's Garden of Verses,Robert Louis Stevenson,1885,"Poems that see the world through a child's eyes — bedtime, shadows, journeys, and the small kingdoms of play."
 A Dictionary of the English Language,Samuel Johnson,1755,"One man's monumental attempt to fix and define the whole English tongue, his wit and prejudice included."
@@ -173,65 +172,64 @@ A Theory of Justice,John Rawls,1971,A thought experiment behind a 'veil of ignor
 A Treatise of Human Nature,David Hume,1739,"Hume grounds all human knowledge in experience and passion, arguing that reason is the slave of the passions."
 Acres of Diamond,Russel H. Conwell,1890,"A farmer sells his land to chase diamonds abroad, never knowing the richest mine lies in his own backyard."
 Adaptation and Natural Selection,George C Williams,1966,"Natural selection acts on genes and individuals, not groups — a rigorous case against loose adaptationist thinking."
-Aerothermodynamics of Gas Turbine and Rocket Propulsion,Gordon C Oates,0,A graduate text on the thermodynamics and gas dynamics governing jet engines and rocket motors.
+Aerothermodynamics of Gas Turbine and Rocket Propulsion,Gordon C Oates,1984,A graduate text on the thermodynamics and gas dynamics governing jet engines and rocket motors.
 Aesop's Fables,Aesop,0,"Talking animals enact brief moral lessons, from the tortoise outracing the hare to the fox spurning sour grapes."
-Agamemnon,Aeschylus,0,"Returning victorious from Troy, the king is murdered in his bath by the wife who never forgave their daughter's sacrifice."
+Agamemnon,Aeschylus,-458,"Returning victorious from Troy, the king is murdered in his bath by the wife who never forgave their daughter's sacrifice."
 American Grace: How Religion Divides and Unites Us,David E. Campbell and Robert D. Putnam,2010,A sweeping survey of how American religion fosters both tolerance and division across a diverse democracy.
 An Essay on Man,Alexander Pope,1734,"A philosophical poem defending providence and man's place in the ordered chain of being — whatever is, is right."
 An Essay on Projects,Daniel Defoe,1697,"A young Defoe proposes banks, insurance, pensions, and academies to remake the commerce and welfare of England."
 An Iceland Fisherman,Pierre Loti,1886,"A Breton woman waits ashore for the fisherman she loves, whose heart belongs to the perilous northern sea."
 Anne of Geierstein,Walter Scott,1829,An exiled English nobleman is drawn into Swiss intrigue and the doomed ambition of Charles the Bold of Burgundy.
 Apologia Pro Vita Sua,John Henry Newman,1864,Newman traces the history of his religious opinions to justify his conversion from Anglicanism to Rome.
-Apology,Plato,0,"Socrates defends his life of questioning before an Athenian jury, refusing to beg for his acquittal."
+Apology,Plato,-399,"Socrates defends his life of questioning before an Athenian jury, refusing to beg for his acquittal."
 Aurora Leigh,Elizabeth Barrett Browning,1856,A verse novel following an orphaned woman's struggle to become a poet and reconcile art with love.
 Average is Over,Tyler Cowen,2013,An economist forecasts a hyper-meritocracy where those who work well with machines thrive and the rest stagnate.
 Belinda,Maria Edgeworth,1801,A sensible young woman navigates fashionable London society and the perils of courtship and reputation.
 Ben-Hur,Lew Wallace,1880,A Jewish prince betrayed into slavery seeks revenge on his Roman friend and crosses paths with Christ.
-Beowulf,Anonymous,0,"A Geatish hero slays the monster Grendel and its mother, then falls decades later battling a dragon."
+Beowulf,Anonymous,1000,"A Geatish hero slays the monster Grendel and its mother, then falls decades later battling a dragon."
 Book of Imaginary Beings,Jorge Luis Borges,1967,A wry bestiary cataloguing the fantastic creatures dreamed up across the world's myths and literatures.
 Bowling Alone,Robert Putnam,2000,"Americans grow ever more disconnected from family, neighbors, and civic life — the quiet collapse of social capital."
 Breakfast at Tiffany's,Truman Capote,1958,"A writer remembers Holly Golightly, a New York café-society drifter chasing rich men and a sense of belonging that stays out of reach."
 Breaking the Spell: Religion as a Natural Phenomenon,Daniel Dennett,2006,"A philosopher argues that religion should be studied scientifically, as a natural phenomenon shaped by evolution and human need rather than shielded from inquiry."
 Camilla,Frances Burney,1796,"A spirited young woman's path to marrying the man she loves is tangled by debts, misunderstandings, and her own impulsive heart."
-Carmen Saeculare,Horace,0,"A choral hymn to Apollo and Diana, commissioned by Augustus and sung by children to bless the future of Rome."
-Castle of Wolfenbach,Eliza Parsons,0,"Fleeing a predatory uncle, a young woman takes refuge in a haunted castle whose locked rooms hide a wronged countess's secret."
+Carmen Saeculare,Horace,-17,"A choral hymn to Apollo and Diana, commissioned by Augustus and sung by children to bless the future of Rome."
+Castle of Wolfenbach,Eliza Parsons,1793,"Fleeing a predatory uncle, a young woman takes refuge in a haunted castle whose locked rooms hide a wronged countess's secret."
 Cecilia,Frances Burney,1782,"An heiress may keep her fortune only if her husband takes her surname, a condition that torments her love for a proud family's son."
 Chaos: Making a New Science,James Gleick,1987,"A narrative history of chaos theory, following the scientists who found strange order in turbulence, weather, and the unpredictable."
 Chastelard,Algernon Charles Swinburne,1865,"A French poet at the Scottish court loves Mary, Queen of Scots, so recklessly that he courts his own execution."
 Chinese Ghosts,Lafcadio Hearn,1887,"Six retold Chinese legends of great bells, temple spirits, and doomed love, rendered in lush, incantatory prose."
 Christus,Henry Wadsworth Longfellow,1872,A dramatic trilogy tracing Christianity from the Nativity through medieval faith to the persecutions of Puritan New England.
 "Chrysal, or the Adventures of a Guinea",Charles Johnstone,1760,"A gold guinea narrates its passage through the hands of misers, harlots, and hypocrites, exposing the vices of Georgian society."
-Civil and Moral Discourse,Francis Bacon,0,"Terse, worldly essays on ambition, friendship, truth, and study, offering hard counsel for getting on in public and private life."
+Civil and Moral Discourse,Francis Bacon,1597,"Terse, worldly essays on ambition, friendship, truth, and study, offering hard counsel for getting on in public and private life."
 Clermont,Regina Maria Roche,1798,A girl raised in rural seclusion with her father is drawn into a web of aristocratic secrets and Gothic peril when the past intrudes.
-Clisson et Eugene,Napoleon,0,"A brilliant soldier withdraws into idyllic love with Eugénie, then is recalled to war and undone by betrayal — Napoleon's autobiographical romance."
+Clisson et Eugene,Napoleon,1795,"A brilliant soldier withdraws into idyllic love with Eugénie, then is recalled to war and undone by betrayal — Napoleon's autobiographical romance."
 Cocker's Arithmetick,Edward Cocker,1677,A practical arithmetic textbook so authoritative that 'according to Cocker' came to mean precisely correct.
-Code of Hummarabi,Hummarabi,0,"A Babylonian king's engraved code of laws, prescribing an eye for an eye across matters of trade, family, and property."
+Code of Hummarabi,Hummarabi,-1750,"A Babylonian king's engraved code of laws, prescribing an eye for an eye across matters of trade, family, and property."
 Collected Verses of Walt Whitman,Walt Whitman,0,"Free-verse hymns to democracy, the body, and the American self, gathered from a lifetime of expanding Leaves of Grass."
-Colomba,Prosper Merimee,1840,"A Corsican woman goads her reluctant, Europeanized brother into carrying out the blood vendetta owed for their father's murder."
+Colomba,Prosper Mérimée,1840,"A Corsican woman goads her reluctant, Europeanized brother into carrying out the blood vendetta owed for their father's murder."
 Confessions of an English Opium Eater,Thomas De Quincey,1821,A writer chronicles the visionary pleasures and slow torments of his addiction to opium.
 Conservatism,Jerry Muller,1997,An anthology tracing conservative social and political thought from David Hume to the present day.
 "Consolations in Travels; or, The Last Days of a Philosopher",Humphry Davy,1830,"Dialogues on science, nature, and the soul, composed by a dying chemist on his final journeys."
-Contes Drolatiques,Honore de Balzac,1837,"Bawdy, Rabelaisian tales of old Touraine spun in mock-medieval French."
-Corinne,Madame de Stael,1807,An improvising Italian poetess loves a melancholy Scottish nobleman who cannot free himself from northern duty.
+Contes Drolatiques,Honoré de Balzac,1837,"Bawdy, Rabelaisian tales of old Touraine spun in mock-medieval French."
+Corinne,Madame de Staël,1807,An improvising Italian poetess loves a melancholy Scottish nobleman who cannot free himself from northern duty.
 Coriolanus,William Shakespeare,1608,"A proud Roman general, banished by the city he saved, turns his sword against Rome."
-Critias,Plato,0,An unfinished dialogue recounting the ancient war between primeval Athens and the island empire of Atlantis.
+Critias,Plato,-360,An unfinished dialogue recounting the ancient war between primeval Athens and the island empire of Atlantis.
 Cryptonomicon,Neal Stephenson,1999,Second World War cryptographers and their grandchildren chase buried gold and a data haven across two eras.
 Curfew Must Not Ring To-Night,Rose Hartwick Thorpe,1867,"To save her condemned lover, a young woman climbs the belfry and clings to the great bell's clapper to silence the curfew."
 DIANA: Her True Story,Andrew Morton,1992,"The secret account of a princess's unhappy royal marriage, told with her own covert cooperation."
 Dancing in the Streets: A History of Collective Joy,Barbara Ehrenreich,2006,"A history of communal ecstasy — festival, carnival, and dance — and the forces that worked to suppress it."
-Darwin's Cathedrals,David Sloan Wilson,2002,An argument that religion evolved as an adaptation binding human groups into cooperative organisms.
-De Officiis,Marcus Tullius Cicero,0,"A statesman's letter to his son on duty, honor, and reconciling expediency with virtue."
+Darwin's Cathedral,David Sloan Wilson,2002,An argument that religion evolved as an adaptation binding human groups into cooperative organisms.
+De Officiis,Marcus Tullius Cicero,-44,"A statesman's letter to his son on duty, honor, and reconciling expediency with virtue."
 Delivering Happiness,Tony Hsieh,2010,"The Zappos founder recounts building a company on customer service, culture, and the pursuit of happiness."
 Descartes' Error,Antonio Damasio,1994,"A neuroscientist argues that emotion, far from clouding reason, is indispensable to sound judgment."
 Destruction of Black Civilization,Chancellor Williams,1971,A sweeping history arguing that Africa's great civilizations were deliberately undermined across six thousand years.
 Digest of International Law,J. B. Moore,1906,A monumental compendium of the precedents and practice of international law drawn from American diplomacy.
-Don Juan,George Gordon Byron,0,A satirical epic recasting the legendary seducer as an innocent swept through the follies of Europe.
-Dreams of My Father,Barack Obama,1995,"A future president's memoir of race, identity, and the search for a father he barely knew."
+Don Juan,George Gordon Byron,1819,A satirical epic recasting the legendary seducer as an innocent swept through the follies of Europe.
 Dune,Frank Herbert,1965,"On a desert planet prized for a mind-expanding spice, a betrayed heir rises as a messiah among its people."
 Elective Affinities,Johann Wolfgang von Goethe,1809,"A contented married couple invite two guests, and chemical attraction quietly and tragically rearranges all four hearts."
-Electra,Sophocles,0,"Consumed by grief, Electra waits for her exiled brother to return and avenge their father's murder by their mother."
-Elegant Extracts,Vicesimus Knox,0,"A schoolmaster's popular anthology of instructive poetry and prose, gathered to improve the taste and morals of the young."
-Eloquence,Ralph Waldo Emerson,0,Emerson anatomizes the orator's power to seize a crowd and bend it toward the truth of the moment.
+Electra,Sophocles,-410,"Consumed by grief, Electra waits for her exiled brother to return and avenge their father's murder by their mother."
+Elegant Extracts,Vicesimus Knox,1783,"A schoolmaster's popular anthology of instructive poetry and prose, gathered to improve the taste and morals of the young."
+Eloquence,Ralph Waldo Emerson,1870,Emerson anatomizes the orator's power to seize a crowd and bend it toward the truth of the moment.
 Encyclopaedia Britannica,Anonymous,1768,"A comprehensive reference work marshaling the whole of human knowledge — science, art, history — into alphabetically ordered articles."
 Epipsychidion,Percy Bysshe Shelley,1821,"A rapturous verse hymn to a young woman who embodies the poet's vision of ideal, boundless spiritual love."
 Essays of Elia,Charles Lamb,1823,"Whimsical, tender personal essays in which 'Elia' muses on old actors, roast pig, chimney-sweeps, and vanished friends."
@@ -245,26 +243,24 @@ Family Instructor,Daniel Defoe,1715,"Didactic dialogues in which parents, childr
 Fordyce's Sermons,James Fordyce,1766,"Earnest sermons instructing young women in modesty, piety, and the domestic virtues thought becoming to their sex."
 Fundamentals of Astrodynamics,"Roger R. Bate, Donald D. Mueller, Jerry E. White",1971,"A rigorous introduction to orbital mechanics — two-body motion, orbit determination, and interplanetary transfer — for aspiring space engineers."
 Garden of Cyrus,Thomas Browne,1658,"Browne traces the quincunx, the five-point pattern, through gardens, art, and nature into the mystical design of the cosmos."
-Gargantua and Pantagruel,Francois Rabelais,0,"The bawdy, riotous adventures of two giant kings, brimming with satire, learning, and boundless appetite for life."
-Gerusalemme Liberata,Torquato Tasso,1581,"An epic of the First Crusade, where Christian knights besiege Jerusalem amid sorcery, love, and holy war."
-Gil Blas,Alain-René Lesage,0,"A picaresque chronicle of a Spanish youth's rise and fall through servants' halls, robbers' dens, and royal courts."
+Gargantua and Pantagruel,François Rabelais,1532,"The bawdy, riotous adventures of two giant kings, brimming with satire, learning, and boundless appetite for life."
+Gil Blas,Alain-René Lesage,1715,"A picaresque chronicle of a Spanish youth's rise and fall through servants' halls, robbers' dens, and royal courts."
 God is Not Great: How Religion Poisons Everything,Christopher Hitchins,2007,"A blistering polemic arguing that religion is man-made, violent, and a poison at the root of human cruelty."
 Gone with the Wind,Margaret Mitchell,1936,"Willful Scarlett O'Hara claws her way through the ruin of the Civil War South, loving the wrong man."
 Good natured: The Origins of Right and Wrong in Humans and Other Animals,Frans B. M. de Waal,1996,"A primatologist finds the roots of human morality in the empathy, reciprocity, and fairness already at work among apes and monkeys."
 Grendel,John Gardner,1971,"Beowulf's monster tells his own story, a lonely, philosophical beast raging against the meaning humans insist on imposing."
 Gunn’s Domestic Medicine,John C Gunn,1830,A frontier household's plain-language guide to treating disease and injury when no doctor can be reached.
-Heimskringla,Snorri Sturluson,0,"The saga chronicle of the kings of Norway, from mythic Odin-descended origins down to the twelfth century."
-Helen,Isocrates,0,A showpiece of oratory that turns to praise of Helen of Troy for the beauty that stirred all Greece.
+Heimskringla,Snorri Sturluson,1230,"The saga chronicle of the kings of Norway, from mythic Odin-descended origins down to the twelfth century."
+Helen,Isocrates,-370,A showpiece of oratory that turns to praise of Helen of Troy for the beauty that stirred all Greece.
 Hierarchy in the Forest,Christopher Boem,1999,Egalitarian societies persist because the rank and file band together to suppress anyone who reaches for dominance.
-Hints from Horace,George Gordon Byron,0,Byron transplants Horace's Art of Poetry to Regency London and lashes its literary fashions in couplets.
-Histories,Herodotus,0,"Herodotus inquires into the great war between Greeks and Persians, gathering the customs and marvels of the known world."
+Hints from Horace,George Gordon Byron,1811,Byron transplants Horace's Art of Poetry to Regency London and lashes its literary fashions in couplets.
+Histories,Herodotus,-430,"Herodotus inquires into the great war between Greeks and Persians, gathering the customs and marvels of the known world."
 History of European Morals,William Edward Hartpole Lecky,1869,Lecky traces the slow evolution of European moral feeling from the age of Augustus to Charlemagne.
-Holy Fair,Robert Burns,0,"Burns satirizes a Scottish communion gathering where sermon and flirtation, piety and drink mingle freely."
-Horrid Mysteries,Carl Grosse,0,A young nobleman is drawn into the labyrinthine intrigues and staged deaths of a sinister secret society.
+Holy Fair,Robert Burns,1786,"Burns satirizes a Scottish communion gathering where sermon and flirtation, piety and drink mingle freely."
+Horrid Mysteries,Carl Grosse,1796,A young nobleman is drawn into the labyrinthine intrigues and staged deaths of a sinister secret society.
 How They Brought the Good News from Ghent to Aix,Robert Browning,1845,"Three riders gallop through the night, and only one horse survives to carry the news to Aix."
-"How to Attract and Hold an Audience: A Popular Treatise on the Nature, Preparation, and Delivery of Public Discourse",Joseph Berg Esenwein,0,A practical treatise on preparing and delivering a public speech that seizes and holds a crowd's attention.
+"How to Attract and Hold an Audience: A Popular Treatise on the Nature, Preparation, and Delivery of Public Discourse",Joseph Berg Esenwein,1902,A practical treatise on preparing and delivering a public speech that seizes and holds a crowd's attention.
 How to Win Friends and Influence People,Dale Carnegie,1936,A salesman's rules for making people like you and bringing them around to your way of thinking.
-Hydriotaphia,Thomas Browne,1658,"Unearthed Roman urns prompt Browne to meditate on burial rites, oblivion, and the vanity of earthly remembrance."
 In Memoriam,Alfred Tennyson,1850,A long elegy works through years of grief for a dead friend toward a hard-won faith.
 In the Penal Colony,Franz Kafka,1919,A visitor watches an officer demonstrate the machine that executes prisoners by slowly carving their sentence into their flesh.
 Introduction to the Principles of Morals and Legislation,Jeremy Bentham,1789,Bentham grounds law and morality in one principle: the greatest happiness of the greatest number.
@@ -278,17 +274,17 @@ La Tour de Nesle,Alexandre Dumas,1832,"Marguerite of Burgundy lures lovers to a 
 Lady Clara Vere de Vere,Alfred Tennyson,1842,"A poet rebuffs a cold, highborn beauty, reminding her that kind hearts are more than coronets."
 Lalla Rookh,Thomas Moore,1817,"A Mughal princess journeys to her wedding in Kashmir, beguiled along the way by a poet's four Eastern tales."
 Laon and Cythna,Percy Bysshe Shelley,1817,"Two lovers lead a bloodless revolution against tyranny and pay for it with martyrdom, in Shelley's visionary epic."
-Laws,Plato,0,"In his last dialogue, an Athenian stranger designs the laws and institutions of a second-best city."
+Laws,Plato,-350,"In his last dialogue, an Athenian stranger designs the laws and institutions of a second-best city."
 Lay Sermons,Thomas Henry Huxley,1870,Essays and addresses in which Huxley preaches the method and morality of science to a lay Victorian public.
 Le Morte d'Arthur,Thomas Malory,1485,"The rise and ruin of King Arthur's Round Table — Lancelot's love, the Grail quest, and the last battle in the west."
 Lenore,Gottfried August Burger,1774,"A grieving maiden curses God, and her dead lover returns at midnight to carry her on horseback to his grave."
 Les Chouans,Honoré de Balzac,1829,"A republican beauty is sent to seduce and betray a royalist rebel leader in war-torn Brittany, and falls in love instead."
 Les Misérables,Victor Hugo,1862,"Ex-convict Jean Valjean seeks redemption while the relentless Inspector Javert pursues him across decades of French upheaval. A sweeping epic of justice, mercy, and revolution."
-Lettres a une Inconnue,Prosper Merimee,1873,"Mérimée's decades of witty, tender letters to a woman he never names, published after his death."
+Lettres a une Inconnue,Prosper Mérimée,1873,"Mérimée's decades of witty, tender letters to a woman he never names, published after his death."
 Light in August,William Faulkner,1932,"In a Mississippi August, an orphan haunted by rumors of black blood collides with a pregnant girl walking north to find her lover."
 Light of Asia,Edwin Arnold,1879,"The life and awakening of Prince Gautama, who leaves his palace to become the Buddha, told in flowing verse."
-Literary Character,Isaac Disraeli,0,"A study of the temperament, habits, and sufferings of authors and men of genius."
-Literary Character of Men of Genius,Isaac Disraeli,0,"An inquiry into the mind and character of literary genius, drawn from the lives of great authors."
+Literary Character,Isaac D'Israeli,1795,"A study of the temperament, habits, and sufferings of authors and men of genius."
+Literary Character of Men of Genius,Isaac D'Israeli,1818,"An inquiry into the mind and character of literary genius, drawn from the lives of great authors."
 Literary Studies,Walter Bagehot,1879,"Collected essays in which Bagehot weighs English poets and writers with shrewd, worldly judgment."
 Little Dorrit,Charles Dickens,1857,"Amy 'Little Dorrit,' born inside the Marshalsea debtors' prison, and the returning Arthur Clennam are swept through sudden fortune and financial ruin in a satire of bureaucracy and speculation."
 Lives and Anecdotes of Misers,Frederic Somner Merryweather,1850,"Biographical sketches chronicling the strange, grasping careers of history's most notorious misers and hoarders."
@@ -301,7 +297,7 @@ Manon Lescaut,Abbé Prévost,1731,"A young nobleman abandons everything for the 
 Marco Bozzaris,Fitz-Greene Halleck,1825,A Greek chieftain leads a midnight charge against the Turks and falls in the very hour of victory.
 Martin Chuzzlewit,Charles Dickens,1844,Greed and hypocrisy swirl around old Martin Chuzzlewit while his disinherited grandson learns the cost of selfishness on both sides of the Atlantic.
 Mary Stuart,Friedrich Schiller,1800,"Imprisoned and awaiting the axe, Mary Queen of Scots faces her rival Elizabeth in a doomed contest of crowns."
-Masnawi,Rumi,0,"A vast poem of spiritual couplets, threading fables and parables toward union with the divine."
+Masnawi,Rumi,1273,"A vast poem of spiritual couplets, threading fables and parables toward union with the divine."
 Measure for Measure,William Shakespeare,1604,"A duke steps aside and his puritanical deputy condemns a man to death for fornication, then propositions the man's chaste sister."
 Mein Kampf,Adolf Hitler,1925,"Hitler's autobiographical manifesto setting out his ideology of racial nationalism, antisemitism, and territorial conquest."
 Moby-Dick,Herman Melville,1851,"Ishmael signs aboard the whaler Pequod under Captain Ahab, whose monomaniacal hunt for the white whale that maimed him drags his crew toward destruction. A vast meditation on obsession, nature, and fate wrapped in a sea adventure."
@@ -313,7 +309,7 @@ Mr Palomar,Italo Calvino,1983,"A middle-aged man named Mr Palomar attempts to ob
 Nature,Ralph Waldo Emerson,1836,A transcendentalist manifesto finding in the natural world a mirror of spirit and a path to self-reliance.
 Neuromancer,William Gibson,1984,A burned-out hacker is hired for one last job in cyberspace and pulled into the schemes of a rogue artificial intelligence.
 Night Thoughts,Edward Young,1742,"A grieving poet meditates through the dark hours on death, immortality, and the consolations of Christian faith."
-Oedipus Rex,Sophocles,0,"A king vows to purge the plague from Thebes, not knowing he himself killed his father and wed his mother."
+Oedipus Rex,Sophocles,-429,"A king vows to purge the plague from Thebes, not knowing he himself killed his father and wed his mother."
 Of Human Bondage,Somerset Maugham,1915,A club-footed orphan seeks meaning through art and medicine while enslaved by his obsession with a callous waitress.
 On History,Thomas Carlyle,1830,"An essay arguing that history is the true epic, the essence of innumerable biographies no narrator can ever fully grasp."
 On Liberty,John Stuart Mill,1859,"A defense of individual freedom against social tyranny, holding that liberty may be curbed only to prevent harm to others."
@@ -322,16 +318,15 @@ Out of Africa,Isak Dinesen,1937,A Danish baroness recalls her coffee farm at the
 Out of the House of Bondage,Thavolia Glymph,2008,A history of the plantation household as a violent workplace where white and enslaved women struggled over labor and power.
 Outliers,Malcolm Gladwell,2008,"Malcolm Gladwell argues that individual talent alone rarely explains extraordinary success — outliers are shaped as much by hidden advantages of timing, culture, and accumulated practice as by ability. Moving from Canadian hockey players and Bill Gates to Korean Air pilots and the WASP-dominated law firms of postwar New York, he traces how birth dates, family circumstances, and inherited cultural legacies quietly open or close doors long before anyone notices a person's gifts. The book's best-known claim, the '10,000-hour rule,' holds that mastery of any complex skill demands roughly a decade of practice — practice that itself depends on lucky access to opportunity. Gladwell closes by tracing his own mother's path out of colonial Jamaica, suggesting that his own good fortune, too, is inseparable from the accidents of history that produced it."
 Pamela,Samuel Richardson,1740,A virtuous servant girl resists her master's advances through a torrent of letters until he reforms and marries her.
-"Pamela, or Virtue Rewarded",Samuel Richardson,1740,A young maidservant's letters chronicle her defense of her chastity against a predatory master who at last weds her.
 Peregrine Pickle,Tobias Smollett,1751,"A headstrong, prank-loving gentleman roams England and the Continent, squandering fortunes and playing cruel jokes before humbling reversals."
-Phaedo,Plato,0,"On his last day, Socrates argues for the immortality of the soul, then calmly drinks the hemlock."
+Phaedo,Plato,-380,"On his last day, Socrates argues for the immortality of the soul, then calmly drinks the hemlock."
 Philosophy of History,Georg Wilhelm Friedrich Hegel,1837,"History is the rational progress of Spirit toward the consciousness of freedom, unfolding through the rise and fall of nations."
 Pleasures of Memory,Samuel Rogers,1792,A didactic poem tracing how memory preserves the past and colors the present with tender recollection.
 "Patterns, Thinking and Cognition",Howard Margolis,1987,"A theory of judgment arguing that all thinking, even reasoning, rests fundamentally on pattern recognition rather than logical rules."
 Predictably Irrational,Dan Ariely,2008,"Experiments reveal the hidden, systematic forces that make people irrational in consistent and foreseeable ways."
 Principles of Psychology,William James,1890,"A sweeping foundational treatise on habit, emotion, will, and the ceaseless stream of consciousness."
-Protagoras,Plato,0,Socrates and the celebrated sophist debate whether virtue is a single thing and whether it can be taught.
-Public Speaking and Debate,George Jacob Holyoake,0,"A practical manual for advocates and agitators on the arts of oratory, argument, and public debate."
+Protagoras,Plato,-385,Socrates and the celebrated sophist debate whether virtue is a single thing and whether it can be taught.
+Public Speaking and Debate,George Jacob Holyoake,1859,"A practical manual for advocates and agitators on the arts of oratory, argument, and public debate."
 Reflections on the Revolution in France,Edmund Burke,1790,"A statesman's impassioned warning that the Revolution's abstract rights will devour tradition, order, and liberty itself."
 Religious Courtship,Daniel Defoe,1722,"Through cautionary domestic tales, Defoe argues that the pious should marry only the equally devout."
 Rights of Man,Thomas Paine,1791,"Answering Burke, Paine defends the French Revolution and every generation's natural right to govern itself."
@@ -344,11 +339,10 @@ Sanshiro,Natsume Sōseki,1908,"A country youth arrives at Tokyo University and d
 Shahnameh,Ferdowsi,1010,The great Persian epic recounting the mythical and heroic history of Iran's kings from creation to the Arab conquest.
 Shenandoah,Bronson Howard,1888,A Civil War melodrama in which love and friendship are strained across the battle lines of North and South.
 Sir Charles Grandison,Samuel Richardson,1753,An epistolary portrait of a paragon gentleman whose virtue steers him between two women who love him.
-Sociology: The New Synthesis,E. O Wilson,1975,"A sweeping argument that social behavior in animals and humans rests on a biological, evolutionary foundation."
+Sociobiology: The New Synthesis,Edward O. Wilson,1975,"A sweeping argument that social behavior in animals and humans rests on a biological, evolutionary foundation."
 Sonnets from the Portuguese,Elizabeth Barrett Browning,1850,Forty-four love sonnets tracing a poet's disbelief giving way to devotion — 'How do I love thee?'
-Spring Torrents,Ivan Turgenev,1872,"A middle-aged man recalls the springtime love of his youth, betrayed by an enchanting, imperious woman."
 Stranger in a Strange Land,Robert A. Heinlein,1961,"Valentine Michael Smith, a human raised from infancy by Martians, returns to Earth possessed of superhuman abilities and an alien worldview, and founds a radical new church that scandalizes and seduces American society in equal measure."
-Summa Tehologica,Thomas Aquinas,0,"Aquinas's monumental synthesis of Christian theology, arguing every question of God and man through reasoned disputation."
+Summa Theologica,Thomas Aquinas,1274,"Aquinas's monumental synthesis of Christian theology, arguing every question of God and man through reasoned disputation."
 Switch: How to Change Things when Change is Hard,Chip Heath and Dan Heath,2010,"Two brothers explain how lasting change happens by directing the rider, motivating the elephant, and shaping the path."
 Table Talk,Martin Luther,1566,"Informal dinner-table sayings of the Reformer, recorded by students, on faith, scripture, the devil, and daily life."
 Tales,George Crabbe,1812,"Plainspoken verse narratives of English village life, tracing the moral fortunes of ordinary provincial souls."
@@ -358,12 +352,11 @@ Tales of the Alhambra,Washington Irving,1832,Sketches and Moorish legends drawn 
 Tartarin de Tarascon,Alphonse Daudet,1872,"A boastful Provençal burgher, hungry for glory, sets off to hunt lions in the wilds of Algeria."
 The Advancement of Learning,Francis Bacon,1605,"Bacon surveys the whole of human knowledge, diagnosing its defects and urging an empirical advance of learning."
 The African Origin of Civilization,Cheikh Anta Diop,1974,Diop argues that ancient Egypt was a Black African civilization and the wellspring of later Mediterranean culture.
-The Ancient History,Charles Rollin,0,"A sweeping narrative of the Egyptians, Assyrians, Babylonians, Persians, and Greeks from their rise to their fall."
+The Ancient History,Charles Rollin,1730,"A sweeping narrative of the Egyptians, Assyrians, Babylonians, Persians, and Greeks from their rise to their fall."
 The Art of Animation,Bob Thomas,1958,A behind-the-scenes chronicle of the Walt Disney studio and the craft that gave its cartoons life.
 The Audacity of Hope,Barack Obama,2006,"A senator's reflections on faith, politics, and the possibility of common ground in a divided America."
 The Betrothed,Alessandro Manzoni,1827,"In seventeenth-century Lombardy, a tyrant's whim tears two peasant lovers apart amid plague, famine, and war."
 The Blank Slate: The Modern Denial of Human Nature,Steven Pinker,2002,"Pinker dismantles the doctrine that the mind is a blank slate, defending an innate and universal human nature."
-The Book of Martyrs,John Foxe,1563,A Protestant martyrology recounting the sufferings and deaths of Christians persecuted for their faith.
 The Boscombe Valley Mystery,Arthur Conan Doyle,1891,Holmes reads the mud and footprints around a pond to clear a young man accused of murdering his father.
 The Bride of Abydos,Byron,1813,"In a Turkish court, Selim and Zuleika love across a forbidden bond that ends in bloodshed."
 The Bride of Lammermoor,Walter Scott,1819,"The doomed love of Lucy Ashton and Edgar Ravenswood, divided by their families' feud over ancestral lands."
@@ -376,14 +369,14 @@ The Chrysanthemum Pledge,Ueda Akinari,1776,"A samurai vows to return by the Chry
 The Cost of Discipleship,Dietrich Bonhoeffer,1937,"Bonhoeffer contrasts cheap grace with the costly grace of truly following Christ, whatever the sacrifice."
 The Culprit Fay,Joseph Rodman Drake,1835,"A fairy of the Hudson Highlands, having loved a mortal maid, must complete perilous quests to cleanse his stain."
 The Decameron,Giovanni Boccaccio,1353,"Ten young Florentines flee the plague to a country villa, passing ten days telling a hundred tales of love and wit."
-The Deerslayer,Fenimore Cooper,1841,"Young Natty Bumppo, a frontier hunter raised among the Delaware, faces his first battle and first kill in the New York wilderness."
+The Deerslayer,James Fenimore Cooper,1841,"Young Natty Bumppo, a frontier hunter raised among the Delaware, faces his first battle and first kill in the New York wilderness."
 The Descent of Man,Charles Darwin,1871,"Darwin extends evolution to humankind, arguing that our bodies, minds, and morals descend from animal ancestors and are shaped by sexual selection."
 The Deserted Village,Oliver Goldsmith,1770,"A poet mourns Auburn, a once-thriving English village emptied by enclosure and greed, its cottagers driven into exile and poverty."
 The Destruction of Dresden,David Irving,1963,A controversial account of the Allied firebombing that reduced the German city to ash in February 1945.
 The Doctrine of Fascism,Benito Mussolini and Giovanni Gentile,1932,"Mussolini and Gentile set out fascism's creed — the total state above the individual, glorifying war, authority, and national will."
 "The End of Faith: Religion, Terror and the Future of Reason",Sam Harris,2004,"Harris indicts religious faith as a dangerous relic, arguing that dogma and revelation fuel violence in an age of nuclear weapons."
 The End of the Affair,Graham Greene,1951,"In wartime London, a jealous novelist reconstructs his passionate affair with a married woman who abruptly abandoned him."
-"The English People, a Study of Their Political Psychology",Emile Gaston Boutmy,0,"A French scholar dissects the political psychology and national character of the English, tracing their institutions to temperament and history."
+"The English People, a Study of Their Political Psychology",Emile Gaston Boutmy,1901,"A French scholar dissects the political psychology and national character of the English, tracing their institutions to temperament and history."
 The English Rogue,Richard Head,1665,"The bawdy, picaresque confessions of Meriton Latroon, a scoundrel who cheats and thieves his way across seventeenth-century England."
 The Excursion,William Wordsworth,1814,"A wandering poet, a disillusioned Solitary, and a wise Wanderer debate faith, despair, and nature across the English hills."
 The Execution of Private Slovik,William Bradford Huie,1954,"The true story of Eddie Slovik, the only American soldier since the Civil War executed for desertion."
@@ -391,7 +384,7 @@ The Fable of the Bees,Bernard Mandeville,1714,"A verse fable and essays arguing 
 The Faith Instinct,Nicholas Wade,2009,"Wade argues that religion is woven into human nature by evolution, an instinct that once bound early societies together for survival."
 The Fire Next Time,James Baldwin,1963,"Two searing essays on race, faith, and America's coming reckoning, opening with a letter to Baldwin's young nephew."
 The First Blast of the Trumpet Against the Monstruous Regiment of Women,John Knox,1558,"Knox thunders against female monarchs, declaring that rule by women defies God, nature, and right order."
-The Georgics,Virgil,0,"Virgil's didactic poem on farming — of crops, vines, cattle, and bees — as a meditation on labor, order, and Italy."
+The Georgics,Virgil,-29,"Virgil's didactic poem on farming — of crops, vines, cattle, and bees — as a meditation on labor, order, and Italy."
 The Giaour,Byron,1813,"A fragmented Byronic tale of a brooding infidel who avenges Leila, the harem slave drowned for loving him."
 The God Delusion,Richard Dawkins,2006,"Dawkins mounts a sweeping case against belief in God, arguing that religion is a delusion unsupported by evidence and often harmful."
 The Good Earth,Pearl S Buck,1931,"The Chinese farmer Wang Lung rises from poverty to wealth, bound always to the land that sustains and defines him."
@@ -407,7 +400,7 @@ The History of the Devil,Daniel Defoe,1726,"Defoe traces the Devil's career from
 The History of the Puritans,Daniel Neal,1732,A sympathetic history of the English Puritans from the Reformation through their long struggle for religious liberty.
 The Holy War,John Bunyan,1682,"Bunyan's allegory of the town of Mansoul, lost to Diabolus and reclaimed by the prince Emanuel."
 The House of Life,Dante Gabriel Rossetti,1881,"A sonnet sequence charting love, its consummation, and its loss under the shadow of death and art."
-The Imitation of Christ,Thomas a Kempis,0,"A devotional manual counseling humility, detachment from the world, and the inward following of Christ."
+The Imitation of Christ,Thomas a Kempis,1418,"A devotional manual counseling humility, detachment from the world, and the inward following of Christ."
 The Importance of Being Earnest,Oscar Wilde,1895,"Two young men juggle invented alter egos named Ernest to court the women they love, amid mistaken identity and a fearsome aunt. Wilde's sparkling comedy of manners and epigram."
 The Legend of Sleepy Hollow,Washington Irving,1820,A superstitious Yankee schoolmaster courting a Dutch heiress is chased from the valley by a headless horseman.
 The Life of Cowper,Robert Southey,1835,"Southey's biography of the gentle, melancholy poet William Cowper, tracing his faith, his madness, and his verse."
@@ -420,7 +413,7 @@ The Masqueraders,Georgette Heyer,1928,"A Jacobite brother and sister hide in Geo
 The Memorable Thoughts of Socrates,Xenophon,-371,"A soldier-companion's recollections of Socrates, defending his master against impiety and showing his plain wisdom in everyday talk."
 The Merry Wives of Windsor,William Shakespeare,1602,"The fat knight Falstaff woos two respectable wives for their husbands' money, and the wives conspire to humiliate him."
 The Monk,Matthew Lewis,1796,"A revered Spanish abbot yields to lust and the Devil, tumbling from sanctity into rape, murder, and damnation."
-The Moon is a Harsh Mistress,Robert A Heinlein,1966,"A lunar penal colony, aided by a self-aware computer, revolts to win its independence from Earth."
+The Moon is a Harsh Mistress,Robert A. Heinlein,1966,"A lunar penal colony, aided by a self-aware computer, revolts to win its independence from Earth."
 The Moral Essays,Alexander Pope,1735,Four verse epistles anatomizing the characters of men and women and the right and ruinous uses of riches.
 The Mourning Bride,William Congreve,1697,A Granadan princess secretly wed to a prince she believes drowned grieves amid royal vengeance and disguise — for hell hath no fury like a woman scorned.
 The Murder of Roger Ackroyd,Agatha Christie,1926,"Poirot investigates a country squire's stabbing, narrated by the village doctor who assists him."
@@ -438,16 +431,15 @@ The Rape of the Lock,Alexander Pope,1714,A stolen lock of hair ignites a mock-ep
 The Razor's Edge,W. Somerset Maugham,1944,"A young American, scarred by the Great War, forsakes wealth and convention to wander in search of meaning."
 The Red and the Black,Stendhal,1830,An ambitious carpenter's son schemes his way through the church and the salons of Restoration France.
 The Religion of Nature Delineated,William Wollaston,1722,A moral philosophy grounding right and wrong in whether our actions affirm or deny the truth of things.
-The Religions of Japan,William Elliot Griffis,0,"A survey of Shinto, Buddhism, and Confucianism as they shaped the faith and daily life of Japan."
+The Religions of Japan,William Elliot Griffis,1895,"A survey of Shinto, Buddhism, and Confucianism as they shaped the faith and daily life of Japan."
 The Renaissance,Walter Pater,1873,"Essays on the art and poetry of the Renaissance that urge the reader to burn with a hard, gemlike flame."
 The Romance of the Forest,Ann Radcliffe,1791,A persecuted young woman takes refuge in a ruined abbey where buried family secrets slowly close in around her.
 The Saints' Everlasting Rest,Richard Baxter,1650,A Puritan pastor's meditation urging the faithful toward the eternal rest that awaits them in heaven.
-The Satyricon,Petronius,0,"The disreputable misadventures of a wandering rogue and his boy lover, centered on a vulgar freedman's lavish banquet."
+The Satyricon,Petronius,60,"The disreputable misadventures of a wandering rogue and his boy lover, centered on a vulgar freedman's lavish banquet."
 The Sea,Barry Cornwall,0,"A rolling hymn to the open sea, which the poet claims as his wild home, his joy, and his ever-free element."
 The Seasons,James Thomson,1730,"A four-part poem tracing the turning year through spring, summer, autumn, and winter across the English countryside."
 The Shaughraun,Dion Boucicault,1874,A merry Irish vagabond schemes to rescue a Fenian exile and outwit an informer in a melodrama of old Ireland.
 The Sketch Book of Geoffrey Crayon,Washington Irving,1820,"A genial traveler's miscellany of English sketches and American tales, home to Rip Van Winkle and Sleepy Hollow."
-The Sound and Fury,William Faulkner,1929,"The Compson family's decline told in fractured voices, beginning with the wordless grief of an idiot son."
 The Spirit of the Laws,Montesquieu,1748,"A sweeping comparison of governments arguing that liberty depends on separating legislative, executive, and judicial power."
 The Swiss Family Robinson,Johann David Wyss,1812,A shipwrecked pastor and his family build an ingenious island home from the salvage of their wrecked ship.
 The Tattler,John Addison,1709,"A gentleman's periodical of essays on manners, morals, and the coffeehouse life of early eighteenth-century London."
@@ -457,7 +449,7 @@ The Way of All Flesh,Samuel Butler,1903,Four generations of a Victorian family e
 The Whole Duty of Man,Richard Allestree,1658,"A devotional manual laying out the ordinary Christian's duties to God, to neighbor, and to himself."
 "The Wide, Wide World",Susan Warner,1850,"An orphaned girl, sent from her dying mother into hard hands, learns to endure through piety and tears."
 The Winter's Tale,William Shakespeare,1611,"A king's sudden jealousy destroys his family, until time and a living statue restore what he had lost."
-The Wizard of Oz,L Frank Baum,1900,"A Kansas girl swept to a magic land follows a golden road, gathering odd companions on her way home."
+The Wizard of Oz,L. Frank Baum,1900,"A Kansas girl swept to a magic land follows a golden road, gathering odd companions on her way home."
 Theory of the Leisure Class,Thorstein Veblen,1899,An economist dissects how the wealthy signal status through conspicuous consumption and deliberate waste rather than usefulness.
 Things Fall Apart,Chinua Achebe,1958,"Okonkwo, a proud Igbo warrior, watches his world and his standing unravel as British colonizers and missionaries arrive in his Nigerian village."
 Toussant l'Ouverture,Wendel Phillips,1861,An abolitionist orator hails the self-freed slave who led Haiti's revolution as a soldier and statesman greater than Napoleon.
@@ -465,7 +457,7 @@ Treason: Liberal Treachery from the Cold War to the War on Terrorism,Ann Coulter
 Treatise on the Law of Corporations,Stewart Kyd,1793,"The first English-language treatise on corporate law, defining what a corporation is and how one may be created, governed, and dissolved."
 Undine and Sintram,Friedrich de la Motte Fouqué,1811,"A water nymph marries a knight to win a human soul, only to be betrayed by his wandering heart."
 Urn Burial,Thomas Browne,1658,"Roman funeral urns unearthed in Norfolk prompt a sweeping meditation on death, memory, and the vanity of earthly monuments."
-Valentine and Orson,Anonymous,0,"Twin brothers separated at birth — one raised at court, the other by a bear in the forest — reunite in chivalric adventure."
+Valentine and Orson,Anonymous,1489,"Twin brothers separated at birth — one raised at court, the other by a bear in the forest — reunite in chivalric adventure."
 Valley of the Dolls,Jacqueline Susann,1966,"Three ambitious women chase fame in New York and Hollywood, propped up by pills and worn down by the men around them."
 Voyage autour de ma Chambre,Xavier de Maistre,1794,"Confined to his room for forty-two days, an officer turns the journey from bed to armchair into a witty philosophical travelogue."
 Walden,Henry David Thoreau,1854,"Thoreau's account of two years living simply in a cabin by Walden Pond, and his argument for deliberate living and self-reliance. A founding text of American nature writing."
@@ -480,7 +472,7 @@ the Selfish Gene,Richard Dawkins,1976,"Evolution seen from the gene's point of v
 Articles of Belief and Acts of Religion,Benjamin Franklin,1728,The young printer drafts a private liturgy and personal creed for his own solitary worship of a benevolent God.
 Before an Audience,Nathan Sheppard,1886,"Force of will, not gesture or elocution, is what truly commands a speaker's audience."
 Belsham's Essays,William Belsham,1789,"Essays ranging across philosophy, history, and letters, defending human liberty against the doctrine of necessity."
-Brideshead,Evelyn Waugh,1945,"Charles Ryder recalls his enchantment with an aristocratic Catholic family and its slow, grace-haunted decline."
+Brideshead Revisited,Evelyn Waugh,1945,"Charles Ryder recalls his enchantment with an aristocratic Catholic family and its slow, grace-haunted decline."
 "Buy Low, Sell High, Collect Early, and Pay Late: The Manager's Guide to Financial Survival",Richard I. Levin,1983,A manager's plain-spoken guide to reading the numbers and surviving the game of corporate finance.
 Caesar's Wars,Julius Caesar,0,Caesar's own terse account of his conquest of Gaul and the civil war that made him Rome's master.
 Children of the Sun,George Wells Parker,1918,Parker marshals early anthropology to argue that Greek and Mesopotamian civilization sprang from African roots.
@@ -489,14 +481,14 @@ Contes de Daudet,Alphonse Daudet,0,"Tales of Provence and wartime France, tender
 Crowds,Gerald Stanley Lee,1913,"Lee reads modern democracy as one vast, hopeful crowd and asks how to make it good and beautiful."
 Crown of Wild Olive,John Ruskin,1866,"Four Ruskin lectures on work, traffic, war, and what a nation owes to its own soul."
 "Dresden, History, Stage and Gallery",Mary Endell,1908,"A cultured tour of Dresden's history, its opera and theater, and the treasures of its picture gallery."
-Edda,Snorri Sturluson,1220,Snorri gathers the Norse myths and the craft of skaldic verse into the great handbook of the North.
+The Prose Edda,Snorri Sturluson,1220,Snorri gathers the Norse myths and the craft of skaldic verse into the great handbook of the North.
 Feudal and Modern Japan,Arthur May Knapp,1897,Knapp explains how Japan cast off feudalism and remade itself into a modern power within a single generation.
 Friendship's Offering,Anonymous,1824,"A Christmas gift-book annual gathering poems, songs, and prose legends from Byron, Southey, and other fashionable authors of the day."
 History Philosophically Illustrated,George Miller,1832,Miller traces the philosophical causes behind European events from the fall of Rome to the French Revolution.
 How Plants Grow,Asa Gray,1858,"Asa Gray's simple introduction to botany for young students, long a standard American school text."
 Japan in Transition,Stafford Ransome,1899,"Ransome measures Japan's rapid progress, policy, and methods in the years after its victory over China."
 Miscellaneous Essays,George Saintsbury,1892,"Saintsbury's critical essays range over English and French prose style, Baudelaire, Renan, and the present state of the novel."
-Poppies,Natsume Soseki,1907,Six young men and women navigate love and ambition in Meiji Japan's collision of tradition and modernity.
+Poppies,Natsume Sōseki,1907,Six young men and women navigate love and ambition in Meiji Japan's collision of tradition and modernity.
 Princess Mary's Gift Book,various,1914,"Stories and poems by Barrie, Kipling, and Doyle, sold to fund Christmas gifts for Britain's wartime soldiers and sailors."
 Psychology,Daniel Putnam,1889,"An elementary school textbook of mental and moral science, surveying perception, memory, emotion, and will."
 Talk to Students on the Art of Study,Frank Cramer,1902,"A biologist's practical counsel to students on how to concentrate, reason, and learn effectively."
@@ -513,7 +505,7 @@ Voyages,James Cook,1777,"Captain Cook's own journals of Pacific exploration, cha
 Works and Days,Hesiod,-700,"Hesiod counsels his idle brother on honest labor, the farmer's calendar, and the ages of man in a world where the gods watch over justice."
 Writing and Speaking,Charles Sears Baldwin,1909,"Baldwin's rhetoric text treats composition and oratory together, teaching how ideas become clear, persuasive writing and speech."
 Time Traveler,Norman and Jeanne MacKenzie,1973,"A full-length biography of H.G. Wells, tracing the draper's apprentice who became a prophet of science fiction and social reform."
-College Friends,Edmondo De Amicis,0,"De Amicis's nostalgic reminiscence of his years as a cadet at the military college of Modena, recalling the friendships, hardships, and youthful ardor of army-school life."
+College Friends,Edmondo De Amicis,1883,"De Amicis's nostalgic reminiscence of his years as a cadet at the military college of Modena, recalling the friendships, hardships, and youthful ardor of army-school life."
 Essays,Ralph Waldo Emerson,1841,"Emerson's First Series preaches individual conscience and the divinity within each soul, from Self-Reliance to The Over-Soul."
 The Essays,Michel de Montaigne,1580,"Montaigne turns his skeptical gaze on himself, wandering through fear, friendship, and death to ask, 'What do I know?'"
 The Time Machine,H. G. Wells,1895,"A Victorian inventor travels to the year 802,701 and finds humanity split into the childlike Eloi and the subterranean Morlocks. The novel that launched modern time-travel fiction."
@@ -527,7 +519,6 @@ Allan Quatermain,H. Rider Haggard,1887,"The aging hunter Allan Quatermain, restl
 The Prisoner of Zenda,Anthony Hope,1894,An English gentleman who is the double of a kidnapped king is persuaded to impersonate him and save the throne of Ruritania. The swashbuckling romance that named a whole genre.
 The Call of the Wild,Jack London,1903,"Buck, a domestic dog stolen into the brutal world of Klondike sled teams, sheds civilization and answers the wild's ancestral pull. A spare tale of instinct and survival."
 The Jungle Book,Rudyard Kipling,1894,"A collection of fables set mostly in the Indian jungle, following the man-cub Mowgli raised by wolves and taught the law of the jungle by the bear Baloo and the panther Bagheera, alongside tales of other animals."
-The Wonderful Wizard of Oz,L. Frank Baum,1900,"A Kansas girl swept by cyclone to the land of Oz travels the yellow brick road with a scarecrow, a tin man, and a lion to reach a humbug wizard. The first great American fairy tale."
 Peter Pan,J. M. Barrie,1911,"The boy who won't grow up flies the Darling children to Neverland, where they meet lost boys, mermaids, and Captain Hook. A bittersweet fantasy about childhood and its end."
 The Secret Garden,Frances Hodgson Burnett,1911,"Orphaned, sour-tempered Mary Lennox is sent to her uncle's bleak Yorkshire manor, where discovering and reviving a walled, neglected garden with the moor boy Dickon and her invalid cousin Colin heals both the children and the grieving household."
 The Return of Sherlock Holmes,Arthur Conan Doyle,1905,"Sherlock Holmes reveals that he survived the Reichenbach Falls and returns to Baker Street, reuniting with Dr. Watson to unravel a fresh run of baffling crimes in this collection of thirteen mystery stories."
@@ -540,7 +531,6 @@ Martin Eden,Jack London,1909,"A rough young sailor educates himself into a succe
 Crime and Punishment,Fyodor Dostoevsky,1866,"An impoverished ex-student in St. Petersburg murders a pawnbroker to prove his theory that extraordinary men stand above moral law, then is slowly broken by guilt and paranoia until he confesses and turns toward redemption."
 The Idiot,Fyodor Dostoevsky,1869,"The guileless, Christlike Prince Myshkin returns to Russian high society, where his radical innocence collides with greed, wounded pride, and destructive passion to tragic ends."
 Notes from the Underground,Fyodor Dostoevsky,1864,"An embittered, isolated former civil servant delivers a caustic monologue attacking rationalism and human perfectibility, then recounts the humiliations that drove him into spiteful seclusion."
-Father Goriot,Honoré de Balzac,1835,"An ambitious young law student boards in a shabby Paris pension where he watches an old man beggar himself for two ungrateful, socially ascendant daughters."
 Eugénie Grandet,Honoré de Balzac,1833,"The sheltered daughter of a provincial miser gives her heart and her savings to her ruined Parisian cousin, only to be abandoned and left to a joyless spinsterhood."
 The Man in the Iron Mask,Alexandre Dumas,1850,"Aramis schemes to substitute Louis XIV's secret twin brother for the king while the aging musketeers face their final, fatal adventures."
 Twenty Years After,Alexandre Dumas,1845,"Two decades on, D'Artagnan reunites the four musketeers amid the French Fronde and the English Civil War in a doomed bid to save King Charles I."
@@ -872,13 +862,15 @@ Wessex Tales,Thomas Hardy,1888,"Ironic, fateful tales of rural Wessex life, from
 Sylvia's Lovers,Elizabeth Gaskell,1863,"In a Yorkshire whaling town, a passionate woman is torn between a steady cousin and a dashing sailor pressed into the navy. Gaskell's tragic historical novel."
 The Federalist,"Alexander Hamilton, James Madison, and John Jay",1788,"Eighty-five essays by Hamilton, Madison and Jay urging New Yorkers to ratify the US Constitution, still a key guide to its meaning."
 Eugene Onegin,Alexander Pushkin,1833,"A bored, fashionable young cynic rejects a country girl's earnest love letter, kills his best friend in a needless duel, and years later finds the tables turned. Pushkin's novel in verse."
+The Lady of the Camellias,Alexandre Dumas fils,1848,"A Parisian courtesan gives up her wealthy lovers and dies of consumption for the sake of a devoted young man's family honor, in the novel that inspired La Traviata."
 Enoch Arden,Alfred Tennyson,1864,"Tennyson's narrative poem of a fisherman, shipwrecked for years, who comes home to find his wife happily remarried and chooses never to reveal himself."
 Everyman,Philip Roth,2006,"Opening at the graveside funeral of an unnamed former advertising art director, the novel moves back through his childhood hernia surgery, three marriages, his estranged sons and devoted daughter Nancy, art classes at the Starfish Beach retirement community, and a string of worsening cardiac operations that finally kill him on the table."
 Sleeping Beauty,Anonymous,1697,"A princess cursed at birth to die by a spindle is doomed instead to a hundred-year sleep, waking only when a prince's arrival finally breaches the thorned wood grown up around her castle."
 The City of God,Augustine of Hippo,426,"Written after Rome's sack by the Goths, Augustine answers pagans blaming Christianity for the disaster by dismantling Roman religion and history and contrasting the earthly city with the eternal one."
 On the Origin of Species,Charles Darwin,1859,"Darwin lays out the evidence for evolution by natural selection, arguing that all species descend with modification from common ancestors. The book that overturned biology."
-Inferno,Dante Alighieri,0,"Guided by Virgil, Dante descends through the nine circles of Hell, meeting the damned at every ledge."
-Vie de Jesus,Ernest Renan,1863,"Renan's controversial life of Jesus, which presented him as a remarkable human teacher rather than a divine figure."
+Inferno,Dante Alighieri,1320,"Guided by Virgil, Dante descends through the nine circles of Hell, meeting the damned at every ledge."
+La Débâcle,Émile Zola,1892,"Two soldiers endure the catastrophic French defeat at Sedan and the chaos of the Paris Commune, in Zola's unsparing novel of the Franco-Prussian War."
+The Life of Jesus,Ernest Renan,1863,"Renan's controversial life of Jesus, which presented him as a remarkable human teacher rather than a divine figure."
 The Mysteries of Paris,Eugène Sue,1842,"Sue's serialised sensation novel, in which the disguised prince Rodolphe moves through the slums and criminal underworld of Paris righting wrongs."
 Essays,Francis Bacon,1625,"Bacon's terse, aphoristic essays dispense worldly counsel on truth, ambition, love, and statecraft, seasoning practical wisdom with quotations from classical authors."
 The Wheels of Chance,H. G. Wells,1896,"A put-upon draper's assistant sets off on a cycling holiday and falls in with a young woman fleeing an unwanted engagement, in Wells's comic idyll of Bank Holiday England on two wheels."
@@ -890,6 +882,7 @@ Odes,Horace,-23,"Horace's books of lyric poems on love, friendship, wine and the
 The Poems of Ossian,James Macpherson,1765,"Macpherson's epics of the Gaelic bard Ossian and the hero Fingal, which he claimed to have translated from ancient sources and which swept Romantic Europe."
 Confessions,Jean-Jacques Rousseau,1782,"Rousseau bares his own life without flattery, from a stolen ribbon in his youth to his scandalous loves and quarrels, in a founding work of unguarded autobiographical confession."
 Phèdre,Jean Racine,1677,"Queen Phaedra, consumed by an incestuous passion for her stepson Hippolytus, falsely accuses him of assaulting her once her husband Theseus returns, destroying them both."
+Foxe's Book of Martyrs,John Foxe,1563,A Protestant martyrology recounting the sufferings and deaths of Christians persecuted for their faith.
 Il Penseroso,John Milton,1645,"Companion poem to L'Allegro in which Milton praises the contemplative life, imagining a solitary night of study, music and melancholy reflection. The sober counterpart to the earlier poem's mirth."
 Cato,Joseph Addison,1713,"Addison's tragedy of Cato the Younger's last stand for the Roman Republic against Julius Caesar, a favourite of the American revolutionaries."
 Orlando Furioso,Ludovico Ariosto,1516,"Ariosto's sprawling Renaissance romance of Charlemagne's knights at war with the Saracens, whose hero Orlando is driven mad by his love for the princess Angelica."
@@ -972,7 +965,6 @@ A Voyage to Arcturus,David Lindsay,1920,"A metaphysical fantasy in which a trave
 The Sheik,E. M. Hull,1919,A hugely popular desert romance in which an independent Englishwoman is abducted by an Arab sheik — a landmark of the romance genre.
 Daddy-Long-Legs,Jean Webster,1912,"An orphan sent to college writes witty letters to the anonymous benefactor she has never met, in a beloved epistolary novel."
 A Girl of the Limberlost,Gene Stratton-Porter,1909,"A determined girl funds her education by collecting moths from an Indiana wetland, overcoming her embittered mother's neglect."
-Marguerite de Valois,Alexandre Dumas,1845,"In the bloody days of the St. Bartholomew's massacre, Marguerite de Valois navigates love and court intrigue at the French royal court."
 The Vicomte de Bragelonne,Alexandre Dumas,1847,The aging Musketeers reunite amid the intrigues of Louis XIV's court in the opening of Dumas's epic conclusion to the d'Artagnan saga.
 Chicot the Jester,Alexandre Dumas,1846,The witty court jester Chicot protects Henri III amid the plots of the Valois court and the ambitions of the Duke of Guise.
 The Forty-Five Guardsmen,Alexandre Dumas,1847,Chicot and a band of forty-five Gascon guardsmen defend Henri III against conspiracies in the twilight of the Valois dynasty.
@@ -1173,7 +1165,7 @@ My Life,Richard Wagner,1911,"Richard Wagner recounts his childhood, early theatr
 The Blue Lagoon,H. De Vere Stacpoole,1908,"Shipwrecked as small children with only an old sailor for a guardian, Dick and Emmeline grow up alone on a Pacific island and slowly discover love with no notion that they're doing anything unusual."
 Henrietta Temple,Benjamin Disraeli,1837,"The impoverished aristocrat Ferdinand Armine falls instantly and ruinously in love with Henrietta Temple, then must choose between that passion and the wealthy cousin his family depends on him to marry."
 The Green Mummy,Fergus Hume,1908,An Egyptologist's murder over a stolen mummy case draws his fiancée's cousin into unraveling a conspiracy involving a cursed emerald and a vengeful priest.
-The Ramayana,Valmiki,0,"Prince Rama is exiled to the forest with his wife Sita and brother Lakshmana; when the demon king Ravana abducts Sita, Rama wages war to win her back with the help of the monkey-god Hanuman."
+The Ramayana,Valmiki,-400,"Prince Rama is exiled to the forest with his wife Sita and brother Lakshmana; when the demon king Ravana abducts Sita, Rama wages war to win her back with the help of the monkey-god Hanuman."
 Nana,Émile Zola,1880,"Nana rises from the Paris stage to become one of the city's most sought-after courtesans, ruining a succession of lovers and husbands on her way to a horrifying end."
 Thérèse Raquin,Émile Zola,1867,"Thérèse and her lover Laurent murder her sickly husband to be together, only to find themselves haunted—literally and psychologically—by guilt that destroys them both."
 Lorna Doone,R. D. Blackmore,1869,"On Exmoor in the 1670s, John Ridd falls in love with Lorna, a young woman raised amid the outlaw Doone clan responsible for his father's murder, and must win her free of them."
@@ -1212,11 +1204,9 @@ A Passage to India,E. M. Forster,1924,"A visit to the Marabar Caves ends in a fa
 Vile Bodies,Evelyn Waugh,1930,"London's frivolous, party-hopping Bright Young Things chase gossip, money, and each other through a satirized interwar society hurtling toward catastrophe."
 Point Counter Point,Aldous Huxley,1928,"A large cast of London intellectuals, artists, and cranks pursue affairs, ideas, and betrayals in a novel structured like a fugue, contrapuntally cutting between their intersecting lives."
 La Reine Margot,Alexandre Dumas,1845,"Amid the massacre of Saint Bartholomew's Day, Queen Margot of Navarre navigates a French court riddled with poison, adultery, and religious slaughter."
-Camille,Alexandre Dumas fils,1848,"A Parisian courtesan gives up her wealthy lovers and dies of consumption for the sake of a devoted young man's family honor, in the novel that inspired La Traviata."
 Pot-Bouille,Émile Zola,1882,"Behind the respectable façade of a Paris apartment building, its bourgeois tenants scheme, adulterize, and exploit their servants in Zola's dissection of middle-class hypocrisy."
 Au Bonheur des Dames,Émile Zola,1883,A vast Parisian department store swallows the small shopkeepers around it while a poor young shopgirl rises through its ranks and catches the eye of its ruthless owner.
 The Belly of Paris,Émile Zola,1873,"An escaped political prisoner returns to Paris and takes a job among the market stalls of Les Halles, where gossip and jealousy among the fat and comfortable threaten to betray him."
-The Debacle,Émile Zola,1892,"Two soldiers endure the catastrophic French defeat at Sedan and the chaos of the Paris Commune, in Zola's unsparing novel of the Franco-Prussian War."
 Three Tales,Gustave Flaubert,1877,"Three short stories — a servant's devoted, shrinking life, a legend of a bloodstained saint, and the beheading of John the Baptist — showcase Flaubert's precision across wildly different registers."
 The Overcoat,Nikolai Gogol,1842,"A downtrodden copying clerk scrapes together the money for a new overcoat, only to have it stolen the same night, with ghostly consequences. The story Russian realism is said to have crawled out from under."
 The Gambler,Fyodor Dostoevsky,1867,"A young tutor's obsession with roulette and a capricious woman consumes him at a German spa town, in a novel Dostoevsky dictated at breakneck speed to pay off his own gambling debts."
@@ -1257,19 +1247,19 @@ In the Days of the Comet,H. G. Wells,1906,"A jealous young man sets out to murde
 Lyrical Ballads,William Wordsworth and Samuel Taylor Coleridge,1798,"The founding volume of English Romanticism, pairing Wordsworth's plain-spoken poems of rustic life with Coleridge's supernatural Rime of the Ancient Mariner."
 Adonais,Percy Bysshe Shelley,1821,"Shelley's elegy for the young poet John Keats, mourning his early death and consoling itself with the vision of Keats's spirit absorbed back into the eternal beauty of nature."
 The Hunting of the Snark,Lewis Carroll,1876,"A crew of oddly named adventurers — a Baker, a Butcher, a Banker, a Beaver — sail off to hunt the elusive Snark, in Carroll's nonsense epic that ends on a suddenly dark note."
-Crito,Plato,0,"Awaiting execution in his Athens prison cell, Socrates refuses his wealthy friend Crito's offer of an escape, arguing that a citizen who has enjoyed a state's laws his whole life has no right to break them now."
-Gorgias,Plato,0,"Socrates corners the celebrated rhetorician Gorgias and his followers into admitting that oratory divorced from justice is mere flattery, and that suffering wrong is better than committing it."
+Crito,Plato,-399,"Awaiting execution in his Athens prison cell, Socrates refuses his wealthy friend Crito's offer of an escape, arguing that a citizen who has enjoyed a state's laws his whole life has no right to break them now."
+Gorgias,Plato,-380,"Socrates corners the celebrated rhetorician Gorgias and his followers into admitting that oratory divorced from justice is mere flattery, and that suffering wrong is better than committing it."
 In Search of the Castaways,Jules Verne,1868,"A water-damaged message found in a shark leads Lord Glenarvan's expedition around the entire 37th parallel — through the Andes, the Argentine pampas, and the Australian bush — hunting a shipwrecked captain."
-Bhagavad Gita,Anonymous,0,"On the battlefield of Kurukshetra, the warrior Arjuna's crisis of conscience over killing his own kinsmen prompts the god Krishna to expound duty, the soul's immortality, and paths to liberation."
-Tao Te Ching,Laozi,0,"Eighty-one terse verses on the Tao teach effortless action, humility, and rule through non-interference rather than force."
+Bhagavad Gita,Anonymous,-200,"On the battlefield of Kurukshetra, the warrior Arjuna's crisis of conscience over killing his own kinsmen prompts the god Krishna to expound duty, the soul's immortality, and paths to liberation."
+Tao Te Ching,Laozi,-400,"Eighty-one terse verses on the Tao teach effortless action, humility, and rule through non-interference rather than force."
 Antigone,Sophocles,-441,"Defying King Creon's decree that her rebel brother Polynices lie unburied, Antigone buries him and is sealed alive in a tomb, setting off a chain of suicides that breaks Creon's house."
 The Persians,Aeschylus,-472,"At the Persian court, news arrives of Xerxes' catastrophic naval defeat at Salamis, and the ghost of the dead king Darius rises to warn against the hubris that caused it."
-Meno,Plato,0,"Meno asks Socrates whether virtue can be taught; Socrates instead demonstrates, by walking an untutored slave boy through a geometry problem, that learning is really recollection of truths the soul already holds."
+Meno,Plato,-385,"Meno asks Socrates whether virtue can be taught; Socrates instead demonstrates, by walking an untutored slave boy through a geometry problem, that learning is really recollection of truths the soul already holds."
 The Romance of Tristan and Iseult,Joseph Bédier,1900,"Tristan wins the Irish princess Iseult as a bride for his uncle King Mark, but a love potion drunk by accident binds the two of them instead, dooming them to a secret passion that ends only in death."
 Dick Sand: A Captain at Fifteen,Jules Verne,1878,"When a whaling ship's officers are lost at sea, its fifteen-year-old apprentice takes command, only for a treacherous cook to secretly steer them off course into captivity in equatorial Africa."
 The Analects,Confucius,0,"Fragmentary sayings and dialogues of Confucius and his disciples, compiled after his death, on virtue, ritual propriety, and good government."
 The Art of War,Sun Tzu,-500,"A terse military treatise on deception, terrain, and calculation, arguing that the greatest general wins the war before it is ever fought."
-The Dhammapada,Anonymous,0,"A collection of aphoristic verses attributed to the Buddha's own sayings, on mastering the mind and escaping suffering through right conduct."
+The Dhammapada,Anonymous,-250,"A collection of aphoristic verses attributed to the Buddha's own sayings, on mastering the mind and escaping suffering through right conduct."
 Uncle Silas,Sheridan Le Fanu,1864,"Orphaned heiress Maud Ruthyn is placed under the guardianship of her charming, sinister uncle Silas, whose remote house hides a decades-old murder and a fresh plot against her life."
 Wylder's Hand,Sheridan Le Fanu,1864,"A bridegroom vanishes on the eve of his wedding to an heiress, and as his cousin Captain Stanley Lake circles the family fortune, an old house's buried secrets and a hidden corpse surface."
 The Beetle,Richard Marsh,1897,"A shapeshifting Egyptian cult-priestess stalks a rising London politician to avenge a past outrage, terrorizing a tramp, a scientist, and a young woman engaged to her target in a novel that outsold Dracula on release."
@@ -1323,7 +1313,7 @@ Robert Elsmere,Humphry Ward,1888,"A young Oxford-educated clergyman takes up a r
 The Story of a Bad Boy,Thomas Bailey Aldrich,1870,"A spirited boy sent from New Orleans to live with his grandfather in a small New England seaport gets into one scrape after another with his new friends — torching an old stagecoach among them — in a boyhood memoir that helped invent the American ""bad boy"" genre later perfected by Tom Sawyer."
 Aurora Floyd,Mary Elizabeth Braddon,1863,"A wealthy banker's beautiful, high-spirited daughter returns from her Paris schooling carrying a dark secret from her past, and a stern naval captain who first scorns her rakish reputation finds himself falling for her anyway — right as that secret threatens to surface."
 "San Kuo; or, Romance of the Three Kingdoms (Volume I)",Luo Guanzhong,1494,"As the Han dynasty collapses into civil war, the sworn brothers Liu Bei, Guan Yu, and Zhang Fei rise through battle and betrayal alongside the scheming warlord Cao Cao. This volume covers only the first half of the sprawling saga in C. H. Brewitt-Taylor's English translation, the only English edition on Gutenberg."
-The Pillow-Book of Sei Shōnagon,Sei Shōnagon,1002,"A Heian-era lady-in-waiting records her sharpest opinions, court gossip, and lists of elegant or irritating things, in one of the earliest and wittiest works of Japanese prose."
+The Pillow Book,Sei Shōnagon,1002,"A Heian-era lady-in-waiting records her sharpest opinions, court gossip, and lists of elegant or irritating things, in one of the earliest and wittiest works of Japanese prose."
 "The History of Mary Prince, a West Indian Slave",Mary Prince,1831,"Prince recounts, in her own words, her sale between owners across Bermuda and Antigua and the routine brutality of enslavement, in the first known narrative of an enslaved woman published in Britain."
 "Iola Leroy; Or, Shadows Uplifted",Frances Ellen Watkins Harper,1892,"A mixed-race woman raised believing herself white is enslaved when her parentage is exposed, and after the Civil War chooses to dedicate her freedom to uplifting the Black community rather than pass into white society."
 The Marrow of Tradition,Charles W. Chesnutt,1901,"A white supremacist coup and massacre convulse a North Carolina town, entangling a Black doctor and his estranged half-white relations in a novel based on the real 1898 Wilmington massacre."
@@ -1343,7 +1333,7 @@ Opticks,Isaac Newton,1704,"Newton lays out his experiments splitting sunlight th
 The Stranger,Albert Camus,1942,"Meursault, indifferent to his mother's death, kills a man on a sun-blinded beach and is condemned as much for his honesty as his crime."
 The Lady from the Sea,Henrik Ibsen,1888,"Ellida Wangel, restless and drawn back to the sea, must choose between the mysterious sailor who once claimed her and the husband who finally lets her choose freely. Ibsen's play on marriage as bondage versus chosen commitment."
 "Vera; or, The Nihilists",Oscar Wilde,1880,"A Russian peasant girl turned Nihilist conspirator is chosen to assassinate the new, secretly reformist Tsar, only to discover he is the man she loves. Wilde's first play, a melodrama of revolution and sacrifice."
-Discourses on the First Decade of Titus Livius,Niccolò Machiavelli,1531,"Machiavelli works through Livy's history of early Rome book by book, drawing out the practical lessons for building and preserving a free republic."
+Discourses on Livy,Niccolò Machiavelli,1531,"Machiavelli works through Livy's history of early Rome book by book, drawing out the practical lessons for building and preserving a free republic."
 History of Florence,Niccolò Machiavelli,1532,"Machiavelli's history of Florence from its Roman origins through the rise of the Medici, tracing the factional struggles that shaped the republic."
 Past and Present,Thomas Carlyle,1843,"Carlyle sets a 12th-century monastery's ordered, purposeful life under Abbot Samson against the chaos and 'cash nexus' of industrial Victorian England, demanding real leadership over laissez-faire drift."
 "Unto This Last, and Other Essays on Political Economy",John Ruskin,1860,"Ruskin attacks classical political economy's treatment of workers as mere mechanisms, arguing that true wealth is the life and just relations it enables, not accumulation for its own sake."
@@ -1618,7 +1608,7 @@ The Dark Forest,Cixin Liu,2008,"Facing an incoming Trisolaran invasion fleet, th
 The Death of Ivan Ilyich,Leo Tolstoy,1886,"After the sudden death of Ivan Ilych Golovin, a Court of Justice official, his colleagues react with thoughts of promotions rather than grief, and the story traces back through Ivan Ilych's conventional rise through the legal bureaucracy to the mysterious illness that slowly kills him, isolating him in physical agony and existential dread until, in his final hours, he finds a strange peace."
 The Diamond Age,Neal Stephenson,1995,"In a nanotech-saturated future of tribal enclaves and floating city-states, a stolen interactive book called the Young Lady's Illustrated Primer raises a poor Shanghai girl named Nell while its engineer, its ruthless commissioner, and a Confucian judge in the Leased Territories are drawn into the fallout of its theft."
 The Duniazat,Salman Rushdie,2015,"In 1195 Cordoba, the exiled philosopher Ibn Rushd (Averroes) takes in an orphaned girl named Dunia who is secretly a jinn princess, fathers a multitude of earlobe-less children with her during his internal exile, and abandons her and the children (nicknamed the Duniazat) when he is recalled to court after the Almohad victory at Alarcos; the story then traces how her descendants, ignorant of their supernatural origin, spread across the world over the following centuries."
-The Facts: A Novelist's Autobiography,Philip Roth,1988,"Philip Roth frames his own memoir as a letter to his fictional alter ego Nathan Zuckerman, tracing his Newark boyhood, his father's near-fatal 1944 surgery, his years at Bucknell and Chicago, his troubled first marriage to Josie, and the furor over his early Jewish-themed stories, then closes with a fictional Zuckerman letter that skeptically dissects the manuscript and urges Roth not to publish it."
+The Facts,Philip Roth,1988,"Philip Roth frames his own memoir as a letter to his fictional alter ego Nathan Zuckerman, tracing his Newark boyhood, his father's near-fatal 1944 surgery, his years at Bucknell and Chicago, his troubled first marriage to Josie, and the furor over his early Jewish-themed stories, then closes with a fictional Zuckerman letter that skeptically dissects the manuscript and urges Roth not to publish it."
 The Fall,Albert Camus,1956,"In an Amsterdam sailors' bar, the self-declared ""judge-penitent"" Jean-Baptiste Clamence delivers a rambling confession to a stranger, recounting his fall from a celebrated, self-satisfied Parisian lawyer into guilt after he failed to help a young woman who jumped into the Seine, and the corrosive philosophy of universal judgment he built from that failure."
 The Ghost Writer,Philip Roth,1979,"In 1956, young writer Nathan Zuckerman spends an evening at the Berkshires farmhouse of his literary idol E. I. Lonoff, where he becomes fixated on Amy Bellette, a mysterious young woman in the Lonoff household, and privately imagines she may secretly be Anne Frank, while witnessing Lonoff's wife Hope unravel and finally leave."
 The Golden House,Salman Rushdie,2017,"Narrated by a young filmmaker neighbor, René, the novel follows Nero Golden and his three sons as they arrive in a Greenwich Village enclave on the day of a new president's inauguration to escape a hidden past in Bombay, and traces the family's unraveling over the following years of secrets, madness, and betrayal, ending in a fire that consumes the Golden house."
@@ -1808,7 +1798,7 @@ The Autobiography of Fukuzawa Yukichi,Fukuzawa Yukichi,1899,"Fukuzawa dictates t
 An Inquiry into the Good,Nishida Kitarō,1911,"Nishida, teaching at a Kanazawa high school, builds a philosophy on 'pure experience,' the unbroken moment before subject and object divide. From that base he works through the nature of reality, the good as the unity of the self, and religion as the deepest union with God."
 The Silver Spoon,Naka Kansuke,1912,"A grown man opens a small box and finds the little silver spoon he pried from his mother's cabinet as a sickly child, and the memories pour out. Raised by a doting aunt who tells him tales and has him recite poems at bedtime, he drifts through shrines, festivals, schoolyard bullying and first friendships."
 The Sumida River,Nagai Kafū,1909,"Rogetsu, a failed haikai master, watches his nephew Chokichi pine for Oito, a childhood sweetheart now training as a geisha, while the boy's mother pushes him toward a respectable business life. Chokichi drifts through the back streets of Asakusa and the Sumida riverside until a flood and a fever bring the story to a hospital door."
-The Doctrine of the Mean,Zisi,0,"A Confucian classic on cultivating equilibrium and sincerity as the constant, unswerving path to moral harmony."
+The Doctrine of the Mean,Zisi,-400,"A Confucian classic on cultivating equilibrium and sincerity as the constant, unswerving path to moral harmony."
 Grass on the Wayside,Natsume Sōseki,1915,"Kenzo, a scholar back in Tokyo after years abroad, is ambushed in the rain by Shimada, the foster father who cut ties with him fifteen years ago. As Shimada and a ring of needy relatives keep demanding money, Kenzo's sour marriage and cramped finances show that nothing from the past is ever really settled."
 The Wayfarer,Natsume Sōseki,1913,"Jiro, the younger son of a Tokyo family, follows his scholar brother Ichiro through a summer of Osaka visits, hospital sickrooms and a brooding trip to Wakayama. Ichiro, tormented by the conviction that he can never truly know his wife's mind, drifts toward breakdown, and his friend H reports on him in a long letter."
 To the Spring Equinox and Beyond,Natsume Sōseki,1912,"Keitaro, a restless graduate hunting for work and adventure, is sent by a retired official to shadow a stranger outside a tram stop, a job that goes nowhere. Around him the story turns to his friend Sunaga, whose inward, hesitant relationship with his cousin Chiyoko is told in a series of confessions."
@@ -1858,24 +1848,23 @@ The Secret,Jun'ichirō Tanizaki,1911,"Bored by ordinary pleasures, a young man h
 The Key,Jun'ichirō Tanizaki,1956,"A middle-aged professor and his wife each keep a secret diary and each leave it where the other can steal a look, while pretending never to read it. Fueled by brandy, jealousy and a daughter's suitor, Kimura, their private erotic games spiral toward collapse."
 Out of the East: Reveries and Studies in New Japan,Lafcadio Hearn,1895,"Hearn dreams his way through Japan in eleven sketches, from the fisher-boy Urashima's vanished centuries to a hotel balcony by the sea. He quizzes Kyushu students on Western stories, watches jiujutsu masters throw men with a touch, and follows soldiers marching to the Chino-Japanese war. He keeps asking what the Japanese mind sees that the West cannot."
 Finnegans Wake,James Joyce,1939,"Joyce's last novel recasts one night's dream of a Dublin publican and his family as a cycle of all human history, told in a punning language stitched from dozens of tongues."
-Lotus Sutra,Anonymous,0,"One of the most influential Mahayana Buddhist scriptures, in which the Buddha teaches that every being can reach enlightenment through a single 'great vehicle'."
+Lotus Sutra,Anonymous,100,"One of the most influential Mahayana Buddhist scriptures, in which the Buddha teaches that every being can reach enlightenment through a single 'great vehicle'."
 Kubla Khan,Samuel Taylor Coleridge,1816,"Coleridge's unfinished vision of Xanadu — a stately pleasure-dome, a sacred river and a damsel with a dulcimer — said to have come to him in an opium dream."
 Harry Potter,J. K. Rowling,1997,Seven novels following a boy wizard through his years at Hogwarts School of Witchcraft and Wizardry and his long struggle against the dark wizard Lord Voldemort.
 Das Kapital,Karl Marx,1867,"Marx's critique of political economy, analysing how capitalism turns labour into a commodity and extracts surplus value from the people who work."
 Kojiki,O no Yasumaro,712,"Japan's oldest surviving chronicle, recounting the creation of the islands, the age of the gods and the reigns of the earliest emperors."
 Lolita,Vladimir Nabokov,1955,"Humbert Humbert, a European émigré, narrates his obsession with and abuse of twelve-year-old Dolores Haze in an ornate, self-justifying and unreliable confession."
-I Ching,Anonymous,0,The ancient Chinese Book of Changes: a divination text of sixty-four hexagrams whose layered commentaries became a classic of Confucian thought.
+I Ching,Anonymous,-900,The ancient Chinese Book of Changes: a divination text of sixty-four hexagrams whose layered commentaries became a classic of Confucian thought.
 All Quiet on the Western Front,Erich Maria Remarque,1929,"A young German soldier, Paul Bäumer, and his schoolmates are worn down in body and spirit in the trenches of the First World War."
 Nineteen Eighty-Four,George Orwell,1949,"In a totalitarian superstate where Big Brother is always watching, Winston Smith risks everything on a forbidden diary and a secret love affair."
 The Hobbit,J. R. R. Tolkien,1937,"Bilbo Baggins, a comfort-loving hobbit, is swept off with thirteen dwarves and the wizard Gandalf to win back a treasure guarded by the dragon Smaug."
 Natural History,Pliny the Elder,77,"Pliny's vast encyclopedia of the Roman world, ranging from astronomy and geography to animals, plants, medicine, metals and art."
 Critique of Pure Reason,Immanuel Kant,1781,"Kant's inquiry into what reason can know beyond experience, arguing that space, time and cause are forms the mind brings to the world."
 Winnie-the-Pooh,A. A. Milne,1926,"Milne's stories of Christopher Robin, his bear Pooh and their friends' small adventures in the Hundred Acre Wood."
-Man'yoshu,Anonymous,0,"The oldest anthology of Japanese poetry, gathering some 4,500 poems by emperors, courtiers, soldiers and commoners."
+Man'yoshu,Anonymous,759,"The oldest anthology of Japanese poetry, gathering some 4,500 poems by emperors, courtiers, soldiers and commoners."
 Pensées,Blaise Pascal,1670,"Pascal's unfinished fragments in defence of the Christian faith, including his famous wager on the existence of God."
 Doctor Faustus,Christopher Marlowe,1604,"Marlowe's tragedy of a scholar who sells his soul to the devil for twenty-four years of knowledge, pleasure and power."
 The Old Man and the Sea,Ernest Hemingway,1952,"An ageing Cuban fisherman, Santiago, battles a giant marlin far out in the Gulf Stream, only to lose it to the sharks on the way home."
-The Possessed,Fyodor Dostoevsky,1872,"Dostoevsky's novel of a provincial Russian town thrown into chaos by a cell of radical conspirators, also translated as Demons."
 Ode to a Nightingale,John Keats,1819,"Keats's ode on a nightingale's song, which carries the poet from sorrow and mortality toward a vision of beauty that cannot last."
 The Grapes of Wrath,John Steinbeck,1939,"Driven off their Oklahoma farm by drought and debt, the Joad family heads west to California in search of work and dignity."
 The Nose,Nikolai Gogol,1836,Gogol's absurd tale of a St Petersburg official who wakes to find his nose gone — then spots it about town in the uniform of a higher rank.
@@ -1893,8 +1882,8 @@ Cutting for Stone,Abraham Verghese,2009,"Twin brothers born to a nun and a surge
 Crossing to Safety,Wallace Stegner,1987,"Two couples, each hoping for an academic life of the mind, form a friendship in 1930s Wisconsin that lasts for decades. Their loyalty is tested by ambition, illness, jealousy and love in this quiet, moving portrait of marriage and friendship."
 Foundation,Isaac Asimov,1951,"As the Galactic Empire begins to crumble, mathematician Hari Seldon uses a science of predicting the future to establish a Foundation that may shorten the coming dark age from thirty thousand years to one thousand. A landmark science-fiction saga of the rise and fall of civilizations."
 Mary Poppins,P. L. Travers,1934,"A stern, vain, wonderfully magical nanny blows in on the east wind to look after the Banks children at Number Seventeen, Cherry Tree Lane. Through a series of unforeseeable outings she shows Jane and Michael the marvelous in the everyday before departing as abruptly as she came."
-The Chronicles of Narnia,C.S. Lewis,1950,"Seven linked novels follow children from our world who pass through a wardrobe and other doorways into Narnia, a land of talking animals, witches and the great lion Aslan. A beloved children's fantasy series of adventure, sacrifice and Christian allegory."
-The Space Trilogy,C.S. Lewis,1938,"Out of the Silent Planet, Perelandra and That Hideous Strength follow philologist Elwin Ransom from a kidnapping to Mars, to Venus, and finally to a sinister scientific institute in England. A philosophical science-fiction series about the cosmos, temptation and the battle between good and evil."
+The Chronicles of Narnia,C. S. Lewis,1950,"Seven linked novels follow children from our world who pass through a wardrobe and other doorways into Narnia, a land of talking animals, witches and the great lion Aslan. A beloved children's fantasy series of adventure, sacrifice and Christian allegory."
+The Space Trilogy,C. S. Lewis,1938,"Out of the Silent Planet, Perelandra and That Hideous Strength follow philologist Elwin Ransom from a kidnapping to Mars, to Venus, and finally to a sinister scientific institute in England. A philosophical science-fiction series about the cosmos, temptation and the battle between good and evil."
 Rebecca,Daphne du Maurier,1938,"A shy young bride arrives at her new husband's brooding Cornish estate, Manderley, only to find it haunted by the memory of his glamorous first wife, Rebecca, and ruled by the sinister housekeeper Mrs. Danvers. A Gothic tale of jealousy, secrets and obsession."
 The Orphan Master's Son,Adam Johnson,2012,"Pak Jun Do, the son of an orphanage master, rises through the ranks of North Korea's brutal system as a kidnapper, spy and translator before taking on a stolen identity. A Pulitzer Prize–winning novel of propaganda, love and survival."
 Travels with Charley,John Steinbeck,1962,"Accompanied only by his poodle, Charley, John Steinbeck sets out in a camper truck to rediscover America. A reflective, humorous account of the people, places and changes he finds along the way."
@@ -1909,7 +1898,7 @@ The Stories of William Trevor,William Trevor,1983,"A collected edition of the Ir
 Quarantine,Eavan Boland,1990,"A poem about a husband and wife who die together on the road during the Irish famine, refusing to leave each other's side. A spare, devastating meditation on love and endurance."
 The Chateau,William Maxwell,1961,"An American couple tour post-war France in 1948 and lodge in a country chateau, where their awkward, well-meaning encounters with their hosts expose the gulf between New World innocence and Old World experience. A subtle, elegant novel of manners."
 Tom Swift,Victor Appleton,1910,"A long-running series of boys' adventure novels about teenage inventor Tom Swift, who builds motorcycles, airships, submarines and rockets and survives scrapes with rivals and saboteurs. Published under the Stratemeyer Syndicate house name Victor Appleton."
-The Oresteia,Aeschylus,0,"Aeschylus's only surviving tragic trilogy (Agamemnon, The Libation Bearers, The Eumenides) follows the House of Atreus from Clytemnestra's murder of Agamemnon through Orestes's revenge to his trial in Athens. A foundational drama of blood-guilt giving way to civic justice."
+The Oresteia,Aeschylus,-458,"Aeschylus's only surviving tragic trilogy (Agamemnon, The Libation Bearers, The Eumenides) follows the House of Atreus from Clytemnestra's murder of Agamemnon through Orestes's revenge to his trial in Athens. A foundational drama of blood-guilt giving way to civic justice."
 The Rover Boys,Arthur M. Winfield,1899,"A series of boys' adventure novels by Edward Stratemeyer, writing as Arthur M. Winfield, following the three Rover brothers through boarding school, travel and escapades."
 The Bobbsey Twins,Laura Lee Hope,1904,"A hugely popular children's series about two sets of twins, Bert and Nan and Flossie and Freddie, and their small-town adventures, vacations and mysteries. Written by a rotating team under the Stratemeyer Syndicate pen name Laura Lee Hope."
 London,Thomas Pennant,1790,"Thomas Pennant's antiquarian tour of the capital, describing its streets, buildings, churches and history parish by parish. A popular Georgian topographical work later extended into multi-volume editions."

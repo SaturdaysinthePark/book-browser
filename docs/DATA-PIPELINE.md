@@ -280,6 +280,7 @@ the real text. Lessons learned the hard way (see project memory for full detail)
      `bj -- merge-book --from "Dup" --into "Canonical" --author "Author"` (re-points its
      mentions, drops ones that would duplicate, then deletes the dupe). It refuses to
      discard a synopsis the canonical side lacks, so keep the side that has metadata.
+     The old address is added to `tools/old-paths.json`, which `bj:build` turns into redirects.
   3. **Leading articles split a book in two.** Identity is `slug(title)`, which keeps the
      leading "The/A/An", so "Iliad" and "The Iliad" (same author) become two rows and
      split the mentions. This recurs on every batch (commit `449b36c` merged 34 of them;

@@ -34,13 +34,14 @@
     var self = this, next = this._vNext(), r = this.state.route;
     var prev = next ? (r.page === 'book' ? r.id : null) : r.page === 'network' ? r.focus : null;
     if (prev === id) return;
+    if (next && prev && this._shHop(id, fromEl)) return;
     var cur = document.querySelector('.bjx-center');
     if (fromEl && fromEl.style) { fromEl.style.viewTransitionName = 'bjx-c'; fromEl.setAttribute('data-vtn', '1'); }
     if (cur && prev) { cur.style.viewTransitionName = 'bjx-p'; cur.setAttribute('data-vtn', '1'); }
     this.setState({ xHover: null, xPathOpen: false, xPathTo: null, xPathQ: '', xGenre: null });
     this.navigate(next ? { page: 'book', id: id } : { page: 'network', focus: id }, next ? '#/' + id : '#/network/' + id, null, function () {
       if (!prev) return;
-      var el = document.querySelector('.bjx-pill[data-id="' + CSS.escape(prev) + '"], .bkp-cv[data-id="' + CSS.escape(prev) + '"]');
+      var el = document.querySelector('.bjx-pill[data-id="' + CSS.escape(prev) + '"]');
       if (el) { el.style.viewTransitionName = 'bjx-p'; el.setAttribute('data-vtn', '1'); }
     });
     if (prev && this._xLive()) setTimeout(function () { self.xSpark(prev); }, 480);
@@ -49,8 +50,8 @@
   // Explorer+: a spark runs along the edge between the book you came from and the new centre.
   P.xSpark = function (from) {
     if (typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var fan = document.querySelector('.bjx-fan, .bkp-shelves'), q = CSS.escape(from);
-    var g = fan && fan.querySelector('.bjx-eg[data-id="' + q + '"] .ng-e, .bkp-eg[data-id="' + q + '"] .ng-e');
+    var fan = document.querySelector('.bjx-fan'), q = CSS.escape(from);
+    var g = fan && fan.querySelector('.bjx-eg[data-id="' + q + '"] .ng-e');
     if (!g || !g.animate) return;
     // Edges are drawn in the mention's direction; the spark always travels from the old book inward.
     var inward = g.classList.contains('in'), sp = document.createElement('i');
@@ -273,7 +274,7 @@
         h('div', { className: 'eyebrow' }, 'The network'),
         h('h2', null, 'Pick a star to see the book'),
         h('p', null, 'Every dot is a book; every line is one book mentioning another. Click a dot to see its links, then open its page.')));
-      var top = (this.statsData ? this.statsData().byBook : []).slice(0, 5);
+      var top = (this.statsData ? this.statsData().books : []).slice(0, 5).map(function (r) { return r.cv; });
       if (top.length) kids.push(h('div', { key: 'start', className: 'bjx-slist' },
         h('div', { className: 'eyebrow' }, 'Start with'), top.map(function (b) { return row(b.id); })));
       return h('aside', { className: 'bjx-side bjx-mapside' }, kids);
@@ -301,7 +302,7 @@
   P.explorerTrail = function (curId) {
     var self = this, next = this._vNext(), t = ((next ? this._trail : this._xTrail) || []).filter(function (id) { return self.books[id]; });
     if (t.length < 2) return null;
-    var kids = [h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
+    var kids = [h('svg', { key: 'i', className: 'ic', 'aria-hidden': true }, h('use', { href: '#i-trail' })), h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
     t.forEach(function (id, i) {
       if (i) kids.push(h('svg', { key: 'h' + i, className: 'hop', viewBox: '0 0 26 14' }, h('path', { d: 'M2 12 Q13 -2 24 12' })));
       kids.push(h('button', { key: id, className: id === curId ? 'cur' : '', title: self.books[id].title, 'aria-label': self.books[id].title,
@@ -391,10 +392,7 @@
       if (self._xMini) { self._xMini.destroy(); self._xMini = null; }
       if (!el || !window.BJAtlas || !window.BookJumprStars) return;
       var wd = self._vLab() && window.BookJumprLayouts ? self._layoutData('wrap') : null, tor = wd && wd.guides && wd.guides.torus;
-      // the phone thumbnail's "Zoom out" strip covers its bottom edge: frame the links above it
-      var lab = el.parentNode && el.parentNode.querySelector('.bkp-map-l');
       self._xMini = new window.BJAtlas(self._xStarOpts({ root: el, mini: true, data: wd || window.BookJumprStars, wrapX: tor ? tor.P : 0, wrapY: tor ? tor.PY : 0,
-        bottomInset: lab ? function () { return lab.offsetHeight; } : null,
         onClick: function () { if (self._vNext()) self.xZoomOut(); else self.xOpenFull(); } }));
       var f = self._xCur();
       if (f) self._xMini.setFocus(f, false);
@@ -445,12 +443,11 @@
     if (this.state.xFull && r.page !== 'network') this.setState({ xFull: false, xSel: null });
     // a new book (from anywhere: home, search, back button) starts unfiltered
     var bk = r.page === 'book' ? r.id : null;
-    if (bk !== this._xLastBook) { this._xLastBook = bk; if (this.state.xGenre || this.state.xHover) this.setState({ xGenre: null, xHover: null }); }
-    if (this._bkpEl) this._bkpQueue();
+    if (bk !== this._xLastBook) { this._xLastBook = bk; if (this.state.xGenre || this.state.xHover || this.state.shPick || this.state.shSide) this.setState({ xGenre: null, xHover: null, shPick: null, shSide: null, shSort: null }); }
     var f = this._xCur(), mi = this._xMini;
     if (mi) { var cur = mi.focus >= 0 ? mi.keys[mi.focus] : null; if (cur !== f) mi.setFocus(f); }
     var sm = this._stars;
-    if (sm && r.page === 'network' && !this._xMorphing) { var sc = sm.focus >= 0 ? sm.keys[sm.focus] : null, want = r.focus || null; if (sc !== want) sm.setFocus(want); }
+    if (sm && r.page === 'network' && !this._xMorphing) { var sc = sm.focus >= 0 ? sm.keys[sm.focus] : null, want = r.focus || null; if (sm.setShape) sm.setShape(this._grShape(), this._grRoot()); if (sc !== want) sm.setFocus(want); }
   };
   P.explorerFull = function () {
     var self = this, st = this.state, books = this.books, sel = st.xSel && books[st.xSel] ? books[st.xSel] : null;
@@ -505,124 +502,352 @@
       card);
   };
 
-  // ---- ?v=next: the book page is the fan --------------------------------------------------
-  // Fan in the middle, the panel beside it, and every mention below as compact quote cards
-  // (filtered by the same genre chip, hovering a card lights its pill). "Zoom out" morphs the fan
-  // into the star map; the map's "Open →" morphs a star's neighbourhood back into its fan.
+  // ---- the book page -----------------------------------------------------------------------
+  // The book's cover in the middle and the books it is linked to as covers around it: the ones that mention it
+  // on the left, the ones it mentions on the right (above and below on phones). Trails of dots fan out from the
+  // cover, one to each row, so the picture stays calm however many books there are. When they don't all fit, a
+  // "See all" tile opens that side as a wall. Choosing a book hops it along to the middle (_shHop).
+  // React lays the covers out (shPlan); the trails are drawn over them from where they really are (_shDraw).
   P.bookNext = function (b) {
-    var self = this, st = this.state, vw = st.vw || window.innerWidth, vh = window.innerHeight;
-    if (vw < 760) return this.bookNextPhone(b);
-    var wide = vw >= 1000, W = wide ? vw - 400 - 64 : vw - 32;
-    var main = h('div', { key: 'main', className: 'bjx-main' },
-      h('div', { className: 'bjx-top' }, this.explorerTrail(b.id),
-        h('button', { className: 'bkn-zoom', onClick: function () { self.xZoomOut(b.id); } }, 'Zoom out to the map ⤢')),
-      h('div', { className: 'bjx-stage' + (st.xArriving ? ' arriving' : st.xLanded === b.id ? ' landed' : '') }, this.explorerFan(b, Math.max(300, W), vh - 56 - 110)),
-      this.bookLists(b),
-      this.bookStoryEl(b));
-    var panel = h(React.Fragment, { key: 'panel' }, this.explorerPanel(b));
-    // narrower screens: the book (panel) comes first, so it anchors the page
-    return h('div', { className: 'bjx-page bjx-plus bkn-page' + (wide ? ' wide' : ' stacked') }, wide ? [main, panel] : [panel, main]);
+    var self = this, vw = this.state.vw || window.innerWidth, vh = window.innerHeight, phone = vw < 760, wide = vw >= 1000;
+    this._shQueue();
+    if (phone) return h('div', { className: 'bjx-page bkn-page sh-phone' }, this.shStage(b, vw, 0, true),
+      h('button', { key: 'map', className: 'bkn-zoom', onClick: function () { self.xZoomOut(b.id); } }, 'See it on the map ⤢'), this.shSheet(b), this.bookLists(b),
+      h('div', { key: 'story', style: { padding: '0 16px' } }, this.bookStoryEl(b)));
+    var W = wide ? vw - 400 : vw, H = Math.max(560, Math.min(1000, vh - 56 - 74));
+    var main = h('div', { key: 'main', className: 'bjx-main sh-main' },
+      h('div', { className: 'bjx-top sh-top' }, this.explorerTrail(b.id),
+        h('button', { className: 'bkn-zoom', onClick: function () { self.xZoomOut(b.id); } }, 'See it on the map ⤢')),
+      this.shStage(b, W, H, false),
+      h('div', { className: 'sh-below' }, this.bookLists(b), this.bookStoryEl(b)));
+    var panel = this.shPanel(b);
+    return h('div', { className: 'bjx-page bkn-page' + (wide ? ' wide' : ' stacked') }, wide ? [main, panel] : [panel, main]);
   };
 
-  // Phone: a slim book header with a map thumbnail, the fan as two shelves of covers (swipe
-  // sideways) with lines flowing into the book, a sheet for the tapped cover, then tabs.
-  P.bookNextPhone = function (b) {
-    var self = this, st = this.state, yl = this.yearLabel(b.year), gl = this.genreOf(b).name;
-    var hasAu = b.author && b.author !== 'Anonymous', synOpen = st.bkSyn === b.id;
-    var kids = [];
-    kids.push(h('div', { key: 'head', className: 'bkp-head' },
-      h('div', { className: 'bkp-cv0' }, this.cover(b, 'vt-hero')),
-      h('div', { className: 'bkp-meta' },
-        h('div', { className: 'eyebrow' }, 'Book' + (gl === 'MISC' ? '' : ' · ' + this.xGenreLabel(gl).toLowerCase())),
-        h('h1', null, b.title),
-        h('div', { className: 'by' }, hasAu ? h('a', { className: 'lnk', href: '/' + self.authorSlug(b.author), onClick: self._linkGo(function () { self.goAuthor(self.authorSlug(b.author)); }) }, b.author) : (b.author || ''), yl ? (b.author ? '  ·  ' : '') + yl : ''),
-        h('div', { className: 'cnt' }, h('i', { className: 'dot out' }), b.out.length, h('i', { className: 'dot in' }), b.in.length)),
-      h('div', { className: 'bkp-map', role: 'button', tabIndex: 0, 'aria-label': 'Zoom out to the star map', onKeyDown: function (e) { if (e.key === 'Enter') self.xZoomOut(b.id); } },
-        h('div', { key: this._xMapReady() ? 'm1' : 'm0', className: 'bkp-map-c', ref: this._xMiniRef() }),
-        h('span', { className: 'bkp-map-l' }, 'Zoom out ⤢'))));
-    if (b.synopsis) kids.push(h('p', { key: 'syn', className: 'bkp-syn' + (synOpen ? ' open' : ''), onClick: function () { self.setState({ bkSyn: synOpen ? null : b.id }); } }, b.synopsis));
-    kids.push(this.coverShelves(b));
-    kids.push(this.bookLists(b));
-    kids.push(h('div', { key: 'story', style: { padding: '0 16px' } }, this.bookStoryEl(b)));
-    return h('div', { className: 'bjx-page bjx-plus bkp-page' }, kids);
-  };
-
-  P.coverShelves = function (b) {
-    var self = this, st = this.state, books = this.books, CAP = 30;
-    var deg = function (id) { return books[id].in.length + books[id].out.length; };
-    var top = b.in.filter(function (id) { return books[id] && b.out.indexOf(id) === -1; }).sort(function (x, y) { return deg(y) - deg(x); });
-    var bot = b.out.filter(function (id) { return books[id]; }).sort(function (x, y) { return (b.in.indexOf(y) !== -1) - (b.in.indexOf(x) !== -1) || deg(y) - deg(x); });
-    var row = function (ids, side) {
-      var items = ids.slice(0, CAP).map(function (id, i) {
-        var k = side === 'in' ? 'in' : b.in.indexOf(id) !== -1 ? 'both' : 'out';
-        return h('button', { key: id, className: 'bkp-cv k-' + k + (st.xHover === id ? ' is-hot' : ''), 'data-id': id, 'data-k': k, style: { '--i': i },
-          'aria-label': books[id].title, title: books[id].title,
-          onClick: function (e) { self.xJump(id, e.currentTarget); } },   // one tap opens it (its quote is in the lists below)
-          self.cover(books[id]), k === 'both' ? h('span', { className: 'mut' }, '⇄') : null);
-      });
-      if (ids.length > CAP) items.push(h('button', { key: 'more', className: 'bkp-more', onClick: function () {
-        self.setState({ bkTab: { id: b.id, side: side === 'in' ? 'in' : 'out' } });
-        setTimeout(function () { var el = document.querySelector('.bkn-tabs'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' }); }, 30);
-      } }, '+' + (ids.length - CAP), h('br'), 'in the list ↓'));
-      if (!ids.length) items.push(h('span', { key: 'none', className: 'bkp-none' }, side === 'in' ? 'No book mentions it' : 'It doesn’t mention any books'));
-      return h('div', { key: 'r' + side, className: 'bkp-row ' + side, onScroll: function () { self._bkpQueue(); } }, items);
-    };
-    return h('div', { key: 'shelves:' + b.id, className: 'bkp-shelves' + (st.xArriving ? ' arriving' : st.xLanded === b.id ? ' landed' : '') + (st.xHover ? ' has-hot' : ''), ref: this._bkpRef() },
-      h('svg', { className: 'bkp-lines', 'aria-hidden': true }),
-      h('div', { className: 'bkp-lab in' }, h('i', { className: 'dot in' }), 'Mentioned by ' + top.length, h('span', { className: 'hint' }, 'tap a cover · swipe for more')),
-      row(top, 'in'),
-      h('div', { className: 'bkp-mid' }, h('div', { className: 'bjx-center' }, b.title)),
-      row(bot, 'out'),
-      h('div', { className: 'bkp-lab out' }, h('i', { className: 'dot out' }), 'Mentions ' + b.out.length));
-  };
-  // The shelves' lines are drawn imperatively (they follow the covers as the rows scroll).
-  P._bkpRef = function () {
-    var self = this;
-    return this._bkpFn || (this._bkpFn = function (el) {
-      self._bkpEl = el; self._bkpPaths = null;
-      if (el) { self._bkpDraw(); if (!self._bkpRs) { self._bkpRs = function () { self._bkpQueue(); }; window.addEventListener('resize', self._bkpRs); } }
+  // Fiction first, then nonfiction, then books with no genre yet, each from most mentioned to least. The page never says so.
+  P.shOrder = function (ids, sort) {
+    var self = this, B = this.books, bare = function (t) { return t.replace(/^(The|A|An) /, ''); };
+    var kind = function (id) { return self.genreOf(B[id]).name === 'MISC' ? 2 : self._isFiction(B[id].genre) ? 0 : 1; };
+    return ids.filter(function (id) { return B[id]; }).sort(function (x, y) {
+      if (sort === 'a') return bare(B[x].title).localeCompare(bare(B[y].title));
+      if (sort === 'y') return (B[x].year || 9999) - (B[y].year || 9999);
+      return kind(x) - kind(y) || B[y].in.length - B[x].in.length || B[y].out.length - B[x].out.length || (x < y ? -1 : 1);
     });
   };
-  P._bkpQueue = function () {
-    var self = this;
-    if (this._bkpRaf) return;
-    this._bkpRaf = requestAnimationFrame(function () { self._bkpRaf = 0; self._bkpDraw(); });
+  // The first m of an ordered list, with nonfiction keeping its share of the places, at the end.
+  P.shTrim = function (L, m) {
+    if (L.length <= m) return L;
+    var self = this, non = function (id) { return !self._isFiction(self.books[id].genre); };
+    var N = L.filter(non), F = L.filter(function (id) { return !non(id); });
+    var k = N.length ? Math.max(Math.min(2, N.length), Math.round(m * N.length / L.length)) : 0;
+    k = Math.max(k, m - F.length);
+    return F.slice(0, m - k).concat(N.slice(0, k));
   };
-  P._bkpDraw = function () {
-    var el = this._bkpEl;
-    if (!el || !el.isConnected) return;
-    var svg = el.querySelector('svg.bkp-lines'), cen = el.querySelector('.bjx-center');
-    if (!svg || !cen) return;
-    var R = el.getBoundingClientRect(), W = R.width, H = R.height, NS = 'http://www.w3.org/2000/svg';
-    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    var bookId = this._xCur();
-    if (!this._bkpPaths || this._bkpFor !== bookId || !svg.firstChild) {
-      svg.innerHTML = '';
-      this._bkpPaths = {}; this._bkpFor = bookId;
-    }
-    var c = cen.getBoundingClientRect(), cx = c.left - R.left + c.width / 2, ctop = c.top - R.top, cbot = c.bottom - R.top;
-    var paths = this._bkpPaths, hot = this.state.xHover, n = 0;
-    [].forEach.call(el.querySelectorAll('.bkp-cv[data-id]'), function (cv) {
-      var id = cv.getAttribute('data-id'), k = cv.getAttribute('data-k'), r = cv.getBoundingClientRect();
-      var x = r.left - R.left + r.width / 2, vis = x > -6 && x < W + 6;
-      var g = paths[id];
-      if (!g) {
-        g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'bkp-eg'); g.setAttribute('data-id', id);
-        var e = document.createElementNS(NS, 'path'); e.setAttribute('class', 'ng-e ' + k); e.setAttribute('pathLength', '1'); e.style.setProperty('--i', n);
-        g.appendChild(e);
-        if (k !== 'both') { var f = document.createElementNS(NS, 'path'); f.setAttribute('class', 'ng-flow ' + k); f.style.setProperty('--i', n); g.appendChild(f); }
-        svg.appendChild(g); paths[id] = g;
+  // Where everything goes. → { h, ctr: {x, y, w}, items: [{ id, s, x, y, w, cap }], labels, more, rows, groups }
+  P.shPlan = function (b, W, H, phone, side, sort) {
+    var self = this, sides = [[-1, b.in], [1, b.out]].map(function (q) { return [q[0], self.shOrder(q[1], side ? sort : null)]; })
+      .filter(function (q) { return q[1].length && (!side || q[0] === side); });
+    var two = sides.length === 2, p = { h: H, items: [], labels: [], more: [], rows: [], groups: [] };
+    var each = function (L, s, at, w, extra) { L.forEach(function (id, k) { var q = at(k); p.items.push(Object.assign({ id: id, s: s, x: q[0], y: q[1], w: w }, extra)); }); };
+    if (phone) {
+      if (two) {   // the book between two rows you swipe
+        var rh = 98 * 1.6;
+        p.ctr = { x: 20, y: 252, w: 118 }; p.head = { x: 150, y: 252 }; p.h = 700;
+        sides.forEach(function (q) {
+          var up = q[0] < 0, n = q[1].length, L = n > 12 ? self.shTrim(q[1], 11) : q[1], tw = (L.length + (n > 12)) * 108 - 10, x0 = Math.max(16, (W - tw) / 2);
+          p.labels.push({ s: q[0], n: n, x: 20, y: up ? 6 : 670, all: n > 12 });
+          p.rows.push({ s: q[0], y: up ? 40 : 498, h: rh + 20, w: x0 * 2 + tw, ids: L, x0: x0, more: n > 12 ? n - 11 : 0 });
+          p.groups.push({ s: q[0], n: n, vert: true, up: up });
+        });
+        return p;
       }
-      n++;
-      g.style.display = vis ? '' : 'none';
-      if (!vis) return;
-      // lines meet the pill spread along its edge (not all in one point), and touch it
-      var half = Math.max(10, c.width / 2 - 18), ex = cx + Math.max(-half, Math.min(half, (x - cx) * 0.35)), d;
-      if (k === 'in') { var y0 = r.bottom - R.top + 2; d = 'M' + x.toFixed(1) + ' ' + y0.toFixed(1) + ' C' + x.toFixed(1) + ' ' + (y0 + 44).toFixed(1) + ' ' + ex.toFixed(1) + ' ' + (ctop - 40).toFixed(1) + ' ' + ex.toFixed(1) + ' ' + ctop.toFixed(1); }
-      else { var y1 = r.top - R.top - 2; d = 'M' + ex.toFixed(1) + ' ' + cbot.toFixed(1) + ' C' + ex.toFixed(1) + ' ' + (cbot + 36).toFixed(1) + ' ' + x.toFixed(1) + ' ' + (y1 - 40).toFixed(1) + ' ' + x.toFixed(1) + ' ' + y1.toFixed(1); }
-      for (var q = 0; q < g.childNodes.length; q++) g.childNodes[q].setAttribute('d', d);
-      g.setAttribute('class', 'bkp-eg' + (id === hot ? ' is-hot' : ''));
+      var c = W < 520 ? 3 : W < 680 ? 4 : 5, gap = 18, w = (W - 36 - gap * (c - 1)) / c, cap = c * 4;
+      p.ctr = { x: 22, y: 18, w: 112 }; p.head = { x: 150, y: 14 };
+      if (!sides.length) { p.h = 220; return p; }
+      var s = sides[0][0], A = sides[0][1], n = A.length, top = side ? 312 : 256, L = !side && n > cap ? this.shTrim(A, cap - 1) : A, sy = w * 1.6 + 14;
+      p.labels.push({ s: s, n: n, x: side || n === 1 ? 20 : 54, y: top - 34 });
+      if (side) p.tools = { x: 16, y: 216 };
+      var at = function (k) { return [18 + (k % c) * (w + gap), top + 4 + Math.floor(k / c) * sy + (k % c === 1 ? 12 : 0)]; };
+      if (n === 1) p.items.push({ id: A[0], s: s, x: W / 2 - 66, y: top + 8, w: 132 }); else each(L, s, at, w);
+      if (L.length < n) p.more.push({ s: s, n: n - L.length, x: at(cap - 1)[0], y: at(cap - 1)[1], w: w });
+      p.h = n === 1 ? top + 236 : top + 4 + Math.ceil(Math.min(n, side ? n : cap) / c) * sy + 14;
+      if (!side) p.groups.push({ s: s, n: n });
+      return p;
+    }
+    if (side) {   // one side as a wall that scrolls
+      p.ctr = { x: 24, y: 72, w: 118 };
+      p.tools = { x: 24, y: 6 };
+      var V = sides[0] ? sides[0][1] : [], x1 = 176, ww = 92, cc = Math.max(2, Math.floor((W - x1 - 30) / (ww + 16)));
+      p.labels.push({ s: side, n: V.length, x: x1, y: 12 });
+      each(V, side, function (k) { return [10 + (k % cc) * (ww + 16), 12 + Math.floor(k / cc) * (ww * 1.6 + 14) + (k % 2 ? 12 : 0)]; }, ww);
+      p.scroll = { x: x1 - 10, y: 58, h: Math.ceil(V.length / cc) * (ww * 1.6 + 14) + 30 };
+      p.groups.push({ s: side, n: V.length, edge: x1 - 6 });
+      return p;
+    }
+    if (!sides.length) { p.ctr = { x: W / 2 - 88, y: 60, w: 176 }; p.h = 400; return p; }
+    if (b.in.length + b.out.length === 1) p.h = H = Math.min(H, 580);
+    var z = Math.max(0.82, Math.min(1.3, W / 860, H / 720)), cw = Math.round((two ? 150 : 176) * z);
+    if (two && W < 720) cw = Math.round(cw * 0.86);
+    var bw = Math.round((two ? 82 : 88) * z), gx = Math.round((two ? 6 : 10) * z), gy = 14, rowsMax = Math.max(3, Math.min(5, Math.floor((H - 64) / (bw * 1.6 + gy))));
+    var far = Math.round((two ? 90 : 120) * z), room = two ? (W - cw) / 2 - 14 : W - cw - far - 48, colsMax;
+    if (two) far = Math.max(58, Math.min(far, room - (3 * (bw + gx) - gx)));
+    colsMax = Math.max(two ? 1 : 2, Math.floor(((two ? room - far : room) + gx) / (bw + gx)));
+    var blocks = sides.map(function (q) {
+      var n = q[1].length;
+      if (n <= 3) { var fw = Math.round(Math.min((n === 3 ? 108 : 124) * z, ((H - 60) / n - 50) / 1.6)), st = fw * 1.6 + 50; return { s: q[0], L: q[1], n: n, few: true, w: fw, bw: fw, h: n * st, sy: st }; }
+      var c = 2; while (c < colsMax && Math.ceil(n / c) > rowsMax) c++;
+      c = Math.min(c, colsMax);
+      var fits = Math.ceil(n / c) <= rowsMax, L = fits ? q[1] : self.shTrim(q[1], c * rowsMax - 1), r = fits ? Math.ceil(n / c) : rowsMax;
+      return { s: q[0], L: L, n: n, c: c, r: r, w: bw, bw: c * (bw + gx) - gx, h: r * (bw * 1.6 + gy) - gy, sx: bw + gx, sy: bw * 1.6 + gy, more: n - L.length };
     });
+    var cy = H / 2 + 12, total = cw + far + blocks[0].bw, cx = two ? W / 2 : blocks[0].s > 0 ? Math.max(28, (W - total) / 2) + cw / 2 : W - Math.max(28, (W - total) / 2) - cw / 2;
+    p.ctr = { x: cx - cw / 2, y: cy - cw * 0.8, w: cw };
+    blocks.forEach(function (k) {
+      var gap = k.few && !two ? Math.min(190, far * 1.5) : far, near = cx + k.s * (cw / 2 + gap), left = k.s < 0 ? near - k.bw : near, top = Math.max(46, Math.min(cy - k.h / 2 + (k.few ? 20 : 0), H - k.h - 4)), mids = [], i;
+      if (k.few) each(k.L, k.s, function (j) { return [left, top + j * k.sy]; }, k.w, { cap: true });
+      else {
+        var at = function (j) { return [left + (j % k.c) * k.sx, top + Math.floor(j / k.c) * k.sy]; };
+        each(k.L, k.s, at, k.w);
+        if (k.more) { var m = at(k.L.length); p.more.push({ s: k.s, n: k.more, x: m[0], y: m[1], w: k.w }); }
+        for (i = 0; i < k.r; i++) mids.push(top + i * k.sy + k.w * 0.8);
+      }
+      p.labels.push({ s: k.s, n: k.n, x: left + k.bw / 2, y: top - 43, mid: true });
+      p.groups.push({ s: k.s, n: k.n, few: k.few, edge: near, mids: mids });
+    });
+    return p;
+  };
+
+  P.shStage = function (b, W, H, phone) {
+    var self = this, st = this.state, books = this.books, side = st.shSide && st.shSide.b === b.id ? st.shSide.s : 0;
+    var p = this.shPlan(b, W, H, phone, side, st.shSort), hot = st.xHover || (st.shPick && st.shPick.b === b.id ? st.shPick.id : null);
+    if (!phone && !hot) hot = this.shFirst(b, p);
+    this._shP = p; this._shHot = hot;
+    var cover = function (it, key) {
+      var bk = books[it.id];
+      return h('a', { key: key, className: 'sh-b' + (it.id === hot ? ' is-hot' : ''), 'data-id': it.id, 'data-s': it.s, href: '/' + it.id, draggable: false,
+        'aria-label': bk.title + (bk.author ? ', ' + bk.author : ''), style: { left: it.x, top: it.y, width: it.w },
+        onMouseEnter: phone ? null : function () { self.shPick(b.id, it.id); }, onFocus: phone ? null : function () { self.shPick(b.id, it.id); },
+        onClick: self._linkGo(function (e) { if (phone && hot !== it.id) self.shPick(b.id, it.id); else self.xJump(it.id, e.currentTarget); }) },
+        self.cover(bk), it.cap ? h('span', { className: 'sh-cap' }, bk.title) : null);
+    };
+    var more = function (m, key) {
+      return h('button', { key: key, type: 'button', className: 'sh-more', style: { left: m.x, top: m.y, width: m.w, height: m.w * 1.6 }, onClick: function () { self.shOpen(b.id, m.s); } },
+        h('i'), h('i'), h('i'), h('span', null, h('b', null, '+' + m.n), 'See all'));
+    };
+    var kids = [h('svg', { key: 'svg', className: 'sh-trails', 'aria-hidden': true })];
+    kids.push(h('div', { key: 'ctr', className: 'sh-c', style: { left: p.ctr.x, top: p.ctr.y, width: p.ctr.w } }, this.cover(b, 'vt-hero')));
+    if (p.head) kids.push(h('div', { key: 'head', className: 'bkp-meta sh-head', style: { left: p.head.x, top: p.head.y } }, this.shHead(b)));
+    p.labels.forEach(function (l) {
+      kids.push(h('div', { key: 'l' + l.s, className: 'sh-l' + (l.mid ? ' mid' : ''), style: { left: l.x, top: l.y } }, l.s < 0 ? 'Mentioned in ' : 'Mentions ', h('b', null, l.n), l.n === 1 ? ' book' : ' books'));
+      if (l.all) kids.push(h('button', { key: 'a' + l.s, type: 'button', className: 'sh-all', style: { top: l.y - 6 }, onClick: function () { self.shOpen(b.id, l.s); } }, 'See all'));
+    });
+    if (!p.items.length && !p.rows.length) kids.push(h('p', { key: 'none', className: 'sh-none', style: { top: p.ctr.y + p.ctr.w * 1.6 + 20 } }, 'No connections logged yet.'));
+    if (p.tools) kids.push(h('div', { key: 'tools', className: 'sh-tools', style: { top: p.tools.y } },
+      h('button', { type: 'button', className: 'sh-bt back', onClick: function () { self.shOpen(b.id, 0); } }, phone ? '←' : '← Back', phone ? h('span', { className: 'vh' }, 'Back') : null),
+      [['y', 'Oldest'], ['a', 'A to Z']].map(function (o) {
+        var on = st.shSort === o[0];
+        return h('button', { key: o[0], type: 'button', className: 'sh-bt', 'aria-pressed': on, onClick: function () { self.shOpen(b.id, side, on ? null : o[0]); } }, o[1]);
+      })));
+    var list = p.items.map(function (it) { return cover(it, it.s + it.id); });
+    if (p.scroll) kids.push(h('div', { key: 'wall', className: 'sh-wall', style: { left: p.scroll.x, top: p.scroll.y }, onScroll: function () { self._shQueue(); } }, list, h('div', { key: 'end', style: { height: p.scroll.h } })));
+    else kids = kids.concat(list);
+    p.rows.forEach(function (r) {
+      kids.push(h('div', { key: 'r' + r.s, className: 'sh-row', style: { top: r.y, height: r.h }, onScroll: function () { self._shQueue(); } },
+        r.ids.map(function (id, k) { return cover({ id: id, s: r.s, x: r.x0 + k * 108, y: 10, w: 98 }, r.s + id); }),
+        r.more ? more({ n: r.more, s: r.s, x: r.x0 + r.ids.length * 108, y: 10, w: 98 }, 'more') : null, h('div', { key: 'end', style: { width: r.w, height: 1 } })));
+    });
+    p.more.forEach(function (m) { kids.push(more(m, 'more' + m.s)); });
+    return h('div', { key: 'stage:' + b.id, className: 'sh' + (phone ? ' phone' : '') + (side ? ' open' : '') + (st.xArriving ? ' arriving' : ''), style: { height: p.h }, ref: this._shRef(),
+      onMouseLeave: function () { if (self.state.xHover) self.setState({ xHover: null }); } }, kids);
+  };
+  P.shPick = function (b, id) {
+    var k = this.state.shPick;
+    if (this._shBusy || (k && k.b === b && k.id === id && !this.state.xHover)) return;
+    this.setState({ shPick: { b: b, id: id }, xHover: null }, function () {   // phones: keep the cover clear of the sheet
+      var sh = document.querySelector('.sh-sheet'), el = sh && document.querySelector('.sh-b.is-hot');
+      if (!el) return;
+      var r = el.getBoundingClientRect(), over = r.bottom - (window.innerHeight - sh.offsetHeight - 24);
+      if (over > 0) window.scrollBy({ top: over, behavior: reducedMotion() ? 'auto' : 'smooth' });
+    });
+  };
+  // The line shown before anyone points at a book: the first cover on show that comes with a real quote.
+  P.shFirst = function (b, p) {
+    var self = this, ids = p.items, N = this._notes || {}, note = function (it) { return N[it.s < 0 ? it.id + '|' + b.id : b.id + '|' + it.id] || ''; };
+    var said = ids.filter(function (it) { var t = note(it); return t && !self.noteIsRemark(t); });
+    var good = (said.length * 2 > ids.length && said.filter(function (it) { return note(it).length > 40; })[0]) || ids[0];
+    return good ? good.id : null;
+  };
+
+  P.shHead = function (b) {
+    var yl = this.yearLabel(b.year), g = this.genreOf(b).name, bits = [];
+    if (b.author) bits.push(h('span', { key: 'a' }, this.authorEl(b.author)));
+    if (yl) bits.push(yl);
+    if (g !== 'MISC') bits.push(this.xGenreLabel(g));
+    var by = []; bits.forEach(function (x, i) { if (i) by.push(' · '); by.push(x); });
+    return h(React.Fragment, null, h('h1', { className: b.title.length > 24 ? 'long' : b.title.length > 17 ? 'mid' : null }, b.title), h('div', { className: 'by' }, by),
+      b.synopsis ? h('p', { className: 'sh-syn' + (this.state.bkSyn === b.id ? ' open' : '') }, b.synopsis) : null);
+  };
+  // How two books connect, in the words of the one that does the mentioning.
+  P.shLines = function (b, id) {
+    var self = this, B = this.books, o = B[id], dirs = [];
+    if (b.out.indexOf(id) !== -1) dirs.push([b, o]);
+    if (b.in.indexOf(id) !== -1) dirs.push([o, b]);
+    return dirs.map(function (d) {
+      var note = self.noteEl(d[0].id, d[1].id);
+      return h('div', { key: d[0].id, className: 'sh-line', style: { '--mk': self.coverColor(self.genreOf(d[1])) } }, note,
+        h('div', { className: 'sh-src' }, note ? d[0].title + (d[0].author ? ', ' + d[0].author : '') : d[0].title + ' mentions ' + d[1].title));
+    });
+  };
+  P.shJumpBtn = function (id) {
+    var self = this, t = this.books[id].title.split(':')[0];
+    return h('a', { className: 'sh-go', href: '/' + id, onClick: this._linkGo(function () { self.xJump(id, document.querySelector('.sh-b[data-id="' + CSS.escape(id) + '"]')); }) }, 'Jump to ' + (t.length > 26 ? t.slice(0, 25).trim() + '…' : t));
+  };
+  P.shPanel = function (b) {
+    var hot = this._shHot;
+    return h('aside', { key: 'panel', className: 'bjx-side sh-side' }, h('div', { className: 'bjx-hmeta sh-head' }, this.shHead(b)),
+      hot && this.books[hot] ? h('div', { key: 'hot', className: 'sh-hot', 'aria-live': 'polite' }, this.shLines(b, hot), this.shJumpBtn(hot)) : null);
+  };
+  // Phones: the first tap on a cover brings its line up from the bottom; the second (or the button) jumps.
+  P.shSheet = function (b) {
+    var self = this, k = this.state.shPick;
+    if (!k || k.b !== b.id || !this.books[k.id]) return null;
+    return h('div', { key: 'sheet', className: 'sh-sheet', role: 'dialog', 'aria-label': 'How they connect' },
+      h('button', { type: 'button', className: 'x', 'aria-label': 'Close', onClick: function () { self.setState({ shPick: null }); } }, '×'), h('div', { className: 'q' }, this.shLines(b, k.id)), this.shJumpBtn(k.id));
+  };
+
+  // ---- the trails ----
+  P._shRef = function () {
+    var self = this;
+    return this._shFn || (this._shFn = function (el) {
+      if (!el) return;
+      self._shEl = el; self._shLast = undefined; self._shQueue();
+    });
+  };
+  P._shQueue = function () {
+    var self = this;
+    if (this._shRaf) return;
+    this._shRaf = requestAnimationFrame(function () { self._shRaf = 0; self._shDraw(); });
+  };
+  P._shAt = function (el) {   // a box in the stage's own coordinates (transforms ignored, scrolling counted)
+    var w = el.offsetWidth, hh = el.offsetHeight, x = 0, y = 0, n = el;
+    while (n && n !== this._shEl) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent; if (n && n !== this._shEl) { x -= n.scrollLeft; y -= n.scrollTop; } }
+    return { x: x, y: y, w: w, h: hh };
+  };
+  var dotsAlong = function (d, cls, live) {
+    var p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d);
+    var L = p.getTotalLength(), n = Math.max(2, Math.round(L / 11)), out = [];
+    for (var i = 0; i <= n; i++) { var q = p.getPointAtLength(L * i / n); out.push([q.x, q.y, live ? Math.round(240 * i / n) : -1]); }
+    return { cls: cls, pts: out };
+  };
+  P._shDraw = function () {
+    var el = this._shEl, p = this._shP, self = this;
+    if (!el || !el.isConnected || !p) return;
+    var svg = el.querySelector('.sh-trails'), ce = el.querySelector('.sh-c');
+    if (!svg || !ce || this._shBusy || this.state.xArriving) { if (svg) svg.innerHTML = ''; return; }
+    var c = this._shAt(ce), W = el.clientWidth, hot = this._shHot, live = hot !== this._shLast && this._shLast !== undefined && !reducedMotion(), T = [];
+    this._shLast = hot;
+    var all = [].map.call(el.querySelectorAll('.sh-b'), function (e) { return { id: e.getAttribute('data-id'), s: +e.getAttribute('data-s'), r: self._shAt(e) }; });
+    var tone = function (on, any) { return !any ? '' : on ? 'hi' : 'lo'; };
+    p.groups.forEach(function (g) {
+      var A = all.filter(function (x) { return x.s === g.s; }), H = A.filter(function (x) { return x.id === hot; })[0], n, s = g.s;
+      if (el.classList.contains('phone')) {
+        var b = c.y + c.h;
+        if (g.vert) A = A.filter(function (x) { var m = x.r.x + x.r.w / 2; return m > 4 && m < W - 4; }).slice(0, 5);
+        else A = A.slice(0, Math.min(A.length, 3));
+        n = A.length;
+        A.forEach(function (x, k) {
+          var r = x.r, m = r.x + r.w / 2, on = tone(x === H, H), x1 = c.x + c.w / 2 + (k - (n - 1) / 2) * 22;
+          if (g.vert) {
+            var y1 = g.up ? c.y - 7 : b + 7, y2 = g.up ? r.y + r.h + 8 : r.y - 8, dy = (y2 - y1) * 0.62;
+            T.push(dotsAlong('M' + x1 + ' ' + y1 + 'C' + x1 + ' ' + (y1 + dy) + ' ' + m + ' ' + (y2 - dy) + ' ' + m + ' ' + y2, on));
+          } else if (n > 1 && !k) T.push(dotsAlong('M36 ' + (b + 9) + 'L36 ' + (r.y - 8), on));
+          else { var yy = b + (k === 2 ? -5 : 8), X = k === 1 ? r.x + r.w - 22 : m; T.push(dotsAlong('M' + (c.x + c.w + 9) + ' ' + yy + 'L' + (X - 22) + ' ' + yy + 'Q' + X + ' ' + yy + ' ' + X + ' ' + (yy + 22) + 'L' + X + ' ' + (r.y - 8), on)); }
+        });
+        return;
+      }
+      var side = function (y1, x2, y2, bend) { var a = s < 0 ? c.x - 7 : c.x + c.w + 7, dx = (x2 - a) * bend; return 'M' + a + ' ' + y1 + 'C' + (a + dx) + ' ' + y1 + ' ' + (x2 - dx) + ' ' + y2 + ' ' + x2 + ' ' + y2; };
+      if (g.few || el.classList.contains('open')) {
+        if (!g.few) {   // the wall: only the chosen book has a trail, as far as the wall's edge
+          s = 1; var wall = el.querySelector('.sh-wall');
+          if (H && wall && H.r.y + H.r.h * 0.6 > wall.offsetTop && H.r.y + 20 < p.h) { var ym = H.r.y + H.r.h / 2; T.push(dotsAlong(side(Math.max(c.y + 20, Math.min(c.y + c.h - 20, ym)), g.edge, ym, 0.5), '', live)); }
+          return;
+        }
+        n = A.length;
+        A.forEach(function (x, k) { T.push(dotsAlong(side(c.y + c.h / 2 + (k - (n - 1) / 2) * Math.min(54, c.h / 4), s < 0 ? x.r.x + x.r.w + 7 : x.r.x - 7, x.r.y + x.r.w * 0.8, 0.55), tone(x === H, H), live && x === H)); });
+        return;
+      }
+      n = g.mids.length;
+      var at = !H ? -1 : g.mids.reduce(function (m, y, k) { var t = H.r.y + H.r.h / 2; return Math.abs(y - t) < Math.abs(g.mids[m] - t) ? k : m; }, 0);
+      g.mids.forEach(function (y, k) { T.push(dotsAlong(side(c.y + c.h / 2 + (k - (n - 1) / 2) * Math.min(48, c.h * 0.8 / n), g.edge - s * 7, y, 0.55), tone(k === at, H), live && k === at)); });
+    });
+    // dots never run over words
+    var words = [].map.call(el.querySelectorAll('.sh-l, .sh-head h1, .sh-head .by, .sh-syn'), function (e) { var r = self._shAt(e); if (e.classList.contains('mid')) r.x -= r.w / 2; return r; });
+    svg.innerHTML = T.map(function (t) {
+      return '<g class="' + t.cls + '">' + t.pts.filter(function (q) { return !words.some(function (r) { return q[0] > r.x - 7 && q[0] < r.x + r.w + 7 && q[1] > r.y - 3 && q[1] < r.y + r.h + 3; }); })
+        .map(function (q) { return '<circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="3"' + (q[2] < 0 ? '' : ' class="on" style="animation-delay:' + q[2] + 'ms"') + '/>'; }).join('') + '</g>';
+    }).join('');
+  };
+
+  // ---- moving ----
+  var vbox = function (el) { var r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; };
+  // The chosen book hops in an arc into the middle, and the one you leave slides to its own place among the new
+  // book's links. Returns false when it can't (reduced motion, nothing to start from): the caller just navigates.
+  P._shHop = function (id, fromEl) {
+    var el = document.querySelector('.sh'), was = this._xCur(), self = this, src = fromEl && fromEl.querySelector ? fromEl.querySelector('.cv') : null;
+    if (this._shBusy) return true;
+    if (!el || !src || !was || was === id || reducedMotion() || document.hidden || !window.ReactDOM || !el.animate) return false;
+    var r0 = vbox(src), c0 = vbox(el.querySelector('.sh-c')), S0 = vbox(el), L = this._xMorphLayer(), old = el.cloneNode(true);
+    if (!r0.w) { L.remove(); return false; }
+    var at = [].map.call(el.querySelectorAll('.sh-row, .sh-wall'), function (x) { return [x.scrollLeft, x.scrollTop]; });
+    [].forEach.call(old.querySelectorAll('.sh-c, .sh-trails, .sh-b[data-id="' + CSS.escape(id) + '"]'), function (x) { x.remove(); });
+    Object.assign(old.style, { position: 'fixed', left: S0.x + 'px', top: S0.y + 'px', width: S0.w + 'px' });
+    var fly = function (bid, r) { var d = document.createElement('div'); d.className = 'sh-fly'; d.style.width = r.w + 'px'; d.innerHTML = self.coverHTML(self.books[bid]); L.appendChild(d); return d; };
+    L.appendChild(old);
+    [].forEach.call(old.querySelectorAll('.sh-row, .sh-wall'), function (x, k) { x.scrollLeft = at[k][0]; x.scrollTop = at[k][1]; });
+    this._shBusy = true;
+    this._xSwapRoute({ page: 'book', id: id }, '#/' + id);
+    var now = document.querySelector('.sh'), ctr = now && now.querySelector('.sh-c');
+    if (!ctr) { L.remove(); this._shBusy = false; return true; }
+    var r1 = vbox(ctr), back = [].filter.call(now.querySelectorAll('.sh-b[data-id="' + CSS.escape(was) + '"]'), function (x) { var q = vbox(x); return q.y < window.innerHeight && q.x + q.w > 0 && q.x < window.innerWidth; })[0], rb = back && vbox(back);
+    old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, fill: 'forwards' });
+    ctr.style.visibility = 'hidden'; if (back) back.style.visibility = 'hidden';
+    var rise = function (x, d) { x.animate([{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }], { duration: 320, delay: d, fill: 'backwards', easing: 'ease-out' }); };
+    [].forEach.call(now.querySelectorAll('.sh-b, .sh-more, .sh-l, .sh-all'), function (x, k) { rise(x, 460 + Math.min(k, 22) * 18); });
+    [].forEach.call(document.querySelectorAll('.sh-head, .sh-hot'), function (x) { x.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 260, fill: 'backwards' }); });
+    var a = fly(id, r1), b = fly(was, c0), T = 820, t0 = performance.now(), ez = function (u) { return u < 0.5 ? 2 * u * u : 1 - Math.pow(2 - 2 * u, 2) / 2; };
+    a.classList.add('up'); L.insertBefore(b, a);
+    var p0 = [r0.x + r0.w / 2, r0.y + r0.h / 2], p1 = [r1.x + r1.w / 2, r1.y + r1.h / 2], top = Math.max(-20, Math.min(r0.y, r1.y) - 70), mid = [(p0[0] + p1[0]) / 2, top];
+    var done = function () { ctr.style.visibility = ''; if (back) back.style.visibility = ''; L.remove(); self._shBusy = false; self._shLast = undefined; self._shQueue(); };
+    var step = function (t) {
+      if (!ctr.isConnected) { done(); return; }   // went somewhere else on the way
+      var u = Math.max(0, Math.min(1, (t - t0) / T)), e = ez(u), q = function (k) { return (1 - e) * (1 - e) * p0[k] + 2 * e * (1 - e) * mid[k] + e * e * p1[k]; }, w = r0.w + (r1.w - r0.w) * e;
+      a.style.transform = 'translate(' + (q(0) - w / 2) + 'px,' + (q(1) - w * 0.8) + 'px) scale(' + w / r1.w + ') rotate(' + -5 * Math.sin(Math.PI * e) + 'deg)';
+      var v = ez(Math.min(1, u * 1.15));
+      if (rb) b.style.transform = 'translate(' + (c0.x + (rb.x - c0.x) * v) + 'px,' + (c0.y + (rb.y - c0.y) * v) + 'px) scale(' + (c0.w + (rb.w - c0.w) * v) / c0.w + ')';
+      else { b.style.transform = 'translate(' + c0.x + 'px,' + c0.y + 'px)'; b.style.opacity = 1 - Math.min(1, u * 2.4); }
+      if (u < 1) requestAnimationFrame(step); else done();
+    };
+    requestAnimationFrame(step);
+    return true;
+  };
+  // "See all" and back: the covers already on show glide to their new places and the rest fill in around them.
+  P.shOpen = function (b, s, sort) {
+    if (this._shBusy) return;
+    var self = this, el = this._shEl, R = {}, key = function (x) { return x.classList.contains('sh-c') ? 'c' : x.getAttribute('data-id'); };
+    [].forEach.call(el.querySelectorAll('.sh-c, .sh-b'), function (x) { var r = vbox(x); if (r.y < window.innerHeight + 60 && r.y > -200) R[key(x)] = r; });
+    window.ReactDOM.flushSync(function () { self.setState({ shSide: s ? { b: b, s: s } : null, shSort: s && sort ? sort : null, shPick: null, xHover: null }); });
+    var now = this._shEl, S = vbox(now);
+    if (S.y < 0) window.scrollTo(0, 0);
+    if (reducedMotion() || !now.animate) return;
+    this._shBusy = true;
+    var n = 0;
+    [].forEach.call(now.querySelectorAll('.sh-c, .sh-b, .sh-more'), function (x) {
+      var o = R[key(x)], r = vbox(x);
+      if (r.y > window.innerHeight + 60) return;
+      if (o) x.animate([{ translate: (o.x - r.x) + 'px ' + (o.y - r.y) + 'px', scale: String(o.w / r.w), transformOrigin: '0 0' }, { translate: '0 0', scale: '1', transformOrigin: '0 0' }], { duration: 560, easing: 'cubic-bezier(.4,0,.15,1)' });
+      else x.animate([{ opacity: 0, scale: '.86' }, { opacity: 1, scale: '1' }], { duration: 300, delay: 260 + Math.min(n++, 30) * 14, fill: 'backwards' });
+    });
+    setTimeout(function () { self._shBusy = false; self._shLast = undefined; self._shQueue(); }, 580);
   };
 
   P.bookLists = function (b) {
@@ -792,11 +1017,166 @@
     this._labRaf = requestAnimationFrame(step);
   };
   P.labMap = function (focus) {
+    if (this._graphOn()) return this.graphPage(focus);
     var self = this, view = this._labView();
     var switcher = h('div', { key: 'sw', className: 'lab-switch', role: 'tablist' }, this._labViews().map(function (v) {
       return h('button', { key: v[0], role: 'tab', 'aria-selected': view === v[0] ? 'true' : 'false', className: view === v[0] ? 'on' : '', onClick: function () { self.labSetView(v[0]); } }, v[1]);
     }));
     return this.starMap(focus, view, switcher);
+  };
+
+  // ---------- the network page: one graph, six shapes (graph.js draws it; graph-data.js says where the dots sit) ----------
+  // [shape, name, short name, what it shows]; "whole" is only reached at ?view=whole
+  var SHAPES = [['rings', 'Around a book', 'Around', 'One book in the middle, and everything a jump or two away'],
+    ['map', 'Map', 'Map', 'Every book, grouped by genre. Drag it for ever'],
+    ['wheel', 'Genre wheel', 'Wheel', 'Which genres mention each other'],
+    ['time', 'Through time', 'Time', 'Every book in the year it came out'],
+    ['influence', 'Influence', 'Influence', 'Who gets mentioned, and who does the mentioning']];
+  var ALSO = { whole: 1 };
+  // small pictures of the views
+  var VIEW_ICON = {
+    rings: [['circle', { cx: 12, cy: 12, r: 2.6, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 12, cy: 12, r: 8.5, strokeDasharray: '2.4 2.9' }]],
+    map: [['circle', { cx: 7, cy: 8, r: 3.6, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 17, cy: 7, r: 2.2, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 16, cy: 16.5, r: 4, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 6.5, cy: 17.5, r: 1.8, fill: 'currentColor', stroke: 'none' }]],
+    wheel: [['circle', { cx: 12, cy: 12, r: 8.5, strokeWidth: 3, strokeDasharray: '10 3.35' }], ['path', { d: 'M5 9 Q12 12 17 5.500 M6 17 Q12 12 19 14' }]],
+    time: [['path', { d: 'M3 18 H21 M4 18 Q12 2 20 18 M10 18 Q15 9 20 18' }]],
+    influence: [['path', { d: 'M4 3 V20 H21' }], ['circle', { cx: 9, cy: 15, r: 2.4, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 13, cy: 10, r: 1.8, fill: 'currentColor', stroke: 'none' }], ['circle', { cx: 18, cy: 6, r: 2.4, fill: 'currentColor', stroke: 'none' }]],
+    find: [['circle', { cx: 10.5, cy: 10.5, r: 6.5 }], ['path', { d: 'M15.500 15.500 L21 21' }]]
+  };
+  VIEW_ICON.whole = VIEW_ICON.map;
+  var viewIcon = function (k) { return h('svg', { className: 'vi', viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.9, strokeLinecap: 'round', 'aria-hidden': 'true' }, VIEW_ICON[k].map(function (p, n) { return h(p[0], Object.assign({ key: n }, p[1])); })); };
+  // where "around a book" starts when nobody has chosen one: well known, with a readable number of links both ways
+  var STARTERS = ['herman-melville/moby-dick', 'jane-austen/pride-and-prejudice', 'mary-shelley/frankenstein', 'charlotte-bronte/jane-eyre', 'emily-bronte/wuthering-heights', 'f-scott-fitzgerald/the-great-gatsby', 'charles-dickens/great-expectations', 'charles-dickens/david-copperfield', 'gustave-flaubert/madame-bovary', 'fyodor-dostoevsky/crime-and-punishment', 'leo-tolstoy/anna-karenina', 'louisa-may-alcott/little-women'];
+  var plainTitle = function (t) { var s = String(t || '').split(/: | \(/)[0]; if (s.length < 3) s = t; return s.length > 34 ? s.slice(0, 32).replace(/[\s,;-]+$/, '') + '…' : s; };
+  P._grShape = function () {
+    var v = this.state.xView; if (!v && this._q) v = this._q('view');
+    return ALSO[v] || SHAPES.some(function (s) { return s[0] === v; }) ? v : 'rings';
+  };
+  // the middle of "around a book": the chosen book, or the last one that was
+  P._grRoot = function () { var f = this.state.route.focus; if (f && this.books[f]) this._grLast = f; if (!this._grLast) {
+    var self = this, L = STARTERS.filter(function (k) { return self.books[k]; }), seen = true; try { seen = !!localStorage.getItem('bj-graph-seen'); localStorage.setItem('bj-graph-seen', '1'); } catch (e) { /* private window */ }
+    this._grLast = L[seen ? Math.floor(Math.random() * L.length) : 0] || Object.keys(this.books)[0];
+  } return this._grLast; };
+  P._grText = function (s) {
+    return {
+      map: ['Books by genre', 'Neighbours share a genre. Big dots are the books everyone mentions. It never ends: keep dragging.'],
+      whole: ['Every book, every mention', 'Bursts are books that mention dozens of others. The specks round the edge aren’t linked to the rest yet.'],
+      wheel: ['Genres talking to each other', 'Each line is a mention. Three in four cross from one genre to another.'],
+      time: ['Books look back', 'Every arc is a book reaching back to an older one. Early dates are best guesses. The pale books under the line have no year yet.'],
+      influence: ['Who gets mentioned, who does the mentioning', 'Higher: mentioned by more books. Further right: mentions more books.']
+    }[s];
+  };
+  P._grInset = function () {
+    var el = this._grHost; if (!el) return { l: 0, t: 0, r: 0, b: 0 };
+    var R = el.getBoundingClientRect(), s = this._grShape(), sm = R.width < 760, bot = 0, side = 0, q = function (c) { var e = document.querySelector(c); return e ? e.getBoundingClientRect() : null; }, sw = q('.gr-bar'), cd = q('.gr-card'), cp = q('.gr-cap');
+    if (cd) { if (sm) bot = R.bottom - cd.top; else side = R.right - cd.left; } else if (sm && cp) bot = R.bottom - cp.top;
+    var i = { l: sm ? 8 : 24, t: (sw ? sw.bottom - R.top : 60) + (sm ? 10 : 14), r: side + (sm ? 8 : 24), b: bot + (sm ? 10 : 18) };
+    if (s === 'influence') { i.l += sm ? 52 : 74; i.r += sm ? 10 : 70; i.t += sm ? 24 : 48; i.b += sm ? 66 : 92; if (!sm) i.l = Math.max(i.l, 330); }
+    if (s === 'wheel') { i.t += 12; i.b += 12; if (sm) { i.l += 4; i.r += 4; } }
+    return i;
+  };
+  P._grRef = function () {
+    var self = this;
+    return this._grFn || (this._grFn = function (el) {
+      if (self._stars) { self._stars.destroy(); self._stars = null; window.__stars = null; }
+      self._grHost = el; if (!el) return;
+      var books = self.books, B = [], L = [], at = {}, dark = false; try { dark = localStorage.getItem('bj-graph-dark') === '1'; } catch (e) { /* private window */ }
+      Object.keys(books).forEach(function (k) { var b = books[k]; at[k] = B.length; B.push({ id: k, short: plainTitle(b.title), year: +b.year || 0, genre: self.xGenreKey(k), quiet: !self._homeOk(k) }); });
+      B.forEach(function (x, i) { books[x.id].out.forEach(function (k) { if (at[k] != null) L.push(i, at[k]); }); });
+      var f = self.state.route.focus;
+      self._stars = window.__stars = new window.BJGraph({
+        host: el, data: window.BookJumprGraph, books: B, links: L, dark: dark, reduced: reducedMotion(), paper: getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(),
+        genres: self.GEN3.map(function (g) { return { key: g.name, name: self.xGenreLabel(g.name), color: g.name === 'MISC' ? '#a8a092' : g.color }; }),
+        shape: self._grShape(), root: self._grRoot(), focus: f && books[f] ? f : null,
+        inset: function () { return self._grInset(); },
+        keepOut: function () { var r = el.getBoundingClientRect(); return [].map.call(document.querySelectorAll('.gr-cap, .gr-tools, .gr-bar, .gr-card'), function (x) { var b = x.getBoundingClientRect(); return [b.left - r.left - 4, b.right - r.left + 4, b.top - r.top - 4, b.bottom - r.top + 4]; }); },
+        onPick: function (k) { if (self.state.grFrom && k) { self.grPath(self.state.grFrom, k); return; } if (!k && self.state.grPath) { self.setState({ grPath: null }); self._stars.setPath(null); return; } self.setState({ grPath: null, grFrom: null }); self.mapFocus(k); },
+        onOpen: function (k) { self.xOpenBook(k); },
+        tip: function (k) { var b = books[k], g = self.xGenreKey(k), e = document.createElement('i'), t = function (s) { e.textContent = s; return e.innerHTML; }, y = self.yearLabel(b.year); return '<b>' + t(b.title) + '</b><span>' + t([b.author, y].filter(Boolean).join(', ')) + '</span><span class="g"><i style="background:' + self.xGenreColor(g) + '"></i>' + t(self.xGenreLabel(g)) + '</span>' + (b.out.length ? '<span class="o">mentions ' + b.out.length + '</span>' : '') + (b.in.length ? '<span class="n">mentioned by ' + b.in.length + '</span>' : ''); }
+      });
+    });
+  };
+  P.grPath = function (a, b) { var p = this._stars ? this._stars.pathTo(a, b) : [], self = this; this.setState({ grFrom: null, grPath: { a: a, b: b, ids: p }, xFq: '' }, function () { if (self._stars) self._stars.setPath(p); }); };
+  // the chosen book, or the chain between two: beside the graph on wide screens, a card at the foot on phones
+  P._grCard = function (sel, sm) {
+    var self = this, st = this.state, books = this.books, p = st.grPath, x = function (f) { return h('button', { key: 'x', className: 'bjx-fx gr-x', 'aria-label': 'Close', title: 'Close (Esc)', onClick: f }, '×'); };
+    if (p) {
+      var close = function () { self.setState({ grPath: null }); if (self._stars) self._stars.setPath(null); };
+      var L = p.ids.map(function (id, i) { var nx = p.ids[i + 1]; return h('li', { key: id }, h('button', { onClick: function () { self.setState({ grPath: null }); self.mapFocus(id); if (self._stars) self._stars.setPath(null); } }, h('span', { className: 'cv' }, self.cover(books[id])), h('span', { className: 'tx' }, h('b', null, books[id].title), h('span', null, books[id].author || ''))), nx ? h('i', { className: books[id].out.indexOf(nx) >= 0 ? 'o' : 'n' }, books[id].out.indexOf(nx) >= 0 ? '↓ mentions' : '↑ is mentioned by') : null); });
+      return h('aside', { className: 'gr-card path' }, x(close), h('h3', null, p.ids.length ? (p.ids.length - 1) + (p.ids.length === 2 ? ' jump' : ' jumps') : 'No path yet'), p.ids.length ? h('ol', null, L) : h('p', null, 'Nothing links these two books so far.'));
+    }
+    if (!sel) return null;
+    var open = this._linkGo(function () { self.xOpenBook(sel.id); }), v = this._grShape(), from = st.grFrom === sel.id;
+    var acts = h('div', { className: 'gr-acts' },
+      h('a', { className: 'pill solid', href: '/' + sel.id, onClick: open }, 'Open book'),
+      h('button', { className: 'pill' + (from ? ' on' : ''), 'aria-pressed': from ? 'true' : 'false', onClick: function () { self.setState({ grFrom: from ? null : sel.id }, function () { if (!from) { var i = document.querySelector('.gr .atlas-input'); if (i && !sm) i.focus(); } }); } }, from ? 'Now choose a book' : 'Path to another'),
+      v === 'rings' ? null : h('button', { className: 'pill', onClick: function () { self.grSet('rings'); } }, 'Put in the middle'));
+    var rank = function (a, b) { return books[b].in.length + books[b].out.length - books[a].in.length - books[a].out.length; };
+    var list = function (d, t) { var ids = sel[d].filter(function (k) { return books[k]; }).sort(rank); return ids.length ? h('div', { key: d, className: 'gr-list ' + d }, h('h4', null, h('i'), t + ' ' + ids.length + (ids.length === 1 ? ' book' : ' books')), sm ? null : ids.slice(0, 5).map(function (k) { return h('button', { key: k, onMouseEnter: function () { if (self._stars) self._stars.peek(k); }, onMouseLeave: function () { if (self._stars) self._stars.peek(null); }, onClick: function () { self.mapFocus(k); } }, h('span', { className: 'cv' }, self.cover(books[k])), h('span', { className: 'tx' }, h('b', null, books[k].title), h('span', null, books[k].author || ''))); }), !sm && ids.length > 5 ? h('a', { href: '/' + sel.id, onClick: open }, 'All ' + ids.length) : null) : null; };
+    return h('aside', { className: 'gr-card' }, x(function () { self.setState({ grFrom: null }); self.mapFocus(null); }),
+      h('div', { className: 'gr-hd' }, h('a', { className: 'cv', href: '/' + sel.id, onClick: open, 'aria-label': 'Open ' + sel.title }, this.cover(sel)), h('div', null, h('h3', null, sel.title), h('p', null, [sel.author, this.yearLabel(sel.year)].filter(Boolean).join(', ')))),
+      !sm && sel.synopsis ? h('p', { className: 'gr-syn' }, sel.synopsis) : null,
+      sm ? h('div', { className: 'gr-both' }, list('out', 'Mentions'), list('in', 'Mentioned by')) : null, acts, sm ? null : list('out', 'Mentions'), sm ? null : list('in', 'Mentioned by'));
+  };
+  // a well-linked book you haven't just been shown
+  P.grSurprise = function () {
+    var self = this, last = this._grSeen || (this._grSeen = []), pool = this._grPool || (this._grPool = Object.keys(this.books).filter(function (k) { var b = self.books[k]; return self._homeOk(k) && b.in.length + b.out.length >= 8; }));
+    var L = pool.filter(function (k) { return last.indexOf(k) < 0 && k !== self.state.route.focus; }), k = L[Math.floor(Math.random() * L.length)];
+    if (!k) return; last.push(k); if (last.length > 30) last.shift();
+    if (this.state.grFrom) { this.grPath(this.state.grFrom, k); return; }
+    this.setState({ grPath: null }); if (this._stars && this._stars.path) this._stars.setPath(null); this.mapFocus(k);
+  };
+  P.grSet = function (v) {
+    if (this.state.grPath && v === 'rings') { this.setState({ grPath: null }); if (this._stars) this._stars.setPath(null); }
+    this.setState({ xView: v, grMenu: false });
+  };
+  // Search: what you type, or, before that, somewhere to start.
+  P.grSearch = function (from) {
+    var self = this, st = this.state, q = st.xFq || '', books = this.books, typed = q.trim(), open = !!st.grFind, vw = st.vw || window.innerWidth;
+    var trail = (st.trail || []).map(function (t) { return typeof t === 'string' ? t : t && t.id; }).filter(function (k, i, L) { return books[k] && L.indexOf(k) === i; }).slice(-3).reverse();
+    var L = typed ? this.matches(q).slice(0, 7) : open ? trail.concat(STARTERS.filter(function (k) { return books[k] && trail.indexOf(k) < 0; })).slice(0, 5).map(function (k) { return books[k]; }) : [];
+    var at = Math.min(st.grAt == null ? (typed ? 0 : -1) : st.grAt, L.length - 1);
+    var go = function (id) { self.setState({ xFq: '', grFind: false, grAt: null, grPath: null }); if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); if (from) self.grPath(from.id, id); else self.mapFocus(id); };
+    return h('div', { className: 'atlas-q' }, viewIcon('find'),
+      h('input', { className: 'atlas-input', type: 'text', autoComplete: 'off', spellCheck: false, placeholder: from ? 'Path from ' + plainTitle(from.title) + ' to…' : vw < 760 ? 'Find a book…' : 'Find a book or author', value: q, 'aria-label': 'Search the network by book or author', role: 'combobox', 'aria-expanded': L.length ? 'true' : 'false',
+        onFocus: function () { self.setState({ grFind: true, grMenu: false }); }, onBlur: function () { self.setState({ grFind: false, grAt: null }); },
+        onChange: function (e) { self.setState({ xFq: e.target.value, grAt: null, grFind: true }); },
+        onKeyDown: function (e) {
+          if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (L.length) self.setState({ grAt: (at + (e.key === 'ArrowDown' ? 1 : -1) + L.length) % L.length }); }
+          else if (e.key === 'Enter' && L[at]) go(L[at].id);
+          else if (e.key === 'Escape') { e.stopPropagation(); if (q) self.setState({ xFq: '', grAt: null }); else e.target.blur(); }
+        } }),
+      h('kbd', { 'aria-hidden': 'true' }, /Mac/.test(navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl + F'),
+      L.length ? h('div', { className: 'sg-pop atlas-sg' }, typed ? null : h('div', { className: 'gr-try' }, trail.length ? 'Pick up where you were, or try' : 'Try one of these'), L.map(function (x, n) {
+        return h('button', { key: x.id, className: n === at ? 'on' : '', tabIndex: -1, onMouseDown: function (e) { e.preventDefault(); go(x.id); }, onMouseEnter: function () { if (at !== n) self.setState({ grAt: n }); } },
+          h('span', { className: 'sg-cv' }, self.cover(x)), h('span', { className: 'sg-t' }, h('span', { className: 't' }, x.title), h('span', { className: 'a' }, x.author || '')), x.in.length ? h('span', { className: 's' }, 'in ' + x.in.length + (x.in.length === 1 ? ' book' : ' books')) : null);
+      })) : typed && open ? h('div', { className: 'sg-pop atlas-sg' }, h('div', { className: 'gr-try' }, 'No book or author by that name yet')) : null);
+  };
+  P.graphPage = function (focus) {
+    var self = this, sel = focus && this.books[focus] ? this.books[focus] : null, v = this._grShape(), sm = (this.state.vw || window.innerWidth) < 760, m = function () { return self._stars; }, dark = this.state.grDark, t = this._grText(v), card = this._grCard(sel, sm);
+    if (dark == null) { try { dark = localStorage.getItem('bj-graph-dark') === '1'; } catch (e) { dark = false; } }
+    var from = this.state.grFrom && this.books[this.state.grFrom], mouse = typeof matchMedia !== 'undefined' && !matchMedia('(pointer: coarse)').matches, menu = this.state.grMenu;
+    var start = v === 'rings' ? this.books[this._grRoot()] : null, find = function () { var i = document.querySelector('.gr .atlas-input'); if (i) i.focus(); };
+    var both = start && start.out.length && start.in.length, books = function (n) { return n + (n === 1 ? ' book' : ' books'); };
+    var cap = start ? h('div', { key: 'start', className: 'gr-cap start' }, h('h2', null, plainTitle(start.title)),
+      h('p', null, start.out.length ? h('span', null, h('b', { className: 'o' }, 'Red lines'), ' go to the ' + books(start.out.length) + ' it mentions.') : null, both ? ' ' : null, start.in.length ? h('span', null, h('b', { className: 'n' }, 'Blue lines'), ' come from the ' + books(start.in.length) + ' that mention' + (start.in.length === 1 ? 's' : '') + ' it.') : null),
+      h('div', { className: 'gr-acts' }, h('button', { className: 'pill solid', onClick: find }, 'Find your own book'), h('button', { className: 'pill', onClick: function () { self.xOpenBook(start.id); } }, 'Open this one'))) :
+      h('div', { key: 'cap', className: 'gr-cap', 'aria-live': 'polite' }, h('h2', null, t[0]), h('p', null, t[1]), mouse && !sm ? h('p', { className: 'how' }, 'Scroll or drag to move. ' + (/Mac/.test(navigator.platform || navigator.userAgent) ? '⌘' : 'Ctrl') + ' + scroll, or pinch, to zoom.') : null);
+    var cur = SHAPES.filter(function (s) { return s[0] === v; })[0] || ['whole', 'Whole network', 'Whole'];
+    var bar = h('div', { className: 'gr-bar bjx-fbar' }, this.grSearch(from),
+      h('button', { className: 'gr-luck', onClick: function () { self.grSurprise(); }, 'aria-label': 'Surprise me: show a book at random', title: 'Surprise me' }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' }))),
+      h('button', { className: 'gr-view' + (menu ? ' open' : ''), 'aria-haspopup': 'menu', 'aria-expanded': menu ? 'true' : 'false', title: 'Change view', onClick: function () { self.setState({ grMenu: !menu }); }, onKeyDown: function (e) { if (e.key === 'Escape' && menu) { e.stopPropagation(); self.setState({ grMenu: false }); } } }, viewIcon(v), h('span', null, sm ? cur[2] : cur[1]), h('i', { 'aria-hidden': 'true' })),
+      menu ? h('div', { className: 'gr-menu', role: 'menu', 'aria-label': 'Change view', onKeyDown: function (e) { var b = [].slice.call(e.currentTarget.querySelectorAll('button')), n = b.indexOf(document.activeElement); if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); b[(n + (e.key === 'ArrowDown' ? 1 : -1) + b.length) % b.length].focus(); } if (e.key === 'Escape') { e.stopPropagation(); self.setState({ grMenu: false }); } } }, SHAPES.map(function (s) {
+        var on = s[0] === cur[0]; return h('button', { key: s[0], role: 'menuitemradio', 'aria-checked': on ? 'true' : 'false', className: on ? 'on' : '', 'data-view': s[0], onClick: function () { self.grSet(s[0]); } }, viewIcon(s[0]), h('span', null, h('b', null, s[1]), h('small', null, s[3])));
+      })) : null);
+    return h('div', { className: 'bjx-full bjx-stars gr' + (dark ? ' dark' : '') + (card ? ' has-card' : '') },
+      h('div', { key: 'map', className: 'gr-map', ref: this._grRef() }),
+      menu ? h('div', { className: 'gr-shut', onClick: function () { self.setState({ grMenu: false }); } }) : null, bar,
+      card ? null : cap,
+      h('div', { className: 'gr-tools' },
+        h('button', { onClick: function () { if (m()) m().zoomBy(1.6); }, 'aria-label': 'Zoom in', className: 'z' }, '+'), h('button', { onClick: function () { if (m()) m().zoomBy(1 / 1.6); }, 'aria-label': 'Zoom out', className: 'z' }, '−'),
+        h('button', { onClick: function () { if (m()) m().fit(); }, className: 'fit' }, 'Fit'),
+        h('button', { 'aria-label': dark ? 'Light background' : 'Dark background', title: dark ? 'Light background' : 'Dark background', 'aria-pressed': dark ? 'true' : 'false', onClick: function () { try { localStorage.setItem('bj-graph-dark', dark ? '0' : '1'); } catch (e) { /* private window */ } self.setState({ grDark: !dark }); if (m()) m().setDark(!dark); } }, '◐')),
+      card);
   };
 
   // The selected book's card on a map view (stars, and the lab views): cover, counts, Open, and a corner × to close.
@@ -815,11 +1195,11 @@
           h('button', { className: 'pill solid', onClick: function () { if (o.open) o.open(sel.id); else self.xOpenBook(sel.id); } }, 'Open book →'))));
   };
   // "Search by book or author…" for the map views; picking one selects it (mapFocus).
-  P.mapSearch = function () {
+  P.mapSearch = function (hint, go) {
     var self = this, q = this.state.xFq || '', sugg = q.trim() ? this.matches(q).slice(0, 7) : [], vw = this.state.vw || window.innerWidth;
-    var find = function (id) { self.setState({ xFq: '' }); self.mapFocus(id); };
+    var find = function (id) { self.setState({ xFq: '', grPath: null }); if (go) go(id); else self.mapFocus(id); };
     return h('div', { className: 'atlas-q' },
-      h('input', { className: 'atlas-input', placeholder: vw < 340 ? 'Search…' : vw < 430 ? 'Book or author…' : 'Search by book or author…', value: q, 'aria-label': 'Search the map by book or author',
+      h('input', { className: 'atlas-input', placeholder: hint ? hint : vw < 340 ? 'Search…' : vw < 430 ? 'Book or author…' : 'Search by book or author…', value: q, 'aria-label': 'Search the map by book or author',
         onChange: function (e) { self.setState({ xFq: e.target.value }); },
         onKeyDown: function (e) { if (e.key === 'Enter' && sugg[0]) find(sugg[0].id); if (e.key === 'Escape') self.setState({ xFq: '' }); } }),
       sugg.length ? h('div', { className: 'sg-pop atlas-sg' }, sugg.map(function (x) {
@@ -859,11 +1239,11 @@
   P._xMorphLayer = function () { var L = document.createElement('div'); L.className = 'bjx-morph'; document.body.appendChild(L); return L; };
   // Where the fan's pills sit on screen (layout boxes: ignores their entrance transform).
   P._xPillSnap = function () {
-    var self = this, out = [], shelves = document.querySelector('.bkp-shelves');
-    if (shelves) {   // phone: the centre pill and every cover that's on screen
-      var sr = shelves.getBoundingClientRect(), cc = shelves.querySelector('.bjx-center');
-      if (cc) out.push({ id: this._xCur(), r: cc.getBoundingClientRect(), center: true, t: cc.textContent, el: cc });
-      [].forEach.call(shelves.querySelectorAll('.bkp-cv[data-id]'), function (el) {
+    var self = this, out = [], shelves = document.querySelector('.sh');
+    if (shelves) {   // the book's cover and every linked cover that's on screen
+      var sr = shelves.getBoundingClientRect(), cc = shelves.querySelector('.sh-c');
+      if (cc) out.push({ id: this._xCur(), r: cc.getBoundingClientRect(), center: true, cover: true, t: '', el: cc });
+      [].forEach.call(shelves.querySelectorAll('.sh-b[data-id]'), function (el) {
         var r = el.getBoundingClientRect(), id = el.getAttribute('data-id');
         if (!self.books[id] || r.right < sr.left || r.left > sr.right || r.bottom < 0 || r.top > window.innerHeight) return;
         out.push({ id: id, r: { left: r.left, top: r.top, width: r.width, height: r.height }, cover: true, t: '', el: el });
@@ -947,10 +1327,10 @@
     var self = this, route = { page: 'network', focus: id }, hash = '#/network/' + id;
     if (!this._xMapReady()) { this.navigate(route, hash); return; }   // map still loading: just go there
     if (this.state.xView) this.setState({ xView: null });   // zooming out lands on the Network view
-    if (reducedMotion() || document.hidden || !window.ReactDOM || !document.querySelector('.bjx-fan, .bkp-shelves') || this._xMorphing) { this.navigate(route, hash); return; }
+    if (reducedMotion() || document.hidden || !window.ReactDOM || !document.querySelector('.bjx-fan, .sh') || this._xMorphing) { this.navigate(route, hash); return; }
     var items = this._xPillSnap(), L = this._xMorphLayer();
     // the fan's lines fade out instead of vanishing
-    var svg0 = document.querySelector('.bjx-fan > svg, .bkp-shelves > svg.bkp-lines');
+    var svg0 = document.querySelector('.bjx-fan > svg, .sh > svg.sh-trails');
     if (svg0) {
       var sr0 = svg0.getBoundingClientRect(), sc = svg0.cloneNode(true);
       sc.setAttribute('class', (svg0.getAttribute('class') || '') + ' bjx-mlines');
@@ -965,8 +1345,8 @@
     var m = this._stars;
     if (!m) { L.remove(); this._xMorphing = false; return; }
     if (m.focus < 0 || m.keys[m.focus] !== id) m.setFocus(id, false);
-    m.canvas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 520, delay: 220, easing: EASE, fill: 'backwards' });
-    var chrome = document.querySelectorAll('.bjx-stars .bjx-fbar, .bjx-stars .lab-switch, .bjx-stars .bjx-fkey, .bjx-stars .bjx-fcard');
+    (m.setShape ? m.host : m.canvas).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 520, delay: 220, easing: EASE, fill: 'backwards' });
+    var chrome = document.querySelectorAll('.bjx-stars .bjx-fbar, .bjx-stars .lab-switch, .bjx-stars .bjx-fkey, .bjx-stars .bjx-fcard, .gr-bar, .gr-cap, .gr-tools, .gr-luck, .gr-card');
     [].forEach.call(chrome, function (el) { el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 560, fill: 'backwards' }); });
     var SH = 260, D = 640, last = 0;
     items.forEach(function (it, j) {
@@ -1005,7 +1385,7 @@
     [id].concat(b.out, b.in).forEach(function (k) { if (!pts[k]) { var p = self._xStarPt(m, k); if (p) pts[k] = p; } });
     var L = this._xMorphLayer(), cr = m.canvas.getBoundingClientRect(), snap = document.createElement('canvas');
     snap.width = m.canvas.width; snap.height = m.canvas.height;
-    snap.getContext('2d').drawImage(m.canvas, 0, 0);
+    snap.getContext('2d').drawImage(m.snap ? m.snap() : m.canvas, 0, 0);
     snap.className = 'bjx-msnap';
     Object.assign(snap.style, box(cr));
     L.appendChild(snap);

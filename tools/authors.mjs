@@ -19,6 +19,17 @@ export const ALIASES = {
   'jacques henri bernardin de saint pierre': 'Bernardin de Saint-Pierre',
   'omar khayyam': 'Omar Khayyám',
   'adolph hitler': 'Adolf Hitler',
+  // accents, initials and fuller names, so one writer is one author page
+  'natsume soseki': 'Natsume Sōseki', 'charlotte bronte': 'Charlotte Brontë', 'emily bronte': 'Emily Brontë', 'anne bronte': 'Anne Brontë',
+  'j r r tolkien': 'J. R. R. Tolkien', 'jrr tolkien': 'J. R. R. Tolkien', 'c s lewis': 'C. S. Lewis', 'cs lewis': 'C. S. Lewis',
+  'prosper merimee': 'Prosper Mérimée', 'honore de balzac': 'Honoré de Balzac', 'francois rabelais': 'François Rabelais', 'moliere': 'Molière',
+  'madame de stael': 'Madame de Staël', 'germaine de stael': 'Madame de Staël', 'isaac disraeli': "Isaac D'Israeli", 'robert a heinlein': 'Robert A. Heinlein',
+  'l frank baum': 'L. Frank Baum', 'stephanie felicite de genlis': 'Stéphanie Félicité de Genlis', 'eugene sue': 'Eugène Sue',
+  'garci rodriguez de montalvo': 'Garci Rodríguez de Montalvo', 'junichiro tanizaki': "Jun'ichirō Tanizaki", 'nagai kafu': 'Nagai Kafū', 'cesar vallejo': 'César Vallejo',
+  'd t suzuki': 'D. T. Suzuki', 'dt suzuki': 'D. T. Suzuki', 'danilo kis': 'Danilo Kiš', 'gerard de nerval': 'Gérard de Nerval',
+  'lao tzu': 'Laozi', 'fenimore cooper': 'James Fenimore Cooper', 'vicomte darlincourt': "Charles-Victor Prévost d'Arlincourt", 'richard henry dana jr': 'Richard Henry Dana',
+  'milton friedman and rose friedman': 'Milton and Rose Friedman', 'tom peters and robert h waterman jr': 'Thomas J. Peters and Robert H. Waterman Jr.',
+  'ingri daulaire and edgar parin daulaire': "Ingri and Edgar Parin d'Aulaire",
 };
 
 const HONORIFIC = /^(sir|lord|lady|dame|dr|mr|mrs|ms|miss|rev|reverend|fr|st|saint|prof|professor)\.?\s+/i;

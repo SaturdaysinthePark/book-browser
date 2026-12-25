@@ -15,8 +15,8 @@
  * other with the next book from a deterministic (lane, index) → book mapping, so the wall is a
  * slow tour of the whole catalogue and scrolling back shows the same books), Lenis-style
  * smoothing (pos eases toward target), drag with release inertia (velocity from the last
- * ~100ms, friction 0.94/frame, dt-normalised), and the colour spotlight: covers stay ink and
- * light up to their genre colour near the cursor (fine pointers) or as they sweep through the
+ * ~100ms, friction 0.94/frame, dt-normalised), and the colour spotlight: on the ink
+ * wall (the default; ?wall=colour turns it off) covers stay black and light up to their genre colour near the cursor (fine pointers) or as they sweep through the
  * middle of the screen while scrolling (touch). The drift starts on the first interaction (or after
  * 12s). Under prefers-reduced-motion there is no drift,
  * smoothing or inertia, and the loop sleeps whenever nothing moves.
@@ -80,6 +80,7 @@
     this.scope = o.scope || o.root.parentNode;  // receives wheel / pointer / key input
     this.v = o.variant;
     this.reduced = !!o.reduced;
+    this.ink = !!o.ink;
     this.fine = typeof matchMedia !== 'undefined' && matchMedia('(hover: hover) and (pointer: fine)').matches;
     this.pos = { x: 0, y: 0 }; this.target = { x: 0, y: 0 }; this.vel = { x: 0, y: 0 };
     this.seed = 0;
@@ -120,7 +121,7 @@
     this.W = W; this.H = H;
     var mobile = W < 640;
     var cw = this.v === 'c' ? (mobile ? 78 : W < 1100 ? 96 : 108) : (mobile ? 88 : W < 1100 ? 112 : 124);
-    var ch = Math.round(cw * 1.5);
+    var ch = Math.round(cw * 1.6);   // covers are 5:8 (.cv in index.html)
     // A leaves wider gutters so the doodled graph paper behind can breathe.
     var gx = this.v === 'a' ? (mobile ? 16 : 30) : (mobile ? 12 : 18), gy = this.v === 'a' ? (mobile ? 18 : 26) : (mobile ? 14 : 20);
     this.cw = cw; this.ch = ch;
@@ -281,7 +282,9 @@
 
   // Spotlight: ease each visible cover's --lit toward its target (pointer distance on desktop,
   // scroll-energy × centre band on touch; hovered + B-neighbour covers are fully lit).
+  // Only the ink wall needs it: with ?wall=colour nothing repaints while the wall moves.
   P._spot = function (k) {
+    if (!this.ink) return false;
     var W = this.W, H = this.H, cw2 = this.cw / 2, ch2 = this.ch / 2;
     var p = this.pointer, rootR = this._rootRect;
     var px = p && rootR ? p.x - rootR.left : -1e5, py = p && rootR ? p.y - rootR.top : -1e5;
@@ -308,7 +311,8 @@
       if (Math.abs(s.lit - t) > 0.004) any = true;
       // Contrast curve: half-mixed ink/colour reads muddy, so covers commit quickly to one or the other.
       var c = clamp((s.lit - 0.12) / 0.7, 0, 1); c = c * c * (3 - 2 * c);
-      if (Math.abs(c - s.litSet) > 0.015 || (c === 0 && s.litSet !== 0) || (c === 1 && s.litSet !== 1)) {
+      // Every new value repaints that cover, so touch screens (where the wall is moving) take coarser steps.
+      if (Math.abs(c - s.litSet) > (this.fine ? 0.015 : 0.16) || (c === 0 && s.litSet !== 0) || (c === 1 && s.litSet !== 1)) {
         var val = c;
         s.el.style.setProperty('--lit', val.toFixed(3));
         s.litSet = val;
