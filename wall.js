@@ -132,9 +132,7 @@
     var o = this.o, st = this.stage, vw = this.root.clientWidth || innerWidth, vh = this.root.clientHeight || innerHeight;
     st.innerHTML = '';
     this.vw = vw; this.vh = vh; this.narrow = vw < 640;
-    // ?books=70 shows them at 70% of their size (40 to 130), to compare
-    var pct = Math.max(40, Math.min(130, +((/[?&]books=(\d+)/.exec(location.search) || [])[1]) || 100)) / 100;
-    var cw = this.cw = Math.round(pct * (this.narrow ? Math.max(72, Math.min(100, vw * 0.205)) : Math.max(104, Math.min(150, vw * 0.0875))));
+    var cw = this.cw = Math.round(this.narrow ? Math.max(72, Math.min(100, vw * 0.205)) : Math.max(88, Math.min(128, vw * 0.0744)));
     this.ch = cw * 1.6; this.gap = Math.round(cw * 0.14); this.stepX = cw + this.gap; this.stepY = this.ch + this.gap;
     var nc = Math.ceil(vw / this.stepX) + 2; nc += nc % 2;                      // even, so the stagger meets itself where the wall wraps
     var nr = Math.ceil(vh / this.stepY) + 2;

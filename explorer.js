@@ -594,7 +594,7 @@
     colsMax = Math.max(two ? 1 : 2, Math.floor(((two ? room - far : room) + gx) / (bw + gx)));
     var blocks = sides.map(function (q) {
       var n = q[1].length;
-      if (n <= 3) { var fw = Math.round(Math.min((n === 3 ? 108 : 124) * z, ((H - 60) / n - 50) / 1.6)), st = fw * 1.6 + 50; return { s: q[0], L: q[1], n: n, few: true, w: fw, bw: fw, h: n * st, sy: st }; }
+      if (n <= 3) { var fw = Math.round(Math.min((n === 3 ? 108 : 124) * z, ((H - 60) / n - 24) / 1.6)), st = fw * 1.6 + 24; return { s: q[0], L: q[1], n: n, few: true, w: fw, bw: fw, h: n * st - 24, sy: st }; }
       var c = 2; while (c < colsMax && Math.ceil(n / c) > rowsMax) c++;
       c = Math.min(c, colsMax);
       var fits = Math.ceil(n / c) <= rowsMax, L = fits ? q[1] : self.shTrim(q[1], c * rowsMax - 1), r = fits ? Math.ceil(n / c) : rowsMax;
@@ -603,10 +603,12 @@
     var cy = H / 2 + 12, total = cw + far + blocks[0].bw, cx = two ? W / 2 : blocks[0].s > 0 ? Math.max(28, (W - total) / 2) + cw / 2 : W - Math.max(28, (W - total) / 2) - cw / 2;
     p.ctr = { x: cx - cw / 2, y: cy - cw * 0.8, w: cw };
     blocks.forEach(function (k) {
-      var gap = k.few && !two ? Math.min(190, far * 1.5) : far, near = cx + k.s * (cw / 2 + gap), left = k.s < 0 ? near - k.bw : near, top = Math.max(46, Math.min(cy - k.h / 2 + (k.few ? 20 : 0), H - k.h - 4)), mids = [], i;
-      if (k.few) each(k.L, k.s, function (j) { return [left, top + j * k.sy]; }, k.w, { cap: true });
+      var gap = k.few && !two ? Math.min(190, far * 1.5) : far, near = cx + k.s * (cw / 2 + gap), left = k.s < 0 ? near - k.bw : near, top = Math.max(46, Math.min(cy - k.h / 2, H - k.h - 4)), mids = [], i;
+      if (k.few) each(k.L, k.s, function (j) { return [left, top + j * k.sy]; }, k.w);
       else {
-        var at = function (j) { return [left + (j % k.c) * k.sx, top + Math.floor(j / k.c) * k.sy]; };
+        // a last row that isn't full keeps to the book's side, where its trail ends
+        var tail = k.L.length + (k.more ? 1 : 0), last = Math.ceil(tail / k.c) - 1, push = k.s < 0 ? k.c * (last + 1) - tail : 0;
+        var at = function (j) { return [left + (j % k.c + (Math.floor(j / k.c) === last ? push : 0)) * k.sx, top + Math.floor(j / k.c) * k.sy]; };
         each(k.L, k.s, at, k.w);
         if (k.more) { var m = at(k.L.length); p.more.push({ s: k.s, n: k.more, x: m[0], y: m[1], w: k.w }); }
         for (i = 0; i < k.r; i++) mids.push(top + i * k.sy + k.w * 0.8);
@@ -628,7 +630,7 @@
         'aria-label': bk.title + (bk.author ? ', ' + bk.author : ''), style: { left: it.x, top: it.y, width: it.w },
         onMouseEnter: phone ? null : function () { self.shPick(b.id, it.id); }, onFocus: phone ? null : function () { self.shPick(b.id, it.id); },
         onClick: self._linkGo(function (e) { if (phone && hot !== it.id) self.shPick(b.id, it.id); else self.xJump(it.id, e.currentTarget); }) },
-        self.cover(bk), it.cap ? h('span', { className: 'sh-cap' }, bk.title) : null);
+        self.cover(bk));
     };
     var more = function (m, key) {
       return h('button', { key: key, type: 'button', className: 'sh-more', style: { left: m.x, top: m.y, width: m.w, height: m.w * 1.6 }, onClick: function () { self.shOpen(b.id, m.s); } },
