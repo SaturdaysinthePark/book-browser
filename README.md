@@ -68,7 +68,7 @@ Netlify provide.
 - **Query flags:** `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
   Petals layout to the network switcher; `?net=v2` / `v3` / `v4` / `map` — the earlier network comparisons
   (Explorer, Atlas, Explorer+, classic constellation).
-- **About** — how the dataset works
+- **About** — one real opening of *Kafka on the Shore* with three books hopping out of it, how the site came to be, what counts
 
 Routing uses real paths, author-first: a book lives at `/<author>/<title>` (e.g.
 `/fyodor-dostoevsky/crime-and-punishment`) and an author's page at `/<author>`; plus

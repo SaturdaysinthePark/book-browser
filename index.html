@@ -147,52 +147,57 @@ html,body{transition:background-color .5s ease;}
 button{color:inherit;}
 </style>
 <style>
-/* About page — the "open book" that shows what a mention is (scoped .ob-*).
-   A real two-page opening of Kafka on the Shore where three other books are named;
-   each highlighted title is a live link (a "door") to that book's own page. The
-   procedural covers mirror app.js's triCover tri-band look — there are no image assets. */
-.ob{margin:24px 0 6px;}
-.ob-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);text-align:center;margin-bottom:18px;}
-.ob-stage{position:relative;}
-/* the open book: two facing pages sharing a gutter */
-.ob-book{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;max-width:544px;margin:0 auto;background:var(--card);border:1.5px solid var(--ink);border-radius:5px;box-shadow:0 4px 0 rgba(20,20,20,.9);overflow:hidden;}
-.ob-page{padding:20px 18px 24px;position:relative;}
-.ob-page.l{border-right:1px solid rgba(20,20,20,.16);background:linear-gradient(270deg,rgba(20,20,20,.06),transparent 26px);}
-.ob-page.r{background:linear-gradient(90deg,rgba(20,20,20,.06),transparent 26px);}
-.ob-run{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:7.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);margin-bottom:14px;}
-.ob-prose{font-family:'Instrument Serif',serif;font-size:17px;line-height:1.52;color:var(--ink);text-wrap:pretty;margin:0 0 7px;}
-.ob-prose:last-child{margin-bottom:0;}
-/* the highlight = a marker wash under the title; the title itself is a door */
-a.ob-mk{color:var(--ink);text-decoration:none;font-style:italic;background-image:linear-gradient(transparent 58%,rgba(156,61,34,.30) 0);background-repeat:no-repeat;background-size:100% 100%;padding:0 1.5px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:color .2s ease,background-image .2s ease;}
-a.ob-mk:hover{color:var(--accent);background-image:linear-gradient(rgba(156,61,34,.30),rgba(156,61,34,.30));}
-/* connector down from the pages to the doors they open */
-.ob-link{width:1.5px;height:26px;background:var(--ink);opacity:.85;margin:0 auto;}
-.ob-doors-lbl{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:3px 0 14px;}
-.ob-doors{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;}
-a.ob-door{display:flex;flex-direction:column;align-items:center;gap:7px;width:76px;text-decoration:none;color:var(--ink);}
-a.ob-door .ob-cv{width:100%;transition:transform .18s ease;}
-a.ob-door:hover .ob-cv{transform:translateY(-4px);}
-.ob-door-t{font-family:'Instrument Serif',serif;font-size:13px;line-height:1.14;text-align:center;}
-.ob-door-a{font-family:'IBM Plex Mono',monospace;font-size:7.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);text-align:center;}
-.ob-cap{max-width:440px;margin:22px auto 0;text-align:center;font-size:14.5px;line-height:1.6;color:var(--mut);text-wrap:pretty;}
-.ob-attr{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;color:var(--mut);margin-top:12px;}
-/* procedural tri-band cover (mirrors app.js triCover): band / cream blob / title / author / band */
-.ob-cv{display:flex;flex-direction:column;aspect-ratio:5/8;background:#f3e9cf;border-radius:1px 2px 2px 1px;box-shadow:0 .5px 1px rgba(50,35,15,.4),0 3px 7px rgba(50,35,15,.2);overflow:hidden;}
-.ob-cv-b{position:relative;background:var(--band,#e2652a);height:28%;flex:none;display:flex;align-items:center;justify-content:center;}
-.ob-cv-b::after{content:'';position:absolute;inset:0;background:url(/textures/ink.webp) 0 0/210px;opacity:.8;}
-.ob-cv-b.bot{height:28%;}
-.ob-cv-blob{width:52%;height:62%;background:#f3e9cf;border-radius:50%;box-shadow:-1px 1px 0 .3px #1b1916;}
-.ob-cv-m{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px 4px;overflow:hidden;text-align:center;}
-.ob-cv-t{font-family:Cabin,'Gill Sans',Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:7.5px;line-height:1.12;color:var(--ink);}
-.ob-cv-a{font-family:Cabin,'Gill Sans',Helvetica,Arial,sans-serif;font-size:6px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);}
-@media (max-width:560px){
-  .ob-book{grid-template-columns:1fr;max-width:100%;}
-  .ob-page.l{border-right:none;border-bottom:1px solid rgba(20,20,20,.16);background:none;}
-  .ob-page.r{background:none;}
+/* About page (app.js aboutPage): the open book first, then the owner's story, then the rules */
+.ab{max-width:1080px;margin:0 auto;padding:56px 28px 90px;font:18px/1.6 Cabin,'Gill Sans',Helvetica,Arial,sans-serif;color:var(--ink);}
+.ab h1,.ab h2{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em;margin:0;}
+.ab h1{font-size:clamp(46px,7vw,80px);line-height:1;}.ab h2{font-size:38px;line-height:1.08;}
+.ab p{margin:0;text-wrap:pretty;}.ab h2{text-wrap:balance;}
+.ab a{color:inherit;}
+.ab-top{text-align:center;max-width:700px;margin:0 auto;}.ab-top p{font-size:20px;margin-top:20px;}
+.ab-u{position:relative;display:inline-block;}.ab-u svg{position:absolute;left:-2%;top:88%;width:104%;height:17px;overflow:visible;fill:none;stroke:#a8432a;stroke-width:3.2;stroke-linecap:round;}
+.ab-u path{stroke-dasharray:1;animation:dwPen .9s .5s cubic-bezier(.5,0,.3,1) both;}
+/* the open book, and the books that hop out of it */
+.ab-ex{position:relative;max-width:900px;margin:52px auto 0;}
+.ab-book{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#fffdf6;border-radius:5px;box-shadow:0 1px 2px rgba(20,16,8,.3),0 16px 34px rgba(20,16,8,.18),0 7px 0 -2px #ece4d0,0 9px 0 -2px rgba(20,16,8,.28);}
+.ab-pg{padding:26px 38px 36px;font:23px/1.48 'Instrument Serif',serif;}
+.ab-pg:first-child{background:linear-gradient(270deg,rgba(20,16,8,.13),transparent 46px);}.ab-pg:last-child{background:linear-gradient(90deg,rgba(20,16,8,.13),transparent 46px);}
+.ab-pg .hd{font:14px/1 Cabin,sans-serif;color:var(--mut);margin-bottom:18px;}.ab-pg:last-child .hd{text-align:right;}
+.ab-pg p+p{margin-top:8px;}
+.ab .ab-mk{color:#fff;text-decoration:none;padding:.02em .24em .06em;border-radius:3px;box-shadow:0 1px 3px rgba(20,16,8,.35);-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+.ab-trail{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1;}.ab-trail circle{fill:#141414;}
+.ab-out{display:flex;justify-content:center;gap:54px;margin-top:84px;}
+.ab-out a{position:relative;z-index:2;width:132px;text-decoration:none;text-align:center;}
+.ab .cv-host{display:block;transition:transform .25s var(--ease-out);}
+.ab-note{text-align:center;margin-top:26px !important;}
+.ab section{margin-top:96px;}
+.ab-story{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:start;max-width:900px;margin-left:auto;margin-right:auto;}
+.ab-story>a{display:block;rotate:-3deg;margin-top:8px;}
+.ab-story h2{margin-bottom:18px;}.ab-story p+p{margin-top:16px;}
+.ab-rule{max-width:900px;margin-left:auto;margin-right:auto;}.ab-rule>p{margin-top:14px;font-size:20px;max-width:680px;}
+.ab-two{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:30px;}
+.ab-two h3{font:600 18px Cabin,sans-serif;margin:0 0 6px;}
+.ab-two ul{list-style:none;margin:0;padding:0;}.ab-two li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(20,20,20,.16);}
+.ab-two svg{flex:none;width:24px;height:24px;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;}
+.ab-nums{display:grid;grid-template-columns:repeat(3,1fr);border:solid var(--ink);border-width:1.5px 0;max-width:900px;margin-left:auto;margin-right:auto;}
+.ab-nums a{padding:26px 20px 24px;text-align:center;text-decoration:none;}.ab-nums a+a{border-left:1px solid rgba(20,20,20,.16);}
+.ab-nums b{display:block;font:400 58px/1 'Instrument Serif',serif;margin-bottom:6px;}
+.ab-qs{max-width:900px;margin-left:auto;margin-right:auto;}.ab-qs>div{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px;margin-top:22px;}
+.ab-qs h3{font:600 18px Cabin,sans-serif;margin:0 0 4px;}
+.ab-go{text-align:center;}.ab-go div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0 20px;}
+.ab-go button,.ab-go div a{display:inline-flex;align-items:center;gap:9px;height:52px;box-sizing:border-box;padding:0 24px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);font:17px Cabin,sans-serif;text-decoration:none;cursor:pointer;}
+.ab-go button:first-child{background:var(--ink);color:var(--paper);--cut:var(--ink);}.ab-go .ic{width:25px;height:25px;}
+@media (hover:hover){.ab-out a:hover .cv-host,.ab-story>a:hover .cv-host{transform:translateY(-6px);}.ab-nums a:hover{background:var(--card);}.ab-go button:hover,.ab-go div a:hover{background:var(--ink);color:var(--paper);--cut:var(--ink);}}
+@media (max-width:759px){
+  .ab{padding:34px 20px 70px;font-size:17px;}.ab h2{font-size:32px;}.ab-top p{font-size:18px;margin-top:16px;}
+  .ab-ex{margin-top:36px;}.ab-book{grid-template-columns:1fr;}.ab-pg{padding:20px 22px 24px;font-size:20.5px;}.ab-pg:first-child{background:none;border-bottom:1px solid rgba(20,16,8,.16);}.ab-pg:last-child{background:none;}.ab-pg:last-child .hd{display:none;}
+  .ab-out{gap:16px;margin-top:66px;}.ab-out a{flex:1;width:auto;max-width:112px;}
+  .ab section{margin-top:70px;}
+  .ab-story{display:block;}.ab-story>a{float:right;width:104px;margin:2px 0 12px 20px;}
+  .ab-two,.ab-qs>div{grid-template-columns:1fr;gap:26px;}
+  .ab-nums a{padding:18px 6px;font-size:15px;line-height:1.3;}.ab-nums b{font-size:38px;}
+  .ab-go button,.ab-go div a{flex:1 1 100%;justify-content:center;}
 }
-@media (prefers-reduced-motion:reduce){
-  a.ob-mk,a.ob-door .ob-cv{transition:none;}
-}
+@media (prefers-reduced-motion:reduce){.ab-u path{animation:none;}.ab .cv-host{transition:none;}}
 </style>
 <style>
 /* ---------- The default home: a wall of books around the words — engine in wall.js ----------
@@ -1839,70 +1844,7 @@ html,body{height:100%;}
   </sc-if>
 
   <sc-if value="{{ pgAbout }}" hint-placeholder-val="{{ false }}">
-    <div data-screen-label="About" style="max-width:660px;margin:0 auto;{{ pagePad }}">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);">About</div>
-      <h1 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,6vw,46px);margin:10px 0 18px;">Books talk about books.</h1>
-      <p style="font-size:16px;line-height:1.7;text-wrap:pretty;">A character picks a paperback off a shelf. A narrator quotes a novel they loved at fifteen. A biography lists what its subject read on a long voyage. BookJumpr collects those moments — <strong>explicit mentions of one book inside another</strong> — and turns them into a network you can wander.</p>
-      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:34px 0 10px;">How this site came to be</h2>
-      <p style="font-size:16px;line-height:1.7;text-wrap:pretty;">I was reading <em>Kafka on the Shore</em> when I started noticing how the characters would mention other books, either as a reference point in their conversation, or that they read it, or alluding to it explicitly. Those titles began to leak into my own list.</p>
-      <p style="font-size:16px;line-height:1.7;text-wrap:pretty;">Then another thought came to mind: would I understand and connect with this character or book better if I had read this book he mentioned beforehand? Although it isn't <em>necessary</em> but it made me think that the author made a deliberate choice to have the character reference the specific book.</p>
-      <p style="font-size:16px;line-height:1.7;text-wrap:pretty;">BookJumpr grew out of these thoughts. Since then I&rsquo;ve kept a record of books mentioned in the main text of other books, across fiction and non-fiction. For this site, I also extract these mentions to populate the data set and graph.</p>
-
-      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin:44px 0 10px;">What counts as a mention</h2>
-      <p style="font-size:16px;line-height:1.7;text-wrap:pretty;">A book has to be named on the page: read, quoted, discussed, or dropped into conversation. Footnotes, bibliographies, and back-of-book references don&rsquo;t count. Neither do allusions a critic might spot — if the text doesn&rsquo;t say the title, it&rsquo;s not in.</p>
-
-      <!-- The open book: one real two-page opening of Kafka on the Shore. Three other
-           books are named across the spread; each highlighted title links to its own page. -->
-      <figure class="ob">
-        <div class="ob-eyebrow">What a mention looks like</div>
-        <div class="ob-stage">
-          <div class="ob-book">
-            <div class="ob-page l">
-              <div class="ob-run"><span>Kafka on the Shore</span><span>page ###</span></div>
-              <p class="ob-prose">Finally I decide on a multivolume set, with beautiful covers, of the Burton translation of <a class="ob-mk" href="/anonymous/a-thousand-and-one-nights">The Arabian Nights</a>, pick out one volume, and take it back to the reading room. I&rsquo;ve been meaning to read this book.</p>
-            </div>
-            <div class="ob-page r">
-              <div class="ob-run"><span>###</span><span>Kafka on the Shore</span></div>
-              <p class="ob-prose">&ldquo;Which of his novels have you read since you came here?&rdquo;</p>
-              <p class="ob-prose">&ldquo;I finished <a class="ob-mk" href="/natsume-soseki/the-miner">The Miner</a>, and now I&rsquo;m on <a class="ob-mk" href="/natsume-soseki/poppies">Poppies</a>.&rdquo;</p>
-              <p class="ob-prose">&ldquo;<em>The Miner</em>, huh?&rdquo; Oshima says.</p>
-            </div>
-          </div>
-        </div>
-        <div class="ob-link"></div>
-        <div class="ob-doors-lbl">Named on these pages ↓</div>
-        <div class="ob-doors">
-          <a class="ob-door" href="/anonymous/a-thousand-and-one-nights">
-            <span class="ob-cv" style="--band:#e2652a;">
-              <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
-              <span class="ob-cv-m"><span class="ob-cv-t">A Thousand and One Nights</span><span class="ob-cv-a">Anonymous</span></span>
-              <span class="ob-cv-b bot"></span>
-            </span>
-            <span class="ob-door-t">A Thousand and One Nights</span>
-            <span class="ob-door-a">Anonymous</span>
-          </a>
-          <a class="ob-door" href="/natsume-soseki/the-miner">
-            <span class="ob-cv" style="--band:#e2652a;">
-              <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
-              <span class="ob-cv-m"><span class="ob-cv-t">The Miner</span><span class="ob-cv-a">Natsume S&#333;seki</span></span>
-              <span class="ob-cv-b bot"></span>
-            </span>
-            <span class="ob-door-t">The Miner</span>
-            <span class="ob-door-a">Natsume S&#333;seki</span>
-          </a>
-          <a class="ob-door" href="/natsume-soseki/poppies">
-            <span class="ob-cv" style="--band:#e2652a;">
-              <span class="ob-cv-b"><span class="ob-cv-blob"></span></span>
-              <span class="ob-cv-m"><span class="ob-cv-t">Poppies</span><span class="ob-cv-a">Natsume S&#333;seki</span></span>
-              <span class="ob-cv-b bot"></span>
-            </span>
-            <span class="ob-door-t">Poppies</span>
-            <span class="ob-door-a">Natsume S&#333;seki</span>
-          </a>
-        </div>
-      {{ aboutFaq }}
-      <p style="font-size:16px;line-height:1.7;margin-top:44px;">Looking for a particular writer? <a href="/authors" onClick="{{ goAuthors }}" style="color:var(--accent);">Browse every author A&ndash;Z</a>. Or see <a href="/new" onClick="{{ goNew }}" style="color:var(--accent);">what&rsquo;s new</a>.</p>
-    </div>
+    <div data-screen-label="About" class="ab">{{ aboutPage }}</div>
   </sc-if>
 
   <sc-if value="{{ showFooter }}" hint-placeholder-val="{{ false }}">
@@ -1929,6 +1871,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=3"></script>
-<script src="/app.js?v=32"></script>
+<script src="/app.js?v=33"></script>
 </body>
 </html>

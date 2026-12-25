@@ -1348,6 +1348,79 @@
   // side (another three on each press). The torn edge is one hand-seeded line, drawn down the page or, on phones, across it.
   P.TEAR_V = '36 0L41 5L34 13L34 19L25 30L26 35L37 42L39 49L41 61L44 66L44 73L37 81L50 89L55 97L60 106L60 113L47 118L48 124L42 136L42 148L48 153L58 164L51 174L51 186L54 194L51 206L48 215L49 225L53 231L53 241L53 247L50 254L55 263L61 268L67 279L64 289L74 300L69 305L74 313L60 320L64 326L61 331L66 343L70 350L63 362L63 371L69 378L57 385L62 395L68 405L58 415L55 424L52 433L57 442L55 449L53 458L51 467L51 477L45 488L55 500L51 507L55 517L49 523L38 530L43 541L40 550L33 557L41 564L53 569L56 576L60 586L55 591L48 597L54 607L56 616L64 626L69 635L68 645L66 655L62 665L44 676L41 683L40 688L39 695L25 706L28 718L20 729L16 736L16 745L24 755L28 764L31 776L32 783L37 792L38 797L35 804L31 816L38 822L33 831L35 840L33 850L37 857L36 869L48 877L38 888L45 900';
   P.TEAR_H = '0 27L12 24L20 25L26 26L37 17L49 22L61 14L71 13L76 19L82 18L87 21L93 28L98 30L104 27L113 24L120 20L127 26L133 17L142 28L153 28L164 37L176 21L186 23L195 31L204 32L212 35L221 31L228 31L240 32L245 30L250 33L262 37L274 33L279 26L286 31L294 30L306 30L317 29L327 34L338 30L348 18L359 26L364 18L371 19L376 22L388 24L398 32L409 30L417 30L427 33L439 38L448 36L456 40L466 40L471 40L483 40L493 40L500 40L508 34L518 32L528 34L540 33L548 37L559 34L571 40L582 40L592 40L600 40L612 40L617 36L622 36L631 22L639 30L650 31L660 28L667 17L675 14L685 10L696 9L701 14L713 28L719 38L728 35L735 28L741 27L749 33L757 33L766 37L772 35L777 37L784 30L789 26L798 39L800 24';
+  // ---------- about ----------
+  // One real opening of Kafka on the Shore first (three books hop out of it), then how the site came to be in its
+  // owner's words, what counts, the size of it, and somewhere to go. The questions and the "what counts" sentence are
+  // also emitted as FAQPage structured data by aboutFaq in netlify/seo/render.js: keep the two in step.
+  P.aboutPage = function () {
+    var self = this, books = this.books, n = function (x) { return x.toLocaleString('en-US'); }, near = function (x) { return n(Math.round(x / 100) * 100); };
+    var A = books['anonymous/a-thousand-and-one-nights'], B = books['natsume-soseki/the-miner'], C = books['natsume-soseki/poppies'], K = books['haruki-murakami/kafka-on-the-shore'], OUT = [A, B, C].filter(Boolean);
+    var mark = function (b, t) { return b ? h('a', { className: 'ab-mk', href: '/' + b.id, style: { background: self.coverColor(self.genreOf(b)) } }, t) : h('em', null, t); };
+    var tick = function (yes) { return h('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true', stroke: yes ? '#2e7d55' : '#a8432a' }, h('path', { d: yes ? 'M4 13.500 Q7.500 16 9.500 20 Q13 10 21 4.500' : 'M5 5.500 Q12 11 19.500 19 M19 5 Q12 11.500 5 19.500' })); };
+    var list = function (yes, L) { return h('ul', null, L.map(function (t) { return h('li', { key: t }, tick(yes), t); })); };
+    var luck = function () { var L = Object.keys(books).filter(function (k) { return self._homeOk(k) && books[k].in.length + books[k].out.length >= 8; }); self.goBook(L[Math.floor(Math.random() * L.length)]); };
+    return h(React.Fragment, null,
+      h('header', { className: 'ab-top' },
+        h('h1', null, 'Books talk about ', h('span', { className: 'ab-u' }, 'books.', h('svg', { viewBox: '0 0 200 17', preserveAspectRatio: 'none', 'aria-hidden': 'true' }, h('path', { pathLength: 1, d: 'M3 8 C52 3 121 2 197 6 C150 7 98 10 60 14' })))),
+        h('p', null, 'A character picks a paperback off a shelf. A narrator quotes a novel they loved at fifteen. A biography lists what its subject read on a long voyage. BookJumpr collects those moments, ', h('strong', null, 'explicit mentions of one book inside another'), ', and turns them into a network you can wander.')),
+      h('figure', { className: 'ab-ex', ref: this._abRef || (this._abRef = function (el) { self._aboutTrails(el); }) },
+        h('div', { className: 'ab-book' },
+          h('div', { className: 'ab-pg' }, h('div', { className: 'hd' }, 'Kafka on the Shore'),
+            h('p', null, 'Finally I decide on a multivolume set, with beautiful covers, of the Burton translation of ', mark(A, 'The Arabian Nights'), ', pick out one volume, and take it back to the reading room. I’ve been meaning to read this book.')),
+          h('div', { className: 'ab-pg' }, h('div', { className: 'hd' }, 'Haruki Murakami'),
+            h('p', null, '“Which of his novels have you read since you came here?”'),
+            h('p', null, '“I finished ', mark(B, 'The Miner'), ', and now I’m on ', mark(C, 'Poppies'), '.”'),
+            h('p', null, '“', h('em', null, 'The Miner'), ', huh?” Oshima says.'))),
+        h('svg', { className: 'ab-trail', 'aria-hidden': 'true' }),
+        h('div', { className: 'ab-out' }, OUT.map(function (b) { return h('a', { key: b.id, className: 'ab-door', href: '/' + b.id, 'data-id': b.id, 'aria-label': b.title + ', ' + b.author }, self.cover(b)); })),
+        h('figcaption', null, h('p', { className: 'ab-note' }, 'Three books named on two pages. Each one is a door to its own.'))),
+      h('section', { className: 'ab-story' },
+        K ? h('a', { href: '/' + K.id, 'aria-label': K.title + ', ' + K.author }, this.cover(K)) : null,
+        h('div', null, h('h2', null, 'How this site came to be'),
+          h('p', null, 'I was reading ', h('em', null, 'Kafka on the Shore'), ' when I started noticing how the characters would mention other books, either as a reference point in their conversation, or that they read it, or alluding to it explicitly. Those titles began to leak into my own list.'),
+          h('p', null, 'Then another thought came to mind: would I understand and connect with this character or book better if I had read this book he mentioned beforehand? Although it isn’t ', h('em', null, 'necessary'), ' but it made me think that the author made a deliberate choice to have the character reference the specific book.'),
+          h('p', null, 'BookJumpr grew out of these thoughts. Since then I’ve kept a record of books mentioned in the main text of other books, across fiction and non-fiction. For this site, I also extract these mentions to populate the data set and graph.'))),
+      h('section', { className: 'ab-rule' }, h('h2', null, 'What counts as a mention?'),
+        h('p', null, 'A book has to be named on the page: read, quoted, discussed or dropped into conversation. Allusions and footnotes don’t count.'),
+        h('div', { className: 'ab-two' },
+          h('div', null, h('h3', null, 'It’s in'), list(true, ['A character is reading it', 'Someone quotes from it', 'People argue about it', 'It’s dropped into conversation'])),
+          h('div', null, h('h3', null, 'It’s not'), list(false, ['Footnotes', 'Bibliographies', 'References at the back of the book', 'Allusions that never say the title'])))),
+      h('section', { className: 'ab-nums' },
+        h('a', { href: '/authors' }, h('b', null, n(Object.keys(books).length)), 'books so far'),
+        h('a', { href: '/stats' }, h('b', null, n(this.totalLinks)), 'mentions between them'),
+        h('a', { href: '/network' }, h('b', null, 'About 5'), 'jumps apart, on average')),
+      h('section', { className: 'ab-qs' }, h('h2', null, 'Questions'), h('div', null,
+        h('div', null, h('h3', null, 'What is BookJumpr?'), h('p', null, 'BookJumpr is a knowledge graph of books mentioned in other books. It covers about ' + near(this.all.length) + ' books and ' + near(this.totalLinks) + ' mentions, each with the line where it happens.')),
+        h('div', null, h('h3', null, 'How do I use it?'), h('p', null, 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.')))),
+      h('section', { className: 'ab-go' }, h('h2', null, 'Pick a door'),
+        h('div', null, h('button', { onClick: luck }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' })), 'Surprise me'), h('a', { href: '/network' }, 'See the network'), h('a', { href: '/' }, 'Wander the wall')),
+        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')));
+  };
+  // Dotted trails from the open book to each cover, and, the first time they're seen, the covers hopping out along them.
+  P._aboutTrails = function (el) {
+    if (this._abRO) { this._abRO.disconnect(); this._abRO = null; } if (this._abIO) { this._abIO.disconnect(); this._abIO = null; }
+    if (!el || !el.getBoundingClientRect) return;
+    var svg = el.querySelector('.ab-trail'), book = el.querySelector('.ab-book'), still = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches, plan = function () {
+      var R = el.getBoundingClientRect(), foot = book.getBoundingClientRect().bottom - R.top + 8;
+      return [].map.call(el.querySelectorAll('.ab-door'), function (d) {
+        var c = d.getBoundingClientRect(), x = c.left - R.left + c.width / 2;
+        return { d: d, x0: x + (R.width / 2 - x) * 0.45, y0: foot, x1: c.left - R.left + c.width / 2, y1: c.top - R.top - 9, h: c.height };
+      });
+    }, at = function (p, u) { var a = 1 - u, my = (p.y0 + p.y1) / 2; return [a * a * a * p.x0 + 3 * a * a * u * p.x0 + 3 * a * u * u * p.x1 + u * u * u * p.x1, a * a * a * p.y0 + 3 * a * a * u * my + 3 * a * u * u * my + u * u * u * p.y1]; };
+    var draw = function () { var s = ''; plan().forEach(function (p, i) { var N = Math.max(4, Math.round(Math.hypot(p.x1 - p.x0, p.y1 - p.y0) / 12)); for (var k = 0; k <= N; k++) { var q = at(p, k / N); s += '<circle data-i="' + i + '" data-u="' + (k / N).toFixed(3) + '" r="2.6" cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '"/>'; } }); svg.innerHTML = s; };
+    draw(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (el.isConnected) draw(); });
+    if (window.ResizeObserver) { this._abRO = new ResizeObserver(draw); this._abRO.observe(el); }
+    if (still || !window.IntersectionObserver || !el.animate) return;
+    var io = this._abIO = new IntersectionObserver(function (E) {
+      if (!E.some(function (e) { return e.isIntersecting; })) return; io.disconnect(); draw();
+      plan().forEach(function (p, i) {
+        var F = [], wait = 350 + i * 420; for (var k = 0; k <= 12; k++) { var u = k / 12, q = at(p, u), hump = Math.sin(Math.PI * u); F.push({ transform: 'translate(' + (q[0] - p.x1).toFixed(1) + 'px,' + (q[1] - p.y1 - p.h * 0.5 * (1 - u) - hump * 22).toFixed(1) + 'px) rotate(' + (-7 * hump).toFixed(1) + 'deg) scale(' + (0.35 + 0.65 * u).toFixed(3) + ')', opacity: Math.min(1, u * 5) }); }
+        p.d.animate(F, { duration: 820, delay: wait, easing: 'cubic-bezier(.35,.1,.25,1)', fill: 'backwards' });
+        [].forEach.call(svg.querySelectorAll('[data-i="' + i + '"]'), function (c) { c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120, delay: wait + 720 * c.getAttribute('data-u'), fill: 'backwards' }); });
+      });
+    }, { threshold: 0.2 });
+    io.observe(el.querySelector('.ab-out'));
+  };
   P.missingPage = function () {
     var self = this, books = this.books, n = this.state.missN || 0;
     if (!this._missIds) {   // the 45 best-known wall books, in a new order each visit
@@ -2177,24 +2250,7 @@
     // Mobile: drop the trailing call-to-action sentence from the intro paragraph.
     // Desktop value keeps the leading space (static text ends at "name-drops one.").
     vals.introTail = m ? '' : ' Pick a book, browse its shelf, and jump.';
-    // About page: a short FAQ. Same questions and answers as aboutFaq in netlify/seo/render.js (which also
-    // emits them as FAQPage structured data, so the two must match); counts are rounded to the nearest hundred.
-    vals.aboutFaq = null;
-    if (page === 'about' && all.length) {
-      var about = function (n) { return 'about ' + (Math.round(n / 100) * 100).toLocaleString('en-US'); };
-      var faq = [
-        ['What is BookJumpr?', 'BookJumpr is a knowledge graph of books mentioned in other books. It covers ' + about(all.length) + ' books and ' + (Math.round(this.totalLinks / 100) * 100).toLocaleString('en-US') + ' mentions, each with the line where it happens.'],
-        ['What counts as a mention?', 'A book has to be named on the page: read, quoted, discussed or dropped into conversation. Allusions and footnotes don\u2019t count.'],
-        ['How do I use it?', 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.']
-      ];
-      vals.aboutFaq = h('section', { style: { marginTop: '44px' } },
-        h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '26px', margin: '0 0 10px' } }, 'Questions'),
-        faq.map(function (f) {
-          return h('div', { key: f[0], style: { margin: '0 0 16px' } },
-            h('h3', { style: { fontSize: '16px', fontWeight: 700, margin: '0 0 4px' } }, f[0]),
-            h('p', { style: { fontSize: '16px', lineHeight: 1.7, margin: 0, textWrap: 'pretty' } }, f[1]));
-        }));
-    }
+    vals.aboutPage = page === 'about' && all.length ? this.aboutPage() : null;
     // Mobile: 44px tap targets for the icon buttons (icons inside keep their size).
     var iconBtn = function (size, op) {
       return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };

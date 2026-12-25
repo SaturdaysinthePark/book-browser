@@ -170,7 +170,6 @@ Covers are redrawn to stay close to 1930s–50s Penguin paperbacks (`P.coverHTML
 ## Next steps (not done)
 
 - Colour or cluster the network by community (`analysis/communities.json`). Consider WebGL points if real phones still struggle.
-- Bring the About page's CSS mini-covers onto `P.coverHTML`.
 - On B, a long press on touch could show the neighbour arcs that desktop gets on hover.
 
 ## Page not found (Dec 2026)
