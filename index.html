@@ -113,8 +113,6 @@ input:focus-visible{outline:none;box-shadow:0 4px 0 rgba(20,20,20,.9),0 0 0 4px 
 /* going to and from the green home page, the ground fades over instead of snapping */
 html,body{transition:background-color .5s ease;}
 @media (prefers-reduced-motion:reduce){html,body{transition:none;}}
-[data-look=green-bar] .bj-hdr{background:#476055 !important;border-bottom-color:#33493f !important;color:#fbf4e2;--ink:#fbf4e2;--mut:rgba(251,244,226,.8);--accent:#ffc79a;--cut:#476055;}
-[data-look=green-bar] .bj-hdr :is(input,.sg-pop){--ink:#141414;--mut:rgba(20,20,20,.6);color:#141414;}
 ::view-transition-old(root){animation:vtOut .16s var(--ease-out) both;}
 ::view-transition-new(root){animation:vtIn .34s var(--ease-out) both;}
 ::view-transition-group(bj-cover){animation-duration:.46s;animation-timing-function:var(--ease-out);z-index:50;}
@@ -1930,6 +1928,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=2"></script>
-<script src="/app.js?v=31"></script>
+<script src="/app.js?v=32"></script>
 </body>
 </html>

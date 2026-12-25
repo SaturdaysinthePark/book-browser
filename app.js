@@ -1927,14 +1927,14 @@
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
     var wq = null;
     try { wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
-    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn paper: light chalkboard, or
-    // ?paper=pale-blue | chalkboard | duck-egg | slate-blue.
+    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn graph paper, cream like every other page, or
+    // ?paper=light-chalkboard | pale-blue | chalkboard | duck-egg | slate-blue.
     // The older homes (home.js): ?home=b the infinite canvas (also what ?wall=dark|colour show), ?home=a the endless
     // shelf, ?home=c the shelf rows, ?home=classic the static wall.
     if (v == null || v === '') v = (wq || !window.BJDoorWall) ? 'b' : 'd';
     this._hv = v === 'd' && window.BJDoorWall ? 'd' : (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
     try { var pq = (new URLSearchParams(location.search).get('paper') || '').toLowerCase().replace(/[^a-z]/g, ''); } catch (e) {}
-    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue', cream: 'cream' }[pq] || (/look=cream(&|$)/i.test(location.search) ? 'cream' : 'light-chalkboard');
+    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue', lightchalkboard: 'light-chalkboard', green: 'light-chalkboard' }[pq] || 'cream';
     return this._hv;
   };
   // A deep, varied pool for the walls: the same curated selection the classic wall uses
@@ -2074,9 +2074,7 @@
     var accent = Pr.accent != null ? Pr.accent : '#9c3d22';
     if (typeof document !== 'undefined') {
       var r = document.documentElement.style;
-      // ?look=green-bar | pale-green | oat | cream: ways to bring the green home page and the cream pages closer together
-      if (this._look === undefined) { var lk = String(this._q('look') || '').toLowerCase().replace(/[^a-z]/g, ''); this._look = { greenbar: 'green-bar', palegreen: 'pale-green', oat: 'oat', cream: 'cream' }[lk] || ''; if (this._look) document.documentElement.setAttribute('data-look', this._look); }
-      var paper = !warm ? '#ffffff' : this._look === 'pale-green' ? '#e6ede4' : this._look === 'oat' ? '#ebe2d0' : '#f7f5f0';
+      var paper = warm ? '#f7f5f0' : '#ffffff';
       r.setProperty('--paper', paper);
       r.setProperty('--card', warm ? '#fdfcfa' : '#ffffff');
       r.setProperty('--accent', accent);
@@ -2095,12 +2093,12 @@
     // floating address bar. Every other page keeps the paper background.
     var hv = page === 'home' ? this._homeVariant() : null;
     if (typeof document !== 'undefined') {
-      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72', cream: '#f3f0e8' }[this._paper]
+      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72', cream: '#f7f5f0' }[this._paper]
         : hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
       document.documentElement.style.background = homeBg;
       if (document.body) document.body.style.background = homeBg;
       var tcMeta = document.querySelector('meta[name="theme-color"]');
-      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : this._look === 'green-bar' ? '#476055' : paper);
+      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : paper);
     }
 
     var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };

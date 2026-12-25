@@ -200,9 +200,11 @@ console.log('\nHome wall');
   const M = w.BookJumprData.MENTIONS, notes = new Map(w.BookJumprNotes.NOTES), flat = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const bad = w.BJDoorWall.JUMPS.filter(([a, b, line, title]) => { const i = M.findIndex((m) => m[0] === a && m[1] === b); return i < 0 || !line.includes(title) || !flat(notes.get(i) || '').includes(flat(line)); });
   ok(bad.length === 0, `${w.BJDoorWall.JUMPS.length} home jumps match the database${bad.length ? ': not ' + bad.map((j) => j[0] + ' > ' + j[1]).join(', ') : ''}`);
-  const papers = await Promise.all([['/', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'light-chalkboard']].map(async ([u, want]) => {
+  const papers = await Promise.all([['/', 'cream'], ['/?paper=light-chalkboard', 'light-chalkboard'], ['/?paper=pale-blue', 'pale-blue'], ['/?paper=chalkboard', 'chalkboard'], ['/?paper=duck-egg', 'duck-egg'], ['/?paper=slate-blue', 'slate-blue'], ['/?paper=nonsense', 'cream']].map(async ([u, want]) => {
     const p = await open(u), cls = await p.locator('.hx-d').getAttribute('class'); await p.close(); return cls.includes('paper-' + want + ' ') || cls.endsWith('paper-' + want) ? '' : `${u}: ${cls}`;
   }));
+  const hp = await open('/'), ground = () => hp.evaluate(() => getComputedStyle(document.body).backgroundColor), g0 = await ground(); await hp.locator('[aria-label="Stats"]:visible').first().click(); await hp.waitForTimeout(900);
+  ok(g0 === (await ground()) && path(hp) === '/stats', `the home page and the other pages share one background, ${g0}`); await hp.close();
   ok(!papers.some(Boolean), `?paper= picks the paper ${papers.filter(Boolean).join(' ')}`);
   const page = await open('/'); await page.waitForTimeout(6500); await mark(page);
   const titles = await page.evaluate(() => [...document.querySelectorAll('.dw-bk')].filter((e) => e.style.visibility !== 'hidden').map((e) => ({ id: e.getAttribute('href'), t: [...e.querySelectorAll('.cv-t')].some((t) => t.offsetHeight > 0) })));

@@ -52,7 +52,7 @@ Netlify provide.
 ## Screens
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
-  (`?paper=pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is light chalkboard · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
+  (`?paper=light-chalkboard`, `pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is cream, like every other page · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
   `?wall=dark` for the charcoal wall, `?wall=colour` for every cover in colour). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /
@@ -65,7 +65,7 @@ Netlify provide.
   (x = books it mentions, y = books that mention it). Choosing a book draws its mentions out (rust) and in (blue) with
   arrows; "Path to another" finds the chain between two books. `?view=rings|map|wheel|time|influence` opens on a view, and
   `?view=whole` on the whole network, which isn't in the menu. Browsers without WebGL2 get the older star map.
-- **Query flags:** `?look=green-bar | pale-green | oat | cream` — page backgrounds being compared (stays on while you browse); `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
+- **Query flags:** `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
   Petals layout to the network switcher; `?net=v2` / `v3` / `v4` / `map` — the earlier network comparisons
   (Explorer, Atlas, Explorer+, classic constellation).
 - **About** — how the dataset works
