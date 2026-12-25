@@ -1,6 +1,7 @@
 #!/usr/bin/env -S node --experimental-sqlite --no-warnings
 // BookJumpr CLI — the single entrypoint for the data pipeline.
 // Run via the npm scripts (which add --experimental-sqlite), e.g. `npm run bj -- <cmd>`.
+import fsOld from 'node:fs';
 import { open, counts, DB_PATH } from './db.mjs';
 import { slug } from './slug.mjs';
 import { seed } from './seed.mjs';
@@ -265,6 +266,11 @@ async function run(cmd, args) {
       if (!args.from || !args.into) throw new Error('usage: merge-book --from "Duplicate Title" --into "Canonical Title" [--author A]');
       withDb((db) => {
         const r = mergeBook(db, args.from, args.into, { author: args.author });
+        // the old address keeps working: build-seo turns this list into redirects
+        const was = new URL('./old-paths.json', import.meta.url), paths = JSON.parse(fsOld.readFileSync(was, 'utf8'));
+        for (const k in paths) if (paths[k] === r.from) paths[k] = r.into;
+        paths[r.from] = r.into; delete paths[r.into];
+        fsOld.writeFileSync(was, JSON.stringify(Object.fromEntries(Object.entries(paths).sort()), null, 1) + '\n');
         console.log(`✓ merged ${r.from} → ${r.into}: ${r.moved} mention(s) re-pointed, ${r.dropped} duplicate(s) dropped${r.droppedMeta ? ' (discarded its synopsis)' : ''}`);
       });
       return;

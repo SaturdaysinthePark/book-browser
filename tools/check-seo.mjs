@@ -4,6 +4,7 @@
 //   node tools/check-seo.mjs                                   (default http://localhost:8917 — run `npm run serve` first)
 //   node tools/check-seo.mjs https://deploy-preview-8--<site>.netlify.app
 // Exits non-zero if any check fails.
+import fs from 'node:fs';
 const BASE = (process.argv[2] || 'http://localhost:8917').replace(/\/+$/, '');
 const SITE = 'https://bookjumpr.com';
 let failed = 0;
@@ -130,6 +131,12 @@ console.log('\nThin pages (netlify/seo/quality.js)');
 }
 
 console.log('\nMissing pages and old links');
+{
+  // every record that was folded into another forwards to the book it is now
+  const old = Object.entries(JSON.parse(fs.readFileSync('tools/old-paths.json', 'utf8'))), bad = [];
+  await Promise.all([0, 1, 2, 3].map(async (n) => { for (let i = n; i < old.length; i += 4) { const r = await fetch(BASE + '/' + old[i][0], { redirect: 'manual' }); if (r.status !== 301 || !(r.headers.get('location') || '').endsWith('/' + old[i][1])) bad.push(`${old[i][0]} ${r.status}`); } }));
+  ok(old.length > 100 && !bad.length, `${old.length} merged books forward to the right page ${bad.slice(0, 5).join(', ')}`);
+}
 for (const path of ['/nobody/nothing-at-all', '/nobody-at-all']) {
   const { status, html } = await get(path);
   ok(status === 404 && /noindex/.test(robots(html) || ''), `${path}: 404 + noindex (got ${status})`);
