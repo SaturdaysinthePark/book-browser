@@ -132,7 +132,7 @@
     var o = this.o, st = this.stage, vw = this.root.clientWidth || innerWidth, vh = this.root.clientHeight || innerHeight;
     st.innerHTML = '';
     this.vw = vw; this.vh = vh; this.narrow = vw < 640;
-    var cw = this.cw = Math.round(this.narrow ? Math.max(72, Math.min(100, vw * 0.205)) : Math.max(88, Math.min(128, vw * 0.0744)));
+    var cw = this.cw = Math.round(this.narrow ? Math.max(60, Math.min(88, vw * 0.162)) : Math.max(88, Math.min(128, vw * 0.0744)));
     this.ch = cw * 1.6; this.gap = Math.round(cw * 0.14); this.stepX = cw + this.gap; this.stepY = this.ch + this.gap;
     var nc = Math.ceil(vw / this.stepX) + 2; nc += nc % 2;                      // even, so the stagger meets itself where the wall wraps
     var nr = Math.ceil(vh / this.stepY) + 2;
@@ -159,6 +159,22 @@
     this.fly = el('dw-fly', st); this.flyShade = el('dw-shade', this.fly); this.flyIn = el('dw-in', this.fly);
     this.lit = []; this.hops = []; this.flight = this.plan = this.src = null; this.found = [];
     this._measure(); this.rx = this.RX; this.ry = this.RY;
+    if (this.narrow) this._seat();
+  };
+  // Phones: start the wall at the height that fits the most whole books around the words.
+  W._seat = function () {
+    var best = -1, at = 0, k, s;
+    for (k = 0; k < 24; k++) {
+      s = k / 24 * this.stepY; var n = 0;
+      for (var i = 0; i < this.cells.length; i++) { var q = this.cells[i], y = mod(q.by + s, this.LY) - this.stepY * 0.6; if (this._clearOf(q.bx, y, 4)) n += Math.max(0, Math.min(this.vh, y + this.ch / 2) - Math.max(0, y - this.ch / 2)) / this.ch; }
+      if (n > best + 0.01) { best = n; at = s; }
+    }
+    this.sy = at;
+  };
+  // Does a whole cover here keep off the words and the search box?
+  W._clearOf = function (x, y, m) {
+    var w = this.cw / 2 + m, h = this.ch / 2 + m;
+    return !this.words.some(function (b) { return x + w > b.l && x - w < b.r && y + h > b.t && y - h < b.b; });
   };
   W._doodles = function (box) {
     var q = rng(77), cols = this.narrow ? 4 : 8, rows = 6, W1 = this.vw + 140, H1 = this.vh + 100, cells = [], bag = [], i;
@@ -173,9 +189,10 @@
     });
   };
   W._measure = function () {
-    var R = this.root.getBoundingClientRect(), p = this.panel.getBoundingClientRect(), n = this.narrow, box = function (e) { var b = e && e.getBoundingClientRect(); return b && b.width ? { l: b.left - R.left, r: b.right - R.left, t: b.top - R.top, b: b.bottom - R.top } : null; };
+    var p0 = this.panel, R = this.root.getBoundingClientRect(), p = this.panel.getBoundingClientRect(), n = this.narrow, box = function (e) { var b = e && e.getBoundingClientRect(); return b && b.width ? { l: b.left - R.left, r: b.right - R.left, t: b.top - R.top, b: b.bottom - R.top } : null; };
     this.cx = p.left - R.left + p.width / 2; this.cy = p.top - R.top + p.height / 2; this.pw = p.width; this.ph = p.height;
     this.RX = p.width / 2 + this.cw * (n ? 0.22 : 0.42) + 8; this.RY = p.height / 2 + this.ch * 0.4 + 8;
+    this.words = ['.dw-h1', '[data-dw-line]', '.dw-search'].map(function (s) { return box(p0.querySelector(s)); }).filter(Boolean);
     this.corners = [box(this.root.querySelector('.dw-home')), box(this.root.querySelector('.hx-nav'))].filter(Boolean);
   };
 
@@ -221,6 +238,11 @@
     var r = Math.pow(Math.pow(Math.abs(dx / this.rx), 4) + Math.pow(Math.abs(dy / this.ry), 4), 0.25) || 0.001;
     // books shrink out of the way of the words; their neighbours lean aside a little
     var x = gx + ux * (this.narrow ? 12 : 22) * sm(0.8, 1.1, r) * (1 - sm(1.1, 2.3, r)), s = sm(0.8, 1.14, r);
+    if (this.narrow) {      // little room: a book is either there or not, and pops in and out quickly, so none is left half-shrunk
+      var there = this._clearOf(x, y, q.v > 0.5 ? 3 : 6) ? 1 : 0;
+      if (q.v == null || this.still) q.v = there; else if (Math.abs(there - q.v) > 0.01) { q.v += (there - q.v) * 0.24; this.busyFade = true; } else q.v = there;
+      s = q.v;
+    }
     // the breath: in and out from the middle, each book a little behind its neighbour, so each draws a small uneven loop
     if (this.amp > 0.001) {
       var p = t / BREATH * 6.2832 - R * 0.0034 + q.ph * 0.7, a = this.amp, br = Math.sin(p) + 0.22 * Math.sin(2 * p + 0.6), sw = Math.cos(p) * 0.8;
@@ -231,7 +253,7 @@
     var want = this.dim && !q.hit ? 0.2 : 1; if (Math.abs(want - q.d) > 0.004) { q.d += (want - q.d) * 0.12; this.busyFade = true; } else q.d = want;
     q.x = x; q.y = y; q.s = s; q.r = r;
     var st = q.el.style; st.transform = 'translate3d(' + (x - cw / 2).toFixed(2) + 'px,' + (y - this.ch / 2).toFixed(2) + 'px,0) scale(' + s.toFixed(4) + ')';
-    var op = (sm(0.2, 0.6, s) * inn * q.d).toFixed(3), hid = s < 0.2 ? 'hidden' : 'visible';
+    var op = ((this.narrow ? s : sm(0.36, 0.58, s)) * inn * q.d).toFixed(3), hid = s < (this.narrow ? 0.02 : 0.36) * (0.72 + 0.28 * inn) ? 'hidden' : 'visible';
     if (op !== q.op) { q.op = op; st.opacity = op; } if (hid !== q.hid) { q.hid = hid; st.visibility = hid; }
   };
 
@@ -271,7 +293,7 @@
   W._path = function (u, a, b, l) { var dx = b.x - a.x, dy = b.y - a.y; return [a.x + dx * u, a.y + dy * u - (l == null ? 1 : l) * (this.ch * 0.32 + hypot(dx, dy) * 0.16) * 4 * u * (1 - u)]; };
   W._safe = function (q) {
     var w = this.cw / 2, h = this.ch / 2, n = this.narrow, m = n ? 0.7 : 1;      // phones have little room: a cover may hang off the edge a bit
-    if (!(q.r > (n ? 1.03 : 1.12) && q.s > (n ? 0.86 : 0.95) && q.x > w * (n ? 0.9 : 1) && q.x < this.vw - w * (n ? 0.9 : 1) && q.y > h * m && q.y < this.vh - h * m)) return false;
+    if (!((n ? q.v > 0.98 : q.r > 1.12 && q.s > 0.95) && q.x > w * (n ? 0.9 : 1) && q.x < this.vw - w * (n ? 0.9 : 1) && q.y > h * m && q.y < this.vh - h * m)) return false;
     return !this.corners.some(function (c) { return q.x + w > c.l - 6 && q.x - w < c.r + 6 && q.y + h > c.t - 6 && q.y - h < c.b + 14; });
   };
   // Where the next book lands. It should open up a new part of the wall: far from every lit book, in a new direction from the
@@ -281,7 +303,7 @@
     var lit = this.lit.filter(function (q) { return q !== a; }), far = function (p, q) { return hypot((p.x - q.x) / cw, (p.y - q.y) / ch); };
     var side = function (q) { return Math.atan2((q.y - cy) / self.vh, (q.x - cx) / self.vw); }, turn = function (m, k) { var d = Math.abs(m - k) % 6.2832; return Math.min(d, 6.2832 - d); };
     var live = this.hops.filter(function (h) { return !h.out; }), gone = live.filter(function (h) { return h.a === a || h.b === a; }).map(function (h) { var o = h.a === a ? h.b : h.a; return Math.atan2(o.y - a.y, o.x - a.x); });
-    var NEAR = n ? 1.25 : 2.4, WANT = n ? 2.4 : 4.3, SPREAD = n ? 2 : 3.4, WORDS = n ? 9 : 4, CLEAR = 3;
+    var NEAR = n ? 1.6 : 2.4, WANT = n ? 2.7 : 4.3, SPREAD = n ? 2 : 3.4, WORDS = n ? 9 : 4, CLEAR = 3;
     this.cells.forEach(function (b) {
       if (b === a || lit.indexOf(b) >= 0 || !self._safe(b)) return; var home = id && b.id === id;
       var d = far(b, a); if (d < (home ? NEAR * 0.75 : NEAR) || (n && (a.y - cy) * (b.y - cy) < 0)) return;       // phones: a jump never crosses the words
@@ -352,9 +374,10 @@
   };
   W._step = function (t) {
     var f = this.flight, u = Math.min(1, this.still ? 1 : (t - f.t0) / HOP), g = ease(u), p = this._path(g, f.a, f.b, f.hop.l), hump = Math.sin(Math.PI * g), self = this;
-    var z = (0.46 + 0.54 * g + 0.07 * hump) * (f.a.s + (f.b.s - f.a.s) * g); f.hop.at = g;
+    // it slides out from behind the book it leaves (.dw-fly lies under a lit cover), a touch smaller, so it never shows on top of it
+    var z = (0.9 + 0.1 * g + 0.09 * hump) * (f.a.s + (f.b.s - f.a.s) * g); f.hop.at = g;
     if (!this.still) {
-      this.fly.style.opacity = Math.min(1, u * 7); this.flyShade.style.opacity = hump;
+      this.fly.style.opacity = 1; this.flyShade.style.opacity = hump;
       this.fly.style.transform = 'translate3d(' + (p[0] - this.cw / 2).toFixed(2) + 'px,' + (p[1] - this.ch / 2).toFixed(2) + 'px,0) rotate(' + (-7 * hump * (1 - g)).toFixed(3) + 'deg) scale(' + z.toFixed(4) + ')';
     }
     if (!f.said && g > 0.55) { f.said = 1; this.now = f.j; this._say(); }
