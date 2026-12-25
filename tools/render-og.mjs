@@ -14,7 +14,7 @@ import vm from 'node:vm';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const args = process.argv.slice(2), FORCE = args.includes('--force'), SITE = args.includes('--site'), ONLY = args.filter((a) => !a.startsWith('--'));
 // bump when tools/share-card.js or the covers change, so every card is re-rendered
-const CARD_VERSION = 4, PORT = 8931 + (process.pid % 900);
+const CARD_VERSION = 5, PORT = 8931 + (process.pid % 900);
 const root = path.resolve('.'), OUT = path.join(root, 'og'), MANIFEST = path.join(OUT, 'manifest.json');
 
 const ctx = { window: {} }; vm.createContext(ctx);
