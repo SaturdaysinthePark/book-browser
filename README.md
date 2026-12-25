@@ -47,7 +47,7 @@ Netlify provide.
 | `inbox/` | Drop-zone for JSON import batches (`batch.example.json` is a template) |
 | `docs/DATA-PIPELINE.md` | **Full guide** to adding/managing books & references |
 | `textures/` | Paper grain, dry-ink flecks, scuffs and the rubbed spine edge laid over every cover (see `P.coverHTML`) |
-| `favicon.svg` | Tab icon (the arc-and-book motif) |
+| `favicon.svg` | Tab icon: one book hopping to another. `apple-touch-icon.png` and `icon-*.png` are the same drawing with more detail |
 | `vendor/` | React 18.3.1 + ReactDOM 18.3.1 (UMD), vendored so the site is fully offline / CDN-free |
 | `_design/` | The original Claude Design source files, kept for reference |
 
