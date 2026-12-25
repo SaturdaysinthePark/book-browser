@@ -140,6 +140,22 @@ console.log('\nClicking around a book page');
   await tab.close(); await page.close();
 }
 
+console.log('\nThe home wall on a phone');
+{
+  const c = await browser.newContext({ viewport: { width: 402, height: 660 }, isMobile: true, hasTouch: true }), p = await c.newPage(); p.on('pageerror', (e) => errors.push('phone wall: ' + e.message));
+  await p.goto(BASE + '/'); await p.waitForSelector('.dw-bk'); await p.waitForTimeout(3000);
+  const look = () => p.evaluate(() => {
+    const on = [...document.querySelectorAll('.dw-bk')].filter((e) => e.style.visibility !== 'hidden').map((e) => ({ r: e.getBoundingClientRect(), o: +getComputedStyle(e).opacity, w: e.offsetWidth })).filter((b) => b.r.right > 0 && b.r.left < innerWidth && b.r.bottom > 0 && b.r.top < innerHeight);
+    const words = ['.dw-h1', '.dw-search'].map((q) => document.querySelector(q).getBoundingClientRect());
+    return { n: on.length, ghosts: on.filter((b) => b.o < 0.98 || b.r.width < b.w * 0.95).length, over: on.filter((b) => words.some((w) => b.r.right > w.left && b.r.left < w.right && b.r.bottom > w.top && b.r.top < w.bottom)).length };
+  });
+  const a = await look(); ok(a.n >= 24 && !a.ghosts && !a.over, `whole books only, none on the words (${JSON.stringify(a)})`);
+  await p.mouse.move(200, 600); await p.mouse.down(); await p.mouse.move(150, 520, { steps: 6 }); await p.mouse.move(140, 470, { steps: 6 }); await p.waitForTimeout(150); await p.mouse.up(); await p.waitForTimeout(1500);
+  const b = await look(); ok(b.n >= 20 && !b.ghosts && !b.over, `and the same after a drag (${JSON.stringify(b)})`);
+  ok(await p.evaluate(() => { const f = document.querySelector('.dw-fly'), l = [...document.querySelectorAll('.dw-bk')].find((e) => e._q.lit); return getComputedStyle(f).zIndex === '0' && (!l || +l.style.zIndex === 1); }), 'a jumping book starts out behind the one it leaves');
+  await c.close();
+}
+
 console.log('\nA first visit downloads only what it needs');
 {
   const c = await browser.newContext({ viewport: { width: 1280, height: 800 } }), got = [], big = () => got.filter((u) => /bookjumpr-(data|syn|notes)|graph-data/.test(u)).join(', ');
