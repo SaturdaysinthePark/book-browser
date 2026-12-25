@@ -27,7 +27,8 @@ Key files:
 | File | What it is |
 | --- | --- |
 | `bookjumpr.db` | The database — the source of truth (committed to git) |
-| `bookjumpr-data.js` | **Generated.** What the site loads. Do not hand-edit |
+| `bookjumpr-data.js` | **Generated.** The full dataset, read by the tools. Do not hand-edit |
+| `bookjumpr-core.js`, `bookjumpr-syn.js`, `bookjumpr-notes.js` | **Generated.** What the site loads: books and mentions first, then synopses and lines. Do not hand-edit |
 | `data/books.csv`, `data/mentions.csv` | Human-readable mirror of the DB (refreshed on build) |
 | `inbox/` | Drop-zone for JSON batches to import (`inbox/batch.example.json` is a template) |
 | `tools/` | The pipeline scripts (CLI, build, admin server, validation) |

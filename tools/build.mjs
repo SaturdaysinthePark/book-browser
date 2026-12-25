@@ -1,4 +1,5 @@
 // DB -> bookjumpr-data.js. Reproduces the site's output contract (NODES, MENTIONS, ALIASES).
+import { slug } from './slug.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA_JS, ROOT } from './db.mjs';
@@ -6,6 +7,8 @@ import { DATA_JS, ROOT } from './db.mjs';
 // Mention notes (quotes / context) ship in their own file so the home page doesn't pay for
 // them — app.js lazy-loads it on the first book page. Indexed by MENTIONS position.
 export const NOTES_JS = path.join(ROOT, 'bookjumpr-notes.js');
+export const CORE_JS = path.join(ROOT, 'bookjumpr-core.js');
+export const SYN_JS = path.join(ROOT, 'bookjumpr-syn.js');
 const NOTE_MAX = 340;
 
 // Pull the site-shaped structures out of the DB. Identity is the book KEY (books.slug),
@@ -77,18 +80,46 @@ window.BookJumprData = { NODES: NODES, MENTIONS: MENTIONS, ALIASES: ALIASES };
 `;
 }
 
+// What the site itself loads, in place of bookjumpr-data.js (which the pipeline's tools read):
+//  - bookjumpr-core.js: every book and mention, column by column, without the synopses. A quarter of the size over
+//    the wire; app.js puts it back together (expandCore). A book's key is its slugged author and title, so keys are
+//    only written out where that doesn't hold (X).
+//  - bookjumpr-syn.js: the synopses, fetched once somebody needs one.
+// Books and mentions keep their order, so the indexes in bookjumpr-notes.js still apply.
+export function renderCoreFile({ nodes, mentions, aliases = {} }) {
+  const K = Object.keys(nodes), at = new Map(K.map((k, i) => [k, i])), uniq = (f) => [...new Set(K.map(f))];
+  const S = uniq((k) => nodes[k][1] || ''), G = uniq((k) => nodes[k][4] || ''), si = new Map(S.map((x, i) => [x, i])), X = {}, M = [];
+  K.forEach((k, i) => { if (k !== `${slug(nodes[k][1] || '') || 'anonymous'}/${slug(nodes[k][0])}`) X[i] = k; });
+  for (const [a, b] of mentions) { const s = at.get(a); if (!M.length || M[M.length - 1][0] !== s) M.push([s]); M[M.length - 1].push(at.get(b)); }
+  const core = { T: K.map((k) => nodes[k][0]), S, W: K.map((k) => si.get(nodes[k][1] || '')), Y: K.map((k) => nodes[k][2] || 0), G,
+    H: K.map((k) => G.indexOf(nodes[k][4] || '')), D: K.map((k) => (nodes[k][3] ? 1 : 0)).join(''), X, M, A: aliases };
+  return `// BookJumpr core data — generated from bookjumpr.db by tools/build.mjs. Do not edit.
+// By book: T title, W author (index into S), Y year, H genre (index into G), D has a synopsis; X: keys that don't follow from author and title.
+// M: [source, mentioned, mentioned, …] as book indexes. A: key -> [other titles].
+window.BookJumprCore = ${JSON.stringify(core)};
+`;
+}
+export function renderSynFile({ nodes }) {
+  const S = []; let last = 0;
+  Object.keys(nodes).forEach((k, i) => { if (nodes[k][3]) { S.push(i - last, nodes[k][3]); last = i; } });
+  return `// BookJumpr synopses — generated from bookjumpr.db by tools/build.mjs (fetched by app.js when needed). Do not edit.
+// S: steps from one book index to the next, each followed by that book's synopsis (COUNT guards drift).
+window.BookJumprSyn = { COUNT: ${Object.keys(nodes).length}, S: ${JSON.stringify(S)} };
+`;
+}
+
 // Build the file text from the DB.
 export function buildText(db) {
   return renderFile(computeData(db));
 }
 
 // Write bookjumpr-data.js (or, with {check:true}, only report whether it would change).
-export function writeBuild(db, { check = false, out = DATA_JS, notesOut = NOTES_JS } = {}) {
-  const next = buildText(db);
+export function writeBuild(db, { check = false, out = DATA_JS, notesOut = NOTES_JS, coreOut = CORE_JS, synOut = SYN_JS } = {}) {
+  const data = computeData(db), next = renderFile(data), site = [[coreOut, renderCoreFile(data)], [synOut, renderSynFile(data)]];
   const prev = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : null;
   const nextNotes = renderNotesFile(computeNotes(db));
   const prevNotes = fs.existsSync(notesOut) ? fs.readFileSync(notesOut, 'utf8') : null;
-  const changed = next !== prev || nextNotes !== prevNotes;
-  if (!check) { fs.writeFileSync(out, next); fs.writeFileSync(notesOut, nextNotes); }
+  const changed = next !== prev || nextNotes !== prevNotes || site.some(([f, t]) => !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t);
+  if (!check) { fs.writeFileSync(out, next); fs.writeFileSync(notesOut, nextNotes); site.forEach(([f, t]) => fs.writeFileSync(f, t)); }
   return { changed, bytes: Buffer.byteLength(next), notesBytes: Buffer.byteLength(nextNotes), identical: prev != null && prevNotes != null && !changed };
 }

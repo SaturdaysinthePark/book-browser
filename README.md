@@ -36,7 +36,9 @@ Netlify provide.
 | `stars-data.js` | Genre-continent layout (Explorer+, and the starting arrangement for the network starfield) — **generated** by `npm run bj:stars` |
 | `wall.js` | The home page: a wall of books around the words, with jumps between them, on hand-drawn paper — imperative, transforms only |
 | `home.js` | The older home walls' engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
-| `bookjumpr-data.js` | The dataset the site loads — **generated** from the database by `npm run bj:build` (don't hand-edit) |
+| `bookjumpr-core.js` | What the site loads first: every book and mention in compact form, without synopses — **generated** by `npm run bj:build` |
+| `bookjumpr-syn.js`, `bookjumpr-notes.js` | The synopses and the lines, fetched after the visitor's first move — **generated** by `npm run bj:build` |
+| `bookjumpr-data.js` | The full dataset, read by the tools — **generated** from the database by `npm run bj:build` (don't hand-edit) |
 | `bookjumpr-notes.js` | Mention quotes/context, lazy-loaded on book pages — **generated** by `npm run bj:build` |
 | `bookjumpr.db` | SQLite database — the **source of truth** for books & mentions |
 | `tools/` | The data pipeline (CLI, build, validation, admin server) |
@@ -45,7 +47,7 @@ Netlify provide.
 | `inbox/` | Drop-zone for JSON import batches (`batch.example.json` is a template) |
 | `docs/DATA-PIPELINE.md` | **Full guide** to adding/managing books & references |
 | `textures/` | Paper grain, dry-ink flecks, scuffs and the rubbed spine edge laid over every cover (see `P.coverHTML`) |
-| `favicon.svg` | Tab icon (the arc-and-book motif) |
+| `favicon.svg` | Tab icon: one book hopping to another. `apple-touch-icon.png` and `icon-*.png` are the same drawing with more detail |
 | `vendor/` | React 18.3.1 + ReactDOM 18.3.1 (UMD), vendored so the site is fully offline / CDN-free |
 | `_design/` | The original Claude Design source files, kept for reference |
 

@@ -82,6 +82,11 @@ const noteText = (n) => (n ? (editorial(n) ? `: ${esc(n)}` : `: “${esc(n)}”`
 
 // the note a book's mention of another carries, from the mentioning book's side
 const noteFor = (D, from, to) => ((D.O[from] || []).find(([m]) => m === to) || [])[1] || '';
+// … and as it is stored, quote marks and all (see trimmed() in tools/build-seo.mjs)
+const rawNote = (D, from, to) => {
+  const [, c, w] = (D.O[from] || []).find(([m]) => m === to) || [];
+  return !w ? c || '' : w === 1 ? `"${c}"` : w === 2 ? `“${c}”` : w;
+};
 
 function bookPage(D, k) {
   const [t, a, y, syn, aslug] = D.B[k], out = D.O[k] || [], inn = D.I[k] || [], yl = yearLabel(y);
@@ -115,7 +120,11 @@ function bookPage(D, k) {
   trail.push([t, `${SITE}/${k}`]);
   const image = D.G && D.G[k] ? { url: `${SITE}/og/${k}.jpg?v=${D.G[k]}`, alt: `${who}, and the books it mentions` } : null;
   if (image) ld.image = image.url;
-  return { title, desc, canonical: `/${k}`, ogType: 'book', body, ld: [ld, crumbs(trail)], image, noindex: !indexableBook(D, k) };
+  // What the app needs to show this page in full before the synopsis and notes files arrive (SEED in app.js)
+  const n = {};
+  out.forEach(([m]) => { const l = rawNote(D, k, m); if (l) n[`${k}|${m}`] = l; });
+  inn.forEach((m) => { const l = rawNote(D, m, k); if (l) n[`${m}|${k}`] = l; });
+  return { title, desc, canonical: `/${k}`, ogType: 'book', body, ld: [ld, crumbs(trail)], image, noindex: !indexableBook(D, k), seed: { k, s: syn || '', n } };
 }
 
 // One author's mentions rolled up by the other author: { out, in }, each [[otherSlug, name, [[fromKey, toKey], …]], …]
@@ -421,6 +430,7 @@ export function renderPage(html, pathname, D) {
   const extra = [];
   if (p.noindex) extra.push('<meta name="robots" content="noindex, follow">');
   if (p.ld.length) extra.push(`<script type="application/ld+json">${jsonLd({ '@context': 'https://schema.org', '@graph': p.ld })}</script>`);
+  if (p.seed) extra.push(`<script type="application/json" id="bj-seed">${jsonLd(p.seed)}</script>`);
   if (extra.length) out = out.replace('</head>', extra.join('\n') + '\n</head>');
   const block = ['<!-- seo:start — filled per page by netlify/seo/render.js; hidden once the app runs -->', '<div class="bj-seo">',
     ...p.body.filter(Boolean), '</div>', '<!-- seo:end -->'].join('\n');
