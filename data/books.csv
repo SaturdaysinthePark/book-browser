@@ -35,7 +35,7 @@ Night and Day,Virginia Woolf,1919,"Katharine Hilbery, granddaughter of a great p
 "On Heroes, Hero-Worship, and The Heroic in History",Thomas Carlyle,1841,"Six lectures arguing that history is shaped by great men — prophets, poets, and kings."
 The Catcher in the Rye,J. D. Salinger,1951,"Expelled again, Holden Caulfield wanders New York for a weekend, allergic to phonies and mourning his brother."
 Adventures of Huckleberry Finn,Mark Twain,1884,"Huck fakes his death and rafts down the Mississippi with the runaway Jim, dodging feuds, con men, and his own conscience."
-A Thousand and One Nights,Anonymous,0,Scheherazade postpones her execution by telling the king a story every night — a frame holding hundreds more.
+A Thousand and One Nights,Anonymous,850,Scheherazade postpones her execution by telling the king a story every night — a frame holding hundreds more.
 The Trial,Franz Kafka,1925,"Josef K. is arrested one morning without being told his crime, and the proceedings never really begin — or end."
 The Metamorphosis,Franz Kafka,1915,"Traveling salesman Gregor Samsa wakes transformed into a monstrous insect and becomes a burden his family slowly comes to resent. A parable of alienation, duty, and the body."
 Cousin Basilo,José Maria de Eça de Queirós,1878,"In Lisbon, a bored wife's affair with her cousin hands her maid the means for blackmail."
@@ -153,7 +153,7 @@ The Aeneid,Virgil,-19,"A Trojan refugee, driven by fate and the gods, sails to I
 The Christian Year,John Keble,1827,"Devotional poems for every Sunday and holy day of the Anglican calendar, turning the church's seasons into quiet meditation."
 The History of the Decline and Fall of the Roman Empire,Edward Gibbon,1776,"The vast, ironic chronicle of Rome's collapse across thirteen centuries, tracing the empire's ruin to barbarism and religion."
 The Italian,Ann Radcliffe,1797,"In the shadow of the Inquisition, two lovers are torn apart by a scheming monk with a guilty past."
-The Koran,Anonymous,0,"The revelations Muslims hold that Muhammad received from God, calling humankind to submission, judgment, and mercy."
+The Koran,Anonymous,650,"The revelations Muslims hold that Muhammad received from God, calling humankind to submission, judgment, and mercy."
 The Lord of the Rings,J. R. R. Tolkien,1954,A hobbit inherits a ring of terrible power and carries it across Middle-earth to unmake it in the fire that forged it.
 The Raven,Edgar Allan Poe,1845,"A grieving lover, visited at midnight by a black bird that answers only 'Nevermore,' sinks toward madness."
 The Task,William Cowper,1785,"A poem that begins in jest with a sofa and wanders into praise of rural quiet, gardens, and the country over the town."
@@ -173,7 +173,7 @@ A Treatise of Human Nature,David Hume,1739,"Hume grounds all human knowledge in 
 Acres of Diamond,Russel H. Conwell,1890,"A farmer sells his land to chase diamonds abroad, never knowing the richest mine lies in his own backyard."
 Adaptation and Natural Selection,George C Williams,1966,"Natural selection acts on genes and individuals, not groups — a rigorous case against loose adaptationist thinking."
 Aerothermodynamics of Gas Turbine and Rocket Propulsion,Gordon C Oates,1984,A graduate text on the thermodynamics and gas dynamics governing jet engines and rocket motors.
-Aesop's Fables,Aesop,0,"Talking animals enact brief moral lessons, from the tortoise outracing the hare to the fox spurning sour grapes."
+Aesop's Fables,Aesop,-600,"Talking animals enact brief moral lessons, from the tortoise outracing the hare to the fox spurning sour grapes."
 Agamemnon,Aeschylus,-458,"Returning victorious from Troy, the king is murdered in his bath by the wife who never forgave their daughter's sacrifice."
 American Grace: How Religion Divides and Unites Us,David E. Campbell and Robert D. Putnam,2010,A sweeping survey of how American religion fosters both tolerance and division across a diverse democracy.
 An Essay on Man,Alexander Pope,1734,"A philosophical poem defending providence and man's place in the ordered chain of being — whatever is, is right."
@@ -393,7 +393,7 @@ The Greening of America,Charles A Reich,1970,Reich hails a coming cultural revol
 The Happiness Hypothesis,Jonathan Haidt,2006,"Haidt tests ten ancient ideas about happiness against modern psychology, seeking wisdom in the divided human mind."
 The Heart of the Matter,Graham Greene,1948,"A scrupulous colonial policeman in wartime West Africa is undone by pity, adultery, and his own Catholic conscience."
 The Heir of Redclyffe,Charlotte M. Yonge,1853,A high-spirited young heir battles his inherited temper and a family feud in a Victorian tale of Christian self-conquest.
-"The History of Henry, Earl of Moreland",Henry Brooke,0,A nobleman's younger son is raised amid nature and benevolence to become an ideal man of feeling.
+"The History of Henry, Earl of Moreland",Henry Brooke,1781,A nobleman's younger son is raised amid nature and benevolence to become an ideal man of feeling.
 The History of Rome,Oliver Goldsmith,1769,"Goldsmith's popular narrative of Rome from its founding through kings, republic, and empire to decline."
 The History of Sandford and Merton,Thomas Day,1783,A spoiled merchant's son is reformed by the example of a virtuous farmer's boy and their wise tutor.
 The History of the Devil,Daniel Defoe,1726,"Defoe traces the Devil's career from his fall to his meddling in human affairs, half history and half satire."
@@ -436,7 +436,7 @@ The Renaissance,Walter Pater,1873,"Essays on the art and poetry of the Renaissan
 The Romance of the Forest,Ann Radcliffe,1791,A persecuted young woman takes refuge in a ruined abbey where buried family secrets slowly close in around her.
 The Saints' Everlasting Rest,Richard Baxter,1650,A Puritan pastor's meditation urging the faithful toward the eternal rest that awaits them in heaven.
 The Satyricon,Petronius,60,"The disreputable misadventures of a wandering rogue and his boy lover, centered on a vulgar freedman's lavish banquet."
-The Sea,Barry Cornwall,0,"A rolling hymn to the open sea, which the poet claims as his wild home, his joy, and his ever-free element."
+The Sea,Barry Cornwall,1832,"A rolling hymn to the open sea, which the poet claims as his wild home, his joy, and his ever-free element."
 The Seasons,James Thomson,1730,"A four-part poem tracing the turning year through spring, summer, autumn, and winter across the English countryside."
 The Shaughraun,Dion Boucicault,1874,A merry Irish vagabond schemes to rescue a Fenian exile and outwit an informer in a melodrama of old Ireland.
 The Sketch Book of Geoffrey Crayon,Washington Irving,1820,"A genial traveler's miscellany of English sketches and American tales, home to Rip Van Winkle and Sleepy Hollow."
@@ -474,7 +474,7 @@ Before an Audience,Nathan Sheppard,1886,"Force of will, not gesture or elocution
 Belsham's Essays,William Belsham,1789,"Essays ranging across philosophy, history, and letters, defending human liberty against the doctrine of necessity."
 Brideshead Revisited,Evelyn Waugh,1945,"Charles Ryder recalls his enchantment with an aristocratic Catholic family and its slow, grace-haunted decline."
 "Buy Low, Sell High, Collect Early, and Pay Late: The Manager's Guide to Financial Survival",Richard I. Levin,1983,A manager's plain-spoken guide to reading the numbers and surviving the game of corporate finance.
-Caesar's Wars,Julius Caesar,0,Caesar's own terse account of his conquest of Gaul and the civil war that made him Rome's master.
+Caesar's Wars,Julius Caesar,-50,Caesar's own terse account of his conquest of Gaul and the civil war that made him Rome's master.
 Children of the Sun,George Wells Parker,1918,Parker marshals early anthropology to argue that Greek and Mesopotamian civilization sprang from African roots.
 Confession of General Bonaparte to he Abbe Maury,Jean Sarrazin,1811,"An exiled general puts imagined confessions in Napoleon's mouth, a bitter satire on imperial ambition."
 Contes de Daudet,Alphonse Daudet,0,"Tales of Provence and wartime France, tender, ironic, and lit with Southern sun."
@@ -1257,7 +1257,7 @@ The Persians,Aeschylus,-472,"At the Persian court, news arrives of Xerxes' catas
 Meno,Plato,-385,"Meno asks Socrates whether virtue can be taught; Socrates instead demonstrates, by walking an untutored slave boy through a geometry problem, that learning is really recollection of truths the soul already holds."
 The Romance of Tristan and Iseult,Joseph Bédier,1900,"Tristan wins the Irish princess Iseult as a bride for his uncle King Mark, but a love potion drunk by accident binds the two of them instead, dooming them to a secret passion that ends only in death."
 Dick Sand: A Captain at Fifteen,Jules Verne,1878,"When a whaling ship's officers are lost at sea, its fifteen-year-old apprentice takes command, only for a treacherous cook to secretly steer them off course into captivity in equatorial Africa."
-The Analects,Confucius,0,"Fragmentary sayings and dialogues of Confucius and his disciples, compiled after his death, on virtue, ritual propriety, and good government."
+The Analects,Confucius,-400,"Fragmentary sayings and dialogues of Confucius and his disciples, compiled after his death, on virtue, ritual propriety, and good government."
 The Art of War,Sun Tzu,-500,"A terse military treatise on deception, terrain, and calculation, arguing that the greatest general wins the war before it is ever fought."
 The Dhammapada,Anonymous,-250,"A collection of aphoristic verses attributed to the Buddha's own sayings, on mastering the mind and escaping suffering through right conduct."
 Uncle Silas,Sheridan Le Fanu,1864,"Orphaned heiress Maud Ruthyn is placed under the guardianship of her charming, sinister uncle Silas, whose remote house hides a decades-old murder and a fresh plot against her life."
@@ -1926,13 +1926,13 @@ The Member of the Wedding,Carson McCullers,1946,"Twelve-year-old Frankie Addams,
 Trilce,César Vallejo,1922,"César Vallejo's second collection of poems, a landmark of the avant-garde in Spanish, famed for its fractured syntax and invented words."
 Shuttlecock,Phil Andros,1972,"A novel in the Phil Andros series, narrated by a hustler who calls himself Shuttlecock after the places he has been and the men he has had."
 Iron John,Robert Bly,1990,"Robert Bly's book on modern manhood, built around a Grimm fairy tale and the founding text of the mythopoetic men's movement."
-Sportsmanlike Driving,American Automobile Association,0,"The American Automobile Association's driver-education textbook, issued in many editions for use in schools."
+Sportsmanlike Driving,American Automobile Association,1935,"The American Automobile Association's driver-education textbook, issued in many editions for use in schools."
 Lanark,Alasdair Gray,1981,"Alasdair Gray's novel in four books, setting a realist account of a Glasgow art student against a fantastical underworld city."
 Wise Children,Angela Carter,1991,"Dora and Nora Chance, illegitimate twin daughters of a great Shakespearean actor, look back on a long life in the theatre on their seventy-fifth birthday."
 The Hour of the Star,Clarice Lispector,1977,"Clarice Lispector's last novel, narrated by a writer who tells the story of Macabéa, a poor typist from the north-east of Brazil living in Rio de Janeiro."
 Home Studies in Nature,Mary Treat,1885,"Mary Treat's 1885 account of her observations of plants, insects and birds around her New Jersey home."
 Mary Wollstonecraft and the Feminist Imagination,Barbara Taylor,2003,Barbara Taylor's study of Wollstonecraft's thought and of the role of imagination and desire in her feminism.
-Contatti,Mariolina Freeth and Giuliana Checketts,0,An Italian language course for adult beginners by Mariolina Freeth and Giuliana Checketts.
+Contatti,Mariolina Freeth and Giuliana Checketts,1992,An Italian language course for adult beginners by Mariolina Freeth and Giuliana Checketts.
 The Peacock Sheds His Tail,Alice Tisdale Hobart,1945,Alice Tisdale Hobart's 1945 novel of a Mexican girl and an American diplomat in Mexico City.
 Studs Lonigan,James T. Farrell,1935,James T. Farrell's trilogy following an Irish-American boy from Chicago's South Side through a life of narrowing prospects.
 Beyond Greek,Denis Feeney,2016,"Denis Feeney's account of how Latin literature began, as Romans took up Greek models and made them their own."
