@@ -65,11 +65,15 @@ function load() {
   return { NODES, MENTIONS, NOTES, ALIASES };
 }
 
+// Timestamps are stored in UTC; date them in the builder's own time zone, so an evening's additions
+// don't show up as tomorrow's.
+const localDay = (t) => (t ? new Date(String(t).replace(' ', 'T') + 'Z').toLocaleDateString('en-CA') : '');
+
 // newest book/mention timestamp in the DB, as YYYY-MM-DD
 export function lastUpdated(db) {
   const r = db.prepare(`SELECT MAX(t) AS t FROM (SELECT MAX(COALESCE(updated_at, created_at)) AS t FROM books
                                                UNION ALL SELECT MAX(created_at) FROM mentions)`).get();
-  return String(r.t || '').slice(0, 10);
+  return localDay(r.t);
 }
 
 const by = (NODES, k) => `${NODES[k][0]} by ${NODES[k][1] || 'an unknown author'}`;
@@ -214,7 +218,7 @@ export function renderLlmsFull(s) {
 // data count.
 const RECENT = 4;
 export function recentChanges(db, NODES) {
-  const day = t => String(t || '').slice(0, 10), days = {}, at = d => (days[d] = days[d] || { b: 0, m: 0, src: {} });
+  const day = localDay, days = {}, at = d => (days[d] = days[d] || { b: 0, m: 0, src: {} });
   for (const r of db.prepare('SELECT slug, created_at AS t FROM books').all()) if (NODES[r.slug] && day(r.t)) at(day(r.t)).b++;
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions ORDER BY id').all()) {
     if (r.a === r.b || !NODES[r.a] || !NODES[r.b] || !day(r.t)) continue;
@@ -236,7 +240,7 @@ export function recentChanges(db, NODES) {
 // the indexes pointing into bookjumpr-data.js's MENTIONS (M is its length, so the app can tell the two apart if
 // they drift). The app groups each day by the book doing the mentioning, so the file stays small.
 export function changesForApp(db, NODES, MENTIONS) {
-  const day = t => String(t || '').slice(0, 10), when = {}, books = {};
+  const day = localDay, when = {}, books = {};
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions').all()) {
     const k = r.a + '|' + r.b, d = day(r.t);
     if (d && !(when[k] <= d)) when[k] = d;
@@ -259,7 +263,7 @@ export function renderChangesData(C) {
 // newest timestamp touching each book (the book row, or a mention from or to it), as YYYY-MM-DD
 export function bookDates(db) {
   const d = {};
-  const bump = (k, t) => { t = String(t || '').slice(0, 10); if (k && t && !(d[k] >= t)) d[k] = t; };
+  const bump = (k, t) => { t = localDay(t); if (k && t && !(d[k] >= t)) d[k] = t; };
   for (const r of db.prepare('SELECT slug, COALESCE(updated_at, created_at) AS t FROM books').all()) bump(r.slug, r.t);
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions').all()) { bump(r.a, r.t); bump(r.b, r.t); }
   return d;

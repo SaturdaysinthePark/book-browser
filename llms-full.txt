@@ -1,6 +1,6 @@
 # BookJumpr: every book and the books it mentions
 
-> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-26. 1,126 books that mention other books, 10,243 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
+> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-25. 1,126 books that mention other books, 10,248 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
 
 ## 10:04 by Ben Lerner (2014)
 https://bookjumpr.com/ben-lerner/10-04
@@ -8502,6 +8502,7 @@ https://bookjumpr.com/doris-kearns-goodwin/the-bully-pulpit
 https://bookjumpr.com/matt-dinniman/the-butcher-s-masquerade
 - Twilight by Stephenie Meyer: "“AnD SO The lioN fEll iN lOVe WiTh The LaMB.” I’m actually quite fond of the Twilight novels. Plus, I would never stoop so low as to disparage the work of an over-imaginative and obviously undersexed artist who managed to become a brazilianaire from barely-disguised erotica targeted at adolescent girls."
 - Harry Potter by J. K. Rowling: "However, I would like to take this opportunity to point out that your culture’s obsession with fictional, underaged heroes was absolutely misguided. Paul Atreides was fifteen years old. Harry Potter was just eleven in the beginning of the first book."
+- The Lord of the Rings by J. R. R. Tolkien: "Mounted on each stag was an elf. Both were male, svelte, with pale skin and long, white hair that looked like it just came from the salon. They wore shining, plate-style armor straight out of the Lord of the Rings."
 
 ## The Call of Cthulhu by H. P. Lovecraft (1928)
 https://bookjumpr.com/h-p-lovecraft/the-call-of-cthulhu
@@ -9137,6 +9138,10 @@ https://bookjumpr.com/maurice-leblanc/the-extraordinary-adventures-of-arsene-lup
 https://bookjumpr.com/matt-dinniman/the-eye-of-the-bedlam-bride
 - A Christmas Carol by Charles Dickens: "They couldn’t physically use Bea, but this was still a way to fuck with us. They were likely going to try this with multiple squads, sending us all to places where we could watch loved ones like we were in a fucked-up version of a Christmas Carol. That was something I’d have to worry about in a few weeks."
 - Dune by Frank Herbert: "It’s Basquiat, The Mongolian Death Worm! The worm was like a bus-sized version of one of those sand worms from the Dune books and movies. The beige, fleshy worm featured three face flaps that opened like a flower, revealing circles of sharp teeth."
+- Where the Sidewalk Ends by Shel Silverstein: "Confirmation. A timer appeared in my interface. It was at two hours and started counting down. New Quest. Where the Sidewalk Ends. This is a regional quest."
+- The Missing Piece by Shel Silverstein: "Quest Complete. Where the Sidewalk Ends. Please wait... New Quest. The Missing Piece. This is a hybrid world quest."
+- The Missing Piece Meets the Big O by Shel Silverstein: "This quest contains two parts. Part one is called “The Big O.” Only those in the Cuba region may participate in part one."
+- Falling Up by Shel Silverstein: "Quest Update. The Missing Piece. Part Two. “Falling Up.” The Vinegar Bitch is no more."
 
 ## The Facts by Philip Roth (1988)
 https://bookjumpr.com/philip-roth/the-facts
