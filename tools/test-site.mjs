@@ -188,6 +188,16 @@ console.log('\nA first visit downloads only what it needs');
   await c.close();
 }
 
+console.log('\nAuthor pages can be sorted');
+{
+  const p = await open('/matt-dinniman'); await p.waitForTimeout(800); const T = () => p.evaluate(() => [...document.querySelectorAll('.au-grid .au-t')].map((e) => e.textContent)), tap = async (t) => { await p.locator('.au-sort button', { hasText: t }).click(); await p.waitForTimeout(250); return T(); };
+  const old = await T(), S = ['Dungeon Crawler Carl', "Carl's Doomsday Scenario", "The Dungeon Anarchist's Cookbook", 'The Gate of the Feral Gods', "The Butcher's Masquerade"];
+  ok(S.every((t, i) => old[i] === t), `oldest first, by date within a year: ${old.slice(0, 5).join(', ')}`);
+  const fresh = await tap('Oldest first'); ok(fresh.join() === [...old].reverse().join(), 'a second tap turns it round');
+  const az = await tap('A to Z'); ok(az[0] === "The Butcher's Masquerade" && az.length === old.length, 'A to Z ignores "The"');
+  await p.goto(BASE + '/charles-dickens'); await p.waitForTimeout(1500); const most = await tap('Most mentions'); ok(most[0] === 'David Copperfield', `most mentions first: ${most.slice(0, 3).join(', ')}`); await p.close();
+}
+
 console.log('\nThe book page: covers around the book');
 {
   const w = {}; new Function('window', fs.readFileSync(new URL('../bookjumpr-data.js', import.meta.url), 'utf8'))(w);

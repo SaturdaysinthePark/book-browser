@@ -229,7 +229,7 @@ function authorPage(D, slug) {
     ...storyBlock(D, authorStory(D, slug)),
     `<h2>Books by ${esc(name)}</h2>`,
     '<ul>',
-    ...keys.map((k) => {
+    ...[...keys].sort((x, y) => (D.B[x][2] || 1e4) - (D.B[y][2] || 1e4)).map((k) => {      // oldest first, as the page shows them
       const o = (D.O[k] || []).length, i = (D.I[k] || []).length, yl = yearLabel(D.B[k][2]);
       const bits = [o ? `mentions ${plural(o, 'book', 'books')}` : '', i ? `mentioned in ${plural(i, 'book', 'books')}` : ''].filter(Boolean).join(', ');
       return `<li>${link(D, k)}${yl ? ` (${esc(yl)})` : ''}${bits ? `: ${bits}` : ''}</li>`;

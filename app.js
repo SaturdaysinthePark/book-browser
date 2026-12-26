@@ -39,6 +39,7 @@
     for (i = 0; i < C.M.length; i++) for (j = 1; j < C.M[i].length; j++) MENTIONS.push([CORE_KEYS[C.M[i][0]], CORE_KEYS[C.M[i][j]]]);
     return { NODES: NODES, MENTIONS: MENTIONS, ALIASES: C.A };
   })(CORE) : window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  if (CORE && CORE.P) { DATA.DATES = {}; Object.keys(CORE.P).forEach(function (i) { DATA.DATES[CORE_KEYS[i]] = CORE.P[i]; }); }
   // The served book page brings its own synopsis and lines (netlify/seo/render.js), so it is complete before the big
   // files come: { k: key, s: synopsis, n: { "from|to": line } }.
   var SEED = null;
@@ -691,7 +692,7 @@
       var id = ids[i], n = NODES[id];
       books[id] = {
         id: id, title: n[0], author: n[1] || '', year: n[2] || 0,
-        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], genre: n[4] || null, aliases: ALIASES[id] || [],
+        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], pub: (DATA.DATES && DATA.DATES[id]) || '', genre: n[4] || null, aliases: ALIASES[id] || [],
         out: [], in: [], isSource: false
       };
     }
@@ -1484,6 +1485,7 @@
     else if (auth) this.goAuthor(auth.slug);
     else this.navigate({ page: 'search', q: q }, '#/search/' + encodeURIComponent(q));
   };
+  P._sortTitle = function (b) { return this.norm(b.title).replace(/^(the|an?) /, ''); };
   P.subFor = function (b) {
     var o = b.out.length, i = b.in.length;
     var parts = [];
@@ -2010,7 +2012,7 @@
     return this._grOn;
   };
   P._mapSrcs = function () {
-    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=4']);
+    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=5']);
     return (window.BJAtlas ? [] : ['atlas.js?v=14']).concat(window.BookJumprStars ? [] : ['stars-data.js?v=6'], !this._vLab() || window.BookJumprLayouts ? [] : ['layouts-data.js?v=11']);
   };
   P._xMapReady = function () { return this._graphOn() ? !!(window.BJGraph && window.BookJumprGraph) : !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
@@ -2572,7 +2574,15 @@
     if (page === 'author') {
       var aslug = route.slug;
       var mine = all.filter(function (b) { return b.id.split('/')[0] === aslug; });
-      mine.sort(function (x, y) { return (y.out.length + y.in.length) - (x.out.length + x.in.length) || (x.title < y.title ? -1 : 1); });
+      // in order of publication unless asked otherwise: books of one year by date where it's known, undated books last
+      var aSort = this.state.aSort || 'old', byName = function (x, y) { return self._sortTitle(x) < self._sortTitle(y) ? -1 : 1; };
+      mine.sort(aSort === 'name' ? byName : aSort === 'most' ? function (x, y) { return y.in.length - x.in.length || y.out.length - x.out.length || byName(x, y); } : function (x, y) {
+        if (!x.year !== !y.year) return x.year ? -1 : 1;
+        var d = x.year - y.year || ((x.pub || '99') < (y.pub || '99') ? -1 : (x.pub || '99') > (y.pub || '99') ? 1 : 0); return d ? (aSort === 'new' ? -d : d) : byName(x, y);
+      });
+      var yearly = aSort === 'old' || aSort === 'new', sortBtn = function (k, on, label) { return h('button', { key: k, type: 'button', className: 'sh-bt', 'aria-pressed': on, onClick: function () { self.setState({ aSort: k === 'year' ? (yearly ? (aSort === 'old' ? 'new' : 'old') : 'old') : k }); } }, label); };
+      vals.a_sort = mine.length > 2 ? h('div', { className: 'au-sort', role: 'group', 'aria-label': 'Sort books' },
+        sortBtn('year', yearly, aSort === 'new' ? 'Newest first' : 'Oldest first'), sortBtn('most', aSort === 'most', 'Most mentions'), sortBtn('name', aSort === 'name', 'A to Z')) : null;
       vals.a_found = mine.length > 0;
       vals.a_none = mine.length === 0;
       vals.a_name = mine.length ? (mine[0].author || 'Unknown author')
