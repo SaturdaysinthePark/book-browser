@@ -279,7 +279,8 @@ function aboutPage(D) {
     canonical: '/about', ogType: 'website',
     body: ['<nav><a href="/">BookJumpr</a></nav>', '<h1>About BookJumpr: books talk about books</h1>', ...ABOUT_TEXT.map((p) => `<p>${esc(p)}</p>`),
       '<h2>Questions</h2>', ...faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`),
-      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>, or see <a href="/new">what’s new</a>.</p>'],
+      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>, or see <a href="/new">what’s new</a>.</p>',
+      '<p>Created by <a href="https://sabtainkhan.com" rel="author">Sabtain Khan</a>.</p>'],
     ld: [crumbs([['BookJumpr', `${SITE}/`], ['About', `${SITE}/about`]]),
       { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
   };

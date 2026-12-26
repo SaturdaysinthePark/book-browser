@@ -1414,7 +1414,9 @@
         h('div', null, h('h3', null, 'How do I use it?'), h('p', null, 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.')))),
       h('section', { className: 'ab-go' }, h('h2', null, 'Pick a door'),
         h('div', null, h('button', { onClick: luck }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' })), 'Surprise me'), h('a', { href: '/network' }, 'See the network'), h('a', { href: '/' }, 'Wander the wall')),
-        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')));
+        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')),
+      // who makes it (also in netlify/seo/render.js and the site's Organization JSON-LD in index.html)
+      h('p', { className: 'ab-by' }, 'Created by ', h('a', { href: 'https://sabtainkhan.com', rel: 'author' }, 'Sabtain Khan'), '.'));
   };
   // Dotted trails from the open book to each cover, and, the first time they're seen, the covers hopping out along them.
   P._aboutTrails = function (el) {
@@ -2236,7 +2238,9 @@
       if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : paper);
     }
 
-    var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };
+    // nav links are real <a href> (so crawlers can follow them); a plain click routes in the app, a modified click
+    // (new tab, new window) is left to the browser
+    var go = function (fn) { return function (e) { if (e && (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0)) return; if (e && e.preventDefault) e.preventDefault(); fn(); }; };
     var vals = {
       pgHome: page === 'home' && !hv, pgHomeX: !!hv && hv !== 'd', pgHomeD: hv === 'd', pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
       pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
@@ -2315,7 +2319,7 @@
     vals.aboutPage = page === 'about' && all.length ? this.aboutPage() : null;
     // Mobile: 44px tap targets for the icon buttons (icons inside keep their size).
     var iconBtn = function (size, op) {
-      return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
+      return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: 'inherit', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
     };
     vals.shuffleBtn = iconBtn(m ? 44 : 32, 0.8);
     // Mobile hero: 1 chip with the shuffle inline beside it, no "rabbit holes" label.
@@ -2356,7 +2360,7 @@
     vals.homeNavBtn = iconBtn(m ? 44 : 34, 0.8);
     // Active-route indication: desktop text nav gets an underline + accent color, mobile icon
     // nav gets full opacity + an ink border (matching its own hover treatment at rest).
-    var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
+    var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', textDecoration: 'none', display: 'inline-block', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
     var navBtnActive = { color: 'var(--accent)' };
     vals.navBtnNetwork = vals.pgNetwork ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
     vals.navBtnStats = vals.pgStats ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;

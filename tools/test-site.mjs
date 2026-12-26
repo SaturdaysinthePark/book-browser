@@ -311,7 +311,10 @@ console.log('\nHeader, search, stats and about');
   const page = await open('/haruki-murakami/norwegian-wood');
   await mark(page);
   for (const [label, want] of [['Stats', '/stats'], ['About', '/about'], ['Network', '/network']]) {
-    await page.locator(`.bj-hdr button[aria-label="${label}"], .bj-hdr button:has-text("${label}")`).first().click(); await page.waitForTimeout(1200);
+    // the header nav is real links (crawlable), not buttons
+    const nav = page.locator(`.bj-hdr a[aria-label="${label}"], .bj-hdr a:has-text("${label}")`).first();
+    ok(!!(await nav.getAttribute('href')), `header ${label} is a link (${await nav.getAttribute('href')})`);
+    await nav.click(); await page.waitForTimeout(1200);
     ok(path(page) === want && (await noReload(page)), `header ${label} → ${path(page)}`);
   }
   await page.goto(BASE + '/stats'); await page.waitForTimeout(1200); await mark(page);
@@ -327,7 +330,7 @@ console.log('\nHeader, search, stats and about');
   ok((await first()) === 'William Shakespeare', 'Authors tab');
   await page.locator('[role=tab]:has-text("Biggest mentioners")').click(); await page.waitForTimeout(200);
   ok((await first()) === 'Why Read the Classics', 'Biggest mentioners tab');
-  ok(/^8,\d{3} mentions logged from 1,\d{3} books$/.test(await page.locator('.st-sum').innerText()), 'stats: the totals line');
+  ok(/^\d{1,3},\d{3} mentions logged from \d{1,3},\d{3} books$/.test(await page.locator('.st-sum').innerText()), 'stats: the totals line');
   await page.goto(BASE + '/compare'); await page.waitForTimeout(1200); await mark(page);
   ok(/^Iliad or The Odyssey/.test(await h1(page)), '/compare opens on Iliad or The Odyssey');
   await page.locator('.cp-side.s0 input').fill('middlemarch'); await page.locator('.cp-sug button').first().click(); await page.waitForTimeout(800);

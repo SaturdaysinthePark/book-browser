@@ -1,6 +1,6 @@
 # BookJumpr: every book and the books it mentions
 
-> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-25. 1,126 books that mention other books, 10,248 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
+> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-26. 1,126 books that mention other books, 10,248 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
 
 ## 10:04 by Ben Lerner (2014)
 https://bookjumpr.com/ben-lerner/10-04
@@ -5499,7 +5499,7 @@ https://bookjumpr.com/salman-rushdie/midnight-s-children
 
 ## Moby-Dick by Herman Melville (1851)
 https://bookjumpr.com/herman-melville/moby-dick
-- Leviathan by Thomas Hobbes: "Leviathan maketh a path to shine after him; One would think the deep to be hoary.""
+- Leviathan by Thomas Hobbes: ""By art is created that great Leviathan, called a Commonwealth or State--(in Latin, Civitas) which is but an artificial man." --Opening sentence of Hobbes's Leviathan."
 - Some Yeares Travels into Africa and Asia by Thomas Herbert: "which nature has placed on their shoulders.” —_Sir T. Herbert’s Voyages into Asia and Africa. Harris Coll_."
 - A Voyage to South America by Antonio de Ulloa: "and the breath of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.” —_Ulloa’s South America_."
 - Paradise Lost by John Milton: "“That sea beast Leviathan, which God of all his works Created hugest that swim the ocean stream.” —_Paradise Lost_."
