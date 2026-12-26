@@ -29,7 +29,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://bookjumpr.com/#website","name":"BookJumpr","url":"https://bookjumpr.com/","description":"BookJumpr is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration.","publisher":{"@id":"https://bookjumpr.com/#org"}},
- {"@type":"Organization","@id":"https://bookjumpr.com/#org","name":"BookJumpr","url":"https://bookjumpr.com/","logo":"https://bookjumpr.com/icon-512.png","sameAs":["https://x.com/saturdaysonx","https://www.instagram.com/saturdaysinabook/","https://www.tiktok.com/@saturdaysinabook"]}
+ {"@type":"Organization","@id":"https://bookjumpr.com/#org","name":"BookJumpr","url":"https://bookjumpr.com/","logo":"https://bookjumpr.com/icon-512.png","sameAs":["https://x.com/saturdaysonx","https://www.instagram.com/saturdaysinabook/","https://www.tiktok.com/@saturdaysinabook"],"founder":{"@type":"Person","name":"Sabtain Khan","url":"https://sabtainkhan.com"}}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -183,6 +183,7 @@ button{color:inherit;}
 .ab-nums b{display:block;font:400 58px/1 'Instrument Serif',serif;margin-bottom:6px;}
 .ab-qs{max-width:900px;margin-left:auto;margin-right:auto;}.ab-qs>div{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px;margin-top:22px;}
 .ab-qs h3{font:600 18px Cabin,sans-serif;margin:0 0 4px;}
+.ab .ab-by{text-align:center;margin:48px auto 8px;font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mut);}.ab-by a{color:inherit;text-decoration:underline;text-underline-offset:3px;}.ab-by a:hover{color:var(--accent);}
 .ab-go{text-align:center;}.ab-go div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0 20px;}
 .ab-go button,.ab-go div a{display:inline-flex;align-items:center;gap:9px;height:52px;box-sizing:border-box;padding:0 24px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);font:17px Cabin,sans-serif;text-decoration:none;cursor:pointer;}
 .ab-go button:first-child{background:var(--ink);color:var(--paper);--cut:var(--ink);}.ab-go .ic{width:25px;height:25px;}
@@ -246,8 +247,8 @@ button{color:inherit;}
 @media (max-width:639px){
   /* small on a phone, but each keeps a 44px place to tap (::after) */
   .hx-d .hx-nav{top:calc(10px + env(safe-area-inset-top));right:10px;padding:0 3px;gap:0;background:var(--card);box-shadow:0 2px 0 rgba(0,0,0,.6);}
-  .hx-d .hx-nav button{position:relative;height:33px;min-width:38px;padding:0;}.hx-d .hx-nav button svg{width:20px;height:20px;}
-  .hx-d .hx-nav button::after,.dw-home::after{content:'';position:absolute;inset:-6px 0;}
+  .hx-d .hx-nav a{position:relative;height:33px;min-width:38px;padding:0;}.hx-d .hx-nav a svg{width:20px;height:20px;}
+  .hx-d .hx-nav a::after,.dw-home::after{content:'';position:absolute;inset:-6px 0;}
   .dw-home{left:10px;top:calc(10px + env(safe-area-inset-top));background:var(--card);height:36px;padding:0 10px 1px;box-shadow:0 2px 0 rgba(0,0,0,.6);}.dw-home svg{width:27px;height:26px;}
   .dw-home span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}   /* the address bar says it; still read aloud */
   .dw-panel{width:min(calc(70% - 14px),394px);}   /* the middle four of six columns of books: see _seat in wall.js */
@@ -364,17 +365,17 @@ button{color:inherit;}
 
 .hx-nav{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;z-index:7;display:flex;gap:2px;padding:3px;background:rgba(253,252,250,.94);border:1.5px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 rgba(0,0,0,.6);}
 /* corner nav: icon pills that pop open to icon + label on hover / keyboard focus */
-.hx-nav button{height:38px;min-width:38px;padding:0 11px;border-radius:999px;border:none;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);opacity:.9;
+.hx-nav a{height:38px;min-width:38px;padding:0 11px;border-radius:999px;border:none;background:none;text-decoration:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);opacity:.9;
   font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
   transition:background .2s ease,color .2s ease,opacity .2s ease,transform .45s var(--ease-spring);}
-.hx-nav button svg{flex:none;}
-.hx-nav button{--cut:var(--card);}.hx-nav button:hover,.hx-nav button:focus-visible{--cut:var(--ink);}
+.hx-nav a svg{flex:none;}
+.hx-nav a{--cut:var(--card);}.hx-nav a:hover,.hx-nav a:focus-visible{--cut:var(--ink);}
 .ic{display:block;width:23px;height:23px;overflow:visible;}
 .hx-nav .lbl{display:inline-block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;margin-left:0;
   transition:max-width .5s var(--ease-spring),opacity .2s ease,margin .5s var(--ease-spring);}
-.hx-nav button:hover,.hx-nav button:focus-visible{opacity:1;background:var(--ink);color:var(--paper);transform:scale(1.06);outline:none;}
-.hx-nav button:hover .lbl,.hx-nav button:focus-visible .lbl{max-width:90px;opacity:1;margin-left:8px;}
-.hx-nav button:active{transform:scale(.96);}
+.hx-nav a:hover,.hx-nav a:focus-visible{opacity:1;background:var(--ink);color:var(--paper);transform:scale(1.06);outline:none;}
+.hx-nav a:hover .lbl,.hx-nav a:focus-visible .lbl{max-width:90px;opacity:1;margin-left:8px;}
+.hx-nav a:active{transform:scale(.96);}
 .hx-switch{position:absolute;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:7;display:flex;align-items:center;gap:2px;padding:3px 4px 3px 12px;background:rgba(29,27,24,.88);border:1px solid rgba(242,236,221,.3);border-radius:999px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,236,221,.7);}
 .hx-switch a{color:#f2ecdd;text-decoration:none;padding:5px 9px;border-radius:999px;}
 .hx-switch a:hover{background:rgba(242,236,221,.15);color:#fff;}
@@ -409,7 +410,7 @@ button{color:inherit;}
   .hx-c .hx-bar{margin-top:12px;}
 }
 @media (prefers-reduced-motion:reduce){
-  .hx-hero,.hx-card,.hx-x,.hx-bar,.hx-logo,.hx-search input,.hw-card,.hx-vignette,.hx-nav button,.hx-nav .lbl{transition:none;}
+  .hx-hero,.hx-card,.hx-x,.hx-bar,.hx-logo,.hx-search input,.hw-card,.hx-vignette,.hx-nav a,.hx-nav .lbl{transition:none;}
   .hx-hint i{animation:none;}
 }
 </style>
@@ -1361,7 +1362,7 @@ html,body{height:100%;}
   <sc-if value="{{ showChrome }}" hint-placeholder-val="{{ false }}">
   <div class="bj-hdr" style="position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1.5px solid var(--ink);padding-top:env(safe-area-inset-top);">
     <div style="{{ hdrRow }}">
-      <button onClick="{{ goHome }}" aria-label="BookJumpr home" style="display:flex;align-items:center;gap:10px;background:none;border:none;cursor:pointer;padding:0;flex:none;">
+      <a href="/" onClick="{{ goHome }}" aria-label="BookJumpr home" style="display:flex;align-items:center;gap:10px;background:none;border:none;cursor:pointer;padding:0;flex:none;color:inherit;text-decoration:none;">
         <svg class="bj-mark" width="34" height="33" viewBox="1 2 62 60" aria-hidden="true">
           <path d="M15 16 C20 2 44 2 49 16" fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="4.6 4.9"></path>
           <path d="M15 16 C20 2 44 2 49 16" fill="none" stroke="var(--paper)" stroke-width="6" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
@@ -1370,7 +1371,7 @@ html,body{height:100%;}
           <use href="#i-logo" x="1" y="2" width="62" height="60"></use>
         </svg>
         <span style="{{ hdrWord }}">BookJumpr</span>
-      </button>
+      </a>
       <div style="{{ hdrSpacer }}"></div>
       <sc-if value="{{ showHeaderSearch }}" hint-placeholder-val="{{ false }}">
         <div style="{{ hdrSearchWrap }}">
@@ -1386,22 +1387,22 @@ html,body{height:100%;}
       </sc-if>
       <sc-if value="{{ navText }}" hint-placeholder-val="{{ true }}">
         <div style="display:flex;align-items:center;">
-          <button onClick="{{ goNetwork }}" style="{{ navBtnNetwork }}" style-hover="color:var(--accent);">Network</button>
-          <button onClick="{{ goStats }}" style="{{ navBtnStats }}" style-hover="color:var(--accent);">Stats</button>
-          <button onClick="{{ goAbout }}" style="{{ navBtnAbout }}" style-hover="color:var(--accent);">About</button>
+          <a href="/network" onClick="{{ goNetwork }}" style="{{ navBtnNetwork }}" style-hover="color:var(--accent);">Network</a>
+          <a href="/stats" onClick="{{ goStats }}" style="{{ navBtnStats }}" style-hover="color:var(--accent);">Stats</a>
+          <a href="/about" onClick="{{ goAbout }}" style="{{ navBtnAbout }}" style-hover="color:var(--accent);">About</a>
         </div>
       </sc-if>
       <sc-if value="{{ navIcons }}" hint-placeholder-val="{{ false }}">
         <div style="display:flex;gap:2px;">
-          <button onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ hdrNavBtnNetwork }}" style-hover="opacity:1;color:var(--accent);">
+          <a href="/network" onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ hdrNavBtnNetwork }}" style-hover="opacity:1;color:var(--accent);">
             <svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg>
-          </button>
-          <button onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ hdrNavBtnStats }}" style-hover="opacity:1;color:var(--accent);">
+          </a>
+          <a href="/stats" onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ hdrNavBtnStats }}" style-hover="opacity:1;color:var(--accent);">
             <svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg>
-          </button>
-          <button onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ hdrNavBtnAbout }}" style-hover="opacity:1;color:var(--accent);">
+          </a>
+          <a href="/about" onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ hdrNavBtnAbout }}" style-hover="opacity:1;color:var(--accent);">
             <svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg>
-          </button>
+          </a>
         </div>
       </sc-if>
     </div>
@@ -1481,15 +1482,15 @@ html,body{height:100%;}
             </sc-if>
           </div>
           <div style="{{ homeIconsRow }}">
-            <button onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
+            <a href="/network" onClick="{{ goNetwork }}" title="Network" aria-label="Network" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
               <svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg>
-            </button>
-            <button onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
+            </a>
+            <a href="/stats" onClick="{{ goStats }}" title="Stats" aria-label="Stats" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
               <svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg>
-            </button>
-            <button onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
+            </a>
+            <a href="/about" onClick="{{ goAbout }}" title="About" aria-label="About" style="{{ homeNavBtn }}" style-hover="opacity:1;border-color:var(--ink);">
               <svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg>
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -1504,9 +1505,9 @@ html,body{height:100%;}
         <span>BookJumpr</span>
       </a>
       <div class="hx-nav">
-        <button onClick="{{ goNetwork }}" aria-label="Network"><svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg><span class="lbl">Network</span></button>
-        <button onClick="{{ goStats }}" aria-label="Stats"><svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg><span class="lbl">Stats</span></button>
-        <button onClick="{{ goAbout }}" aria-label="About"><svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg><span class="lbl">About</span></button>
+        <a href="/network" onClick="{{ goNetwork }}" aria-label="Network"><svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg><span class="lbl">Network</span></a>
+        <a href="/stats" onClick="{{ goStats }}" aria-label="Stats"><svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg><span class="lbl">Stats</span></a>
+        <a href="/about" onClick="{{ goAbout }}" aria-label="About"><svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg><span class="lbl">About</span></a>
       </div>
       <div class="dw-panel" data-dw-panel="1">
         <svg class="dw-pen dw-spark" viewBox="0 0 60 60" aria-hidden="true"><path d="M34 6 C35.5 17 39 21 50 23 C39 25 35.5 29 34 40 C32.5 29 29 25 18 23 C29 21 32.5 17 34 6 Z M12 40 C12.7 45 14 47 19 48 C14 49 12.7 51 12 56 C11.3 51 10 49 5 48 C10 47 11.3 45 12 40 Z"></path></svg>
@@ -1587,9 +1588,9 @@ html,body{height:100%;}
         </div>
       </div>
       <div class="hx-nav">
-        <button onClick="{{ goNetwork }}" aria-label="Network"><svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg><span class="lbl">Network</span></button>
-        <button onClick="{{ goStats }}" aria-label="Stats"><svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg><span class="lbl">Stats</span></button>
-        <button onClick="{{ goAbout }}" aria-label="About"><svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg><span class="lbl">About</span></button>
+        <a href="/network" onClick="{{ goNetwork }}" aria-label="Network"><svg class="ic" aria-hidden="true"><use href="#i-map"></use></svg><span class="lbl">Network</span></a>
+        <a href="/stats" onClick="{{ goStats }}" aria-label="Stats"><svg class="ic" aria-hidden="true"><use href="#i-stats"></use></svg><span class="lbl">Stats</span></a>
+        <a href="/about" onClick="{{ goAbout }}" aria-label="About"><svg class="ic" aria-hidden="true"><use href="#i-about"></use></svg><span class="lbl">About</span></a>
       </div>
       <div class="hx-hint"><i></i>{{ hxHint }}</div>
       <sc-if value="{{ hxShowSwitch }}" hint-placeholder-val="{{ false }}">
@@ -1868,6 +1869,6 @@ html,body{height:100%;}
 <!-- The application -->
 <script src="/home.js?v=5"></script>
 <script src="/wall.js?v=6"></script>
-<script src="/app.js?v=36"></script>
+<script src="/app.js?v=37"></script>
 </body>
 </html>

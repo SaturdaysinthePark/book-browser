@@ -8,46 +8,55 @@ Each mention links a book to a book it names, usually with the line from the tex
 
 A book's page is at https://bookjumpr.com/<author-slug>/<title-slug>, e.g. https://bookjumpr.com/haruki-murakami/norwegian-wood. An author's page is at https://bookjumpr.com/<author-slug>. The most-mentioned books are at https://bookjumpr.com/stats.
 
+## Key pages
+
+- [Home](https://bookjumpr.com/): search for a book or author, or wander the wall of covers
+- [The most-mentioned books](https://bookjumpr.com/stats): the books named most often inside other books
+- [Authors A–Z](https://bookjumpr.com/authors): every author on BookJumpr
+- [What's new](https://bookjumpr.com/new): the latest books and mentions, by the day they were added
+- [About](https://bookjumpr.com/about): what BookJumpr is and what counts as a mention
+- [Every book and what it mentions](https://bookjumpr.com/llms-full.txt): the full list, with quotes
+
 ## Example connections
 
-- Norwegian Wood (Haruki Murakami) mentions The Catcher in the Rye: "No War and Peace, no Kenzaburo Oe, no Catcher in the Rye."
-- Brave New World (Aldous Huxley) mentions Romeo and Juliet: "Upstairs in his room the Savage was reading Romeo and Juliet."
-- Franny and Zooey (J. D. Salinger) mentions Peter Pan: "Even before the curtain goes up at 'Peter Pan,' I'm a goddam puddle of tears."
-- The Catcher in the Rye (J. D. Salinger) mentions Oliver Twist: "He's carrying this copy of Oliver Twist and so's she."
-- The Marriage Plot (Jeffrey Eugenides) mentions Invisible Cities: "a girl ... was smoking a clove cigarette and reading Invisible Cities"
+- [Norwegian Wood](https://bookjumpr.com/haruki-murakami/norwegian-wood) (Haruki Murakami) mentions [The Catcher in the Rye](https://bookjumpr.com/j-d-salinger/the-catcher-in-the-rye): "No War and Peace, no Kenzaburo Oe, no Catcher in the Rye."
+- [Brave New World](https://bookjumpr.com/aldous-huxley/brave-new-world) (Aldous Huxley) mentions [Romeo and Juliet](https://bookjumpr.com/william-shakespeare/romeo-and-juliet): "Upstairs in his room the Savage was reading Romeo and Juliet."
+- [Franny and Zooey](https://bookjumpr.com/j-d-salinger/franny-and-zooey) (J. D. Salinger) mentions [Peter Pan](https://bookjumpr.com/j-m-barrie/peter-pan): "Even before the curtain goes up at 'Peter Pan,' I'm a goddam puddle of tears."
+- [The Catcher in the Rye](https://bookjumpr.com/j-d-salinger/the-catcher-in-the-rye) (J. D. Salinger) mentions [Oliver Twist](https://bookjumpr.com/charles-dickens/oliver-twist): "He's carrying this copy of Oliver Twist and so's she."
+- [The Marriage Plot](https://bookjumpr.com/jeffrey-eugenides/the-marriage-plot) (Jeffrey Eugenides) mentions [Invisible Cities](https://bookjumpr.com/italo-calvino/invisible-cities): "a girl ... was smoking a clove cigarette and reading Invisible Cities"
 
 ## The most-mentioned books
 
-- Don Quixote by Miguel de Cervantes: mentioned in 87 books
-- Hamlet by William Shakespeare: mentioned in 84 books
-- Robinson Crusoe by Daniel Defoe: mentioned in 70 books
-- A Thousand and One Nights by Anonymous: mentioned in 66 books
-- Iliad by Homer: mentioned in 60 books
-- Romeo and Juliet by William Shakespeare: mentioned in 52 books
-- Paradise Lost by John Milton: mentioned in 49 books
-- Anna Karenina by Leo Tolstoy: mentioned in 43 books
-- King Lear by William Shakespeare: mentioned in 43 books
-- The Odyssey by Homer: mentioned in 40 books
-- Macbeth by William Shakespeare: mentioned in 38 books
-- Madame Bovary by Gustave Flaubert: mentioned in 33 books
-- Faust by Johann Wolfgang von Goethe: mentioned in 32 books
-- War and Peace by Leo Tolstoy: mentioned in 31 books
-- Moby-Dick by Herman Melville: mentioned in 30 books
-- The Pilgrim's Progress by John Bunyan: mentioned in 28 books
-- Alice's Adventures in Wonderland by Lewis Carroll: mentioned in 27 books
-- The Aeneid by Virgil: mentioned in 27 books
-- The Republic by Plato: mentioned in 27 books
-- Julius Caesar by William Shakespeare: mentioned in 26 books
-- The Tempest by William Shakespeare: mentioned in 26 books
-- Wuthering Heights by Emily Brontë: mentioned in 26 books
-- David Copperfield by Charles Dickens: mentioned in 25 books
-- Inferno by Dante Alighieri: mentioned in 25 books
-- The Divine Comedy by Dante Alighieri: mentioned in 25 books
-- The Great Gatsby by F. Scott Fitzgerald: mentioned in 24 books
-- Ivanhoe by Walter Scott: mentioned in 23 books
-- Oliver Twist by Charles Dickens: mentioned in 23 books
-- As You Like It by William Shakespeare: mentioned in 22 books
-- Othello by William Shakespeare: mentioned in 22 books
+- [Don Quixote](https://bookjumpr.com/miguel-de-cervantes/don-quixote) by Miguel de Cervantes: mentioned in 87 books
+- [Hamlet](https://bookjumpr.com/william-shakespeare/hamlet) by William Shakespeare: mentioned in 84 books
+- [Robinson Crusoe](https://bookjumpr.com/daniel-defoe/robinson-crusoe) by Daniel Defoe: mentioned in 70 books
+- [A Thousand and One Nights](https://bookjumpr.com/anonymous/a-thousand-and-one-nights) by Anonymous: mentioned in 66 books
+- [Iliad](https://bookjumpr.com/homer/iliad) by Homer: mentioned in 60 books
+- [Romeo and Juliet](https://bookjumpr.com/william-shakespeare/romeo-and-juliet) by William Shakespeare: mentioned in 52 books
+- [Paradise Lost](https://bookjumpr.com/john-milton/paradise-lost) by John Milton: mentioned in 49 books
+- [Anna Karenina](https://bookjumpr.com/leo-tolstoy/anna-karenina) by Leo Tolstoy: mentioned in 43 books
+- [King Lear](https://bookjumpr.com/william-shakespeare/king-lear) by William Shakespeare: mentioned in 43 books
+- [The Odyssey](https://bookjumpr.com/homer/the-odyssey) by Homer: mentioned in 40 books
+- [Macbeth](https://bookjumpr.com/william-shakespeare/macbeth) by William Shakespeare: mentioned in 38 books
+- [Madame Bovary](https://bookjumpr.com/gustave-flaubert/madame-bovary) by Gustave Flaubert: mentioned in 33 books
+- [Faust](https://bookjumpr.com/johann-wolfgang-von-goethe/faust) by Johann Wolfgang von Goethe: mentioned in 32 books
+- [War and Peace](https://bookjumpr.com/leo-tolstoy/war-and-peace) by Leo Tolstoy: mentioned in 31 books
+- [Moby-Dick](https://bookjumpr.com/herman-melville/moby-dick) by Herman Melville: mentioned in 30 books
+- [The Pilgrim's Progress](https://bookjumpr.com/john-bunyan/the-pilgrim-s-progress) by John Bunyan: mentioned in 28 books
+- [Alice's Adventures in Wonderland](https://bookjumpr.com/lewis-carroll/alice-s-adventures-in-wonderland) by Lewis Carroll: mentioned in 27 books
+- [The Aeneid](https://bookjumpr.com/virgil/the-aeneid) by Virgil: mentioned in 27 books
+- [The Republic](https://bookjumpr.com/plato/the-republic) by Plato: mentioned in 27 books
+- [Julius Caesar](https://bookjumpr.com/william-shakespeare/julius-caesar) by William Shakespeare: mentioned in 26 books
+- [The Tempest](https://bookjumpr.com/william-shakespeare/the-tempest) by William Shakespeare: mentioned in 26 books
+- [Wuthering Heights](https://bookjumpr.com/emily-bronte/wuthering-heights) by Emily Brontë: mentioned in 26 books
+- [David Copperfield](https://bookjumpr.com/charles-dickens/david-copperfield) by Charles Dickens: mentioned in 25 books
+- [Inferno](https://bookjumpr.com/dante-alighieri/inferno) by Dante Alighieri: mentioned in 25 books
+- [The Divine Comedy](https://bookjumpr.com/dante-alighieri/the-divine-comedy) by Dante Alighieri: mentioned in 25 books
+- [The Great Gatsby](https://bookjumpr.com/f-scott-fitzgerald/the-great-gatsby) by F. Scott Fitzgerald: mentioned in 24 books
+- [Ivanhoe](https://bookjumpr.com/walter-scott/ivanhoe) by Walter Scott: mentioned in 23 books
+- [Oliver Twist](https://bookjumpr.com/charles-dickens/oliver-twist) by Charles Dickens: mentioned in 23 books
+- [As You Like It](https://bookjumpr.com/william-shakespeare/as-you-like-it) by William Shakespeare: mentioned in 22 books
+- [Othello](https://bookjumpr.com/william-shakespeare/othello) by William Shakespeare: mentioned in 22 books
 
 ## Questions BookJumpr answers
 
@@ -82,6 +91,6 @@ For every book and what it mentions, with quotes, see https://bookjumpr.com/llms
 
 ## Elsewhere
 
-- X: https://x.com/saturdaysonx
-- Instagram: https://www.instagram.com/saturdaysinabook/
-- TikTok: https://www.tiktok.com/@saturdaysinabook
+- [X](https://x.com/saturdaysonx)
+- [Instagram](https://www.instagram.com/saturdaysinabook/)
+- [TikTok](https://www.tiktok.com/@saturdaysinabook)
