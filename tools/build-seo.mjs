@@ -102,13 +102,14 @@ export function seoContent(updated) {
   ];
   const full = Object.keys(outs).sort((x, y) => NODES[x][0].localeCompare(NODES[y][0]) || x.localeCompare(y))
     .map(k => ({ k, head: by(NODES, k) + (NODES[k][2] ? ` (${yearLabel(NODES[k][2])})` : ''), outs: outs[k] }));
-  // the edge function's data (see netlify/seo/render.js for the shape); G: books with their own preview card, with a
+  // the edge function's data (see netlify/seo/render.js for the shape); G: books and authors with their own preview card, with a
   // short hash of the image so a re-rendered card gets a fresh URL (link previews are cached by URL)
   const edge = { B: {}, O: {}, I: {}, A: {}, G: {}, L: ALIASES };   // L: a book's other titles
   for (const k of Object.keys(NODES)) {
     const f = `og/${k}.jpg`;
     if (fs.existsSync(f)) edge.G[k] = crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
   }
+  for (const f of fs.readdirSync('og')) if (f.endsWith('.jpg')) edge.G[f.slice(0, -4)] = crypto.createHash('sha1').update(fs.readFileSync('og/' + f)).digest('hex').slice(0, 8);      // authors' cards
   // R: old book paths that now redirect, from each book's other titles (a merged-away duplicate's title is kept as one)
   edge.N = [Object.keys(NODES).length, MENTIONS.length];   // [books, mentions], for the About FAQ
   edge.R = {};

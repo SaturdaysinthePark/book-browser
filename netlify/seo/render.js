@@ -244,7 +244,8 @@ function authorPage(D, slug) {
   const works = { '@type': 'ItemList', name: `Books by ${name}`,
     itemListElement: keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, item: bookLd(D, k) })) };
   const ld = [person, works, crumbs([['BookJumpr', `${SITE}/`], [name, url]])];
-  return { title, desc, canonical: `/${slug}`, ogType: 'profile', body, ld, noindex: !indexableAuthor(D, slug) };
+  const image = D.G && D.G[slug] ? { url: `${SITE}/og/${slug}.jpg?v=${D.G[slug]}`, alt: `Books by ${name}` } : null;
+  return { title, desc, canonical: `/${slug}`, ogType: 'profile', body, ld, image, noindex: !indexableAuthor(D, slug) };
 }
 
 function statsPage(D) {
