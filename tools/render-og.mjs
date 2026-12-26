@@ -1,81 +1,75 @@
-// Renders each book's own link-preview card (1200×630) to og/<author>/<title>.png — for every book that mentions
-// another: the book's title, author and mention count on the left, and its fan (it, above up to five of the books
-// it mentions) on the right. Same drawing as the site card (tools/social-preview.html with &book=1).
-// Run from the repo root after `npm run bj:build` (it reads bookjumpr-data.js), then re-run bj:build so the edge
-// function's data picks up the new images:
-//   node tools/render-og.mjs [--force] [key …]      (npm run bj:og)
-// Only cards whose content changed are re-rendered (og/manifest.json records what each one shows). Each PNG is then
-// reduced to a 256-colour palette with Python's Pillow (~23KB instead of ~58KB, no visible difference).
-import { chromium } from '/opt/node-tools/node_modules/playwright/index.mjs';
+// Renders the link-preview pictures (1200×630) from the site itself, so they always show its real covers:
+//   social-preview.png            the site's own card
+//   og/<author>/<title>.jpg       one for every book that mentions another: its cover and the best known books it names
+// The drawing is tools/share-card.js. Run from the repo root after `npm run bj:build`, then re-run bj:build so the
+// edge function's data picks up the new images:
+//   node tools/render-og.mjs [--force] [--site] [key …]      (npm run bj:og)
+// Only cards whose content changed are re-rendered (og/manifest.json records what each one shows).
+import { createRequire } from 'node:module';
+import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import http from 'node:http';
 import vm from 'node:vm';
-import { execFileSync } from 'node:child_process';
 
-const args = process.argv.slice(2), FORCE = args.includes('--force'), ONLY = args.filter((a) => !a.startsWith('--'));
-// bump when the drawing in tools/social-preview.html changes, so every card is re-rendered
-const CARD_VERSION = 3;
+const { chromium } = createRequire(import.meta.url)('playwright');
+const args = process.argv.slice(2), FORCE = args.includes('--force'), SITE = args.includes('--site'), ONLY = args.filter((a) => !a.startsWith('--'));
+// bump when tools/share-card.js or the covers change, so every card is re-rendered
+const CARD_VERSION = 5, PORT = 8931 + (process.pid % 900);
 const root = path.resolve('.'), OUT = path.join(root, 'og'), MANIFEST = path.join(OUT, 'manifest.json');
 
 const ctx = { window: {} }; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync('bookjumpr-data.js', 'utf8'), ctx);
-const { NODES, MENTIONS } = ctx.window.BookJumprData;
-const indeg = {}, outs = {};
-for (const [a, b] of MENTIONS) {
-  if (a === b || !NODES[a] || !NODES[b]) continue;
-  indeg[b] = (indeg[b] || 0) + 1;
-  if (!(outs[a] = outs[a] || []).includes(b)) outs[a].push(b);
-}
-// the row: up to five of the books it mentions, the best known (most mentioned) in the middle, flanked by the next
-const rowFor = (k) => {
-  const top = outs[k].slice().sort((x, y) => (indeg[y] || 0) - (indeg[x] || 0) || x.localeCompare(y)).slice(0, 5);
-  const order = [3, 1, 0, 2, 4].filter((i) => i < top.length);
-  return order.map((i) => top[i]);
-};
-const jobs = Object.keys(outs).filter((k) => !ONLY.length || ONLY.includes(k)).sort().map((k) => {
-  const row = rowFor(k), n = outs[k].length;
-  const sig = JSON.stringify([CARD_VERSION, NODES[k].slice(0, 3), NODES[k][4], n, row.map((r) => [NODES[r][0], NODES[r][4]])]);
-  return { k, query: `book=1&n=${n}&root=${encodeURIComponent(k)}&row=${row.map(encodeURIComponent).join(',')}`, sig };
-});
+const { NODES, MENTIONS } = ctx.window.BookJumprData, outs = {}, named = {};
+for (const [a, b] of MENTIONS) if (a !== b && NODES[a] && NODES[b]) { (outs[a] = outs[a] || new Set()).add(b); (named[b] = named[b] || new Set()).add(a); }
+const face = (k) => [NODES[k][0], NODES[k][1], NODES[k][2], NODES[k][4]], pop = (k) => (named[k] ? named[k].size : 0);
+const jobs = Object.keys(outs).filter((k) => !ONLY.length || ONLY.includes(k)).sort().map((k) => ({
+  k, sig: JSON.stringify([CARD_VERSION, face(k), outs[k].size, [...outs[k]].sort((x, y) => pop(y) - pop(x) || (x < y ? -1 : 1)).slice(0, 8).map(face)]),
+}));
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) : {};
-const todo = jobs.filter((j) => FORCE || manifest[j.k] !== j.sig || !fs.existsSync(path.join(OUT, j.k + '.png')));
+const file = (k) => path.join(OUT, k + '.jpg');
+const todo = SITE ? [] : jobs.filter((j) => FORCE || manifest[j.k] !== j.sig || !fs.existsSync(file(j.k)));
 // drop cards for books that no longer mention anything
-if (!ONLY.length) for (const k of Object.keys(manifest)) if (!outs[k]) { fs.rmSync(path.join(OUT, k + '.png'), { force: true }); delete manifest[k]; }
+if (!ONLY.length) for (const k of Object.keys(manifest)) if (!outs[k]) { fs.rmSync(file(k), { force: true }); delete manifest[k]; }
 console.log(`${jobs.length} book cards, ${todo.length} to render`);
 
-if (todo.length) {
-  const srv = http.createServer((req, res) => {
-    const f = path.join(root, decodeURIComponent(req.url.split('?')[0]));
-    if (!f.startsWith(root) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); }
-    res.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : 'text/javascript' }); fs.createReadStream(f).pipe(res);
-  }).listen(0);
-  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
-  const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
-  let errs = [];
-  page.on('pageerror', (e) => errs.push(String(e)));
-  let done = 0;
-  for (const j of todo) {
-    errs = [];
-    await page.goto(`http://localhost:${srv.address().port}/tools/social-preview.html?${j.query}`);
-    await page.waitForFunction(() => window.ready || false, null, { timeout: 20000 });
-    if (errs.length) { console.log('✗', j.k, errs); continue; }
-    fs.mkdirSync(path.dirname(path.join(OUT, j.k)), { recursive: true });
-    await page.screenshot({ path: path.join(OUT, j.k + '.png'), type: 'png' });
-    manifest[j.k] = j.sig;
-    if (++done % 50 === 0) { console.log(`  ${done}/${todo.length}`); fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 0)); }
-  }
-  await browser.close(); srv.close();
-  console.log(`rendered ${done}`);
-  // 256-colour palette PNGs: the cards are flat colour, so this keeps them sharp at less than half the size
-  const files = todo.map((j) => path.join(OUT, j.k + '.png')).filter((f) => fs.existsSync(f));
-  for (let i = 0; i < files.length; i += 200) {
-    execFileSync('python3', ['-c', `import sys
+if (todo.length || SITE || FORCE) {
+  const srv = spawn(process.execPath, ['tools/serve.mjs', String(PORT)], { stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 900));
+  const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
+  let done = 0, next = 0; const failed = [];
+  const worker = async (n) => {
+    const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+    let errs = []; page.on('pageerror', (e) => errs.push(String(e)));
+    await page.goto(`http://localhost:${PORT}/about`); await page.waitForSelector('.ab .cv');
+    await page.addScriptTag({ path: path.join(root, 'tools/share-card.js') }); await page.waitForFunction(() => window.BJCardReady && window.BJCardReady());
+    await page.evaluate(() => document.fonts.ready);
+    if (n === 0 && (SITE || FORCE)) {
+      await page.evaluate(() => window.BJCard.site()); await page.waitForTimeout(700); await page.screenshot({ path: 'social-preview.png' });
+      // a 256-colour palette keeps it sharp at a fraction of the size
+      execFileSync('python3', ['-c', "from PIL import Image\nImage.open('social-preview.png').convert('RGB').quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG).save('social-preview.png', optimize=True)"]);
+      console.log('wrote social-preview.png');
+    }
+    while (next < todo.length) {
+      const j = todo[next++]; errs = [];
+      const bad = await page.evaluate(async (k) => { window.BJCard.book(k); await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))); return window.BJCard.check(); }, j.k);
+      if (errs.length || bad) { failed.push(j.k + ' ' + (errs[0] || bad)); continue; }
+      fs.mkdirSync(path.dirname(file(j.k)), { recursive: true });
+      await page.screenshot({ path: file(j.k), type: 'jpeg', quality: 96 });
+      manifest[j.k] = j.sig; if (++done % 200 === 0) console.log(`  ${done}/${todo.length}`);
+    }
+  };
+  await Promise.all([0, 1, 2, 3].slice(0, Math.max(1, Math.min(4, todo.length))).map(worker));
+  await browser.close(); srv.kill();
+  // squeeze them with Pillow: progressive, optimised, about half the size with no visible difference
+  if (done) execFileSync('python3', ['-c', `import sys
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-for f in sys.argv[1:]:
-    Image.open(f).convert('RGB').quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(f, optimize=True)`, ...files.slice(i, i + 200)]);
-  }
-  console.log(`compressed ${files.length}`);
+def go(f):
+    i = Image.open(f).convert('RGB'); i.save(f, quality=72, optimize=True, progressive=True)
+if __name__ == '__main__':
+    with ThreadPoolExecutor(4) as p: list(p.map(go, sys.stdin.read().splitlines()))`], { input: todo.map((j) => file(j.k)).filter((f) => fs.existsSync(f)).join('\n') });
+  console.log(`rendered ${done}${failed.length ? ', FAILED ' + failed.length + ': ' + failed.slice(0, 8).join(' | ') : ''}`);
+  if (failed.length) process.exitCode = 1;
 }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(MANIFEST, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 0));

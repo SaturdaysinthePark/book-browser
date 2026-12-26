@@ -1,0 +1,64 @@
+{
+ "books": [
+  {
+   "title": "Where the Sidewalk Ends",
+   "author": "Shel Silverstein",
+   "year": 1974,
+   "synopsis": "A collection of comic poems and drawings for children.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Missing Piece",
+   "author": "Shel Silverstein",
+   "year": 1976,
+   "synopsis": "A circle missing a wedge rolls along looking for the piece that will complete it.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Missing Piece Meets the Big O",
+   "author": "Shel Silverstein",
+   "year": 1981,
+   "synopsis": "A lone wedge waits for something to fit, until the Big O suggests it can roll on its own.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Falling Up",
+   "author": "Shel Silverstein",
+   "year": 1996,
+   "synopsis": "A collection of comic poems and drawings for children.",
+   "genre": "POETRY & EPICS"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "The Eye of the Bedlam Bride",
+   "mentioned": "Where the Sidewalk Ends",
+   "author": "Shel Silverstein",
+   "note": "Confirmation. A timer appeared in my interface. It was at two hours and started counting down. New Quest. Where the Sidewalk Ends. This is a regional quest."
+  },
+  {
+   "source": "The Eye of the Bedlam Bride",
+   "mentioned": "The Missing Piece",
+   "author": "Shel Silverstein",
+   "note": "Quest Complete. Where the Sidewalk Ends. Please wait... New Quest. The Missing Piece. This is a hybrid world quest."
+  },
+  {
+   "source": "The Eye of the Bedlam Bride",
+   "mentioned": "The Missing Piece Meets the Big O",
+   "author": "Shel Silverstein",
+   "note": "This quest contains two parts. Part one is called “The Big O.” Only those in the Cuba region may participate in part one."
+  },
+  {
+   "source": "The Eye of the Bedlam Bride",
+   "mentioned": "Falling Up",
+   "author": "Shel Silverstein",
+   "note": "Quest Update. The Missing Piece. Part Two. “Falling Up.” The Vinegar Bitch is no more."
+  },
+  {
+   "source": "The Butcher's Masquerade",
+   "mentioned": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "note": "Mounted on each stag was an elf. Both were male, svelte, with pale skin and long, white hair that looked like it just came from the salon. They wore shining, plate-style armor straight out of the Lord of the Rings."
+  }
+ ]
+}

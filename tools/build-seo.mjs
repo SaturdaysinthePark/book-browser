@@ -53,6 +53,10 @@ const clean = q => {
   return translated ? t + ' [auto-translated]' : t;
 };
 
+// what clean() took off, so the page can hand the app the line exactly as stored (rawNote in netlify/seo/render.js):
+// nothing, 1 for a straight pair of quotes, 2 for a curly one, or the whole line where it's anything else
+const trimmed = (raw, c) => (raw === c ? [] : raw === `"${c}"` ? [1] : raw === `“${c}”` ? [2] : [raw]);
+
 function load() {
   const ctx = { window: {} }; vm.createContext(ctx);
   for (const f of ['bookjumpr-data.js', 'bookjumpr-notes.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx);
@@ -61,11 +65,15 @@ function load() {
   return { NODES, MENTIONS, NOTES, ALIASES };
 }
 
+// Timestamps are stored in UTC; date them in the builder's own time zone, so an evening's additions
+// don't show up as tomorrow's.
+const localDay = (t) => (t ? new Date(String(t).replace(' ', 'T') + 'Z').toLocaleDateString('en-CA') : '');
+
 // newest book/mention timestamp in the DB, as YYYY-MM-DD
 export function lastUpdated(db) {
   const r = db.prepare(`SELECT MAX(t) AS t FROM (SELECT MAX(COALESCE(updated_at, created_at)) AS t FROM books
                                                UNION ALL SELECT MAX(created_at) FROM mentions)`).get();
-  return String(r.t || '').slice(0, 10);
+  return localDay(r.t);
 }
 
 const by = (NODES, k) => `${NODES[k][0]} by ${NODES[k][1] || 'an unknown author'}`;
@@ -98,7 +106,7 @@ export function seoContent(updated) {
   // short hash of the image so a re-rendered card gets a fresh URL (link previews are cached by URL)
   const edge = { B: {}, O: {}, I: {}, A: {}, G: {}, L: ALIASES };   // L: a book's other titles
   for (const k of Object.keys(NODES)) {
-    const f = `og/${k}.png`;
+    const f = `og/${k}.jpg`;
     if (fs.existsSync(f)) edge.G[k] = crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
   }
   // R: old book paths that now redirect, from each book's other titles (a merged-away duplicate's title is kept as one)
@@ -120,9 +128,11 @@ export function seoContent(updated) {
     edge.R[from] = to;
     for (const k of edge.A[to][1]) { const p = `${from}/${k.split('/')[1]}`; if (!NODES[p]) edge.R[p] = k; }
   }
+  // …and from every record that was folded into another (tools/old-paths.json, written when books are merged)
+  for (const [old, now] of Object.entries(JSON.parse(fs.readFileSync('tools/old-paths.json', 'utf8')))) if (!NODES[old] && NODES[now]) edge.R[old] = now;
   MENTIONS.forEach(([a, b], i) => {
     if (a === b || !NODES[a] || !NODES[b]) return;
-    if (!(edge.O[a] = edge.O[a] || []).some(([m]) => m === b)) edge.O[a].push([b, NOTES[i] ? clean(NOTES[i]) : '']);
+    if (!(edge.O[a] = edge.O[a] || []).some(([m]) => m === b)) edge.O[a].push([b, NOTES[i] ? clean(NOTES[i]) : '', ...(NOTES[i] ? trimmed(NOTES[i], clean(NOTES[i])) : [])]);
     if (!(edge.I[b] = edge.I[b] || []).includes(a)) edge.I[b].push(a);
   });
   // pages worth listing in the sitemap: the ones above the quality bar (netlify/seo/quality.js); the rest are
@@ -208,7 +218,7 @@ export function renderLlmsFull(s) {
 // data count.
 const RECENT = 4;
 export function recentChanges(db, NODES) {
-  const day = t => String(t || '').slice(0, 10), days = {}, at = d => (days[d] = days[d] || { b: 0, m: 0, src: {} });
+  const day = localDay, days = {}, at = d => (days[d] = days[d] || { b: 0, m: 0, src: {} });
   for (const r of db.prepare('SELECT slug, created_at AS t FROM books').all()) if (NODES[r.slug] && day(r.t)) at(day(r.t)).b++;
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions ORDER BY id').all()) {
     if (r.a === r.b || !NODES[r.a] || !NODES[r.b] || !day(r.t)) continue;
@@ -230,7 +240,7 @@ export function recentChanges(db, NODES) {
 // the indexes pointing into bookjumpr-data.js's MENTIONS (M is its length, so the app can tell the two apart if
 // they drift). The app groups each day by the book doing the mentioning, so the file stays small.
 export function changesForApp(db, NODES, MENTIONS) {
-  const day = t => String(t || '').slice(0, 10), when = {}, books = {};
+  const day = localDay, when = {}, books = {};
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions').all()) {
     const k = r.a + '|' + r.b, d = day(r.t);
     if (d && !(when[k] <= d)) when[k] = d;
@@ -253,7 +263,7 @@ export function renderChangesData(C) {
 // newest timestamp touching each book (the book row, or a mention from or to it), as YYYY-MM-DD
 export function bookDates(db) {
   const d = {};
-  const bump = (k, t) => { t = String(t || '').slice(0, 10); if (k && t && !(d[k] >= t)) d[k] = t; };
+  const bump = (k, t) => { t = localDay(t); if (k && t && !(d[k] >= t)) d[k] = t; };
   for (const r of db.prepare('SELECT slug, COALESCE(updated_at, created_at) AS t FROM books').all()) bump(r.slug, r.t);
   for (const r of db.prepare('SELECT source_slug AS a, mentioned_slug AS b, created_at AS t FROM mentions').all()) { bump(r.a, r.t); bump(r.b, r.t); }
   return d;

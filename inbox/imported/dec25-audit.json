@@ -1,0 +1,450 @@
+{
+ "books": [
+  {
+   "title": "A Little Revenge: Benjamin Franklin and His Son",
+   "author": "Willard Sterne Randall",
+   "synopsis": "An account of the long estrangement between Franklin and his Loyalist son William, set against the Revolution.",
+   "genre": "BIOGRAPHY & MEMOIR",
+   "year": 1984
+  },
+  {
+   "title": "The American Mind",
+   "author": "Henry Steele Commager",
+   "synopsis": "A study of American thought and character from the 1880s to the mid twentieth century.",
+   "genre": "HISTORY",
+   "year": 1950
+  },
+  {
+   "title": "Harmonies poétiques et religieuses",
+   "author": "Alphonse de Lamartine",
+   "synopsis": "A collection of lyric poems in which Lamartine meditates on God, nature, memory and the infinite.",
+   "genre": "POETRY & EPICS",
+   "year": 1830
+  },
+  {
+   "title": "The Biology of War",
+   "author": "Georg Friedrich Nicolai",
+   "synopsis": "A German physiologist argues against war on biological grounds, rejecting the claim that armed conflict is a natural or useful part of human development.",
+   "genre": "POLITICS & WORLD",
+   "year": 1917
+  },
+  {
+   "title": "The Showa Emperor's Monologue (Showa tenno dokuhakuroku)",
+   "author": "Hirohito",
+   "synopsis": "Hirohito's postwar account, dictated to aides in 1946, of his role in the events leading to war and surrender; it became public only after his death.",
+   "genre": "BIOGRAPHY & MEMOIR",
+   "year": 1990
+  },
+  {
+   "title": "Brewster's Millions",
+   "author": "George Barr McCutcheon",
+   "synopsis": "A young man must spend a million dollars within a year, with nothing to show for it, to qualify for a far larger inheritance.",
+   "genre": "HUMOR & COMEDY",
+   "year": 1902
+  },
+  {
+   "title": "Desire Under the Elms",
+   "author": "Eugene O'Neill",
+   "synopsis": "A tragedy set on a New England farm, where a father, his son and his new young wife fight over land and desire.",
+   "genre": "DRAMA & PLAYS",
+   "year": 1924
+  },
+  {
+   "title": "Dreams and Arguments",
+   "author": "Gian Paolo Lomazzo",
+   "synopsis": "A manuscript of imaginary dialogues, also known as the Book of Dreams, in which figures from the past talk about art and other subjects, including an exchange between Leonardo and the sculptor Phidias.",
+   "genre": "ESSAYS & JOURNALISM",
+   "year": 1563
+  },
+  {
+   "title": "Illegitimacy in Renaissance Florence",
+   "author": "Thomas Kuehn",
+   "synopsis": "A legal and social history of how Florentines born outside marriage were treated in matters of inheritance, legitimation and family standing.",
+   "genre": "HISTORY",
+   "year": 2002
+  },
+  {
+   "title": "The Oxford English Dictionary",
+   "author": "James Murray (ed.)",
+   "synopsis": "The historical dictionary of English, tracing each word's senses through dated quotations.",
+   "genre": "MISC",
+   "year": 1884
+  },
+  {
+   "title": "1601",
+   "author": "Mark Twain",
+   "synopsis": "A privately circulated bawdy sketch imagining fireside talk at the court of Elizabeth I.",
+   "genre": "HUMOR & COMEDY",
+   "year": 1880
+  },
+  {
+   "title": "Colonel Sellers as a Scientist",
+   "author": "Mark Twain and William Dean Howells",
+   "synopsis": "A farce bringing back the scheme-prone Colonel Sellers as an amateur inventor.",
+   "genre": "DRAMA & PLAYS",
+   "year": 1883
+  },
+  {
+   "title": "Mark Twain, Business Man",
+   "author": "Samuel Charles Webster",
+   "synopsis": "Letters and family recollections tracing Twain's dealings with his nephew-in-law and business manager Charles Webster.",
+   "genre": "BIOGRAPHY & MEMOIR",
+   "year": 1946
+  },
+  {
+   "title": "After Strange Gods",
+   "author": "T. S. Eliot",
+   "synopsis": "Eliot's lectures on tradition and orthodoxy, judging several modern writers by those standards.",
+   "genre": "ESSAYS & JOURNALISM",
+   "year": 1934
+  },
+  {
+   "title": "Endgame",
+   "author": "Samuel Beckett",
+   "synopsis": "A one-act play in which a blind, seated master and his servant wait out the end in a bare room.",
+   "genre": "DRAMA & PLAYS",
+   "year": 1957
+  },
+  {
+   "title": "Oxford English Dictionary",
+   "author": "Oxford University Press",
+   "synopsis": "The historical dictionary of English, tracing each word's meanings and usage through dated quotations.",
+   "genre": "MISC",
+   "year": 1928
+  },
+  {
+   "title": "The History of Middle-earth",
+   "author": "J. R. R. Tolkien (ed. Christopher Tolkien)",
+   "synopsis": "Christopher Tolkien's multivolume edition of his father's drafts, tracing how the legends of Middle-earth evolved.",
+   "genre": "FANTASY",
+   "year": 1983
+  },
+  {
+   "title": "The Scouts of the Prairie",
+   "author": "Ned Buntline",
+   "synopsis": "A frontier melodrama built around Buffalo Bill Cody and Texas Jack, who played themselves in scenes of scouting and Indian fighting.",
+   "genre": "DRAMA & PLAYS",
+   "year": 1872
+  },
+  {
+   "title": "World of Our Fathers",
+   "author": "Irving Howe",
+   "synopsis": "A history of the East European Jewish immigrants who settled in New York and the culture they built.",
+   "genre": "HISTORY",
+   "year": 1976
+  },
+  {
+   "title": "Boston's Immigrants",
+   "author": "Oscar Handlin",
+   "synopsis": "A study of how Irish and other newcomers reshaped, and were shaped by, nineteenth-century Boston.",
+   "genre": "HISTORY",
+   "year": 1941
+  },
+  {
+   "title": "The Art of Love",
+   "author": "W. F. Robie",
+   "synopsis": "A physician's frank guide to sexual life within marriage.",
+   "genre": "PSYCHOLOGY",
+   "year": 1921
+  },
+  {
+   "title": "Science, the Endless Frontier",
+   "author": "Vannevar Bush",
+   "synopsis": "A report to the US president arguing that the federal government should fund basic scientific research in partnership with universities and industry.",
+   "genre": "POLITICS & WORLD",
+   "year": 1945
+  },
+  {
+   "title": "On Distributed Communications",
+   "author": "Paul Baran",
+   "synopsis": "A multi-volume RAND study setting out a survivable network built from distributed nodes passing data in small message blocks, a foundation of packet switching.",
+   "genre": "MISC",
+   "year": 1964
+  },
+  {
+   "title": "Augmenting Human Intellect: A Conceptual Framework",
+   "author": "Douglas Engelbart",
+   "synopsis": "A long research report proposing that interactive computers and new working methods could extend people's ability to grasp and solve complex problems.",
+   "genre": "MISC",
+   "year": 1962
+  },
+  {
+   "title": "The Wise Men: Six Friends and the World They Made",
+   "author": "Walter Isaacson and Evan Thomas",
+   "synopsis": "A group portrait of six American statesmen and advisers whose friendship shaped US foreign policy at the start of the Cold War.",
+   "genre": "HISTORY",
+   "year": 1986
+  },
+  {
+   "title": "Oxford English Dictionary",
+   "author": "Oxford University Press",
+   "synopsis": "The historical dictionary of the English language, tracing each word's meanings through dated quotations.",
+   "genre": "MISC",
+   "year": 1928
+  },
+  {
+   "title": "From U-Boat to Pulpit",
+   "author": "Martin Niemöller",
+   "synopsis": "A German pastor's memoir of his years as a submarine officer in the First World War and his later turn to the ministry.",
+   "genre": "BIOGRAPHY & MEMOIR",
+   "year": 1934
+  },
+  {
+   "title": "History of Diplomacy",
+   "author": "V. P. Potemkin",
+   "synopsis": "A multivolume Soviet survey of diplomatic history, edited by Potemkin, that reads international relations from a Marxist standpoint.",
+   "genre": "HISTORY",
+   "year": 1941
+  },
+  {
+   "title": "The Limits of Intervention",
+   "author": "Townsend Hoopes",
+   "synopsis": "A former Air Force under secretary's insider account of how the Johnson administration came to reverse its Vietnam escalation policy in early 1968.",
+   "genre": "HISTORY",
+   "year": 1969
+  },
+  {
+   "title": "Notes on Some of the Birds of Oyster Bay, Long Island",
+   "author": "Theodore Roosevelt",
+   "synopsis": "A short pamphlet of field notes on birds the young Roosevelt observed and shot near his Long Island home.",
+   "genre": "MISC",
+   "year": 1879
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Benjamin Franklin: An American Life",
+   "mentioned": "A Little Revenge: Benjamin Franklin and His Son",
+   "author": "Willard Sterne Randall",
+   "note": "Willard Sterne Randall in A Little Revenge, a fascinating but somewhat speculative account of Franklin’s troubled relationship with his son, questions this."
+  },
+  {
+   "source": "Benjamin Franklin: An American Life",
+   "mentioned": "Walden",
+   "author": "Henry David Thoreau",
+   "note": "Indeed, the first chapter of his Walden journal, on economy, has tables and charts that subtly satirize those used by Franklin."
+  },
+  {
+   "source": "Benjamin Franklin: An American Life",
+   "mentioned": "The American Mind",
+   "author": "Henry Steele Commager",
+   "note": "As Henry Steele Commager declared in The American Mind, “In a Franklin could be merged the virtues of Puritanism without its defects, the illumination of the Enlightenment without its heat.”30"
+  },
+  {
+   "source": "Charlotte Brontë",
+   "mentioned": "Harmonies poétiques et religieuses",
+   "author": "Alphonse de Lamartine",
+   "note": "What importance should be given to details, in developing a subject? – Remorselessly sacrifice everything that does not contribute to clarity, verisimilitude, and effect. Accentuate everything that sets the main idea in relief, so that the impression be colourful, picturesque. It’s sufficient that the rest be in its proper place, but in half-tone. That is what gives to style, as to painting, unity, perspective, and effect. Read Harmony XIV of Lamartine, The Infinite: we will analyse it together, from the point of view of the details."
+  },
+  {
+   "source": "Duane's Depressed",
+   "mentioned": "Lonesome Dove",
+   "author": "Larry McMurtry",
+   "note": "“You can’t read a book that long. The only long book you ever read was Lonesome Dove, and if the miniseries had been on first you wouldn’t have read that one, either."
+  },
+  {
+   "source": "Einstein: His Life and Universe",
+   "mentioned": "The Biology of War",
+   "author": "Georg Friedrich Nicolai",
+   "note": "She also helped persuade Einstein to support the publication of Nicolai’s pacifist tome, The Biology of War, which included their ill-fated 1914 manifesto and a collection of liberal writings by Kant and other classical German authors."
+  },
+  {
+   "source": "Hirohito and the Making of Modern Japan",
+   "mentioned": "The Showa Emperor's Monologue (Showa tenno dokuhakuroku)",
+   "author": "Hirohito",
+   "note": "In the original Japanese text of his “Monologue” the emperor sought to convey the impression that, except on two special occasions"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Brewster's Millions",
+   "author": "George Barr McCutcheon",
+   "note": "In 1923, the Daily Oklahoman said, “Brewster, the hero of the story, ‘Brewster’s Millions,’ was driven almost to nervous prostration in trying to spend $1,000,000 in one year."
+  },
+  {
+   "source": "Kissinger",
+   "mentioned": "Desire Under the Elms",
+   "author": "Eugene O'Neill",
+   "note": "Using the president’s box at the Kennedy Center, they went to a performance of Desire Under the Elms. Even had it been one of Eugene O’Neill’s better plays,"
+  },
+  {
+   "source": "Leonardo da Vinci",
+   "mentioned": "Dreams and Arguments",
+   "author": "Gian Paolo Lomazzo",
+   "note": "He wrote an unpublished manuscript called Dreams and Arguments in about 1560 and then published a voluminous treatise on art in 1584."
+  },
+  {
+   "source": "Leonardo da Vinci",
+   "mentioned": "Illegitimacy in Renaissance Florence",
+   "author": "Thomas Kuehn",
+   "note": "Thomas Kuehn wrote in Illegitimacy in Renaissance Florence. “His trustworthiness had to be above reproach."
+  },
+  {
+   "source": "Mark Twain: A Life",
+   "mentioned": "The Oxford English Dictionary",
+   "author": "James Murray (ed.)",
+   "note": "He pounced upon a remark by Sam in a letter to Jane from San Francisco: “We fag ourselves out completely every day…”17 According to the Oxford English Dictionary, Second Edition, “faggot,” as an allusion to the lighted brand used to torture heretics and homosexuals in the Middle Ages, does not enter American usage as a homosexual slur until 1914, and the shortened form “fag” doesn’t show up until 1923."
+  },
+  {
+   "source": "Mark Twain: A Life",
+   "mentioned": "1601",
+   "author": "Mark Twain",
+   "note": "Mark Twain’s contributions to the genre—a few lewd poems, some dirty jokes in his notebook, the sketch 1601, and a mock-serious lecture to the Stomach Club in Paris on masturbation—showed a connoisseur’s familiarity with the preoccupations and the lingo of porn, what Howells dryly referred to as his “Elizabethan breadth of parlance”; but the playfulness in them obviates any possibility that he was writing for purposes other than a good ribald hoot."
+  },
+  {
+   "source": "Mark Twain: A Life",
+   "mentioned": "Colonel Sellers as a Scientist",
+   "author": "Mark Twain and William Dean Howells",
+   "note": "“I don’t mean to say that there were not extremely killing things in it; but on the whole it was not your best or your second-best; and…it skirts a certain kind of fun which you can’t afford to indulge in…”28 The “certain kind of fun” involved getting Scheherazade into bed with King Shahriyar. He and Howells began scheming toward collaboration on a play that would exploit the popularity of Mark Twain’s great stage character and the national mania for discovery; its title was Colonel Sellers as a Scientist."
+  },
+  {
+   "source": "Mark Twain: A Life",
+   "mentioned": "Mark Twain, Business Man",
+   "author": "Samuel Charles Webster",
+   "note": "To this scant evidence, Samuel Charles Webster adds a sliver of perspective—both conscious and unconscious—and also an insight or two of singular incisiveness. His book, Mark Twain, Business Man, traces his father’s tortured relationship with Samuel Clemens mostly through letters that passed between the author and his factotum, flavored here and there by the recollections of Annie Moffett Webster, his mother and Clemens’s niece."
+  },
+  {
+   "source": "Mark Twain: A Life",
+   "mentioned": "Daddy-Long-Legs",
+   "author": "Jean Webster",
+   "note": "She produced a succession of novels whose female protagonists, daughters of weak and inattentive fathers, forged bold and independent relationships with men. Her most famous, Daddy Longlegs (1911), was translated into eighteen languages and adapted three times to the movies, the last a defanged version starring Leslie Caron and Fred Astaire."
+  },
+  {
+   "source": "Moving On",
+   "mentioned": "After Strange Gods",
+   "author": "T. S. Eliot",
+   "note": "He had given a report that afternoon on After Strange Gods, and Duffin had praised it highly."
+  },
+  {
+   "source": "Moving On",
+   "mentioned": "Endgame",
+   "author": "Samuel Beckett",
+   "note": "She snooped in the book for thirty minutes as she might snoop in a drawer, hoping that somewhere, at the end of a chapter or the top of a page, she might find some clue to Bill and Lee, some small leakage of personality that would help her understand how very intelligent middle-aged people really were in their married lives. But all she found were insights about Endgame, and she yawned and switched off her bed light."
+  },
+  {
+   "source": "No Ordinary Time",
+   "mentioned": "Childe Harold's Pilgrimage",
+   "author": "Byron",
+   "note": "Relaxed and fortified, he returned to his car and proceeded to recite Byron’s “Childe Harold” to Sarah for the remainder of the journey to Yalta."
+  },
+  {
+   "source": "Reading Lolita in Tehran",
+   "mentioned": "Oxford English Dictionary",
+   "author": "Oxford University Press",
+   "note": "Nassrin, in one response, gave me the Oxford English Dictionary’s definition of the word paradox."
+  },
+  {
+   "source": "Ready Player Two",
+   "mentioned": "The History of Middle-earth",
+   "author": "J. R. R. Tolkien (ed. Christopher Tolkien)",
+   "note": "You need to memorize details of a bunch of different, conflicting, unpublished early drafts! And all thirteen volumes of The History of Middle-earth!"
+  },
+  {
+   "source": "Telegraph Days",
+   "mentioned": "The Scouts of the Prairie",
+   "author": "Ned Buntline",
+   "note": "actually it was Bill Hickok who told me that: he said some fool had got the two of them to be in a play together in Chicago or somewhere. It was called The Prairie Scout."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "World of Our Fathers",
+   "author": "Irving Howe",
+   "note": "In the din of the cramped tene¬ ment house, as Irving Howe has observed in World of Our Fathers, “space was the stuff of dreams; a room to oneself, a luxury beyond reach.”"
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Boston's Immigrants",
+   "author": "Oscar Handlin",
+   "note": "In the immigrant slums, Oscar Handlin has argued in Bostons Immigrants, one in a hundred lived and prospered and stood to be looked at as a living monument of the American dream, but ninety-nine in a hundred were lost, never to be heard of."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Mein Kampf",
+   "author": "Adolf Hitler",
+   "note": "Up to now every one of Hitler’s demands has concerned Germans and he undoubtedly has a majority of his people behind him. In Mein Kampf he writes that Germany’s future sphere of expansion lies in southeast Europe and the Ukraine."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "The Art of Love",
+   "author": "W. F. Robie",
+   "note": "As the Freudian gospel circu¬ lated throughout the country, producing in its wake a “pervasive obses¬ sion with sex,” Gloria opened her mind to all the new and dangerous currents of thought. Among the papers which Joe Kennedy kept is a bill of Gloria’s from Brentano’s bookstore on West Forty-seventh Street in New York detailing the purchase of three new books: Sex and the Love Light, Psychoanalysis and Love and The Art of Love."
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "Science, the Endless Frontier",
+   "author": "Vannevar Bush",
+   "note": "Bush chose an evocative and quintessentially American title, “Science, the Endless Frontier.” His introduction deserves to be reread whenever politicians threaten to defund the research needed for future innovation."
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "On Distributed Communications",
+   "author": "Paul Baran",
+   "note": "Baran’s work eventually culminated in eleven volumes of detailed engineering analysis, On Distributed Communications, completed in 1964."
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "Augmenting Human Intellect: A Conceptual Framework",
+   "author": "Douglas Engelbart",
+   "note": "In a manifesto titled “Augmenting Human Intellect,” he echoed Licklider."
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "note": "Benjamin Franklin in his Autobiography propounded an entire civic creed, with the motto “To pour forth benefits for the common good is divine,”"
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "The Wise Men: Six Friends and the World They Made",
+   "author": "Walter Isaacson and Evan Thomas",
+   "note": "I wanted to step away from doing biographies, which tend to emphasize the role of singular individuals, and once again do a book like e Wise Men, which I had coauthored with a colleague about the creative teamwork of six friends who shaped America’s cold war policies."
+  },
+  {
+   "source": "The Innovators",
+   "mentioned": "Oxford English Dictionary",
+   "author": "Oxford University Press",
+   "note": "“An electronic device which is capable of receiving information (data) in a particular form and of performing a sequence of operations in accordance with a predetermined but variable set of procedural instructions (program) to produce a result.” (Oxford English Dictionary)"
+  },
+  {
+   "source": "The Rise and Fall of the Third Reich",
+   "mentioned": "From U-Boat to Pulpit",
+   "author": "Martin Niemöller",
+   "note": "In that year his autobiography, From U-Boat to Pulpit, had been published."
+  },
+  {
+   "source": "The Rise and Fall of the Third Reich",
+   "mentioned": "History of Diplomacy",
+   "author": "V. P. Potemkin",
+   "note": "Soviet History of Diplomacy later emphasized, it assured the Kremlin that if Russia were later attacked by Germany"
+  },
+  {
+   "source": "The Wise Men",
+   "mentioned": "The Aeneid",
+   "author": "Virgil",
+   "note": "senior McCloy had dropped out of high school but had taught himself to read Latin and worked with a friend on a translation of Vergil’s Aeneid."
+  },
+  {
+   "source": "The Wise Men",
+   "mentioned": "Profiles in Courage",
+   "author": "John F. Kennedy",
+   "note": "He had handled touchy legal problems for the Kennedys, suing columnist Drew Pearson for alleging that Kennedy had not been the true author of Pro\u0000les in Courage,"
+  },
+  {
+   "source": "The Wise Men",
+   "mentioned": "The Limits of Intervention",
+   "author": "Townsend Hoopes",
+   "note": "“You gave entirely too much credit to Acheson,” he told Townsend Hoopes, whose Limits of Intervention described Acheson’s role in the March revolt."
+  },
+  {
+   "source": "This Inevitable Ruin",
+   "mentioned": "Fifty Shades of Grey",
+   "author": "E. L. James",
+   "note": "“It’s a lot different,” Donut agreed again. “It’s bigger than the ball of swine. And it’s not filled with creepy, Fifty Shades of Grey orcs."
+  },
+  {
+   "source": "Wandering Stars",
+   "mentioned": "Notes on Some of the Birds of Oyster Bay, Long Island",
+   "author": "Theodore Roosevelt",
+   "note": "With no other note, Roosevelt’s entire response to Pratt’s letter and plea had been a copy of a publication of his from 1879 called Notes on Some of the Birds of Oyster Bay, Long Island."
+  }
+ ]
+}

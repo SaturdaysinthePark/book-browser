@@ -30,11 +30,15 @@ Netlify provide.
 | `explorer.js` | The network **Explorer** (`?net=v2`): fan-to-fan navigation built on the book page's neighbourhood — lazy-loaded |
 | `network-regions.js` | "Reading neighbourhoods" for the Explorer's entry — **generated** by `npm run bj:regions` (Louvain) |
 | `layouts-data.js` | Point layouts for the network page (the starfield, Influence, Petals) — **generated** by `npm run bj:layouts` |
+| `graph.js`, `graph-data.js` | The network page: one WebGL graph in six shapes, and where its dots sit (the second is **generated** by `npm run bj:shapes`, after `bj:layouts`) |
 | `atlas.js` | Canvas star-map renderer: the **Atlas** (`?net=v3`) and the Explorer+ mini-map / full view — lazy-loaded |
 | `atlas-data.js` | Atlas layout (books grouped by Louvain community) — **generated** by `npm run bj:atlas` |
 | `stars-data.js` | Genre-continent layout (Explorer+, and the starting arrangement for the network starfield) — **generated** by `npm run bj:stars` |
-| `home.js` | The interactive home-wall engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
-| `bookjumpr-data.js` | The dataset the site loads — **generated** from the database by `npm run bj:build` (don't hand-edit) |
+| `wall.js` | The home page: a wall of books around the words, with jumps between them, on hand-drawn paper — imperative, transforms only |
+| `home.js` | The older home walls' engine (endless shelf / infinite canvas / shelf rows) — imperative, transforms only |
+| `bookjumpr-core.js` | What the site loads first: every book and mention in compact form, without synopses — **generated** by `npm run bj:build` |
+| `bookjumpr-syn.js`, `bookjumpr-notes.js` | The synopses and the lines, fetched after the visitor's first move — **generated** by `npm run bj:build` |
+| `bookjumpr-data.js` | The full dataset, read by the tools — **generated** from the database by `npm run bj:build` (don't hand-edit) |
 | `bookjumpr-notes.js` | Mention quotes/context, lazy-loaded on book pages — **generated** by `npm run bj:build` |
 | `bookjumpr.db` | SQLite database — the **source of truth** for books & mentions |
 | `tools/` | The data pipeline (CLI, build, validation, admin server) |
@@ -42,28 +46,31 @@ Netlify provide.
 | `data/` | Human-readable CSV mirror of the database (refreshed on every build) |
 | `inbox/` | Drop-zone for JSON import batches (`batch.example.json` is a template) |
 | `docs/DATA-PIPELINE.md` | **Full guide** to adding/managing books & references |
-| `favicon.svg` | Tab icon (the arc-and-book motif) |
+| `textures/` | Paper grain, dry-ink flecks, scuffs and the rubbed spine edge laid over every cover (see `P.coverHTML`) |
+| `favicon.svg` | Tab icon: one book hopping to another. `apple-touch-icon.png` and `icon-*.png` are the same drawing with more detail |
 | `vendor/` | React 18.3.1 + ReactDOM 18.3.1 (UMD), vendored so the site is fully offline / CDN-free |
 | `_design/` | The original Claude Design source files, kept for reference |
 
 ## Screens
 
 - **Home** — an endless, scrollable wall of covers on doodled graph paper behind the hero + search
-  (`?home=b` 2D canvas, pan any direction — the default · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
-  `?wall=dark` for the charcoal wall). See `docs/ui-ux-overhaul.md`.
+  (`?paper=light-chalkboard`, `pale-blue`, `chalkboard`, `duck-egg` or `slate-blue` for another paper; the default is cream, like every other page · older homes: `?home=b` 2D canvas, pan any direction · `?home=a` endless shelf · `?home=c` shelf rows · `?home=classic` the static wall;
+  `?wall=dark` for the charcoal wall, `?wall=colour` for every cover in colour). See `docs/ui-ux-overhaul.md`.
 - **Book** — the book in the middle of its fan (books that mention it flow in, books it mentions flow
   out), a side panel (mini-map, cover, author, synopsis), and every mention as quote cards ("Mentions" /
   "Mentioned by"; tabs and swipeable cover shelves on phones). "Zoom out" morphs the fan into the network.
 - **Search** — ranked results (with an as-you-type suggestion dropdown); ⌘F / Ctrl+F jumps to the search box
 - **Stats** — the 30 most name-dropped books and the 30 most name-dropped authors
-- **Network** — every book as a star on one even starfield whose edges join, so it pans forever; genres are
-  territories, one-off mentions are faint dust, stars lean toward the mouse. Select a star for its in/out links,
-  "Open →" morphs it back into its book page. **Influence** (switch, top right) is a binned chart — x = books it
-  mentions, y = books that mention it — and the stars travel between the two views.
+- **Network** — every book a dot, every mention a line. One bar: search (⌘K on a Mac, Ctrl+F elsewhere; K and F both work on either), the dice (a random well-linked book)
+  and "Change view". Five views the same dots travel between: **Around a book** (where it opens; one book, two jumps out),
+  **Map** (genre territories, pans forever), **Genre wheel**, **Through time** and **Influence**
+  (x = books it mentions, y = books that mention it). Choosing a book draws its mentions out (rust) and in (blue) with
+  arrows; "Path to another" finds the chain between two books. `?view=rings|map|wheel|time|influence` opens on a view, and
+  `?view=whole` on the whole network, which isn't in the menu. Browsers without WebGL2 get the older star map.
 - **Query flags:** `?v=classic` — the classic book page and constellation network; `?net=petals` — adds the
   Petals layout to the network switcher; `?net=v2` / `v3` / `v4` / `map` — the earlier network comparisons
   (Explorer, Atlas, Explorer+, classic constellation).
-- **About** — how the dataset works
+- **About** — one real opening of *Kafka on the Shore* with three books hopping out of it, how the site came to be, what counts
 
 Routing uses real paths, author-first: a book lives at `/<author>/<title>` (e.g.
 `/fyodor-dostoevsky/crime-and-punishment`) and an author's page at `/<author>`; plus

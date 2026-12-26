@@ -23,6 +23,6 @@ export default async (request, context) => {
 
 export const config = {
   path: '/*',
-  excludedPath: ['/*.js', '/*.css', '/*.png', '/*.svg', '/*.json', '/*.txt', '/*.xml', '/*.ico', '/*.html', '/*.mp4', '/vendor/*'],
+  excludedPath: ['/*.js', '/*.css', '/*.png', '/*.jpg', '/*.svg', '/*.json', '/*.txt', '/*.xml', '/*.ico', '/*.html', '/*.mp4', '/vendor/*'],
   onError: 'bypass',
 };

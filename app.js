@@ -24,7 +24,25 @@
   var React = window.React;
   var ReactDOM = window.ReactDOM;
   var h = React.createElement;
-  var DATA = window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  var slugOf = function (t) {
+    return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  };
+  // The site loads bookjumpr-core.js (tools/build.mjs: columns, no synopses); this puts it back into the shape the rest
+  // of the file reads. bookjumpr-data.js, the full file, still works if that is what's on the page.
+  var CORE = window.BookJumprCore, CORE_KEYS = [];
+  var DATA = CORE ? (function (C) {
+    var NODES = {}, MENTIONS = [], au = C.S.map(function (a) { return slugOf(a) || 'anonymous'; }), i, j;
+    for (i = 0; i < C.T.length; i++) {
+      CORE_KEYS.push(C.X[i] || au[C.W[i]] + '/' + slugOf(C.T[i]));
+      NODES[CORE_KEYS[i]] = [C.T[i], C.S[C.W[i]], C.Y[i], C.D.charAt(i) === '1', C.G[C.H[i]]];
+    }
+    for (i = 0; i < C.M.length; i++) for (j = 1; j < C.M[i].length; j++) MENTIONS.push([CORE_KEYS[C.M[i][0]], CORE_KEYS[C.M[i][j]]]);
+    return { NODES: NODES, MENTIONS: MENTIONS, ALIASES: C.A };
+  })(CORE) : window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  // The served book page brings its own synopsis and lines (netlify/seo/render.js), so it is complete before the big
+  // files come: { k: key, s: synopsis, n: { "from|to": line } }.
+  var SEED = null;
+  try { SEED = JSON.parse(document.getElementById('bj-seed').textContent); } catch (e) { SEED = null; }
 
   // Home-page suggestion pool: hand-picked, widely-known popular fiction (kept short
   // so two mobile pills + the shuffle button stay on one row). Titles are resolved to
@@ -42,9 +60,21 @@
   // Books kept OFF the home screen (walls, shelf rows, suggestion chips). They stay in the data,
   // search, book pages and the network — this only governs what the front door shows unprompted.
   // Authors are matched on the key's author segment (catches future imports); books by full key.
+  // Head to head (/compare, or /compare/<key>/vs/<key>): the first pair is the default, "Another pair" walks the rest.
+  // netlify/seo/render.js reads the same addresses.
+  var COMPARE = [
+    ['homer/iliad', 'homer/the-odyssey'], ['emily-bronte/wuthering-heights', 'charlotte-bronte/jane-eyre'],
+    ['leo-tolstoy/anna-karenina', 'gustave-flaubert/madame-bovary'], ['william-shakespeare/hamlet', 'miguel-de-cervantes/don-quixote'],
+    ['daniel-defoe/robinson-crusoe', 'herman-melville/moby-dick'], ['fyodor-dostoevsky/crime-and-punishment', 'fyodor-dostoevsky/the-brothers-karamazov'],
+    ['john-milton/paradise-lost', 'dante-alighieri/the-divine-comedy']
+  ];
+  function comparePair(p) {
+    var k = p ? p.split('/vs/') : COMPARE[0];
+    return { page: 'compare', a: k[0], b: k[1] || '' };
+  }
   var HOME_HIDE = {
     authors: {
-      'adolph-hitler': 1,       // hate propaganda
+      'adolf-hitler': 1,        // hate propaganda
       'joseph-goebbels': 1,
       'marquis-de-sade': 1      // explicit erotica
     },
@@ -367,10 +397,10 @@
     document.addEventListener('click', this._onLinkClick);
     this._onResize = function () { self.setState({ vw: window.innerWidth }); };
     window.addEventListener('resize', this._onResize);
-    // ⌘F / Ctrl+F jumps to the page's own search box (the map's "Search by book or author…", the home or header
+    // ⌘F or ⌘K (Ctrl elsewhere) jumps to the page's own search box (the map's "Search by book or author…", the home or header
     // search, the classic map's search). Pages without one keep the browser's find.
     this._onFindKey = function (e) {
-      if (!(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey || (e.key || '').toLowerCase() !== 'f') return;
+      if (!(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey || ['f', 'k'].indexOf((e.key || '').toLowerCase()) < 0) return;
       var el = self._searchBox();
       if (!el) return;
       e.preventDefault();
@@ -383,6 +413,7 @@
     this._startHeaderAutohide();
     this._startToTop();
     this._settleSmil();
+    this._armRest();
     if (this.state.route.page === 'book') this._loadNotes();
     if (this.state.route.page === 'new') this._loadChanges();
   };
@@ -419,6 +450,10 @@
     var nowStats = this.state.route.page === 'stats', wasStats = prevState.route.page === 'stats';
     if (nowStats && !wasStats) this._setupStatsReveal();
     else if (!nowStats && wasStats) this._teardownStatsReveal();
+    if (this._hw && this._hw.find) {      // the home wall gathers the books that match the search, and follows its box when a phone moves it
+      if (prevState.q !== this.state.q) { var hq = this.state.q.trim(); this._hw.find(hq.length > 1 ? this.matches(hq).slice(0, 8).map(function (b) { return b.id; }) : null); }
+      if (prevState.hxTyping !== this.state.hxTyping) this._hw.settle();
+    }
     if (this.state.route.page === 'book') this._loadNotes();
     if (this.state.route.page === 'new') this._loadChanges();
     if (prevState.route !== this.state.route) { this._settleSmil(); var hd = document.querySelector('.bj-hdr'); if (hd) hd.classList.remove('hdr-hide'); }
@@ -493,16 +528,11 @@
     // Stash each final value on a JS expando (_statTarget), NOT a data-* attribute — React strips
     // unknown attributes on re-render, which would wipe a not-yet-revealed item's target; it never
     // touches expando properties.
-    var els = [].slice.call(document.querySelectorAll('[data-statnum],[data-statbar]'));
+    var els = [].slice.call(document.querySelectorAll('[data-statbar]'));
     els.forEach(function (el) {
-      if (el.hasAttribute('data-statnum')) {
-        var t = parseInt(el.textContent, 10);
-        if (isFinite(t)) { el._statTarget = t; el.textContent = '0'; }
-      } else {
-        el._statTarget = el.style.width || '0%';
-        el.style.transition = 'none';
-        el.style.width = '0%';
-      }
+      el._statTarget = el.style.width || '0%';
+      el.style.transition = 'none';
+      el.style.width = '0%';
     });
 
     // No IntersectionObserver (old browser) → just reveal everything now.
@@ -521,33 +551,15 @@
   };
 
   P._revealStat = function (el) {
-    var self = this;
-    if (el.hasAttribute('data-statnum')) {                 // count-up
-      var target = el._statTarget;
-      if (!isFinite(target)) return;
-      var start = null, DUR = 900;
-      var step = function (t) {
-        if (start === null) start = t;
-        var p = Math.min((t - start) / DUR, 1);
-        el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3)))); // easeOutCubic
-        if (p < 1) self._statsRafs.push(requestAnimationFrame(step));
-        else el.textContent = String(target);
-      };
-      self._statsRafs.push(requestAnimationFrame(step));
-    } else {                                                // bar grow
-      var w = el._statTarget || '0%';
-      void el.offsetWidth; // force reflow so the 0-width start is committed before we play
-      el.style.transition = 'width .7s cubic-bezier(.2,.7,.2,1)';
-      el.style.width = w;
-      self._statsTimeouts.push(setTimeout(function () { el.style.transition = ''; }, 900));
-    }
+    void el.offsetWidth; // force reflow so the 0-width start is committed before we play
+    el.style.transition = 'width .7s cubic-bezier(.2,.7,.2,1)';
+    el.style.width = el._statTarget || '0%';
+    this._statsTimeouts.push(setTimeout(function () { el.style.transition = ''; }, 900));
   };
 
   P._teardownStatsReveal = function () {
     if (this._statsObserver) { this._statsObserver.disconnect(); this._statsObserver = null; }
-    (this._statsRafs || []).forEach(function (id) { cancelAnimationFrame(id); });
     (this._statsTimeouts || []).forEach(clearTimeout);
-    this._statsRafs = [];
     this._statsTimeouts = [];
   };
 
@@ -583,14 +595,14 @@
     this._pulseTimer = setTimeout(tick, 5000);
   };
 
-  // Cover tilt: one delegated pointer listener drives a small 3D tilt + moving sheen on whichever
-  // [data-tilt] card is under a fine pointer (writes --rx/--ry/--mx; CSS does the rest). Touch and
+  // Cover tilt: one delegated pointer listener drives a small 3D tilt on whichever
+  // [data-tilt] card is under a fine pointer (writes --rx/--ry; CSS does the rest). Touch and
   // reduced-motion users get the plain card.
   P._startTilt = function () {
     if (typeof matchMedia === 'undefined' || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var cur = null, raf = 0, ev = null;
-    var reset = function (el) { el.classList.remove('is-tilting'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); el.style.removeProperty('--mx'); };
+    var reset = function (el) { el.classList.remove('is-tilting'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); };
     var apply = function () {
       raf = 0;
       var el = ev && ev.target && ev.target.closest ? ev.target.closest('[data-tilt]') : null;
@@ -603,7 +615,6 @@
       el.classList.add('is-tilting');
       el.style.setProperty('--ry', ((px - 0.5) * 12).toFixed(2));
       el.style.setProperty('--rx', ((0.5 - py) * 9).toFixed(2));
-      el.style.setProperty('--mx', (px * 140 - 20).toFixed(1) + '%');
     };
     document.addEventListener('pointermove', function (e) { ev = e; if (!raf) raf = requestAnimationFrame(apply); }, { passive: true });
     document.addEventListener('pointerleave', function () { if (cur) reset(cur); cur = null; });
@@ -680,7 +691,7 @@
       var id = ids[i], n = NODES[id];
       books[id] = {
         id: id, title: n[0], author: n[1] || '', year: n[2] || 0,
-        synopsis: n[3] || '', genre: n[4] || null, aliases: ALIASES[id] || [],
+        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], genre: n[4] || null, aliases: ALIASES[id] || [],
         out: [], in: [], isSource: false
       };
     }
@@ -692,13 +703,14 @@
       if (sb.out.indexOf(t) === -1) sb.out.push(t);
       if (tb.in.indexOf(s) === -1) tb.in.push(s);
     }
+    if (SEED && books[SEED.k]) books[SEED.k].synopsis = SEED.s || '';
     this.books = books;
     this.all = ids.map(function (id) { return books[id]; });
     this.totalLinks = MENTIONS.length;
     this._covers = {};
   };
 
-  P.yearLabel = function (y) { if (!y) return ''; return y < 0 ? 'c. ' + (-y) + ' BC' : String(y); };
+  P.yearLabel = function (y) { if (!y) return ''; return y < 0 ? 'c. ' + (-y) + ' BC' : y < 1000 ? 'c. AD ' + y : String(y); };
 
   // ---------- genre system ----------
   P.GEN3 = [
@@ -812,7 +824,7 @@
   };
 
   // Genre icons as SVG markup strings (48×48 box). `ink` paints the glyph, `hole` its cut-outs —
-  // covers pass hole='currentColor' so the cut-outs track the live band colour (see .cv-bot in CSS).
+  // covers pass 'currentColor' / 'var(--hole)' so the mark can flip to cream on an ink band (see .cv-mk in CSS).
   P.mark2 = function (name, size, ink, hole) {
     var kids = [];
     var esc = function (v) { return String(v).replace(/"/g, '&quot;'); };
@@ -961,33 +973,91 @@
   };
 
   // ---------- covers ----------
-  // One size-agnostic Penguin tri-band cover (band / oval plate / title · rule · author / band +
-  // genre mark). Every size is in container units (cqi) against .cv, so the same markup renders
-  // crisply from a 52px search thumbnail to the 210px book-page hero — see the .cv CSS block in
-  // index.html. Band colour = color-mix(genre colour, ink) by --lit (0 = ink, 1 = full colour),
-  // which the home wall's spotlight drives per cover; everywhere else --lit defaults to 1.
-  // Returned as an HTML string (cached per book) so the imperative home wall (home.js) and the
-  // React pages share exactly one renderer.
-  P.coverHTML = function (b) {
+  // A worn vintage paperback: colour band / cream panel / colour band, no outlines. The oval holds the year
+  // (or the hopping-book logo when there is none), the panel the title and author, the foot the genre mark in
+  // ink and cream. Everything is in container units (cqi) against .cv, on a 200-unit-wide drawing, so 2 units
+  // = 1cqi. CSS picks one of three versions by the cover's width (see the .cv block in index.html):
+  //   large  (130px+)  full title and author
+  //   medium           title without its subtitle, author's surname
+  //   small  (≤56px)   bands and mark only — a title always sits beside those
+  // Wear: every cover has card grain, dry-ink flecks and a rubbed spine edge (textures/). Flecks
+  // deepen with how many books mention it; scuffs join in at 5 (.w1), softened corners at 20 (.w2), a second
+  // rubbed edge at 50 (.w3).
+  // Band colour is still mixed from ink by --lit (the home walls), so 0 = ink, 1 = genre colour.
+  // Returned as an HTML string (cached per book) so the home wall (home.js) and the React pages share one
+  // renderer. The wall asks for `mediumOnly`: its covers never reach the large size.
+  P.COVER_COLORS = { 'FICTION': '#e2652a', 'POETRY & EPICS': '#a5489b', 'DRAMA & PLAYS': '#cf3a2b', 'CRIME & MYSTERY': '#2f7d4f', 'HORROR': '#4b4257',
+    'ADVENTURE & TRAVEL': '#d9487c', 'BIOGRAPHY & MEMOIR': '#2d56a6', 'PHILOSOPHY': '#3b8791', 'ESSAYS & JOURNALISM': '#7a4a86', 'MISC': '#e3b93c' };
+  P.coverColor = function (g) { return this.COVER_COLORS[g.name] || g.color; };
+  // Greedy line-breaking at the largest size (in units) where every line fits; `k` = average capital width in em.
+  P._cvFit = function (text, w, h, zmax, zmin, k, lh, maxLines) {
+    var words = String(text).toUpperCase().split(/\s+/).filter(Boolean), z = zmax, lines, cur, i, n;
+    var wide = function (l) { return l.length * z * k > w; };
+    for (;; z -= 1) {
+      lines = []; cur = '';
+      for (i = 0; i < words.length; i++) {
+        n = cur ? cur + ' ' + words[i] : words[i];
+        if (!cur || !wide(n)) cur = n; else { lines.push(cur); cur = words[i]; }
+      }
+      if (cur) lines.push(cur);
+      if (!lines.some(wide) && lines.length * z * lh <= h && lines.length <= (maxLines || 9)) return { z: z, lines: lines, fits: true };
+      if (z <= zmin) break;
+    }
+    // Too long even at the smallest size: cut the overlong lines, then the overflow.
+    var per = Math.max(2, Math.floor(w / (z * k))), max = Math.max(1, Math.min(maxLines || 9, Math.floor(h / (z * lh))));
+    lines = lines.map(function (l) { return l.length > per ? l.slice(0, per - 1) + '…' : l; });
+    if (lines.length > max) { lines = lines.slice(0, max); lines[max - 1] = lines[max - 1].slice(0, per - 1).replace(/[ ,:;…]+$/, '') + '…'; }
+    return { z: z, lines: lines, fits: false };
+  };
+  // A title as [text, size] lines. A joining word in the middle gets a small line of its own (WAR / and / PEACE).
+  P._cvTitle = function (title, w, h, zmax, zmin) {
+    var t = String(title).toUpperCase().replace(/'/g, '’'), K = 0.7, LH = 1.18;
+    var m = t.length > 11 && /^(.{3,}?) (OF THE|OF|AND THE|AND|FOR|IN THE|OR) (.{3,})$/.exec(t), f, a, b;
+    if (m) for (var z = zmax; z > zmin + 3; z--) {
+      a = this._cvFit(m[1], w, 1e4, z, z, K, LH); b = this._cvFit(m[3], w, 1e4, z, z, K, LH);
+      var n = a.lines.length + b.lines.length;
+      if (a.fits && b.fits && n <= 3 && (n * LH + 0.8) * z <= h) {
+        var at = function (l) { return [l, z]; };
+        return a.lines.map(at).concat([[m[2], z * 0.68]], b.lines.map(at));
+      }
+    }
+    f = this._cvFit(t, w, h, zmax, zmin, K, LH);
+    return f.lines.map(function (l) { return [l, f.z]; });
+  };
+  P._cvShortTitle = function (t) { var s = String(t).split(/[:;(]/)[0].trim(); return s.length > 2 ? s : String(t); };
+  P._cvSurname = function (a) {
+    if (!a || a === 'Anonymous') return '';
+    var w = a.split(/,| and | & /)[0].trim().split(/\s+/);
+    while (w.length > 1 && /^(jr|sr|ii|iii|iv)\.?$/i.test(w[w.length - 1])) w.pop();
+    var n = w.length, pre = n > 2 && /^(Du|Van|Von|Le|La|El|Al|De|Da|Di|St\.?|le)$/.test(w[n - 2]);   // Du Bois, Le Guin, but Cervantes, Goethe
+    return (pre ? w[n - 2] + ' ' : '') + w[n - 1];
+  };
+  P.coverHTML = function (b, mediumOnly) {
     var cache = this._cvHtml || (this._cvHtml = {});
-    var key = b.id + ':' + (b.genre || '');
+    var key = b.id + ':' + (b.genre || '') + (mediumOnly ? ':m' : '');
     if (cache[key]) return cache[key];
-    var g = this.genreOf(b);
+    var g = this.genreOf(b), named = (b.in && b.in.length) || 0, H = this.hash(b.id);
     var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
-    // Title scale: 6 length buckets → font size (cqi) + line clamp. Author: 4 buckets, ≤2 lines.
-    var len = b.title.length;
-    var ts = len < 10 ? [10.6, 2] : len < 18 ? [9.6, 3] : len < 28 ? [8.5, 4] : len < 40 ? [7.5, 5] : len < 60 ? [6.6, 6] : [5.8, 6];
-    var au = b.author && b.author !== 'Anonymous' ? b.author : (b.author || '');
-    var alen = au.length;
-    var as = alen < 14 ? [6.2, 1] : alen < 22 ? [5.7, 2] : alen < 32 ? [5.2, 2] : [4.7, 2];
-    var style = g.name === 'MISC' ? '' : ' style="--bandc:' + g.color + '"';
-    var html = '<div class="cv"' + style + '><div class="cv-in">'
-      + '<div class="cv-b cv-top"><i class="cv-plate"></i></div>'
-      + '<div class="cv-m"><div class="cv-t" style="--ts:' + ts[0] + ';--tl:' + ts[1] + '">' + esc(b.title) + '</div>'
-      + (au ? '<i class="cv-rule"></i><div class="cv-a" style="--as:' + as[0] + ';--al:' + as[1] + '">' + esc(au) + '</div>' : '')
-      + '</div>'
-      + '<div class="cv-b cv-bot">' + this.mark2(g.mark, 0, '#f7f5f0', 'currentColor') + '</div>'
-      + '<i class="cv-fx"></i></div></div>';
+    var q = function (u) { return +(u / 2).toFixed(2) + 'cqi'; };   // drawing units → cqi
+    var line = function (l) { return '<span style="font-size:' + q(l[1]) + '">' + esc(l[0]) + '</span>'; };
+    var block = function (cls, title, author) {
+      return '<span class="' + cls + '"><span class="cv-t">' + title.map(line).join('') + '</span>' + (author.length ? '<span class="cv-a">' + author.map(line).join('') + '</span>' : '') + '</span>';
+    };
+    var html = '', sn = this._cvSurname(b.author), f;
+    if (!mediumOnly) {
+      f = this._cvFit(b.author || 'Anonymous', 168, 40, 18, 10, 0.7, 1.18, 2);
+      html += block('cv-lg', this._cvTitle(b.title, 176, 78, 26, 11), f.lines.map(function (l) { return [l, f.z]; }));
+    }
+    html += block('cv-md', this._cvTitle(this._cvShortTitle(b.title), 172, sn ? 96 : 130, 32, 12), sn ? [[sn.toUpperCase(), Math.min(21, Math.floor(170 / (sn.length * 0.74)))]] : []);
+    var wear = Math.min(1, Math.log(1 + named) / Math.log(51));   // 0 = never mentioned … 1 = by 50+ books
+    var style = '--bandc:' + this.coverColor(g) + ';--ink-a:' + (0.72 + 0.28 * wear).toFixed(2) + ';--scuff-a:' + Math.pow(wear, 1.25).toFixed(2)
+      + ';--tx:' + -(H % 300) + 'px ' + -((H >>> 9) % 300) + 'px;--rub:' + -((H >>> 5) % 640) + 'cqi';
+    var y = b.year || 0;
+    html = '<div class="cv' + (named >= 5 ? ' w1' : '') + (named >= 50 ? ' w2 w3' : named >= 20 ? ' w2' : '') + '" style="' + style + '"><div class="cv-in">'
+      + '<div class="cv-b cv-top"><span class="cv-ov' + (y && y < 1000 ? ' bc' : '') + '">' + (y ? (y < 0 ? -y + ' BC' : y < 1000 ? 'AD ' + y : y)
+        : '<svg viewBox="0 -4 60 32" aria-hidden="true"><path d="M4 24Q28-14 48 14" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4 6" stroke-linecap="round"/><circle cx="4" cy="24" r="4.500" fill="currentColor"/><rect x="42" y="6" width="12" height="17" fill="none" stroke="currentColor" stroke-width="3.600" transform="rotate(28 48 14)"/></svg>')
+      + '</span></div><div class="cv-m">' + html + '</div><div class="cv-b cv-bot"></div>'
+      + '<i class="cv-mk">' + this.mark2(g.name === 'MISC' ? 'book' : g.mark, 0, 'currentColor', 'var(--hole)') + '</i></div></div>';
     cache[key] = html;
     return html;
   };
@@ -1030,6 +1100,7 @@
     if (!hh) return { page: 'home' };
     if (hh.indexOf('search/') === 0) return { page: 'search', q: hh.slice(7) };
     if (hh === 'stats') return { page: 'stats' };
+    if (hh === 'compare' || hh.indexOf('compare/') === 0) return comparePair(hh.slice(8));
     if (hh === 'network') return { page: 'network' };
     if (hh.indexOf('network/') === 0) return { page: 'network', focus: hh.slice(8) };
     if (hh === 'about') return { page: 'about' };
@@ -1088,6 +1159,7 @@
       window.scrollTo(0, 0);
     });
   };
+  P.goCompare = function (a, b) { this.navigate({ page: 'compare', a: a, b: b }, '#/compare/' + a + '/vs/' + b); };
   // A click handler for an <a href> to an app route: plain clicks navigate in place (fn), modified clicks
   // (⌘/Ctrl/Shift — new tab or window) are left to the browser.
   P._linkGo = function (fn) {
@@ -1128,7 +1200,7 @@
     var self = this, books = this.books;
     return {
       book: function (id) { var b = books[id]; return b && { title: b.title, author: b.author, authorSlug: id.split('/')[0], year: b.year, mentionedBy: b.in, mentions: b.out, weight: b.in.length + b.out.length }; },
-      note: function (from, to) { return (self._notes && self._notes[from + '|' + to]) || ''; },
+      note: function (from, to) { return self._note(from, to) || ''; },
       hasPage: function (s) { return s !== 'anonymous'; }
     };
   };
@@ -1290,6 +1362,112 @@
     incl.sort(function (x, y) { return rank(x) - rank(y); });
     auth.sort(function (x, y) { return rank(x) - rank(y); });
     return starts.concat(incl, auth);
+  };
+  // ---------- page not found ----------
+  // Any book or author address we don't have: a torn page with a search box, and three well-known books on the dark
+  // side (another three on each press). The torn edge is one hand-seeded line, drawn down the page or, on phones, across it.
+  P.TEAR_V = '36 0L41 5L34 13L34 19L25 30L26 35L37 42L39 49L41 61L44 66L44 73L37 81L50 89L55 97L60 106L60 113L47 118L48 124L42 136L42 148L48 153L58 164L51 174L51 186L54 194L51 206L48 215L49 225L53 231L53 241L53 247L50 254L55 263L61 268L67 279L64 289L74 300L69 305L74 313L60 320L64 326L61 331L66 343L70 350L63 362L63 371L69 378L57 385L62 395L68 405L58 415L55 424L52 433L57 442L55 449L53 458L51 467L51 477L45 488L55 500L51 507L55 517L49 523L38 530L43 541L40 550L33 557L41 564L53 569L56 576L60 586L55 591L48 597L54 607L56 616L64 626L69 635L68 645L66 655L62 665L44 676L41 683L40 688L39 695L25 706L28 718L20 729L16 736L16 745L24 755L28 764L31 776L32 783L37 792L38 797L35 804L31 816L38 822L33 831L35 840L33 850L37 857L36 869L48 877L38 888L45 900';
+  P.TEAR_H = '0 27L12 24L20 25L26 26L37 17L49 22L61 14L71 13L76 19L82 18L87 21L93 28L98 30L104 27L113 24L120 20L127 26L133 17L142 28L153 28L164 37L176 21L186 23L195 31L204 32L212 35L221 31L228 31L240 32L245 30L250 33L262 37L274 33L279 26L286 31L294 30L306 30L317 29L327 34L338 30L348 18L359 26L364 18L371 19L376 22L388 24L398 32L409 30L417 30L427 33L439 38L448 36L456 40L466 40L471 40L483 40L493 40L500 40L508 34L518 32L528 34L540 33L548 37L559 34L571 40L582 40L592 40L600 40L612 40L617 36L622 36L631 22L639 30L650 31L660 28L667 17L675 14L685 10L696 9L701 14L713 28L719 38L728 35L735 28L741 27L749 33L757 33L766 37L772 35L777 37L784 30L789 26L798 39L800 24';
+  // ---------- about ----------
+  // One real opening of Kafka on the Shore first (three books hop out of it), then how the site came to be in its
+  // owner's words, what counts, the size of it, and somewhere to go. The questions and the "what counts" sentence are
+  // also emitted as FAQPage structured data by aboutFaq in netlify/seo/render.js: keep the two in step.
+  P.aboutPage = function () {
+    var self = this, books = this.books, n = function (x) { return x.toLocaleString('en-US'); }, near = function (x) { return n(Math.round(x / 100) * 100); };
+    var A = books['anonymous/a-thousand-and-one-nights'], B = books['natsume-soseki/the-miner'], C = books['natsume-soseki/poppies'], K = books['haruki-murakami/kafka-on-the-shore'], OUT = [A, B, C].filter(Boolean);
+    var mark = function (b, t) { return b ? h('a', { className: 'ab-mk', href: '/' + b.id, style: { background: self.coverColor(self.genreOf(b)) } }, t) : h('em', null, t); };
+    var tick = function (yes) { return h('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true', stroke: yes ? '#2e7d55' : '#a8432a' }, h('path', { d: yes ? 'M4 13.500 Q7.500 16 9.500 20 Q13 10 21 4.500' : 'M5 5.500 Q12 11 19.500 19 M19 5 Q12 11.500 5 19.500' })); };
+    var list = function (yes, L) { return h('ul', null, L.map(function (t) { return h('li', { key: t }, tick(yes), t); })); };
+    var luck = function () { var L = Object.keys(books).filter(function (k) { return self._homeOk(k) && books[k].in.length + books[k].out.length >= 8; }); self.goBook(L[Math.floor(Math.random() * L.length)]); };
+    return h(React.Fragment, null,
+      h('header', { className: 'ab-top' },
+        h('h1', null, 'Books talk about ', h('span', { className: 'ab-u' }, 'books.', h('svg', { viewBox: '0 0 200 17', preserveAspectRatio: 'none', 'aria-hidden': 'true' }, h('path', { pathLength: 1, d: 'M3 8 C52 3 121 2 197 6 C150 7 98 10 60 14' })))),
+        h('p', null, 'A character picks a paperback off a shelf. A narrator quotes a novel they loved at fifteen. A biography lists what its subject read on a long voyage. BookJumpr collects those moments, ', h('strong', null, 'explicit mentions of one book inside another'), ', and turns them into a network you can wander.')),
+      h('figure', { className: 'ab-ex', ref: this._abRef || (this._abRef = function (el) { self._aboutTrails(el); }) },
+        h('div', { className: 'ab-book' },
+          h('div', { className: 'ab-pg' }, h('div', { className: 'hd' }, 'Kafka on the Shore'),
+            h('p', null, 'Finally I decide on a multivolume set, with beautiful covers, of the Burton translation of ', mark(A, 'The Arabian Nights'), ', pick out one volume, and take it back to the reading room. I’ve been meaning to read this book.')),
+          h('div', { className: 'ab-pg' }, h('div', { className: 'hd' }, 'Haruki Murakami'),
+            h('p', null, '“Which of his novels have you read since you came here?”'),
+            h('p', null, '“I finished ', mark(B, 'The Miner'), ', and now I’m on ', mark(C, 'Poppies'), '.”'),
+            h('p', null, '“', h('em', null, 'The Miner'), ', huh?” Oshima says.'))),
+        h('svg', { className: 'ab-trail', 'aria-hidden': 'true' }),
+        h('div', { className: 'ab-out' }, OUT.map(function (b) { return h('a', { key: b.id, className: 'ab-door', href: '/' + b.id, 'data-id': b.id, 'aria-label': b.title + ', ' + b.author }, self.cover(b)); })),
+        h('figcaption', null, h('p', { className: 'ab-note' }, 'Three books named on two pages. Each one is a door to its own.'))),
+      h('section', { className: 'ab-story' },
+        K ? h('a', { href: '/' + K.id, 'aria-label': K.title + ', ' + K.author }, this.cover(K)) : null,
+        h('div', null, h('h2', null, 'How this site came to be'),
+          h('p', null, 'I was reading ', h('em', null, 'Kafka on the Shore'), ' when I started noticing how the characters would mention other books, either as a reference point in their conversation, or that they read it, or alluding to it explicitly. Those titles began to leak into my own list.'),
+          h('p', null, 'Then another thought came to mind: would I understand and connect with this character or book better if I had read this book he mentioned beforehand? Although it isn’t ', h('em', null, 'necessary'), ' but it made me think that the author made a deliberate choice to have the character reference the specific book.'),
+          h('p', null, 'BookJumpr grew out of these thoughts. Since then I’ve kept a record of books mentioned in the main text of other books, across fiction and non-fiction. For this site, I also extract these mentions to populate the data set and graph.'))),
+      h('section', { className: 'ab-rule' }, h('h2', null, 'What counts as a mention?'),
+        h('p', null, 'A book has to be named on the page: read, quoted, discussed or dropped into conversation. Allusions and footnotes don’t count.'),
+        h('div', { className: 'ab-two' },
+          h('div', null, h('h3', null, 'It’s in'), list(true, ['A character is reading it', 'Someone quotes from it', 'People argue about it', 'It’s dropped into conversation'])),
+          h('div', null, h('h3', null, 'It’s not'), list(false, ['Footnotes', 'Bibliographies', 'References at the back of the book', 'Allusions that never say the title'])))),
+      h('section', { className: 'ab-nums' },
+        h('a', { href: '/authors' }, h('b', null, n(Object.keys(books).length)), 'books so far'),
+        h('a', { href: '/stats' }, h('b', null, n(this.totalLinks)), 'mentions between them'),
+        h('a', { href: '/network' }, h('b', null, 'About 5'), 'jumps apart, on average')),
+      h('section', { className: 'ab-qs' }, h('h2', null, 'Questions'), h('div', null,
+        h('div', null, h('h3', null, 'What is BookJumpr?'), h('p', null, 'BookJumpr is a knowledge graph of books mentioned in other books. It covers about ' + near(this.all.length) + ' books and ' + near(this.totalLinks) + ' mentions, each with the line where it happens.')),
+        h('div', null, h('h3', null, 'How do I use it?'), h('p', null, 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.')))),
+      h('section', { className: 'ab-go' }, h('h2', null, 'Pick a door'),
+        h('div', null, h('button', { onClick: luck }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' })), 'Surprise me'), h('a', { href: '/network' }, 'See the network'), h('a', { href: '/' }, 'Wander the wall')),
+        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')));
+  };
+  // Dotted trails from the open book to each cover, and, the first time they're seen, the covers hopping out along them.
+  P._aboutTrails = function (el) {
+    if (this._abRO) { this._abRO.disconnect(); this._abRO = null; } if (this._abIO) { this._abIO.disconnect(); this._abIO = null; }
+    if (!el || !el.getBoundingClientRect) return;
+    var svg = el.querySelector('.ab-trail'), book = el.querySelector('.ab-book'), still = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches, plan = function () {
+      var R = el.getBoundingClientRect(), foot = book.getBoundingClientRect().bottom - R.top + 8;
+      return [].map.call(el.querySelectorAll('.ab-door'), function (d) {
+        var c = d.getBoundingClientRect(), x = c.left - R.left + c.width / 2;
+        return { d: d, x0: x + (R.width / 2 - x) * 0.45, y0: foot, x1: c.left - R.left + c.width / 2, y1: c.top - R.top - 9, h: c.height };
+      });
+    }, at = function (p, u) { var a = 1 - u, my = (p.y0 + p.y1) / 2; return [a * a * a * p.x0 + 3 * a * a * u * p.x0 + 3 * a * u * u * p.x1 + u * u * u * p.x1, a * a * a * p.y0 + 3 * a * a * u * my + 3 * a * u * u * my + u * u * u * p.y1]; };
+    var draw = function () { var s = ''; plan().forEach(function (p, i) { var N = Math.max(4, Math.round(Math.hypot(p.x1 - p.x0, p.y1 - p.y0) / 12)); for (var k = 0; k <= N; k++) { var q = at(p, k / N); s += '<circle data-i="' + i + '" data-u="' + (k / N).toFixed(3) + '" r="2.6" cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '"/>'; } }); svg.innerHTML = s; };
+    draw(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (el.isConnected) draw(); });
+    if (window.ResizeObserver) { this._abRO = new ResizeObserver(draw); this._abRO.observe(el); }
+    if (still || !window.IntersectionObserver || !el.animate) return;
+    var io = this._abIO = new IntersectionObserver(function (E) {
+      if (!E.some(function (e) { return e.isIntersecting; })) return; io.disconnect(); draw();
+      plan().forEach(function (p, i) {
+        var F = [], wait = 350 + i * 420; for (var k = 0; k <= 12; k++) { var u = k / 12, q = at(p, u), hump = Math.sin(Math.PI * u); F.push({ transform: 'translate(' + (q[0] - p.x1).toFixed(1) + 'px,' + (q[1] - p.y1 - p.h * 0.5 * (1 - u) - hump * 22).toFixed(1) + 'px) rotate(' + (-7 * hump).toFixed(1) + 'deg) scale(' + (0.35 + 0.65 * u).toFixed(3) + ')', opacity: Math.min(1, u * 5) }); }
+        p.d.animate(F, { duration: 820, delay: wait, easing: 'cubic-bezier(.35,.1,.25,1)', fill: 'backwards' });
+        [].forEach.call(svg.querySelectorAll('[data-i="' + i + '"]'), function (c) { c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120, delay: wait + 720 * c.getAttribute('data-u'), fill: 'backwards' }); });
+      });
+    }, { threshold: 0.2 });
+    io.observe(el.querySelector('.ab-out'));
+  };
+  P.missingPage = function () {
+    var self = this, books = this.books, n = this.state.missN || 0;
+    if (!this._missIds) {   // the 45 best-known wall books, in a new order each visit
+      this._missIds = this._ensureWallPool().slice(0, 45).map(function (x) { return x.id || x; });
+      for (var i = this._missIds.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = this._missIds[i]; this._missIds[i] = this._missIds[j]; this._missIds[j] = t; }
+    }
+    var L = this._missIds.length, trio = [0, 1, 2].map(function (k) { return self._missIds[(n * 3 + k) % L]; });
+    var tear = function (cls, w, ht, line, close) {
+      return h('svg', { className: 'ms-tear ' + cls, viewBox: '0 0 ' + w + ' ' + ht, preserveAspectRatio: 'none', 'aria-hidden': true },
+        h('path', { d: 'M' + line + close, fill: '#d8caa8', transform: cls === 'v' ? 'translate(7 0)' : 'translate(0 6)' }), h('path', { d: 'M' + line + close, className: 'pg' }));
+    };
+    return h('div', { className: 'ms' },
+      h('div', { className: 'ms-page' },
+        h('h1', null, 'This page was torn out.'),
+        h('p', null, 'That book or author isn’t in the network yet. Try another title, or open one of these.'),
+        h('form', { role: 'search', onSubmit: function (e) {
+          e.preventDefault();
+          var q = e.currentTarget.querySelector('input').value;
+          if (q.trim()) self.setState({ q: q, sugIdx: -1 }, function () { self.submitSearch(); });
+        } }, h('input', { type: 'search', name: 'q', 'aria-label': 'Search a book or an author', placeholder: 'Search a book or an author', autoComplete: 'off', enterKeyHint: 'search' })),
+        h('div', { className: 'ms-lines', 'aria-hidden': true }, h('i'), h('i'), h('i'), h('i'), h('i'))),
+      tear('v', 90, 900, this.TEAR_V, 'L0 900L0 0Z'), tear('h', 800, 48, this.TEAR_H, 'L800 0L0 0Z'),
+      h('div', { className: 'ms-dark' },
+        h('div', { className: 'ms-books', key: n }, trio.map(function (id) {
+          return h('a', { key: id, href: '/' + id, 'aria-label': books[id].title, onClick: self._linkGo(function (e) { self.goBook(id, e && e.currentTarget); }) }, self.cover(books[id]));
+        })),
+        h('button', { type: 'button', onClick: function () { self.setState({ missN: n + 1 }); } }, 'Three others')));
   };
   P.submitSearch = function () {
     var q = this.state.q.trim();
@@ -1476,19 +1654,58 @@
     if (window.BookJumprChanges || this._changesLoading) return;
     this._changesLoading = true;
     var self = this, sc = document.createElement('script');
-    sc.src = '/changelog-data.js?v=3';
+    sc.src = '/changelog-data.js?v=5';
     sc.onload = sc.onerror = function () { self._changesLoading = false; if (!window.BookJumprChanges) window.BookJumprChanges = { M: -1, d: [] }; self.forceUpdate(); };
     document.body.appendChild(sc);
   };
 
   // ---------- mention notes (lazy: bookjumpr-notes.js) ----------
+  // The line for a mention: '' when there is none, undefined while it isn't known yet.
+  P._note = function (src, ment) {
+    var key = src + '|' + ment;
+    if (this._notes) return this._notes[key] || '';
+    if (SEED && (src === SEED.k || ment === SEED.k)) return SEED.n[key] || '';
+  };
+  // The big files (lines and synopses) wait for the visitor's first move, so looking at a page doesn't fetch them and
+  // a click that follows finds them on their way.
+  P._armRest = function () {
+    if (this._restArmed) return;
+    this._restArmed = true;
+    var self = this, evs = ['pointerdown', 'touchstart', 'keydown', 'pointermove', 'wheel', 'scroll'];
+    var go = function (e) {
+      var pg = self.state.route.page;
+      if (pg !== 'book' && evs.indexOf(e.type) > 2) return;   // elsewhere: a press, not a passing cursor
+      evs.forEach(function (t) { window.removeEventListener(t, go, true); });
+      self._touched = true;
+      self._loadSyn(); self._loadNotes();
+    };
+    evs.forEach(function (t) { window.addEventListener(t, go, { capture: true, passive: true }); });
+  };
+  P._loadSyn = function () {
+    if (!CORE || this._synAsked) return;
+    this._synAsked = true;
+    var self = this, sc = document.createElement('script');
+    sc.src = '/bookjumpr-syn.js?v=1';
+    sc.onload = function () {
+      var S = window.BookJumprSyn, i, at = 0, b;
+      if (S && S.COUNT === CORE_KEYS.length) for (i = 0; i < S.S.length; i += 2) { at += S.S[i]; b = self.books[CORE_KEYS[at]]; if (b) b.synopsis = S.S[i + 1]; }
+      self._synDone = true;
+      self.forceUpdate();
+    };
+    sc.onerror = function () { self._synDone = true; self.forceUpdate(); };
+    document.body.appendChild(sc);
+  };
+  // A book's synopsis, fetching them all if it has one that isn't here yet.
+  P.synOf = function (b) { if (b.hasSyn && !b.synopsis) this._loadSyn(); return b.synopsis; };
   P._loadNotes = function () {
     if (this._notes || this._notesLoading) return;
+    var rt = this.state.route;
+    if (!this._touched && SEED && rt.page === 'book' && rt.id === SEED.k) return;   // this page has its lines already
     // book pages: let explorer.js (the page's UI) have the bandwidth first; the next render after it loads asks again
     if (this._vNext() && this.state.route.page === 'book' && !window.__BJ.explorerReady) return;
     this._notesLoading = true;
     var self = this, sc = document.createElement('script');
-    sc.src = '/bookjumpr-notes.js?v=2';
+    sc.src = '/bookjumpr-notes.js?v=3';
     sc.onload = function () {
       var N = window.BookJumprNotes, M = DATA.MENTIONS || [], map = {};
       if (N && N.COUNT === M.length) N.NOTES.forEach(function (r) { var m = M[r[0]]; if (m) map[m[0] + '|' + m[1]] = r[1]; });
@@ -1501,9 +1718,18 @@
   // A note as a React node: lines from the book render as a pull-quote, editors' notes ("Epigraph: …",
   // "Cited as …") as a caption;
   // the mentioned book's title is marked wherever it appears.
+  // A few notes describe a mention instead of quoting it ("Balzac essay: named", "Listed among the novels she teaches").
+  // Only clear cases count: anything that could be a line from the book is shown as one.
+  P.noteIsRemark = function (note) {
+    if (/^\s*((chapter )?epigraph\b|(Referenced|Cited|Mentioned|Alluded|Discussed|Quoted (by|with|from))\b|—)/i.test(note) &&
+      !/^\s*(referenced|cited|mentioned|alluded|discussed|quoted)/.test(note)) return true;   // lowercase = usually an excerpt
+    return /^\s*(([A-Z][\w’'.-]*( [A-Z][\w’'.-]*)? )?[Ee]ssay( ['‘(]|:| on\b| opens\b|;)|\((chapter )?epigraph)/.test(note) || /\((chapter )?epigraph\)\s*$/i.test(note) ||
+      /^\s*(named|listed|paired|grouped|compared|discussed|analy[sz]ed|cited|mentioned) (directly|among|alongside|with|as|to|at length|in the same)\b/i.test(note) ||
+      /[—-] (course )?reading list\s*$/.test(note) || /^\s*\[(Footnote )?\d+/.test(note) || /^\s*\S+\s*$/.test(note);
+  };
   P.noteEl = function (src, ment) {
-    if (!this._notes) return h('div', { className: 'mc-q wait', 'aria-hidden': true });
-    var note = this._notes[src + '|' + ment];
+    var note = this._note(src, ment);
+    if (note === undefined) return h('div', { className: 'mc-q wait', 'aria-hidden': true });
     if (!note) return null;
     var translated = /\*$/.test(note);   // trailing '*' = the quote is an auto-translation of the original language
     if (translated) note = note.slice(0, -1);
@@ -1514,9 +1740,7 @@
     var parts = note.split(new RegExp('(' + names.map(esc).join('|') + ')', 'i'));
     var kids = parts.map(function (p, i) { return i % 2 ? h('mark', { key: i }, p) : p; });
     if (translated) kids.push(h('sup', { key: 'tr', className: 'mc-tr' }, '*'), h('span', { key: 'trn', className: 'mc-trn' }, ' * auto-translated from the original'));
-    var editorial = /^\s*((chapter )?epigraph\b|(Referenced|Cited|Mentioned|Alluded|Discussed|Quoted (by|with|from))\b|—)/i.test(note) &&
-      !/^\s*(referenced|cited|mentioned|alluded|discussed|quoted)/.test(note);   // lowercase = an excerpt of the book itself
-    var quote = !editorial;
+    var quote = !this.noteIsRemark(note);
     return h('p', { className: 'mc-q ' + (quote ? 'quote' : 'ctx'), title: 'Click to expand', onClick: function (e) { e.currentTarget.classList.toggle('open'); } }, kids);
   };
 
@@ -1541,7 +1765,7 @@
   P.trailEl = function (curId) {
     var self = this, t = (this._trail || []).filter(function (id) { return self.books[id]; });
     if (t.length < 2) return null;
-    var kids = [h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
+    var kids = [h('svg', { key: 'i', className: 'ic', 'aria-hidden': true }, h('use', { href: '#i-trail' })), h('span', { key: 'l', className: 'lbl' }, 'Your jumps')];
     t.forEach(function (id, i) {
       if (i) kids.push(h('svg', { key: 'h' + i, className: 'hop', viewBox: '0 0 26 14' }, h('path', { d: 'M2 12 Q13 -2 24 12' })));
       kids.push(h('button', { key: id, className: id === curId ? 'cur' : '', title: self.books[id].title, 'aria-label': self.books[id].title,
@@ -1551,25 +1775,122 @@
   };
 
   // ---------- stats ----------
+  // The three lists behind the stats tabs, longest first: { key, title, by, n, cv: the book whose cover stands for it, href, go }.
   P.statsData = function () {
     if (this._stats) return this._stats;
-    var byBook = this.all.filter(function (b) { return b.in.length > 0; })
-      .sort(function (a, b) { return b.in.length - a.in.length || a.title.localeCompare(b.title); }).slice(0, 30);
+    var self = this, byN = function (x, y) { return y.n - x.n || x.title.localeCompare(y.title); };
+    var bookRow = function (n) {
+      return function (b) { return { key: b.id, title: b.title, by: b.author, n: n(b), cv: b, href: '/' + b.id, go: function (e) { self.goBook(b.id, e && e.currentTarget); } }; };
+    };
     var authors = {};
-    for (var i = 0; i < this.all.length; i++) {
-      var b = this.all[i];
+    this.all.forEach(function (b) {
       // Anonymous isn't a real single author (Beowulf, the folk tales, etc. are unrelated works),
-      // so exclude it from the authors leaderboard — its books still rank in "Most mentioned books".
-      if (!b.author || b.author === 'Anonymous' || !b.in.length) continue;
-      if (!authors[b.author]) authors[b.author] = { count: 0, works: {} };
-      authors[b.author].count += b.in.length;
-      authors[b.author].works[b.title] = true;
-    }
-    var byAuthor = Object.keys(authors).map(function (name) {
-      return [name, { count: authors[name].count, works: { size: Object.keys(authors[name].works).length } }];
-    }).sort(function (a, b) { return b[1].count - a[1].count || a[0].localeCompare(b[0]); }).slice(0, 30);
-    this._stats = { byBook: byBook, byAuthor: byAuthor };
+      // so exclude it from the authors list — its books still rank under Books.
+      if (!b.author || b.author === 'Anonymous' || !b.in.length) return;
+      var a = authors[b.author] || (authors[b.author] = { n: 0, works: {}, top: b });
+      a.n += b.in.length; a.works[b.title] = 1;
+      if (b.in.length > a.top.in.length) a.top = b;
+    });
+    this._stats = {
+      books: this.all.filter(function (b) { return b.in.length; }).map(bookRow(function (b) { return b.in.length; })).sort(byN),
+      authors: Object.keys(authors).map(function (name) {
+        var a = authors[name], w = Object.keys(a.works).length, slug = self.authorSlug(name);
+        return { key: slug, title: name, by: w + (w === 1 ? ' work' : ' works'), n: a.n, cv: a.top, href: '/' + slug, go: function () { self.goAuthor(slug); } };
+      }).sort(byN),
+      droppers: this.all.filter(function (b) { return b.out.length; }).map(bookRow(function (b) { return b.out.length; })).sort(byN)
+    };
     return this._stats;
+  };
+  // Stats page body: three tabs, each with its top five as a row of covers and one long list with bars.
+  P.statsBody = function () {
+    var self = this, D = this.statsData();
+    var TABS = [
+      ['books', 'Books', 'The number of books that mention each one.', ' book', ' books'],
+      ['authors', 'Authors', 'All the mentions of each author’s books, added up. The cover is the one mentioned most.', ' mention', ' mentions'],
+      ['droppers', 'Biggest mentioners', 'The other way round: books that mention the most other books.', ' book', ' books']
+    ];
+    var cur = TABS.filter(function (t) { return t[0] === self.state.statsTab; })[0] || TABS[0];
+    var L = D[cur[0]], shown = Math.min(L.length, this.state.statsMore || 30), max = L.length ? L[0].n : 1;
+    var units = function (n) { return n + (n === 1 ? cur[3] : cur[4]); };
+    var pick = function (k) { self.setState({ statsTab: k, statsMore: 30 }); };
+    var onKey = function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var i = (TABS.indexOf(cur) + d + 3) % 3, el = e.currentTarget.children[i];
+      pick(TABS[i][0]); if (el) el.focus();
+    };
+    return h(React.Fragment, null,
+      h('div', { className: 'st-head' }, h('div', { className: 'st-tabs', role: 'tablist', 'aria-label': 'Which list', onKeyDown: onKey }, TABS.map(function (t) {
+        var on = t === cur;
+        return h('button', { key: t[0], id: 'st-tab-' + t[0], role: 'tab', type: 'button', 'aria-selected': on, 'aria-controls': 'st-panel', tabIndex: on ? 0 : -1, className: on ? 'on' : '', onClick: function () { pick(t[0]); }, 'aria-label': t[1] }, t[0] === 'droppers' ? [h('span', { key: 'l', className: 'lg' }, t[1]), h('span', { key: 's', className: 'sm' }, 'Mentioners')] : t[1]);
+      })),
+        h('p', { className: 'st-sum' }, h('b', null, (this.totalLinks || 0).toLocaleString('en-US')), ' mentions logged from ', h('b', null, Object.keys(this.books).filter(function (k) { return self.books[k].isSource; }).length.toLocaleString('en-US')), ' books')),
+      h('div', { id: 'st-panel', role: 'tabpanel', 'aria-labelledby': 'st-tab-' + cur[0], key: cur[0] },
+        h('p', { className: 'vh' }, cur[2]),
+        h('ol', { className: 'st-top' }, L.slice(0, 5).map(function (r) {
+          return h('li', { key: r.key },
+            h('a', { href: r.href, onClick: self._linkGo(r.go) }, self.cover(r.cv), h('b', null, r.title), h('span', { className: 'by' }, r.by), h('span', { className: 'n' }, units(r.n))));
+        })),
+        h('ol', { className: 'st-list', start: 6 }, L.slice(5, shown).map(function (r, i) {
+          return h('li', { key: r.key }, h('a', { href: r.href, onClick: self._linkGo(r.go) },
+            h('span', { className: 'rk' }, i + 6), h('span', { className: 'c' }, self.cover(r.cv)),
+            h('span', { className: 't' }, h('b', null, r.title), h('span', { className: 'by' }, r.by)),
+            h('span', { className: 'bar', 'aria-hidden': true }, h('i', { 'data-statbar': '', style: { width: (r.n / max * 100) + '%' } })),
+            h('span', { className: 'n', 'aria-label': units(r.n) }, r.n)));
+        })),
+        shown < L.length ? h('button', { type: 'button', className: 'st-more', onClick: function () { self.setState({ statsMore: shown + 50 }); } }, 'Show 50 more') : null));
+  };
+
+  // ---------- head to head: /compare ----------
+  P.comparePage = function (ka, kb) {
+    var self = this, books = this.books, pair = [books[ka], books[kb]], st = this.state.cmp || {};
+    var ERAS = [['Before 1800', -1e9, 1800], ['1800s', 1800, 1900], ['1900s', 1900, 2000], ['2000s', 2000, 1e9]];
+    var count = function (b, e) { return b.in.filter(function (id) { var y = books[id].year; return e ? y && y >= e[1] && y < e[2] : !y; }).length; };
+    var rows = ERAS.map(function (e) { return [e[0], count(pair[0], e), count(pair[1], e)]; });
+    var nd = [count(pair[0]), count(pair[1])]; if (nd[0] || nd[1]) rows.push(['No date', nd[0], nd[1]]);
+    var max = Math.max.apply(null, rows.map(function (r) { return Math.max(r[1], r[2]); }).concat(1));
+    var inB = {}; pair[1].in.forEach(function (id) { inB[id] = 1; });
+    var both = pair[0].in.filter(function (id) { return inB[id]; }).sort(function (x, y) { return (books[x].year || 9999) - (books[y].year || 9999); });
+    var n = [pair[0].in.length, pair[1].in.length], d = n[0] - n[1], win = d > 0 ? 0 : 1;
+    var verdict = !n[0] && !n[1] ? 'No book here mentions either one yet.' : !d ? 'A tie: ' + n[0] + (n[0] === 1 ? ' book mentions' : ' books mention') + ' each.'
+      : pair[win].title + ' wins. It’s mentioned in ' + n[win] + (n[win] === 1 ? ' book' : ' books') + ', against ' + (n[1 - win] || 'none') + '.';
+    var choose = function (side, id) { self.setState({ cmp: null }); self.goCompare(side ? ka : id, side ? id : kb); };
+    var side = function (b, s) {
+      var open = st.side === s && st.q, res = open ? self.matches(st.q).filter(function (x) { return x.id !== ka && x.id !== kb; }).slice(0, 6) : [];
+      return h('div', { className: 'cp-side s' + s },
+        h('a', { className: 'cp-cv', key: b.id, href: '/' + b.id, 'aria-label': 'Open ' + b.title, onClick: self._linkGo(function (e) { self.goBook(b.id, e && e.currentTarget); }) }, self.cover(b)),
+        h('div', { className: 'cp-n' }, n[s]),
+        h('form', { className: 'cp-pick', onSubmit: function (e) { e.preventDefault(); if (res[0]) choose(s, res[0].id); } },
+          h('input', { type: 'search', 'aria-label': 'Swap ' + b.title + ' for another book', placeholder: 'Swap this book', autoComplete: 'off', value: st.side === s ? st.q : '',
+            onChange: function (e) { self.setState({ cmp: { side: s, q: e.target.value } }); },
+            onKeyDown: function (e) { if (e.key === 'Escape') self.setState({ cmp: null }); } }),
+          open ? h('ul', { className: 'cp-sug' }, res.length ? res.map(function (r) {
+            return h('li', { key: r.id }, h('button', { type: 'button', onClick: function () { choose(s, r.id); } }, h('b', null, r.title), h('span', null, r.author || 'author unknown'), h('i', null, r.in.length)));
+          }) : h('li', { className: 'none' }, 'No book by that name.')) : null));
+    };
+    var next = function () {
+      var at = -1; COMPARE.forEach(function (c, i) { if (c[0] === ka && c[1] === kb) at = i; });
+      for (var i = 1; i <= COMPARE.length; i++) { var c = COMPARE[(at + i) % COMPARE.length]; if (books[c[0]] && books[c[1]]) { self.setState({ cmp: null }); self.goCompare(c[0], c[1]); return; } }
+    };
+    return h('div', { className: 'cp' },
+      h('h1', null, pair[0].title + ' or ' + pair[1].title + '?'),
+      h('p', { className: 'cp-v', 'aria-live': 'polite' }, verdict),
+      h('div', { className: 'cp-pair' }, side(pair[0], 0), side(pair[1], 1)),
+      h('button', { type: 'button', className: 'st-more', onClick: next }, 'Another pair'),
+      h('h2', null, 'When the books that mention them were written'),
+      h('table', { className: 'cp-eras' },
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, pair[0].title), h('th', { scope: 'col' }, h('span', { className: 'vh' }, 'Period')), h('th', { scope: 'col' }, pair[1].title))),
+        h('tbody', null, rows.map(function (r) {
+          var cell = function (v, s) { return h('td', { className: 's' + s }, h('span', null, h('b', null, v), h('i', { 'aria-hidden': true, style: { width: 'calc((100% - 34px) * ' + (v / max).toFixed(3) + ')' } }))); };
+          return h('tr', { key: r[0] }, cell(r[1], 0), h('th', { scope: 'row' }, r[0]), cell(r[2], 1));
+        }))),
+      h('h2', null, both.length ? both.length + (both.length === 1 ? ' book mentions both' : ' books mention both') : 'No book here mentions both'),
+      both.length ? h('ul', { className: 'cp-both' }, both.map(function (id) {
+        var b = books[id];
+        return h('li', { key: id }, h('a', { href: '/' + id, onClick: self._linkGo(function (e) { self.goBook(id, e && e.currentTarget); }) }, h('span', { className: 'c' }, self.cover(b)),
+          h('span', null, h('b', null, b.title), h('span', { className: 'by' }, [b.author, self.yearLabel(b.year)].filter(Boolean).join(', ')))));
+      })) : null);
   };
 
   // ---------- network tab: lazy-loaded engine ----------
@@ -1642,11 +1963,11 @@
   P._netExplorer = function () { var m = this._netMode(); return m === 'explorer' || m === 'plus'; };
   P._xPlus = function () { return this._netMode() === 'plus'; };
   P._xLive = function () { return this._xPlus() || this._vNext(); };   // living fan + star map layers
-  P._xReady = function () { return !!(window.__BJ.explorerReady && (!this._xLive() || (window.BJAtlas && window.BookJumprStars)) && (!this._vLab() || window.BookJumprLayouts)); };
+  P._xReady = function () { return this._graphOn() ? !!window.__BJ.explorerReady && this._xMapReady() : !!(window.__BJ.explorerReady && (!this._xLive() || (window.BJAtlas && window.BookJumprStars)) && (!this._vLab() || window.BookJumprLayouts)); };
   P._loadAtlas = function () {
     if ((window.BJAtlas && window.BookJumprAtlas && window.__BJ.explorerReady) || this._aLoading) return;
     this._aLoading = true;
-    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=28'], left = srcs.length;
+    var self = this, srcs = ['atlas-data.js?v=2', 'atlas.js?v=14', 'explorer.js?v=39'], left = srcs.length;
     var done = function () { if (--left === 0) { self.forceUpdate(); self._mountAtlas(); } };
     srcs.forEach(function (src) {
       var sc = document.createElement('script');
@@ -1681,7 +2002,16 @@
   };
   // The book page only needs explorer.js (its UI) to render; the star-map libraries (atlas, stars, layouts: ~0.8MB)
   // only feed the thumbnail, so they load after the page has painted and the thumbnail mounts when they arrive.
-  P._xMapReady = function () { return !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
+  // the network page's graph needs WebGL2; browsers without it keep the older star map
+  P._graphOn = function () {
+    if (this._grOn === undefined) { var ok = false; try { var g = document.createElement('canvas').getContext('webgl2'); ok = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); } catch (e) { ok = false; } this._grOn = ok && this._vNext() && !this._q('net'); }
+    return this._grOn;
+  };
+  P._mapSrcs = function () {
+    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=4']);
+    return (window.BJAtlas ? [] : ['atlas.js?v=14']).concat(window.BookJumprStars ? [] : ['stars-data.js?v=6'], !this._vLab() || window.BookJumprLayouts ? [] : ['layouts-data.js?v=11']);
+  };
+  P._xMapReady = function () { return this._graphOn() ? !!(window.BJGraph && window.BookJumprGraph) : !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
   P._xLoadSrcs = function (srcs, cb) {
     var left = srcs.length;
     var done = function () { if (--left === 0) cb(); };
@@ -1694,25 +2024,27 @@
   P._loadMapLibs = function () {
     if (this._xMapReady() || this._xMapLoading) return;
     this._xMapLoading = true;
-    var self = this, srcs = [];
-    if (!window.BJAtlas) srcs.push('atlas.js?v=14');
-    if (!window.BookJumprStars) srcs.push('stars-data.js?v=3');
-    if (this._vLab() && !window.BookJumprLayouts) srcs.push('layouts-data.js?v=8');
-    this._xLoadSrcs(srcs, function () { self.forceUpdate(); });
+    var self = this;
+    this._xLoadSrcs(this._mapSrcs(), function () { self.forceUpdate(); });
   };
   P._loadBookExplorer = function () {
     var self = this;
-    if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
+    var libs = !this._graphOn();   // the network's own graph waits for the network page
+    if (window.__BJ.explorerReady) { if (libs) this._loadMapLibs(); return; }
     if (this._xLoading) return;
     this._xLoading = true;
-    this._xLoadSrcs(['explorer.js?v=28'], function () { self.forceUpdate(); self._loadMapLibs(); });
+    this._xLoadSrcs(['explorer.js?v=39'], function () { self.forceUpdate(); if (libs) self._loadMapLibs(); });
   };
   P._loadExplorer = function () {
-    if (this._xReady() || this._xLoading) return;
+    if (this._xReady()) return;
+    if (window.__BJ.explorerReady) { this._loadMapLibs(); return; }
+    if (this._xLoading) return;
     this._xLoading = this._xMapLoading = true;
     // Explorer+ also brings the star map (renderer + its organic layout) for the mini-map / full view.
-    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=3', 'explorer.js?v=28'] : ['network-regions.js?v=2', 'explorer.js?v=28'];
-    if (this._vLab()) srcs.push('layouts-data.js?v=8');
+    var srcs = this._xLive() ? ['atlas.js?v=14', 'stars-data.js?v=6', 'explorer.js?v=39'] : ['network-regions.js?v=2', 'explorer.js?v=39'];
+    if (this._vLab()) srcs.push('layouts-data.js?v=11');
+    if (this._graphOn()) srcs = this._mapSrcs().concat(window.__BJ.explorerReady ? [] : ['explorer.js?v=39']);
+    if (!srcs.length) return;
     var self = this, left = srcs.length;
     var done = function () { if (--left === 0) self.forceUpdate(); };
     srcs.forEach(function (src) {
@@ -1728,11 +2060,16 @@
     var v = null;
     try { v = new URLSearchParams(location.search).get('home'); } catch (e) {}
     this._hvCompare = v != null && v !== '';     // an explicit ?home= shows the variant switcher
-    try { this._wallDark = new URLSearchParams(location.search).get('wall') === 'dark'; } catch (e) {}
-    // Variant B (the infinite canvas you can pan in any direction) is the default home;
-    // ?home=a is the endless shelf, ?home=c the shelf rows, ?home=classic the static wall.
-    if (v == null || v === '') v = 'b';
-    this._hv = (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
+    var wq = null;
+    try { wq = new URLSearchParams(location.search).get('wall'); this._wallDark = wq === 'dark'; this._wallInk = wq !== 'colour' && wq !== 'color' && wq !== 'dark'; } catch (e) {}
+    // The default home, D, is the wall of books around the words (wall.js) on hand-drawn graph paper, cream like every other page, or
+    // ?paper=light-chalkboard | pale-blue | chalkboard | duck-egg | slate-blue.
+    // The older homes (home.js): ?home=b the infinite canvas (also what ?wall=dark|colour show), ?home=a the endless
+    // shelf, ?home=c the shelf rows, ?home=classic the static wall.
+    if (v == null || v === '') v = (wq || !window.BJDoorWall) ? 'b' : 'd';
+    this._hv = v === 'd' && window.BJDoorWall ? 'd' : (v === 'a' || v === 'b' || v === 'c') && window.BJHomeWall ? v : null;
+    try { var pq = (new URLSearchParams(location.search).get('paper') || '').toLowerCase().replace(/[^a-z]/g, ''); } catch (e) {}
+    this._paper = { paleblue: 'pale-blue', blue: 'pale-blue', chalkboard: 'chalkboard', duckegg: 'duck-egg', slateblue: 'slate-blue', slate: 'slate-blue', lightchalkboard: 'light-chalkboard', green: 'light-chalkboard' }[pq] || 'cream';
     return this._hv;
   };
   // A deep, varied pool for the walls: the same curated selection the classic wall uses
@@ -1793,15 +2130,28 @@
     return outRows;
   };
   P._mountHomeWall = function () {
-    if (this._hw || !this._hxStageEl || !this._hxRootEl || !window.BJHomeWall) return;
+    if (this._hw || !this._hxStageEl || !this._hxRootEl) return;
     var self = this, v = this._homeVariant();
+    if (v === 'd') {
+      this._hw = new window.BJDoorWall({
+        root: this._hxRootEl, stage: this._hxStageEl, pool: this._hxPool(),
+        reduced: typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches,
+        html: function (id, big) { return self.coverHTML(self.books[id], !big); },     // covers 130px and wider use the large layout
+        color: function (id) { return self.coverColor(self.genreOf(self.books[id])); },
+        book: function (id) { var b = self.books[id]; return b && self._homeOk(id) ? { title: b.title, author: b.author, named: b.in.length } : null; },
+        onOpen: function (id, el) { self.goBook(id, el); }
+      });
+      return;
+    }
+    if (!window.BJHomeWall) return;
     if (this.state.hxCompact || this.state.hxEngaged) this.setState({ hxCompact: false, hxEngaged: false });
     var reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
     this._hw = new window.BJHomeWall({
       root: this._hxStageEl, scope: this._hxRootEl, variant: v, reduced: reduced, dark: !!this._wallDark,
       pool: this._hxPool(), seq: v === 'b' ? this._hxSeq() : null,
       rows: v === 'c' ? this._hxRows(this.state.chipSeed || 0) : null,
-      html: function (id) { return self.coverHTML(self.books[id]); },
+      html: function (id) { return self.coverHTML(self.books[id], true); },
+      ink: !!this._wallInk,
       neighbors: function (id) { var b = self.books[id]; return b ? b.out.concat(b.in) : []; },
       onOpen: function (id, el) { self.goBook(id, el); },
       onEngage: function () { self.setState({ hxEngaged: true, hxCompact: v !== 'c' }); }
@@ -1859,7 +2209,8 @@
     var accent = Pr.accent != null ? Pr.accent : '#9c3d22';
     if (typeof document !== 'undefined') {
       var r = document.documentElement.style;
-      r.setProperty('--paper', warm ? '#f7f5f0' : '#ffffff');
+      var paper = warm ? '#f7f5f0' : '#ffffff';
+      r.setProperty('--paper', paper);
       r.setProperty('--card', warm ? '#fdfcfa' : '#ffffff');
       r.setProperty('--accent', accent);
     }
@@ -1877,16 +2228,17 @@
     // floating address bar. Every other page keeps the paper background.
     var hv = page === 'home' ? this._homeVariant() : null;
     if (typeof document !== 'undefined') {
-      var homeBg = page === 'home' ? (hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
+      var homeBg = page === 'home' ? (hv === 'd' ? { 'light-chalkboard': '#476055', chalkboard: '#33493f', 'pale-blue': '#bccacd', 'duck-egg': '#abc8c0', 'slate-blue': '#465d72', cream: '#f7f5f0' }[this._paper]
+        : hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
       document.documentElement.style.background = homeBg;
       if (document.body) document.body.style.background = homeBg;
       var tcMeta = document.querySelector('meta[name="theme-color"]');
-      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : (warm ? '#f7f5f0' : '#ffffff'));
+      if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : paper);
     }
 
     var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };
     var vals = {
-      pgHome: page === 'home' && !hv, pgHomeX: !!hv, pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
+      pgHome: page === 'home' && !hv, pgHomeX: !!hv && hv !== 'd', pgHomeD: hv === 'd', pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
       pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
       pgNetMap: page === 'network' && this._netMode() === 'map', pgExplorer: page === 'network' && this._netExplorer(),
       pgAtlas: page === 'network' && this._netMode() === 'atlas', pgStars: page === 'network' && this._netMode() === 'stars',
@@ -1913,7 +2265,6 @@
       bookHero: { display: 'grid', gridTemplateColumns: m ? '1fr' : mid ? '180px minmax(0,1fr)' : '210px minmax(0,1fr) 340px', gap: m ? '28px' : '44px', alignItems: 'start' },
       coverWrap: { boxShadow: '10px 10px 0 rgba(20,20,20,.12)', maxWidth: m ? '180px' : 'none' },
       graphPanel: { border: '1.5px solid var(--ink)', borderRadius: '18px', background: 'var(--card)', padding: '18px 18px 10px', gridColumn: mid && !m ? '1 / -1' : 'auto', maxWidth: mid && !m ? '540px' : 'none' },
-      statsCols: { display: 'grid', gridTemplateColumns: vw < 900 ? '1fr' : '1fr 1fr', gap: '44px 56px', alignItems: 'start' },
       shuffleChips: function () {
         if (hv) {
           var seedX = (self.state.chipSeed || 0) + 1;
@@ -1943,15 +2294,17 @@
         var n = (self._sugg || []).length, i = self.state.sugIdx == null ? -1 : self.state.sugIdx;
         if (e.key === 'ArrowDown' && n) { e.preventDefault(); self.setState({ sugIdx: (i + 1) % n }); return; }
         if (e.key === 'ArrowUp' && n) { e.preventDefault(); self.setState({ sugIdx: i <= 0 ? n - 1 : i - 1 }); return; }
-        if (e.key === 'Enter') { if (i >= 0 && i < n) self._sugg[i].pick(); else self.submitSearch(); }
+        if (e.key === 'Enter') {
+          if (i >= 0 && i < n) self._sugg[i].pick();
+          else if (!self.state.q.trim() && self._hw && self._hw.suggestion && self.state.suggestFor === 'home') self.goBook(self._hw.suggestion);   // the title the empty box suggests
+          else self.submitSearch();
+        }
         if (e.key === 'Escape') self.setState({ suggestFor: null, sugIdx: -1 });
       },
       onFocusHome: function () { self.setState({ suggestFor: 'home' }); },
       onFocusHeader: function () { self.setState({ suggestFor: 'header' }); },
       onBlur: function () { setTimeout(function () { self.setState({ suggestFor: null }); }, 120); },
-      st_links: this.totalLinks || 0,
-      st_books: all.length,
-      st_sources: all.filter(function (b) { return b.isSource; }).length
+      st_links: this.totalLinks || 0
     };
 
     // Mobile: shorter placeholder that fits the narrow input; full copy on desktop.
@@ -1959,29 +2312,12 @@
     // Mobile: drop the trailing call-to-action sentence from the intro paragraph.
     // Desktop value keeps the leading space (static text ends at "name-drops one.").
     vals.introTail = m ? '' : ' Pick a book, browse its shelf, and jump.';
-    // About page: a short FAQ. Same questions and answers as aboutFaq in netlify/seo/render.js (which also
-    // emits them as FAQPage structured data, so the two must match); counts are rounded to the nearest hundred.
-    vals.aboutFaq = null;
-    if (page === 'about' && all.length) {
-      var about = function (n) { return 'about ' + (Math.round(n / 100) * 100).toLocaleString('en-US'); };
-      var faq = [
-        ['What is BookJumpr?', 'BookJumpr is a knowledge graph of books mentioned in other books. It covers ' + about(all.length) + ' books and ' + (Math.round(this.totalLinks / 100) * 100).toLocaleString('en-US') + ' mentions, each with the line where it happens.'],
-        ['What counts as a mention?', 'A book has to be named on the page: read, quoted, discussed or dropped into conversation. Allusions and footnotes don\u2019t count.'],
-        ['How do I use it?', 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.']
-      ];
-      vals.aboutFaq = h('section', { style: { marginTop: '44px' } },
-        h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '26px', margin: '0 0 10px' } }, 'Questions'),
-        faq.map(function (f) {
-          return h('div', { key: f[0], style: { margin: '0 0 16px' } },
-            h('h3', { style: { fontSize: '16px', fontWeight: 700, margin: '0 0 4px' } }, f[0]),
-            h('p', { style: { fontSize: '16px', lineHeight: 1.7, margin: 0, textWrap: 'pretty' } }, f[1]));
-        }));
-    }
+    vals.aboutPage = page === 'about' && all.length ? this.aboutPage() : null;
     // Mobile: 44px tap targets for the icon buttons (icons inside keep their size).
     var iconBtn = function (size, op) {
       return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
     };
-    vals.shuffleBtn = iconBtn(m ? 44 : 26, m ? 0.55 : 0.45);
+    vals.shuffleBtn = iconBtn(m ? 44 : 32, 0.8);
     // Mobile hero: 1 chip with the shuffle inline beside it, no "rabbit holes" label.
     vals.isMobile = m; vals.notMobile = !m;
     vals.chipsRow = m
@@ -2017,7 +2353,7 @@
     vals.homeIconsRow = m
       ? { display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '16px' }
       : { display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '30px' };
-    vals.homeNavBtn = iconBtn(m ? 44 : 32, 0.4);
+    vals.homeNavBtn = iconBtn(m ? 44 : 34, 0.8);
     // Active-route indication: desktop text nav gets an underline + accent color, mobile icon
     // nav gets full opacity + an ink border (matching its own hover treatment at rest).
     var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
@@ -2030,7 +2366,7 @@
     // color) already exists on the base object with a different value — never introduce a key here
     // that's absent from the other branch, or React's style diffing will unset it instead of
     // resetting it (that's what caused icons to get stuck with a visible border after a few clicks).
-    var hdrNavBtnBase = Object.assign({}, iconBtn(m ? 40 : 34, 0.6), { color: 'var(--ink)', flex: 'none' });
+    var hdrNavBtnBase = Object.assign({}, iconBtn(m ? 40 : 34, 0.85), { color: 'var(--ink)', flex: 'none' });
     var hdrNavBtnActive = { opacity: 1, color: 'var(--accent)' };
     vals.hdrNavBtnNetwork = vals.pgNetwork ? Object.assign({}, hdrNavBtnBase, hdrNavBtnActive) : hdrNavBtnBase;
     vals.hdrNavBtnStats = vals.pgStats ? Object.assign({}, hdrNavBtnBase, hdrNavBtnActive) : hdrNavBtnBase;
@@ -2040,11 +2376,6 @@
     // Book/Author/Search/Stats/About all share this top padding — on mobile the fixed 52px left too
     // much dead space between the sticky header and the page eyebrow, so it's trimmed there only.
     vals.pagePad = 'padding:' + (m ? '28px' : '52px') + ' 24px 90px;';
-    vals.statTitle = m
-      ? { fontSize: '14.5px', fontWeight: 700, flex: 1, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }
-      : { fontSize: '14.5px', fontWeight: 700 };
-    vals.statCapBook = m ? { display: 'none' } : { fontFamily: "'IBM Plex Mono', monospace", fontSize: '10px', textTransform: 'uppercase', opacity: 0.55 };
-    vals.statCapWorks = m ? { display: 'none' } : { fontFamily: "'IBM Plex Mono', monospace", fontSize: '10px', opacity: 0.55 };
 
     // suggestions
     // Up to two matching authors lead the list, then books fill the rest (7 rows total).
@@ -2158,12 +2489,12 @@
         .sort(function (a, b2) { return self.hash(seedC + '~' + a.id) - self.hash(seedC + '~' + b2.id); }).slice(0, nChips)
         .map(function (b) { return { label: b.title, go: function () { self.goBook(b.id); } }; });
       var st = this.state;
-      vals.hxClass = 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
+      vals.hxClass = hv === 'd' ? 'hx hx-d paper-' + this._paper + (st.hxTyping ? ' is-typing' : '') : 'hx hx-' + hv + (this._wallDark ? ' wall-dark' : '') + (this._wallInk ? ' wall-ink' : '') + (st.hxCompact && hv !== 'c' ? ' is-compact' : '') + (st.hxEngaged ? ' is-engaged' : '') + (st.hxTyping ? ' is-typing' : '');
       vals.hxIntro = m ? 'The books mentioned inside other books — pick one and jump.'
         : 'BookJumpr is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration.';
       vals.hxHint = hv === 'b' ? (m ? 'Drag anywhere' : 'Drag or scroll anywhere') : hv === 'c' ? 'Scroll to spin the shelves' : 'Scroll the shelves';
       vals.hxExpand = function () { self.setState({ hxCompact: false }); if (self._hw) self._hw.resetEngage(); };
-      vals.onFocusHx = function () { self.setState({ suggestFor: 'home', hxTyping: true, hxCompact: m && hv !== 'c' ? true : self.state.hxCompact }); };
+      vals.onFocusHx = function () { self.setState({ suggestFor: 'home', hxTyping: true, hxCompact: m && hv !== 'c' && hv !== 'd' ? true : self.state.hxCompact }); };
       vals.onBlurHx = function () { setTimeout(function () { self.setState({ suggestFor: null, hxTyping: false }); }, 120); };
       vals.hxShowSwitch = !!this._hvCompare; vals.hxSw0 = ''; vals.hxSwA = hv === 'a' ? 'on' : ''; vals.hxSwB = hv === 'b' ? 'on' : ''; vals.hxSwC = hv === 'c' ? 'on' : '';
     }
@@ -2192,7 +2523,7 @@
         vals.b_yearSuffix = yl ? '  ·  ' + yl : '';
         // Plain fallback used when the author isn't a clickable link (unknown/Anonymous).
         vals.b_byline = [b.author ? 'by ' + b.author : null, yl || null].filter(Boolean).join('  ·  ');
-        vals.b_synopsis = b.synopsis || 'No synopsis on file yet — but the trail doesn’t stop here. See what it’s connected to below.';
+        vals.b_synopsis = this.synOf(b) || (b.hasSyn && !this._synDone) ? b.synopsis : 'No synopsis on file yet — but the trail doesn’t stop here. See what it’s connected to below.';
         vals.cntOut = b.out.length; vals.cntIn = b.in.length;
         // the tab title, the same as the edge function's <title> (netlify/seo/render.js bookPage)
         var who = bHasAuthor ? b.title + ' by ' + b.author : b.title;
@@ -2426,36 +2757,7 @@
           + (res.length || !sa.length ? res.length + (res.length === 1 ? ' book' : ' books') : '');
     }
 
-    // stats page: on narrow screens the two lists become Books / Authors tabs
-    var stNarrow = vw < 900, stTab = this.state.statsTab === 'authors' ? 'authors' : 'books';
-    vals.statsTabs = stNarrow;
-    vals.statsShowBooks = !stNarrow || stTab === 'books';
-    vals.statsShowAuthors = !stNarrow || stTab === 'authors';
-    vals.statsTabBooksCls = stTab === 'books' ? 'on' : ''; vals.statsTabAuthorsCls = stTab === 'authors' ? 'on' : '';
-    vals.statsTabBooks = function () { self.setState({ statsTab: 'books' }); };
-    vals.statsTabAuthors = function () { self.setState({ statsTab: 'authors' }); };
-    // stats page
-    if (page === 'stats' && all.length) {
-      var sd = this.statsData();
-      var byBook = sd.byBook, byAuthor = sd.byAuthor;
-      var max = byBook.length ? byBook[0].in.length : 1;
-      vals.topBooks = byBook.map(function (b, i) {
-        return {
-          rank: String(i + 1).padStart(2, '0'), title: b.title, author: self.authorEl(b.author, true), count: b.in.length,
-          bar: { height: '100%', width: (b.in.length / max * 100) + '%', background: 'var(--accent)', borderRadius: 3 },
-          href: '/' + b.id, go: self._linkGo(function () { self.goBook(b.id); })
-        };
-      });
-      vals.topAuthors = byAuthor.map(function (entry, i) {
-        var name = entry[0], d = entry[1];
-        var aslug = self.authorSlug(name);
-        return {
-          rank: String(i + 1).padStart(2, '0'), name: name, count: d.count,
-          works: d.works.size + (d.works.size === 1 ? ' work' : ' works'),
-          href: '/' + aslug, go: self._linkGo(function () { self.goAuthor(aslug); })
-        };
-      });
-    } else { vals.topBooks = vals.topBooks || []; vals.topAuthors = vals.topAuthors || []; }
+    vals.statsBody = page === 'stats' && all.length ? this.statsBody() : null;
 
     // network page: mount the constellation canvas engine into the route host via a STABLE ref
     // (created once, reused every render) so React only fires it on real mount/unmount — not on
@@ -2504,7 +2806,7 @@
       else if (!uiOk) this._loadExplorer();
       if (!uiOk) vals.bookNext = vals.starMap = h('div', { className: 'bjx-loading' }, 'Opening…');
       else {
-        vals.bookNext = vals.pgBookNext ? (books[route.id] ? this.bookNext(books[route.id]) : h('div', { className: 'bjx-empty' }, this.state.ready ? 'That book isn’t in the network yet.' : 'Opening the stacks…')) : null;
+        vals.bookNext = vals.pgBookNext ? (books[route.id] ? this.bookNext(books[route.id]) : h('div', { className: 'bjx-empty' }, 'Opening the stacks…')) : null;
         vals.starMap = vals.pgStars ? (this._vLab() && this.labMap ? this.labMap(route.focus) : this.starMap(route.focus)) : null;
       }
     } else vals.bookNext = vals.starMap = null;
@@ -2518,6 +2820,13 @@
       if (this._xReady()) vals.explorer = this.explorer(route.focus);
       else { this._loadExplorer(); vals.explorer = h('div', { className: 'bjx-loading' }, 'Opening the explorer…'); }
     } else vals.explorer = null;
+    // an address we have nothing for
+    vals.pgMissing = !!this.state.ready && ((page === 'book' && !books[route.id]) || (page === 'author' && !!vals.a_none) ||
+      (page === 'compare' && !(books[route.a] && books[route.b])));
+    vals.pgCompare = page === 'compare' && !!this.state.ready && !vals.pgMissing;
+    vals.compare = vals.pgCompare ? this.comparePage(route.a, route.b) : null;
+    vals.missing = vals.pgMissing ? this.missingPage() : null;
+    if (vals.pgMissing) vals.pgBook = vals.pgBookNext = vals.pgAuthor = false;
 
     // Per-route browser tab title (OG/social preview tags stay homepage-only by design —
     // this only ever affects document.title, never anything a link-unfurler reads).
@@ -2529,6 +2838,7 @@
         author: (vals.a_name || 'Author') + ': books, and the books they mention | BookJumpr',
         search: '“' + (route.q || '') + '” — Search — BookJumpr',
         stats: 'The most name-dropped books: which books are mentioned most in other books | BookJumpr',
+        compare: (vals.pgCompare ? books[route.a].title + ' or ' + books[route.b].title + '?' : 'Head to head') + ' Which is mentioned more | BookJumpr',
         network: 'The network of books mentioned in books — BookJumpr',
         about: 'About BookJumpr: how it maps the books mentioned inside other books',
         'new': "What's new on BookJumpr: the latest books and mentions added",
@@ -2540,7 +2850,7 @@
       document.title = this._arrival.path === location.pathname && page !== 'search' && this._arrival.title ? this._arrival.title : (titleMap[page] || titleMap.home);
       // keep the canonical URL in step with the address bar (the edge function sets it for the first page loaded)
       var can = document.querySelector('link[rel="canonical"]');
-      if (can && /^(home|book|author|authors|stats|about|network|new)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
+      if (can && /^(home|book|author|authors|stats|about|network|new|compare)$/.test(page)) can.href = 'https://bookjumpr.com' + (page === 'network' ? '/network' : '/' + this._routePath());
     }
 
     return vals;

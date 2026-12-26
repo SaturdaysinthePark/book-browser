@@ -27,7 +27,8 @@ Key files:
 | File | What it is |
 | --- | --- |
 | `bookjumpr.db` | The database — the source of truth (committed to git) |
-| `bookjumpr-data.js` | **Generated.** What the site loads. Do not hand-edit |
+| `bookjumpr-data.js` | **Generated.** The full dataset, read by the tools. Do not hand-edit |
+| `bookjumpr-core.js`, `bookjumpr-syn.js`, `bookjumpr-notes.js` | **Generated.** What the site loads: books and mentions first, then synopses and lines. Do not hand-edit |
 | `data/books.csv`, `data/mentions.csv` | Human-readable mirror of the DB (refreshed on build) |
 | `inbox/` | Drop-zone for JSON batches to import (`inbox/batch.example.json` is a template) |
 | `tools/` | The pipeline scripts (CLI, build, admin server, validation) |
@@ -280,6 +281,7 @@ the real text. Lessons learned the hard way (see project memory for full detail)
      `bj -- merge-book --from "Dup" --into "Canonical" --author "Author"` (re-points its
      mentions, drops ones that would duplicate, then deletes the dupe). It refuses to
      discard a synopsis the canonical side lacks, so keep the side that has metadata.
+     The old address is added to `tools/old-paths.json`, which `bj:build` turns into redirects.
   3. **Leading articles split a book in two.** Identity is `slug(title)`, which keeps the
      leading "The/A/An", so "Iliad" and "The Iliad" (same author) become two rows and
      split the mentions. This recurs on every batch (commit `449b36c` merged 34 of them;

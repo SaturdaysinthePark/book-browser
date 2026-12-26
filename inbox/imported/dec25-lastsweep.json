@@ -1,0 +1,147 @@
+{
+ "books": [
+  {
+   "title": "The Bells of Nagasaki",
+   "author": "Takashi Nagai",
+   "year": 1949,
+   "synopsis": "A doctor who survived the atomic bombing describes the destruction of Nagasaki and the care of its wounded.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Dear Henry",
+   "author": "Danielle Hunebelle",
+   "year": 1972,
+   "synopsis": "A French journalist’s account of her infatuation with Henry Kissinger while trying to film a profile of him.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Robert's Rules of Order",
+   "author": "Henry M. Robert",
+   "year": 1876,
+   "synopsis": "The standard American manual of parliamentary procedure for running meetings.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "The Negro Handbook",
+   "author": "Florence Murray",
+   "year": 1942,
+   "synopsis": "A reference annual gathering facts and statistics on Black life in the United States.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Kathleen ni Houlihan",
+   "author": "W. B. Yeats",
+   "year": 1902,
+   "synopsis": "A one-act play in which an old woman, a figure for Ireland, draws a young man away from his wedding to fight in the 1798 rising.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Sex and the Love-Life",
+   "author": "William J. Fielding",
+   "year": 1927,
+   "synopsis": "A popular guide to sex and married life written for general readers.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Psychoanalysis and Love",
+   "author": "André Tridon",
+   "year": 1922,
+   "synopsis": "A popular psychoanalytic account of attraction, love and jealousy.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "I'm for Roosevelt",
+   "author": "Joseph P. Kennedy",
+   "year": 1936,
+   "synopsis": "A businessman’s campaign book defending the New Deal and arguing for Franklin Roosevelt’s re-election.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "As We Remember Joe",
+   "author": "John F. Kennedy",
+   "year": 1945,
+   "synopsis": "A privately printed memorial volume of recollections of Joseph P. Kennedy Jr., edited by his brother.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Hirohito and the Making of Modern Japan",
+   "mentioned": "The Bells of Nagasaki",
+   "author": "Takashi Nagai",
+   "note": "At Nagasaki he momentarily put the focus on the A-bomb survivors by having himself photographed at the Nagasaki Hospital standing by the bedside of dying Professor Nagai Takashi, a medical professor and victim of radiation poisoning. In early 1949 Nagai’s testimonial, The Bells of Nagasaki [Nagasaki no kane], had captured the imagination of the nation, arguing that Nagasaki had been chosen by God as a pure sacrificial offering in order to end the war."
+  },
+  {
+   "source": "Kissinger",
+   "mentioned": "Dear Henry",
+   "author": "Danielle Hunebelle",
+   "note": "Particularly perplexing to her was Kissinger’s manner of flirting with her publicly, talking to her sweetly by phone, but keeping her at bay when she tried to get close. “Giving up on understanding him,” she wrote in a heartbroken confessional paperback titled Dear Henry, “I began to love him.”"
+  },
+  {
+   "source": "Leadership in Turbulent Times",
+   "mentioned": "Robert's Rules of Order",
+   "author": "Henry M. Robert",
+   "note": "So Perkins became the first female cabinet officer in history, allowing Roosevelt to break yet another convention. The question arose: What should she be called? Was there a female title corresponding to Mr. Secretary? Robert’s Rules of Order suggested “Madam Secretary,” which was fine with Perkins, although she cringed when reporters occasionally referred to her as “The Madam.”"
+  },
+  {
+   "source": "No Ordinary Time",
+   "mentioned": "The Negro Handbook",
+   "author": "Florence Murray",
+   "note": "The response of the black community to the executive order was overwhelmingly positive. It was greeted, the Negro Handbook noted, “as the most significant move on the part of the Government since the Emancipation Proclamation.”"
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "And in the process, in listening to lectures on Shakespeare’s plays and Milton’s poems and being called upon to translate Homer’s Iliad and Cicero’s orations, his mind was deepened and stretched."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Kathleen ni Houlihan",
+   "author": "W. B. Yeats",
+   "note": "Just three weeks earlier, in fact, Rose had accompanied her father to the impressive ceremony which had attended the arrival in Boston of William Butler Yeats, the famous Irish poet and playwright, who was directing the Abbey’s productions, and the distinguished Lady Gregory, the Abbey’s patroness and the author, with Yeats, of Kathleen ni Houlihan, which was one of the dozen or more plays being presented by the Abbey Theatre."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "The Front Page",
+   "author": "Ben Hecht and Charles MacArthur",
+   "note": "greatest city editor of his day, the man responsible for printing the country’s first movie column, first radio column and first medical column, Walter Howey would later in life pass into American folklore as the model for Walter Burns, the uncouth and unpredictable editor in the smash Broadway hit The Front Page"
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Sex and the Love-Life",
+   "author": "William J. Fielding",
+   "note": "Among the papers which Joe Kennedy kept is a bill of Gloria’s from Brentano’s bookstore on West Forty-seventh Street in New York detailing the purchase of three new books: Sex and the Love Light, Psychoanalysis and Love and The Art of Love."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "Psychoanalysis and Love",
+   "author": "André Tridon",
+   "note": "Among the papers which Joe Kennedy kept is a bill of Gloria’s from Brentano’s bookstore on West Forty-seventh Street in New York detailing the purchase of three new books: Sex and the Love Light, Psychoanalysis and Love and The Art of Love."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "The Three Musketeers",
+   "author": "Alexandre Dumas",
+   "note": "But, once she recognized she had no choice but to stay, she made the best of the situation, throwing herself into her reading of The Three Musketeers in French, immersing herself in the great art exhibitions in Paris, and attending operas and balls."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "I'm for Roosevelt",
+   "author": "Joseph P. Kennedy",
+   "note": "Then, as the ’36 campaign got under way, Kennedy volunteered to put together a defense of Roosevelt’s policies in a small book which he called I’m for Roosevelt. Starting with an outline which he sent to the White House for Roosevelt’s suggestions, Kennedy enlisted Arthur Krock to write the book."
+  },
+  {
+   "source": "The Fitzgeralds and the Kennedys",
+   "mentioned": "As We Remember Joe",
+   "author": "John F. Kennedy",
+   "note": "Serving as the editor for the little volume, which he called As We Remember Joe, Jack also wrote the introductory essay."
+  },
+  {
+   "source": "Think and Grow Rich",
+   "mentioned": "The Analects",
+   "author": "Confucius",
+   "note": "The prophet says in the Qur’an, “Surely those who believe and do good, their Lord will guide them by their FAITH; there shall flow from beneath them rivers in gardens of bliss.” In the Analects of Confucius, the master says, “Hold FAITHFULNESS and sincerity as first principles, and be moving continually to what is right. This is the way to exalt one’s virtue.”"
+  }
+ ]
+}
