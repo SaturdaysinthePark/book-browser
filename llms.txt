@@ -1,8 +1,8 @@
 # BookJumpr
 
-Last updated: 2026-12-24. Updated whenever books are added.
+Last updated: 2026-12-26. Updated whenever books are added.
 
-> BookJumpr (https://bookjumpr.com) is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration. 5,899 books, 8,842 mentions.
+> BookJumpr (https://bookjumpr.com) is a database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration. 6,750 books, 10,243 mentions.
 
 Each mention links a book to a book it names, usually with the line from the text where it happens. On the site you pick a book, see every book it mentions and every book that mentions it, and jump between them.
 
@@ -18,53 +18,53 @@ A book's page is at https://bookjumpr.com/<author-slug>/<title-slug>, e.g. https
 
 ## The most-mentioned books
 
-- Don Quixote by Miguel de Cervantes: mentioned in 82 books
-- Hamlet by William Shakespeare: mentioned in 78 books
-- Robinson Crusoe by Daniel Defoe: mentioned in 68 books
-- A Thousand and One Nights by Anonymous: mentioned in 61 books
-- Iliad by Homer: mentioned in 54 books
-- Romeo and Juliet by William Shakespeare: mentioned in 51 books
-- Paradise Lost by John Milton: mentioned in 45 books
-- King Lear by William Shakespeare: mentioned in 39 books
-- Anna Karenina by Leo Tolstoy: mentioned in 38 books
-- The Odyssey by Homer: mentioned in 38 books
+- Don Quixote by Miguel de Cervantes: mentioned in 87 books
+- Hamlet by William Shakespeare: mentioned in 84 books
+- Robinson Crusoe by Daniel Defoe: mentioned in 70 books
+- A Thousand and One Nights by Anonymous: mentioned in 66 books
+- Iliad by Homer: mentioned in 60 books
+- Romeo and Juliet by William Shakespeare: mentioned in 52 books
+- Paradise Lost by John Milton: mentioned in 49 books
+- Anna Karenina by Leo Tolstoy: mentioned in 43 books
+- King Lear by William Shakespeare: mentioned in 43 books
+- The Odyssey by Homer: mentioned in 40 books
+- Macbeth by William Shakespeare: mentioned in 38 books
+- Madame Bovary by Gustave Flaubert: mentioned in 33 books
 - Faust by Johann Wolfgang von Goethe: mentioned in 32 books
-- Macbeth by William Shakespeare: mentioned in 32 books
-- Madame Bovary by Gustave Flaubert: mentioned in 31 books
-- War and Peace by Leo Tolstoy: mentioned in 29 books
-- Moby-Dick by Herman Melville: mentioned in 27 books
-- Alice's Adventures in Wonderland by Lewis Carroll: mentioned in 25 books
-- The Republic by Plato: mentioned in 25 books
-- The Tempest by William Shakespeare: mentioned in 25 books
-- The Aeneid by Virgil: mentioned in 24 books
-- The Divine Comedy by Dante Alighieri: mentioned in 24 books
-- Julius Caesar by William Shakespeare: mentioned in 23 books
-- Inferno by Dante Alighieri: mentioned in 22 books
-- Ivanhoe by Walter Scott: mentioned in 22 books
-- Oliver Twist by Charles Dickens: mentioned in 22 books
-- As You Like It by William Shakespeare: mentioned in 21 books
-- David Copperfield by Charles Dickens: mentioned in 21 books
-- The Great Gatsby by F. Scott Fitzgerald: mentioned in 21 books
-- Othello by William Shakespeare: mentioned in 20 books
-- Tristram Shandy by Laurence Sterne: mentioned in 20 books
-- Wuthering Heights by Emily Brontë: mentioned in 20 books
+- War and Peace by Leo Tolstoy: mentioned in 31 books
+- Moby-Dick by Herman Melville: mentioned in 30 books
+- The Pilgrim's Progress by John Bunyan: mentioned in 28 books
+- Alice's Adventures in Wonderland by Lewis Carroll: mentioned in 27 books
+- The Aeneid by Virgil: mentioned in 27 books
+- The Republic by Plato: mentioned in 27 books
+- Julius Caesar by William Shakespeare: mentioned in 26 books
+- The Tempest by William Shakespeare: mentioned in 26 books
+- Wuthering Heights by Emily Brontë: mentioned in 26 books
+- David Copperfield by Charles Dickens: mentioned in 25 books
+- Inferno by Dante Alighieri: mentioned in 25 books
+- The Divine Comedy by Dante Alighieri: mentioned in 25 books
+- The Great Gatsby by F. Scott Fitzgerald: mentioned in 24 books
+- Ivanhoe by Walter Scott: mentioned in 23 books
+- Oliver Twist by Charles Dickens: mentioned in 23 books
+- As You Like It by William Shakespeare: mentioned in 22 books
+- Othello by William Shakespeare: mentioned in 22 books
 
 ## Questions BookJumpr answers
 
 Q: What is BookJumpr?
-A: BookJumpr (https://bookjumpr.com) is a free database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration. It covers 5,899 books and 8,842 mentions, most with the line where the mention happens.
+A: BookJumpr (https://bookjumpr.com) is a free database and knowledge graph of books mentioned in other books, tracking when a book explicitly names another through its characters or narration. It covers 6,750 books and 10,243 mentions, most with the line where the mention happens.
 
 Q: What is the most mentioned book in other books?
-A: In BookJumpr's data, Don Quixote by Miguel de Cervantes is the book most often named inside other books (82 books), followed by Hamlet by William Shakespeare (78) and Robinson Crusoe by Daniel Defoe (68).
+A: In BookJumpr's data, Don Quixote by Miguel de Cervantes is the book most often named inside other books (87 books), followed by Hamlet by William Shakespeare (84) and Robinson Crusoe by Daniel Defoe (70).
 
 Q: Which books mention Don Quixote?
-A: 82 books in BookJumpr mention Don Quixote by Miguel de Cervantes, including Adventures of Huckleberry Finn by Mark Twain; David Copperfield by Charles Dickens; The Count of Monte Cristo by Alexandre Dumas; The Three Musketeers by Alexandre Dumas; North and South by Elizabeth Gaskell; Tristram Shandy by Laurence Sterne; Main Street by Sinclair Lewis; The Idiot by Fyodor Dostoevsky; and 74 more. Full list: https://bookjumpr.com/miguel-de-cervantes/don-quixote
+A: 87 books in BookJumpr mention Don Quixote by Miguel de Cervantes, including Adventures of Huckleberry Finn by Mark Twain; David Copperfield by Charles Dickens; The Count of Monte Cristo by Alexandre Dumas; The Three Musketeers by Alexandre Dumas; North and South by Elizabeth Gaskell; Tristram Shandy by Laurence Sterne; Main Street by Sinclair Lewis; The Idiot by Fyodor Dostoevsky; and 79 more. Full list: https://bookjumpr.com/miguel-de-cervantes/don-quixote
 
 Q: Which books mention Hamlet?
-A: 78 books in BookJumpr mention Hamlet by William Shakespeare, including Zero to One by Peter Thiel; The Hitchhiker's Guide to the Galaxy by Douglas Adams; The Art of Public Speaking by Dale Carnegie & J. Berg Esenwein; Night and Day by Virginia Woolf; On Heroes, Hero-Worship, and The Heroic in History by Thomas Carlyle; The Catcher in the Rye by J. D. Salinger; Adventures of Huckleberry Finn by Mark Twain; Kafka on the Shore by Haruki Murakami; and 70 more. Full list: https://bookjumpr.com/william-shakespeare/hamlet
+A: 84 books in BookJumpr mention Hamlet by William Shakespeare, including Zero to One by Peter Thiel; The Hitchhiker's Guide to the Galaxy by Douglas Adams; The Art of Public Speaking by Dale Carnegie & J. Berg Esenwein; Night and Day by Virginia Woolf; On Heroes, Hero-Worship, and The Heroic in History by Thomas Carlyle; The Catcher in the Rye by J. D. Salinger; Adventures of Huckleberry Finn by Mark Twain; Kafka on the Shore by Haruki Murakami; and 76 more. Full list: https://bookjumpr.com/william-shakespeare/hamlet
 
 Q: Which books mention Robinson Crusoe?
-A: 68 books in BookJumpr mention Robinson Crusoe by Daniel Defoe, including The Autobiography of Benjamin Franklin by Benjamin Franklin; David Copperfield by Charles Dickens; The Moonstone by Wilkie Collins; North and South by Elizabeth Gaskell; Far from the Madding Crowd by Thomas Hardy; My Ántonia by Willa Cather; Bleak House by Charles Dickens; The Way We Live Now by Anthony Trollope; and 60 more. Full list: https://bookjumpr.com/daniel-defoe/robinson-crusoe
+A: 70 books in BookJumpr mention Robinson Crusoe by Daniel Defoe, including The Autobiography of Benjamin Franklin by Benjamin Franklin; David Copperfield by Charles Dickens; The Moonstone by Wilkie Collins; North and South by Elizabeth Gaskell; Far from the Madding Crowd by Thomas Hardy; My Ántonia by Willa Cather; Bleak House by Charles Dickens; The Way We Live Now by Anthony Trollope; and 62 more. Full list: https://bookjumpr.com/daniel-defoe/robinson-crusoe
 
 Q: What books are mentioned in Kafka on the Shore?
 A: Kafka on the Shore by Haruki Murakami mentions 17 books: The Trial by Franz Kafka; The Metamorphosis by Franz Kafka; A Thousand and One Nights by Anonymous; The Miner by Natsume Sōseki; The Tale of Genji by Murasaki Shikibu; The Castle by Franz Kafka; In the Penal Colony by Franz Kafka; Poppies by Natsume Sōseki; Kokoro by Natsume Sōseki; Sanshiro by Natsume Sōseki; Tales of Moonlight and Rain by Ueda Akinari; The Chrysanthemum Pledge by Ueda Akinari; and 5 more. With quotes: https://bookjumpr.com/haruki-murakami/kafka-on-the-shore

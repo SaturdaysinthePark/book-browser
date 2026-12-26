@@ -62,12 +62,12 @@ if (todo.length || SITE || FORCE) {
   await browser.close(); srv.kill();
   // squeeze them with Pillow: progressive, optimised, about half the size with no visible difference
   if (done) execFileSync('python3', ['-c', `import sys
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 def go(f):
     i = Image.open(f).convert('RGB'); i.save(f, quality=72, optimize=True, progressive=True)
 if __name__ == '__main__':
-    with ProcessPoolExecutor(4) as p: list(p.map(go, sys.stdin.read().splitlines(), chunksize=20))`], { input: todo.map((j) => file(j.k)).filter((f) => fs.existsSync(f)).join('\n') });
+    with ThreadPoolExecutor(4) as p: list(p.map(go, sys.stdin.read().splitlines()))`], { input: todo.map((j) => file(j.k)).filter((f) => fs.existsSync(f)).join('\n') });
   console.log(`rendered ${done}${failed.length ? ', FAILED ' + failed.length + ': ' + failed.slice(0, 8).join(' | ') : ''}`);
   if (failed.length) process.exitCode = 1;
 }

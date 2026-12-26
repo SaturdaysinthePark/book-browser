@@ -1,0 +1,3415 @@
+{
+ "books": [
+  {
+   "title": "A Gentleman in Moscow",
+   "author": "Amor Towles",
+   "year": 2016,
+   "synopsis": "Sentenced by a Bolshevik tribunal to house arrest in Moscow's Metropol Hotel, Count Alexander Rostov builds a full life within its walls as decades of Soviet history pass outside.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Bad Blood",
+   "author": "John Carreyrou",
+   "year": 2018,
+   "synopsis": "The Wall Street Journal reporter who broke the story recounts how Elizabeth Holmes built Theranos on blood-testing technology that did not work, and how the company tried to silence those who said so.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Beach Read",
+   "author": "Emily Henry",
+   "year": 2020,
+   "synopsis": "A romance novelist grieving her father and a brooding literary writer in neighbouring lake houses swap genres for a summer to break their writer's block, and fall for each other.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Being Mortal",
+   "author": "Atul Gawande",
+   "year": 2014,
+   "synopsis": "A surgeon examines how medicine handles aging and dying, arguing through patient stories and his own father's decline that care should serve what makes life worth living rather than only prolong it.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Big Little Lies",
+   "author": "Liane Moriarty",
+   "year": 2014,
+   "synopsis": "Three mothers in an Australian beach town become entangled in schoolyard feuds and hidden violence that build toward a death at a parents' trivia night.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Black Boy",
+   "author": "Richard Wright",
+   "year": 1945,
+   "synopsis": "Wright's account of growing up hungry and Black in the Jim Crow South, discovering reading and writing, moving to Chicago and breaking with the Communist Party.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Born a Crime",
+   "author": "Trevor Noah",
+   "year": 2016,
+   "synopsis": "Trevor Noah recounts growing up mixed-race in South Africa during and after apartheid, when his very existence broke the law, under the fierce guidance of his devoutly religious mother.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Braiding Sweetgrass",
+   "author": "Robin Wall Kimmerer",
+   "year": 2013,
+   "synopsis": "A Potawatomi botanist weaves Indigenous teachings, plant science and personal stories into an argument for a relationship with the living world based on gratitude and reciprocity.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Brokeback Mountain",
+   "author": "Annie Proulx",
+   "year": 1997,
+   "synopsis": "Two young ranch hands, Ennis del Mar and Jack Twist, begin a love affair while herding sheep one Wyoming summer in 1963. Over the next twenty years they meet in secret, hemmed in by marriage, poverty and fear of violence.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Circe",
+   "author": "Madeline Miller",
+   "year": 2018,
+   "synopsis": "The nymph daughter of the sun god Helios discovers a gift for witchcraft and is banished to the island of Aiaia. Across centuries of encounters with gods and heroes, including Odysseus, she works out what kind of life she wants.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Empire of Pain",
+   "author": "Patrick Radden Keefe",
+   "year": 2021,
+   "synopsis": "A history of three generations of the Sackler family, from Arthur Sackler's pioneering drug advertising to Purdue Pharma's marketing of OxyContin and the reckoning over the opioid crisis.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Hello Beautiful",
+   "author": "Ann Napolitano",
+   "year": 2023,
+   "synopsis": "A lonely basketball player marries into the close-knit Padavano family in Chicago, and a crisis of depression splits the four sisters for decades until a new generation draws them back together.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Killers of the Flower Moon",
+   "author": "David Grann",
+   "year": 2017,
+   "synopsis": "Grann reconstructs the 1920s murders of oil-rich Osage people in Oklahoma, the young FBI's investigation, and a conspiracy wider than the official case ever exposed.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "Mantel Pieces",
+   "author": "Hilary Mantel",
+   "year": 2020,
+   "synopsis": "A collection of Hilary Mantel's essays and memoir pieces for the London Review of Books, ranging over royal bodies, the French Revolution, the Tudors, saints, crime and her own illness, interleaved with correspondence with the editors.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Prophet Song",
+   "author": "Paul Lynch",
+   "year": 2023,
+   "synopsis": "As an Irish government slides into authoritarian rule and civil war, a scientist and mother of four struggles to hold her family together after her trade unionist husband is taken by the new secret police.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Quiet",
+   "author": "Susan Cain",
+   "year": 2012,
+   "synopsis": "Cain argues that modern Western culture overvalues extroversion and draws on research and reporting to show what introverts contribute and how they can work with their temperament.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Ready Player One",
+   "author": "Ernest Cline",
+   "year": 2011,
+   "synopsis": "In a bleak 2040s, teenager Wade Watts joins a worldwide hunt through the virtual OASIS for a fortune its late creator hid behind puzzles steeped in 1980s pop culture.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Rules of Civility",
+   "author": "Amor Towles",
+   "year": 2011,
+   "synopsis": "Katey Kontent, a sharp young woman of modest means, recalls 1938 in New York, when a chance meeting with a well-groomed banker drew her and her roommate into high society and changed all their lives.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Say Nothing",
+   "author": "Patrick Radden Keefe",
+   "year": 2018,
+   "synopsis": "Starting from the 1972 abduction of Jean McConville, a widowed mother of ten, from her Belfast flat, Keefe traces the Troubles through the IRA members involved and the long silence that followed.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Lincoln Highway",
+   "author": "Amor Towles",
+   "year": 2021,
+   "synopsis": "In June 1954, eighteen-year-old Emmett Watson comes home from a juvenile work farm planning to take his kid brother west, but two stowaway friends pull the trip toward New York instead.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Power of Habit",
+   "author": "Charles Duhigg",
+   "year": 2012,
+   "synopsis": "Duhigg explains how habits form through cue, routine and reward, and how individuals, companies and social movements can change them.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Song of Achilles",
+   "author": "Madeline Miller",
+   "year": 2011,
+   "synopsis": "The exiled prince Patroclus narrates his boyhood bond with Achilles and the love that grows between them. It follows them to the Trojan War, where prophecy and pride bring both to their deaths.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Vegetarian",
+   "author": "Han Kang",
+   "year": 2007,
+   "synopsis": "After a violent dream, Yeong-hye stops eating meat, and her quiet refusal unravels her marriage and family. Three linked parts follow her through the eyes of her husband, brother-in-law and sister.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "There There",
+   "author": "Tommy Orange",
+   "year": 2018,
+   "synopsis": "Twelve Native American characters living in and around Oakland converge on a powwow at the Oakland Coliseum. Their stories of family, addiction and identity lead toward a planned robbery that turns into a shooting.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "When Breath Becomes Air",
+   "author": "Paul Kalanithi",
+   "year": 2016,
+   "synopsis": "A neurosurgery resident diagnosed with terminal lung cancer looks back on how literature and medicine shaped him and asks what makes a life meaningful as death approaches.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "A Better Class of Person",
+   "author": "John Osborne",
+   "year": 1981,
+   "synopsis": "Playwright John Osborne's first volume of autobiography, covering his childhood and early life up to the breakthrough of Look Back in Anger in 1956. It is sharply candid, especially about his mother.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "A Book of Prefaces",
+   "author": "H. L. Mencken",
+   "year": 1917,
+   "synopsis": "H. L. Mencken's combative collection of literary essays on Conrad, Dreiser and James Huneker. It closes with an attack on Puritanism as a force stifling American letters.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "A Little Commonwealth",
+   "author": "John Demos",
+   "year": 1970,
+   "synopsis": "A study of family life in Plymouth Colony that draws on wills, inventories, court records and surviving houses. It examines how households, childhood and marriage worked among the early settlers.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "A Secret History of the IRA",
+   "author": "Ed Moloney",
+   "year": 2002,
+   "synopsis": "Ed Moloney's history of the Provisional IRA, drawing on insider sources to trace its armed campaign and Gerry Adams's long, secretive path toward the peace process.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "A Visit from St. Nicholas",
+   "author": "Clement Clarke Moore",
+   "year": 1823,
+   "synopsis": "A narrative Christmas poem, popularly known by its opening line about the night before Christmas, in which a father watches St. Nicholas arrive with his reindeer. It was first published anonymously.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "A Wonderful Little Girl",
+   "author": "Siân Busby",
+   "year": 2003,
+   "synopsis": "The true story of Sarah Jacob, the Welsh 'fasting girl' who was said to live without food and became a Victorian sensation. She died in 1869 after nurses were set to watch her around the clock.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "A Wrinkle in Time",
+   "author": "Madeleine L'Engle",
+   "year": 1962,
+   "synopsis": "Meg Murry, her brother Charles Wallace and their friend Calvin travel across space and time to rescue the Murrys' missing father from a dark force.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Absalom, Absalom!",
+   "author": "William Faulkner",
+   "year": 1936,
+   "synopsis": "Narrators in Mississippi and at Harvard piece together the rise and ruin of Thomas Sutpen, a planter whose dynastic ambitions are undone by race and violence.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Ageless",
+   "author": "Suzanne Somers",
+   "year": 2006,
+   "synopsis": "Suzanne Somers promotes bioidentical hormone therapy as a way to counter the effects of ageing, drawing on interviews with doctors. Its medical claims have been widely disputed.",
+   "genre": "MISC"
+  },
+  {
+   "title": "All I Really Need to Know I Learned in Kindergarten",
+   "author": "Robert Fulghum",
+   "year": 1988,
+   "synopsis": "A collection of short, homespun reflections arguing that the basic rules learned as a small child are a sound guide to adult life.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Almost a Gentleman",
+   "author": "John Osborne",
+   "year": 1991,
+   "synopsis": "The second volume of John Osborne's autobiography, covering the years after Look Back in Anger, including his theatrical successes and turbulent marriages.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Alone of All Her Sex",
+   "author": "Marina Warner",
+   "year": 1976,
+   "synopsis": "Marina Warner traces the myth and cult of the Virgin Mary through Christian history, examining what it has meant for ideas about women.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "An Evolutionary Theory of Economic Change",
+   "author": "Richard R. Nelson and Sidney G. Winter",
+   "year": 1982,
+   "synopsis": "Nelson and Winter challenge neoclassical theory by modelling firms as carriers of routines that evolve through search and market selection.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Anger: The Misunderstood Emotion",
+   "author": "Carol Tavris",
+   "year": 1982,
+   "synopsis": "Carol Tavris examines common beliefs about anger, arguing that venting it often makes things worse and that its expression is shaped by social rules.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Animal Farm",
+   "author": "George Orwell",
+   "year": 1945,
+   "synopsis": "Animals overthrow their farmer to run the farm themselves, only for the pigs to establish a new tyranny. It is an allegory of the Russian Revolution and Stalinism.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Anti-Intellectualism in American Life",
+   "author": "Richard Hofstadter",
+   "year": 1963,
+   "synopsis": "Richard Hofstadter traces American suspicion of intellect through religion, politics, business and education.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "As If",
+   "author": "Blake Morrison",
+   "year": 1997,
+   "synopsis": "Blake Morrison reflects on the 1993 trial of the two boys who killed James Bulger, and on childhood, guilt and his own experience as a parent.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Asylums",
+   "author": "Erving Goffman",
+   "year": 1961,
+   "synopsis": "Erving Goffman's essays on 'total institutions' such as mental hospitals, showing how they reshape inmates' sense of self.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Authentic Osage Indian Roll Book",
+   "author": "Sylvester J. Tinker",
+   "year": 1957,
+   "synopsis": "A compilation of the Osage tribal roll of original allottees, used by researchers for enrollment numbers and records of births and deaths.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Awaken the Giant Within",
+   "author": "Tony Robbins",
+   "year": 1991,
+   "synopsis": "Tony Robbins's self-help program for taking control of emotions, health, relationships and finances by changing beliefs and habits.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Beyond Bullsh*t: Straight-Talk at Work",
+   "author": "Samuel A. Culbert",
+   "year": 2008,
+   "synopsis": "Management professor Samuel Culbert argues that workplaces run on self-serving spin and suggests how people can create conditions for honest talk.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Blanketmen",
+   "author": "Richard O'Rawe",
+   "year": 2005,
+   "synopsis": "Richard O'Rawe's memoir of the H-Block blanket protest and 1981 hunger strike, contending that the IRA leadership outside rejected an offer that could have saved lives.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Born to Be Good",
+   "author": "Dacher Keltner",
+   "year": 2009,
+   "synopsis": "Dacher Keltner argues that emotions such as compassion, awe and gratitude have evolutionary roots and are central to a meaningful life.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Caelica",
+   "author": "Fulke Greville",
+   "year": 1633,
+   "synopsis": "A posthumously published sequence of poems by Fulke Greville that moves from love lyrics to sombre meditations on religion and human frailty.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Cancer Ward",
+   "author": "Aleksandr Solzhenitsyn",
+   "year": 1968,
+   "synopsis": "Patients in a Soviet cancer ward in the 1950s confront illness, mortality and the moral legacy of Stalinism.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Care of the Dying",
+   "author": "Cicely Saunders",
+   "year": 1960,
+   "synopsis": "Cicely Saunders's short guide to nursing dying patients, gathering her Nursing Times articles on pain control, honesty with patients and terminal care.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Character: The Grandest Thing in the World",
+   "author": "Orison Swett Marden",
+   "year": 1899,
+   "synopsis": "Orison Swett Marden's inspirational book holding up integrity and moral character as more valuable than wealth or fame, illustrated with anecdotes.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Charles Brandon: Henry VIII's Closest Friend",
+   "author": "Steven Gunn",
+   "year": 2015,
+   "synopsis": "Steven Gunn's life of Charles Brandon, Duke of Suffolk, who rose through Henry VIII's friendship, married the king's sister and kept royal favour until his death.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Charlie and the Chocolate Factory",
+   "author": "Roald Dahl",
+   "year": 1964,
+   "synopsis": "Poor young Charlie Bucket wins a tour of Willy Wonka's extraordinary chocolate factory, where the other children come to grief through their own vices.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Conspiracy of Fools",
+   "author": "Kurt Eichenwald",
+   "year": 2005,
+   "synopsis": "Kurt Eichenwald's narrative account of the Enron scandal and the executives whose deals and deceptions brought the company down.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Corpus Christi",
+   "author": "Miri Rubin",
+   "year": 1991,
+   "synopsis": "Miri Rubin explores how the Eucharist became a central symbol of late medieval culture, from doctrine and ritual to the Corpus Christi feast.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Cyprus Avenue",
+   "author": "David Ireland",
+   "year": 2016,
+   "synopsis": "A savage black comedy about a Belfast loyalist who becomes convinced that his baby granddaughter is Gerry Adams.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Danton: The Gentle Giant of Terror",
+   "author": "David Lawday",
+   "year": 2009,
+   "synopsis": "David Lawday's biography of Georges Danton, the French revolutionary orator who helped lead the Revolution before being guillotined in the Terror.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Danton's Death",
+   "author": "Georg Büchner",
+   "year": 1835,
+   "synopsis": "Büchner's play follows Danton's final days as a weary revolutionary facing Robespierre and the guillotine.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Dead Certainties (Unwarranted Speculations)",
+   "author": "Simon Schama",
+   "year": 1991,
+   "synopsis": "Simon Schama experiments with history and invention in linked narratives about the death of General Wolfe and the 1849 Parkman murder case in Boston.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Death and Philosophy",
+   "author": "Jeff Malpas",
+   "year": 1998,
+   "synopsis": "A collection of philosophical essays, edited by Jeff Malpas and Robert C. Solomon, on the meaning of death and how it bears on life.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Dreamland",
+   "author": "Sam Quinones",
+   "year": 2015,
+   "synopsis": "Sam Quinones traces America's opiate epidemic through the marketing of prescription painkillers and the spread of black tar heroin from Mexico.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Eat, Pray, Love",
+   "author": "Elizabeth Gilbert",
+   "year": 2006,
+   "synopsis": "After a painful divorce, Elizabeth Gilbert spends a year in Italy, India and Indonesia seeking pleasure, spiritual practice and balance.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Entertaining Satan",
+   "author": "John Demos",
+   "year": 1982,
+   "synopsis": "John Demos studies witchcraft in early New England through biographical, psychological, social and historical approaches.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Essai historique sur la vie de Marie-Antoinette",
+   "author": "Anonymous",
+   "year": 1781,
+   "synopsis": "A scurrilous anonymous pamphlet attacking Marie-Antoinette with tales of sexual scandal, reissued and expanded during the French Revolution.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Essais de critique générale",
+   "author": "Charles Renouvier",
+   "year": 1854,
+   "synopsis": "Charles Renouvier's multi-volume work setting out his neo-Kantian 'neocriticism', covering logic, psychology and the principles of knowledge, with a defence of free will.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Everybody's Autobiography",
+   "author": "Gertrude Stein",
+   "year": 1937,
+   "synopsis": "Gertrude Stein's sequel to The Autobiography of Alice B. Toklas, reflecting on fame, identity and her American lecture tour.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Exit Wounds: A Survival Guide to Pain Management for Returning Veterans and Their Families",
+   "author": "Derek McGinnis",
+   "year": 2009,
+   "synopsis": "A pain management guide for wounded veterans and their families, woven with Derek McGinnis's account of his own recovery after losing a leg in Iraq.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Fifty Shades of Grey",
+   "author": "E. L. James",
+   "year": 2011,
+   "synopsis": "College student Anastasia Steele begins an intense affair with the wealthy Christian Grey, who introduces her to BDSM.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Framing Medieval Bodies",
+   "author": "Sarah Kay and Miri Rubin",
+   "year": 1994,
+   "synopsis": "A collection of essays, edited by Sarah Kay and Miri Rubin, on how the body was represented and understood in medieval culture.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Galen's Prophecy",
+   "author": "Jerome Kagan",
+   "year": 1994,
+   "synopsis": "Jerome Kagan presents research suggesting that inborn temperament, especially inhibited or uninhibited reactions in infancy, shapes later personality.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Get-Rich-Quick Wallingford",
+   "author": "George Randolph Chester",
+   "year": 1908,
+   "synopsis": "The comic exploits of J. Rufus Wallingford, a smooth-talking swindler who moves from one money-making scheme to the next.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Good to Great",
+   "author": "Jim Collins",
+   "year": 2001,
+   "synopsis": "Jim Collins and his research team examine why some companies made a leap to sustained high performance while comparable firms did not.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Goodnight Moon",
+   "author": "Margaret Wise Brown",
+   "year": 1947,
+   "synopsis": "A picture book in which a little rabbit says goodnight to the things in the room and outside before falling asleep.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Grandmothers of the Light",
+   "author": "Paula Gunn Allen",
+   "year": 1991,
+   "synopsis": "Paula Gunn Allen retells Native American stories of goddesses and women of power as a guide to women's spiritual paths.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Hercule Poirot's Christmas",
+   "author": "Agatha Christie",
+   "year": 1938,
+   "synopsis": "Hercule Poirot investigates the Christmas Eve murder of a tyrannical old millionaire found in a locked room after gathering his family.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "Here Comes Everybody",
+   "author": "Clay Shirky",
+   "year": 2008,
+   "synopsis": "Clay Shirky examines how internet tools let people organise and collaborate without formal institutions.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Holy Anorexia",
+   "author": "Rudolph M. Bell",
+   "year": 1985,
+   "synopsis": "Rudolph Bell examines the self-starvation of Italian holy women from the Middle Ages onward, comparing it with modern anorexia.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "How We Die",
+   "author": "Sherwin B. Nuland",
+   "year": 1994,
+   "synopsis": "Surgeon Sherwin Nuland describes plainly how the major causes of death affect the body, and reflects on dying with dignity.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Hymn to the Rising Sun",
+   "author": "Paul Green",
+   "year": 1936,
+   "synopsis": "Paul Green's one-act play set on a Southern chain gang, exposing the brutality of a warden's treatment of prisoners on the Fourth of July.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Iconoclast",
+   "author": "Gregory Berns",
+   "year": 2008,
+   "synopsis": "Neuroscientist Gregory Berns explores how the brains of innovators differ in perception, fear and social intelligence.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "In an Uncertain World",
+   "author": "Robert Rubin",
+   "year": 2003,
+   "synopsis": "Former US Treasury Secretary Robert Rubin, writing with Jacob Weisberg, recounts his years at Goldman Sachs and in the Clinton administration. He sets out a probabilistic approach to making decisions when nothing is certain.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Introverts in the Church",
+   "author": "Adam S. McHugh",
+   "year": 2009,
+   "synopsis": "Adam McHugh argues that evangelical church culture tends to favor extroverts. He shows how introverted Christians can find their place in worship, community and leadership.",
+   "genre": "MISC"
+  },
+  {
+   "title": "iWoz",
+   "author": "Steve Wozniak",
+   "year": 2006,
+   "synopsis": "Steve Wozniak's memoir, written with Gina Smith, traces his childhood love of electronics through the design of the first Apple computers. It also covers his life after the company's early success.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "James and the Giant Peach",
+   "author": "Roald Dahl",
+   "year": 1961,
+   "synopsis": "An orphaned boy escapes his cruel aunts inside an enormous magical peach. With a crew of human-sized insects he rolls, floats and flies all the way to New York.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Jennie Gerhardt",
+   "author": "Theodore Dreiser",
+   "year": 1911,
+   "synopsis": "A poor young woman supports her family and becomes entangled with two wealthy men. Dreiser follows her devotion and sacrifices against the barriers of class and respectability.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Julie, or the New Heloise",
+   "author": "Jean-Jacques Rousseau",
+   "year": 1761,
+   "synopsis": "Told in letters, Rousseau's novel follows the forbidden love between Julie and her tutor Saint-Preux. She later marries another man and tries to build a virtuous life.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Laches",
+   "author": "Plato",
+   "year": -390,
+   "synopsis": "In this early Platonic dialogue, Socrates and two Athenian generals try to define courage. The discussion ends without a settled answer.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Leadership",
+   "author": "Rudolph W. Giuliani",
+   "year": 2002,
+   "synopsis": "Rudolph Giuliani, writing with Ken Kurson, lays out his management principles. He draws on his time as mayor of New York, including the September 11 attacks.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Libra",
+   "author": "Don DeLillo",
+   "year": 1988,
+   "synopsis": "Don DeLillo's novel reimagines the life of Lee Harvey Oswald and a conspiracy that leads to the assassination of President Kennedy.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Little House on the Prairie",
+   "author": "Laura Ingalls Wilder",
+   "year": 1935,
+   "synopsis": "The Ingalls family leaves Wisconsin and builds a new home on the Kansas prairie in Osage territory. Young Laura experiences both the hardships and the pleasures of frontier life.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Look Back in Anger",
+   "author": "John Osborne",
+   "year": 1956,
+   "synopsis": "Jimmy Porter, an educated but disaffected young man, rails against British society and torments his wife in their cramped flat. The play became a landmark of postwar theatre.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Louis and Antoinette",
+   "author": "Vincent Cronin",
+   "year": 1974,
+   "synopsis": "Vincent Cronin's joint biography of Louis XVI and Marie-Antoinette offers a sympathetic reassessment of the royal couple and their marriage up to the Revolution.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Low Intensity Operations",
+   "author": "Frank Kitson",
+   "year": 1971,
+   "synopsis": "British Army officer Frank Kitson examines subversion, insurgency and peacekeeping. He argues for how the army should prepare and use intelligence to counter them.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Madonna Unauthorised",
+   "author": "Christopher Andersen",
+   "year": 1991,
+   "synopsis": "Christopher Andersen's unofficial biography follows Madonna from her Michigan childhood to global stardom, with attention to her relationships and ambition.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Mahabharata",
+   "author": "Anonymous",
+   "year": -400,
+   "synopsis": "This vast Sanskrit epic tells of the war between two branches of a royal family, the Pandavas and Kauravas. It weaves in teachings on duty, including the Bhagavad Gita.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Margaret Pole: Loyalty, Lineage and Leadership",
+   "author": "Hazel Pierce",
+   "year": 2003,
+   "synopsis": "Hazel Pierce's biography of the Countess of Salisbury examines her family, estates and political position under the Tudors, leading to her execution under Henry VIII.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Marxism and the National and Colonial Question",
+   "author": "Joseph Stalin",
+   "year": 1934,
+   "synopsis": "A collection of Stalin's articles and speeches on nationhood, national minorities and colonies, led by his 1913 essay defining the nation.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Mary Rose",
+   "author": "David Loades",
+   "year": 2012,
+   "synopsis": "David Loades recounts the life of Henry VIII's younger sister, who was briefly queen of France before marrying Charles Brandon.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Masterful Personality",
+   "author": "Orison Swett Marden",
+   "year": 1921,
+   "synopsis": "Orison Swett Marden's self-help book on cultivating the personal qualities, confidence and charm that he believed lead to success and influence.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Mind and Cosmos",
+   "author": "Thomas Nagel",
+   "year": 2012,
+   "synopsis": "Thomas Nagel argues that materialist neo-Darwinism cannot account for consciousness, reason and value. He suggests that nature may need to be understood in a different way.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Hungry Hell",
+   "author": "Kate Chisholm",
+   "year": 2002,
+   "synopsis": "Kate Chisholm draws on her own experience of anorexia and on history and research to describe what the illness is like and how it is treated.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "My Life in Advertising",
+   "author": "Claude C. Hopkins",
+   "year": 1927,
+   "synopsis": "Advertising pioneer Claude Hopkins recounts his career and the campaigns behind it. He explains his belief in testing and measurable results.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "On Being Ill",
+   "author": "Virginia Woolf",
+   "year": 1926,
+   "synopsis": "Virginia Woolf's essay asks why illness has so rarely been a great theme of literature. It explores how being sick changes perception, reading and language.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "On Famous Women",
+   "author": "Giovanni Boccaccio",
+   "year": 1374,
+   "synopsis": "Boccaccio collects short lives of notable women from myth and history, beginning with Eve. It was an early work of biography devoted entirely to women.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Opium: A History",
+   "author": "Martin Booth",
+   "year": 1996,
+   "synopsis": "Martin Booth traces the opium poppy from antiquity to the modern heroin trade, covering its medical uses, the wars fought over it and addiction.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Organizing Genius",
+   "author": "Warren Bennis",
+   "year": 1997,
+   "synopsis": "Warren Bennis and Patricia Ward Biederman study celebrated creative teams, such as those at Disney, Xerox PARC and the Manhattan Project, to find what makes great collaboration work.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Pain Killer: An Empire of Deceit and the Origin of America's Opioid Epidemic",
+   "author": "Barry Meier",
+   "year": 2003,
+   "synopsis": "Barry Meier investigates how Purdue Pharma marketed OxyContin and how abuse of the drug spread. It was an early exposé of the opioid crisis.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Paradiso",
+   "author": "Dante Alighieri",
+   "year": 1320,
+   "synopsis": "In the final part of the Divine Comedy, Beatrice guides Dante through the spheres of heaven to a vision of God.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Parting the Waters: America in the King Years 1954–63",
+   "author": "Taylor Branch",
+   "year": 1988,
+   "synopsis": "The first volume of Taylor Branch's history of the civil rights movement follows Martin Luther King Jr. from Montgomery to the eve of the Kennedy assassination.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Picatrix",
+   "author": "Anonymous",
+   "year": 1000,
+   "synopsis": "A medieval Arabic handbook of astral magic and talismans, originally titled Ghayat al-Hakim, later translated into Spanish and Latin.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Popol Vuh",
+   "author": "Anonymous",
+   "year": 1550,
+   "synopsis": "The K'iche' Maya account of creation, the exploits of the Hero Twins and the lineage of K'iche' rulers.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Prejudices",
+   "author": "H. L. Mencken",
+   "year": 1919,
+   "synopsis": "H. L. Mencken's series of essay collections, begun in 1919, attacks American literature, culture and public life with sharp wit.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Prep",
+   "author": "Curtis Sittenfeld",
+   "year": 2005,
+   "synopsis": "Lee Fiora, a scholarship student from Indiana, struggles with class, belonging and self-consciousness at an elite Massachusetts boarding school.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Psychological Types",
+   "author": "Carl Jung",
+   "year": 1921,
+   "synopsis": "Carl Jung sets out his theory of introversion and extraversion and the functions of thinking, feeling, sensation and intuition.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Public Appearances, Private Realities",
+   "author": "Mark Snyder",
+   "year": 1987,
+   "synopsis": "Psychologist Mark Snyder presents his research on self-monitoring, the degree to which people adjust their behavior to fit social situations.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Public Speaking and Influencing Men in Business",
+   "author": "Dale Carnegie",
+   "year": 1926,
+   "synopsis": "Dale Carnegie's course book teaches business people to overcome stage fright and speak persuasively.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Putting Away Childish Things",
+   "author": "Uta Ranke-Heinemann",
+   "year": 1992,
+   "synopsis": "Theologian Uta Ranke-Heinemann challenges doctrines such as the virgin birth and a literal hell, arguing that they obscure the message of Jesus.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Queen of Fashion: What Marie-Antoinette Wore to the Revolution",
+   "author": "Caroline Weber",
+   "year": 2006,
+   "synopsis": "Caroline Weber shows how Marie-Antoinette used clothing to assert herself at court and how her wardrobe became a political target during the Revolution.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Quiet Strength",
+   "author": "Rosa Parks",
+   "year": 1994,
+   "synopsis": "Rosa Parks, with Gregory J. Reed, reflects on the faith and values that sustained her through the civil rights struggle.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Religio Medici",
+   "author": "Thomas Browne",
+   "year": 1642,
+   "synopsis": "Thomas Browne, a physician, meditates on his Christian faith, charity and the relation between religion and learning.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Rules of Civility & Decent Behaviour in Company and Conversation",
+   "author": "Anonymous",
+   "year": 1595,
+   "synopsis": "A list of 110 maxims on manners and conduct that the young George Washington copied out. They derive from a guide compiled by French Jesuits.",
+   "genre": "MISC"
+  },
+  {
+   "title": "Saint Hysteria",
+   "author": "Cristina Mazzoni",
+   "year": 1996,
+   "synopsis": "Cristina Mazzoni examines how medical, literary and religious writing in Italy and France around 1900 linked women's mysticism with hysteria.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Satan: His Psychotherapy and Cure by the Unfortunate Dr. Kassler, J.S.P.S.",
+   "author": "Jeremy Leven",
+   "year": 1982,
+   "synopsis": "In this darkly comic novel, Satan, speaking through a computer, seeks therapy from a hapless psychologist whose own life is falling apart.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Song of Myself",
+   "author": "Walt Whitman",
+   "year": 1855,
+   "synopsis": "Walt Whitman's long free-verse poem from Leaves of Grass celebrates the self, the body and its kinship with all people and nature.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Studies on Hysteria",
+   "author": "Sigmund Freud and Josef Breuer",
+   "year": 1895,
+   "synopsis": "Freud and Breuer present case histories, including that of Anna O., and argue that hysterical symptoms stem from repressed memories. The book laid groundwork for psychoanalysis.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Sundown",
+   "author": "John Joseph Mathews",
+   "year": 1934,
+   "synopsis": "Chal Windzer, a young Osage man, grows up amid the oil boom and struggles to find his place between Osage and white American worlds.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Sword of Honour",
+   "author": "Evelyn Waugh",
+   "year": 1965,
+   "synopsis": "Waugh's war trilogy, revised into a single novel, follows Guy Crouchback as his idealistic view of the Second World War gives way to disillusionment.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Systema Naturae",
+   "author": "Carl Linnaeus",
+   "year": 1735,
+   "synopsis": "Carl Linnaeus's classification of animals, plants and minerals. Its later editions became the starting point for modern zoological naming.",
+   "genre": "MISC"
+  },
+  {
+   "title": "That to Study Philosophy Is to Learn to Die",
+   "author": "Michel de Montaigne",
+   "year": 1580,
+   "synopsis": "In this essay, Montaigne argues that thinking often about death frees us from fearing it and helps us live better.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "The Age of Anxiety",
+   "author": "Andrea Tone",
+   "year": 2008,
+   "synopsis": "Historian Andrea Tone traces America's use of tranquilizers, from Miltown to Valium and later drugs, and the shifting attitudes toward them.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Autobiography of a Brown Buffalo",
+   "author": "Oscar Zeta Acosta",
+   "year": 1972,
+   "synopsis": "Oscar Zeta Acosta's semi-fictional memoir follows a Chicano lawyer who quits his job and takes a drug-fuelled road trip in search of his identity.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The BFG",
+   "author": "Roald Dahl",
+   "year": 1982,
+   "synopsis": "An orphan named Sophie befriends a gentle giant who collects dreams. Together they set out to stop the other giants from eating children.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Big Short",
+   "author": "Michael Lewis",
+   "year": 2010,
+   "synopsis": "Michael Lewis follows the few investors who foresaw the collapse of the US subprime mortgage market and bet against it.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "The Big Test",
+   "author": "Nicholas Lemann",
+   "year": 1999,
+   "synopsis": "Nicholas Lemann tells how the SAT and standardized testing came to shape a new American meritocratic elite.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Breaks of the Game",
+   "author": "David Halberstam",
+   "year": 1981,
+   "synopsis": "David Halberstam follows the Portland Trail Blazers through the 1979-80 season, examining money, race and injury in professional basketball.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Case of Mary Bell",
+   "author": "Gitta Sereny",
+   "year": 1972,
+   "synopsis": "Gitta Sereny investigates the case of an eleven-year-old girl convicted of killing two small boys in Newcastle in 1968, and the trial that followed.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Cat in the Hat",
+   "author": "Seuss",
+   "year": 1957,
+   "synopsis": "A mischievous talking cat in a striped hat turns up on a rainy day and wreaks havoc in a house where two children are home without their mother. Told in rhyme with a very small vocabulary for beginning readers.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Day of the Jackal",
+   "author": "Frederick Forsyth",
+   "year": 1971,
+   "synopsis": "A professional assassin known as the Jackal is hired by the OAS to kill President de Gaulle, while a French detective races to identify and stop him.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Deaths of Sybil Bolton",
+   "author": "Dennis McAuliffe Jr.",
+   "year": 1994,
+   "synopsis": "Journalist Dennis McAuliffe investigates the 1925 death of his Osage grandmother and finds it bound up with the murders of Osage people for their oil wealth.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Disease of Virgins: Green Sickness, Chlorosis and the Problems of Puberty",
+   "author": "Helen King",
+   "year": 2004,
+   "synopsis": "Helen King traces the history of green sickness, or chlorosis, a disorder once attributed to virgins, and what it reveals about medical ideas of female puberty.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Entertainer",
+   "author": "John Osborne",
+   "year": 1957,
+   "synopsis": "A fading music-hall comedian, Archie Rice, struggles with his failing act and fractious family as Britain's imperial confidence collapses around the Suez crisis.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The Family Romance of the French Revolution",
+   "author": "Lynn Hunt",
+   "year": 1992,
+   "synopsis": "Lynn Hunt reads the French Revolution through family imagery, showing how ideas of fathers, mothers and brothers shaped revolutionary politics and culture.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Fountain of Age",
+   "author": "Betty Friedan",
+   "year": 1993,
+   "synopsis": "Betty Friedan challenges the view of old age as decline, arguing that later life can bring new growth, purpose and intimacy.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Freedom of the City",
+   "author": "Brian Friel",
+   "year": 1974,
+   "synopsis": "Three civil rights marchers take refuge in the Guildhall in Derry and are shot by the army, while an official inquiry distorts what happened.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The Girl on the Train",
+   "author": "Paula Hawkins",
+   "year": 2015,
+   "synopsis": "Rachel, a troubled woman who watches a couple from her commuter train, becomes entangled in the investigation when the wife goes missing.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Giving Tree",
+   "author": "Shel Silverstein",
+   "year": 1964,
+   "synopsis": "A picture-book parable about a tree that gives a boy everything it has as he grows from childhood to old age.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Hite Report on Male Sexuality",
+   "author": "Shere Hite",
+   "year": 1981,
+   "synopsis": "Shere Hite draws on questionnaire responses from thousands of men to report how they feel about sex, relationships and masculinity.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Hite Report: A Nationwide Study of Female Sexuality",
+   "author": "Shere Hite",
+   "year": 1976,
+   "synopsis": "Based on women's anonymous questionnaire answers, this study challenged prevailing assumptions about female orgasm and sexual experience.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Hollow Crown",
+   "author": "Miri Rubin",
+   "year": 2005,
+   "synopsis": "Miri Rubin's history of Britain in the late Middle Ages, spanning the upheavals of the fourteenth and fifteenth centuries from plague to dynastic war.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Indian Industrial School, Carlisle, Pennsylvania, 1879-1918",
+   "author": "Linda F. Witmer",
+   "year": 1993,
+   "synopsis": "An illustrated history of the Carlisle boarding school where Native American children were sent to be assimilated into white American society.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Informer",
+   "author": "Liam O'Flaherty",
+   "year": 1925,
+   "synopsis": "In 1920s Dublin, the slow-witted Gypo Nolan betrays a wanted comrade for reward money and is hunted by the revolutionary organisation.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The King's Curse",
+   "author": "Philippa Gregory",
+   "year": 2014,
+   "synopsis": "A historical novel narrated by Margaret Pole, a Plantagenet heiress trying to keep her family alive under the Tudors and Henry VIII.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Kingdom",
+   "author": "Robert Lacey",
+   "year": 1981,
+   "synopsis": "Robert Lacey chronicles the rise of the House of Saud and the transformation of Saudi Arabia from desert realm to oil power.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The L-Shaped Room",
+   "author": "Lynne Reid Banks",
+   "year": 1960,
+   "synopsis": "A young, unmarried and pregnant woman rents a shabby room in a London boarding house and finds unexpected friendship among its residents.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Life and Adventures of Joaquín Murieta",
+   "author": "John Rollin Ridge",
+   "year": 1854,
+   "synopsis": "A sensational novel about a Mexican miner in Gold Rush California who turns bandit to avenge the wrongs done to him and his family.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Life and Opinions of Maximilien Robespierre",
+   "author": "Norman Hampson",
+   "year": 1974,
+   "synopsis": "Norman Hampson examines Robespierre's life and the conflicting interpretations of him, partly through a dialogue among people with differing views.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Long Long Dances",
+   "author": "Eric Malpass",
+   "year": 1978,
+   "synopsis": "A comic novel of the Pentecost family at Cypresses Farm, where the arrival of a new farm manager and his young daughter stirs up the household around the boy Gaylord.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Love Song of J. Alfred Prufrock",
+   "author": "T. S. Eliot",
+   "year": 1915,
+   "synopsis": "A dramatic monologue in which a hesitant, self-conscious man circles an overwhelming question he cannot bring himself to ask.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Management of Pain",
+   "author": "John J. Bonica",
+   "year": 1953,
+   "synopsis": "John Bonica's pioneering medical textbook on the diagnosis and treatment of pain, a founding work of pain medicine as a specialty.",
+   "genre": "MISC"
+  },
+  {
+   "title": "The Maxims of Ptahhotep",
+   "author": "Ptahhotep",
+   "year": -2000,
+   "synopsis": "An ancient Egyptian instruction text in which the vizier Ptahhotep advises his son on humility, listening, restraint and right conduct.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "The Murder at the Vicarage",
+   "author": "Agatha Christie",
+   "year": 1930,
+   "synopsis": "Miss Marple's first novel-length case: the unpopular Colonel Protheroe is found shot dead in the vicar's study in the village of St Mary Mead.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The No Asshole Rule",
+   "author": "Robert I. Sutton",
+   "year": 2007,
+   "synopsis": "Robert Sutton argues that workplace bullies do serious damage to organisations and offers ways to screen them out and survive them.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "The Organization Man",
+   "author": "William H. Whyte",
+   "year": 1956,
+   "synopsis": "William Whyte examines how American corporate life fostered a group-minded ethic that prized conformity over individualism.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "The Paston Letters",
+   "author": "Paston family",
+   "year": 1787,
+   "synopsis": "The correspondence of a Norfolk gentry family during the fifteenth century, a vivid record of property disputes, marriages and daily life.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Philosophy of Loyalty",
+   "author": "Josiah Royce",
+   "year": 1908,
+   "synopsis": "Josiah Royce proposes loyalty to a cause, and ultimately loyalty to loyalty itself, as the foundation of the moral life.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "The Power and the Glory",
+   "author": "Graham Greene",
+   "year": 1940,
+   "synopsis": "In a Mexican state where the church is outlawed, a flawed, hunted whisky priest goes on ministering while a police lieutenant pursues him.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Presentation of Self in Everyday Life",
+   "author": "Erving Goffman",
+   "year": 1956,
+   "synopsis": "Erving Goffman analyses everyday social interaction as theatre, in which people manage the impressions they give to others.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Purpose Driven Life",
+   "author": "Rick Warren",
+   "year": 2002,
+   "synopsis": "A Christian devotional by pastor Rick Warren that guides readers through forty days of reflection on God's purposes for their lives.",
+   "genre": "MISC"
+  },
+  {
+   "title": "The Reckoning: The Murder of Christopher Marlowe",
+   "author": "Charles Nicholl",
+   "year": 1992,
+   "synopsis": "Charles Nicholl reinvestigates Christopher Marlowe's killing in Deptford in 1593 and links it to the world of Elizabethan espionage.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Revolt of the Cockroach People",
+   "author": "Oscar Zeta Acosta",
+   "year": 1973,
+   "synopsis": "A fictionalised account of a radical Chicano lawyer caught up in the protests and courtroom battles of the Los Angeles Chicano movement.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Rise and Fall of Anne Boleyn",
+   "author": "Retha M. Warnicke",
+   "year": 1989,
+   "synopsis": "Retha Warnicke reinterprets Anne Boleyn's ascent and destruction, arguing that a miscarried deformed foetus was central to her downfall.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Seagull",
+   "author": "Anton Chekhov",
+   "year": 1896,
+   "synopsis": "At a country estate, an aspiring young playwright, an actress mother, a famous writer and a would-be actress are caught in unrequited love and artistic frustration.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The Sexy Years",
+   "author": "Suzanne Somers",
+   "year": 2004,
+   "synopsis": "Suzanne Somers discusses menopause and promotes bioidentical hormone therapy, drawing on her own experience.",
+   "genre": "MISC"
+  },
+  {
+   "title": "The Snowball",
+   "author": "Alice Schroeder",
+   "year": 2008,
+   "synopsis": "Alice Schroeder's biography of investor Warren Buffett, following his life, business career and relationships.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Talent Code",
+   "author": "Daniel Coyle",
+   "year": 2009,
+   "synopsis": "Daniel Coyle argues that skill is grown through deep practice, motivation and good coaching, linking it to the build-up of myelin in the brain.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "The Unfortunates",
+   "author": "B. S. Johnson",
+   "year": 1969,
+   "synopsis": "An experimental novel issued as unbound sections in a box, readable in shuffled order, in which a sportswriter covering a football match recalls a friend who died of cancer.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Unredeemed Captive",
+   "author": "John Demos",
+   "year": 1994,
+   "synopsis": "John Demos tells of Eunice Williams, taken as a child in the 1704 Deerfield raid, who chose to stay with the Mohawk despite her family's efforts to bring her back.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Wisdom of the Elders",
+   "author": "David Suzuki and Peter Knudtson",
+   "year": 1992,
+   "synopsis": "David Suzuki and Peter Knudtson set Indigenous teachings about nature from around the world alongside the findings of Western ecological science.",
+   "genre": "MISC"
+  },
+  {
+   "title": "The Wonderful Story of Henry Sugar",
+   "author": "Roald Dahl",
+   "year": 1977,
+   "synopsis": "Roald Dahl's story collection, whose title tale follows a rich idler who learns to see without his eyes and uses the skill to win at cards.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The World of Paul Slickey",
+   "author": "John Osborne",
+   "year": 1959,
+   "synopsis": "John Osborne's satirical musical about a gossip columnist, taking aim at the popular press, class and English hypocrisy.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Three Lives",
+   "author": "Gertrude Stein",
+   "year": 1909,
+   "synopsis": "Three portraits of working-class women in a fictional American town, written in a repetitive, experimental prose style.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "To His Coy Mistress",
+   "author": "Andrew Marvell",
+   "year": 1681,
+   "synopsis": "A speaker urges his reluctant beloved to seize the moment, since time is short and death will end all chances of love.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Translations",
+   "author": "Brian Friel",
+   "year": 1981,
+   "synopsis": "In 1833 Donegal, British soldiers mapping Ireland and anglicising its place names collide with a local hedge school, raising questions of language and identity.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Understanding Human Nature",
+   "author": "Alfred Adler",
+   "year": 1927,
+   "synopsis": "Alfred Adler sets out his individual psychology, explaining character through feelings of inferiority, striving and social interest.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Voices from the Grave",
+   "author": "Ed Moloney",
+   "year": 2010,
+   "synopsis": "Ed Moloney presents the testimony of republican Brendan Hughes and loyalist David Ervine about their parts in the Northern Ireland conflict, recorded for release after their deaths.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "What Color Is Your Parachute?",
+   "author": "Richard N. Bolles",
+   "year": 1970,
+   "synopsis": "A job-hunting and career-change manual that guides readers to identify their skills and find work that suits them.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "When the Cathedrals Were White",
+   "author": "Le Corbusier",
+   "year": 1937,
+   "synopsis": "Le Corbusier records his impressions of New York and America, contrasting its skyscrapers with his own vision of the modern city.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Whispers of Immortality",
+   "author": "T. S. Eliot",
+   "year": 1918,
+   "synopsis": "A satirical poem contrasting the death-haunted imagination of Webster and Donne with the fleshly allure of the modern Grishkin.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Women and Love",
+   "author": "Shere Hite",
+   "year": 1987,
+   "synopsis": "The third Hite Report, gathering thousands of women's accounts of their frustrations and hopes in love and relationships.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Women Beware Women",
+   "author": "Thomas Middleton",
+   "year": 1657,
+   "synopsis": "A Jacobean tragedy of seduction, adultery and intrigue in Florence that ends in a masque of mass murder.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Younger Next Year",
+   "author": "Chris Crowley and Henry S. Lodge",
+   "year": 2004,
+   "synopsis": "Chris Crowley and physician Henry Lodge argue that regular hard exercise, good diet and close relationships can put off much of the decline of ageing.",
+   "genre": "MISC"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Essays",
+   "author": "Michel de Montaigne",
+   "note": "It must have been a decade since the Count had first promised himself to read this work of universal acclaim that his father had held so dear. And yet, every time he had pointed his finger at his calendar and declared: This is the month in which I shall devote myself to the Essays of Michel de Montaigne! some devilish aspect of life had poked its head in the door.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "“Everybody tells me that.”\n\t\t\t“I loved reading the Odyssey and the Aeneid; and I made some of the finest friends of my life. .",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Aeneid",
+   "author": "Virgil",
+   "note": "“Everybody tells me that.”\n\t\t\t“I loved reading the Odyssey and the Aeneid; and I made some of the finest friends of my life. .",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Eugene Onegin",
+   "author": "Alexander Pushkin",
+   "note": "“Well, it’s quite true. And not only is a duel central to the action of Onegin, one occurs at a critical juncture in War and Peace, Fathers and Sons, and The Brothers Karamazov! Apparently, for all their powers of invention, the Russian masters could not come up with a better plot device than two central characters resolving a matter of conscience by means of pistols at thirty-two paces.”",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "War and Peace",
+   "author": "Leo Tolstoy",
+   "note": "“Well, it’s quite true. And not only is a duel central to the action of Onegin, one occurs at a critical juncture in War and Peace, Fathers and Sons, and The Brothers Karamazov!",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Fathers and Sons",
+   "author": "Ivan Turgenev",
+   "note": "“Well, it’s quite true. And not only is a duel central to the action of Onegin, one occurs at a critical juncture in War and Peace, Fathers and Sons, and The Brothers Karamazov!",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Brothers Karamazov",
+   "author": "Fyodor Dostoevsky",
+   "note": "“Well, it’s quite true. And not only is a duel central to the action of Onegin, one occurs at a critical juncture in War and Peace, Fathers and Sons, and The Brothers Karamazov!",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "note": "The Count glanced about the room in search of an appropriate spot—one that would prove reasonably challenging for the child without taking unfair advantage of her age. After a few minutes of consideration, he approached the little bookcase and carefully placed the thimble on top of Anna Karenina; then he took a seat.\n\t\t\tAt the count of two hundred, the closet door opened a crack.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "A Christmas Carol",
+   "author": "Charles Dickens",
+   "note": "According to the twice-tolling clock, it was only eleven. So with his port in one hand and A Christmas Carol in the other, the Count tilted back his chair and dutifully waited for the chime of twelve. Admittedly, it takes a certain amount of discipline to sit in a chair and read a novel, even a seasonal one, when a beautifully wrapped present waits within arm’s reach and the only witness is a one-eyed cat.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "Thus, as the candles were consumed by their flames and the bottle of Margaux was drunk to its lees, reference was made to the Father, the Son, and the Holy Ghost; Purgatory, Heaven, and Hell; the three rings of Moscow; the three Magi; the three Fates; the Three Musketeers; the gray ladies from Macbeth; the riddle of the Sphinx; the heads of Cerberus; the Pythagorean theorem; forks, spoons, and knives; reading, writing, and arithmetic; faith, hope, and love (with the greatest of these being love).",
+   "confidence": "medium"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Much Ado about Nothing",
+   "author": "William Shakespeare",
+   "note": "And when Nina inevitably asked what he thought of the day’s debate, he was going to reply that it was positively Shakespearean. Shakespearean, that is, in the manner of Dogberry in Much Ado About Nothing. Much ado about nothing, indeed.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Democracy in America",
+   "author": "Alexis de Tocqueville",
+   "note": "But more recently, they had shifted their attention to the United States.\n\t\t\tTo that end, tonight on the table beside their nearly empty plates were two copies of Alexis de Tocqueville’s masterpiece, Democracy in America. Osip had been somewhat intimidated by its length, but the Count had assured him that there was no better text with which to establish a fundamental understanding of American culture.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Call of the Wild",
+   "author": "Jack London",
+   "note": ".”\n\t\t\t“Well, first I’d have to say that it’s no Call of the Wild.”\n\t\t\t“No,” said the Count with a smile.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Cherry Orchard",
+   "author": "Anton Chekhov",
+   "note": "In the light of morning, he saw that the Count was perfectly right—that it was only a matter of fifty words. And it was not as if Shalamov had asked him to cut the last lines of The Cherry Orchard or The Seagull. It was a passage that might have appeared in the correspondence of any traveler in Europe and that Chekhov himself had, in all probability, composed without a second thought.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Seagull",
+   "author": "Anton Chekhov",
+   "note": "Although, when a few moments after the lights went out someone stumbled in the hallway and our startled typist looked up, his fingers inadvertently shifted one column of keys to the right, such that the second half of his report was either unintelligible, or in code, depending upon your point of view.\n\t\t\tMeanwhile, at the Maly Theatre, where Anna Urbanova—in a wig tinged with gray—was appearing as Irina Arkadina in Chekhov’s The Seagull, the audience let out muted exclamations of concern. Though Anna and her fellow actors were well practiced at leaving the stage in the dark, they made no move to do so.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Dead Souls",
+   "author": "Nikolai Gogol",
+   "note": "Right there at the beginning—just off the avenue on the Moika embankment—is the house where Pushkin ended his years. A few paces on are the rooms where Gogol began Dead Souls. Then the National Library, where Tolstoy scoured the archives.",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "A Thousand and One Nights",
+   "author": "Anonymous",
+   "note": "I wouldn’t know. The point is: According to the program, the composition was intended to ‘enchant’ the listeners with ‘the world of the Arabian Nights.’”\n\t\t\t“That realm of Aladdin and the lamp,” said the Count with a smile.",
+   "confidence": "medium"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Das Kapital",
+   "author": "Karl Marx",
+   "note": "For however decisive the Bolsheviks’ victory had been over the privileged classes on behalf of the Proletariat, they would be having banquets soon enough. Perhaps there would not be as many as there had been under the Romanovs—no autumn dances or diamond jubilees—but they were bound to celebrate something, whether the centennial of Das Kapital or the silver anniversary of Lenin’s beard. Guest lists would be drawn up and shortened.",
+   "confidence": "medium"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Nose",
+   "author": "Nikolai Gogol",
+   "note": "He stuck in his fingers and pulled out—a nose!\n\t\t\t“The Nose”Nikolai Gogol(1836)",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "A Sportsman's Sketches",
+   "author": "Ivan Turgenev",
+   "note": "When a man isn’t meant to live upon the earth, the sunshine doesn’t warm him as it does others, and BREAD doesn’t nourish him and make him strong.\n\t\t\tA Sportsman’s SketchesIvan Turgenev(1852)",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Oblomov",
+   "author": "Ivan Goncharov",
+   "note": ".\n\t\t\tOblomovIvan Goncharov(1859)",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "note": "One glass of beer, a piece of dry BREAD, and see—in an instant the mind gets stronger, the thoughts clearer, the intentions firmer!”\n\t\t\tCrime and PunishmentFyodor Dostoevsky(1866)",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "The Idiot",
+   "author": "Fyodor Dostoevsky",
+   "note": "For carts that deliver BREAD to all mankind, without any moral foundations for their action, may quite cold-bloodedly exclude a considerable part of mankind from enjoying what they deliver.\n\t\t\tThe IdiotFyodor Dostoevsky(1869)",
+   "confidence": "high"
+  },
+  {
+   "source": "A Gentleman in Moscow",
+   "mentioned": "Demons",
+   "author": "Fyodor Dostoevsky",
+   "note": ".\n\t\t\tDemonsFyodor Dostoevsky(1872)",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "The No Asshole Rule",
+   "author": "Robert I. Sutton",
+   "note": "Justin tried to remind himself that Elizabeth was very young and still had a lot to learn about running a company. In one of their last email exchanges, he recommended two management self-help books to her, The No Asshole Rule: Building a Civilized Workplace and Surviving One That Isn’t and Beyond Bullsh*t: Straight-Talk at Work, and included their links on Amazon.com.",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "Beyond Bullsh*t: Straight-Talk at Work",
+   "author": "Samuel A. Culbert",
+   "note": "In one of their last email exchanges, he recommended two management self-help books to her, The No Asshole Rule: Building a Civilized Workplace and Surviving One That Isn’t and Beyond Bullsh*t: Straight-Talk at Work, and included their links on Amazon.com. He quit two days later.",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "In Search of Lost Time",
+   "author": "Marcel Proust",
+   "note": "This meticulousness carried over to his leisure time: he was an avid reader and kept a list of every single book he’d read. It included Marcel Proust’s seven-volume opus, Remembrance of Things Past, which he reread more than once. Ian and his wife, Rochelle, had met in the early 1970s at Berkeley.",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "Women in Love",
+   "author": "D. H. Lawrence",
+   "note": "It was as if the company’s old guard—the people who had gotten Elizabeth to this point—was being mothballed. — A FEW MONTHS BEFORE the move, Tony had noticed a poster for the movie Women in Love in Ian’s office and they got to talking. The 1969 film was based on D. H. Lawrence’s novel of the same name about the relationships between two sisters and two men in an English mining town around the time of the First World War.",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "Steve Jobs",
+   "author": "Walter Isaacson",
+   "note": "In the summer of 2012, Alan was running the lab of a children’s hospital in Pittsburgh when he noticed a job posting on LinkedIn that dovetailed perfectly with his budding fascination with Silicon Valley: laboratory director at a Palo Alto biotech firm. He had just finished reading Walter Isaacson’s biography of Steve Jobs. The book, which he’d found hugely inspiring, had cemented his desire to move out to the San Francisco Bay Area.",
+   "confidence": "high"
+  },
+  {
+   "source": "Bad Blood",
+   "mentioned": "The Alchemist",
+   "author": "Paulo Coelho",
+   "note": "The following day, they summoned the staff for an all-hands meeting in the cafeteria. Copies of The Alchemist, Paulo Coelho’s famous novel about an Andalusian shepherd boy who finds his destiny by going on a journey to Egypt, had been placed on every chair. Still visibly angry, Elizabeth told the gathered employees that she was building a religion.",
+   "confidence": "high"
+  },
+  {
+   "source": "Beach Read",
+   "mentioned": "Matilda",
+   "author": "Roald Dahl",
+   "note": "Breathing. Anya had a reputation for being tough, a bulldog, on the publishers’ end of things, but on the writers’ end, she was something like Miss Honey, the sweet teacher from Matilda, mashed together with a sexy witch. You always desperately wanted to please her, both because you had the sense that no one had loved and admired you so purely before and because you suspected she could sic a herd of pythons on you, if she so chose.",
+   "confidence": "high"
+  },
+  {
+   "source": "Beach Read",
+   "mentioned": "The Girl on the Train",
+   "author": "Paula Hawkins",
+   "note": "Tomorrow?” In my head, Anya said, You know what made The Girl on the Train happen? Book clubs.",
+   "confidence": "high"
+  },
+  {
+   "source": "Beach Read",
+   "mentioned": "Eat, Pray, Love",
+   "author": "Elizabeth Gilbert",
+   "note": "That was exactly what he thought: that like our bet, Gus was something I was trying on for size while I took a break from the real me. Like I was on my own reverse Eat, Pray, Love tear that would fizzle out as quickly as it had flared up. “I want to be your perfect fucking Fabio, January, but I can’t,” Gus went on.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Beach Read",
+   "mentioned": "The Giving Tree",
+   "author": "Shel Silverstein",
+   "note": "Well, when the time comes, I’m teaching you to drive, she used to tell me. Your favorite book right now is The Giving Tree, but God, January, that book breaks my heart. Your mother is a bit like that tree and I worry you will be too.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Mahabharata",
+   "author": "Anonymous",
+   "note": "I see it now—this world is swiftly passing. —the warrior Karna, in the Mahabharata (epigraph)",
+   "confidence": "medium"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "The Death of Ivan Ilyich",
+   "author": "Leo Tolstoy",
+   "note": "The one time I remember discussing mortality was during an hour we spent on The Death of Ivan Ilyich, Tolstoy’s classic novella. It was in a weekly seminar called Patient-Doctor—part of the school’s effort to make us more rounded and humane physicians.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "How We Die",
+   "author": "Sherwin Nuland",
+   "note": "The late surgeon Sherwin Nuland, in his classic book How We Die, lamented, “The necessity of nature’s final victory was expected and accepted in generations before our own.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Younger Next Year",
+   "author": "Chris Crowley and Henry S. Lodge",
+   "note": "There have been dozens of bestselling books on aging, but they tend to have titles such as Younger Next Year, The Fountain of Age, Ageless, or—my favorite—The Sexy Years.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "The Fountain of Age",
+   "author": "Betty Friedan",
+   "note": "There have been dozens of bestselling books on aging, but they tend to have titles such as Younger Next Year, The Fountain of Age, Ageless, or—my favorite—The Sexy Years.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Ageless",
+   "author": "Suzanne Somers",
+   "note": "There have been dozens of bestselling books on aging, but they tend to have titles such as Younger Next Year, The Fountain of Age, Ageless, or—my favorite—The Sexy Years.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "The Sexy Years",
+   "author": "Suzanne Somers",
+   "note": "There have been dozens of bestselling books on aging, but they tend to have titles such as Younger Next Year, The Fountain of Age, Ageless, or—my favorite—The Sexy Years.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Everyman",
+   "author": "Philip Roth",
+   "note": "As Felix put it to me, “Old age is a continuous series of losses.” Philip Roth put it more bitterly in his novel Everyman: “Old age is not a battle. Old age is a massacre.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Asylums",
+   "author": "Erving Goffman",
+   "note": "Goffman noted the likeness between prisons and nursing homes half a century ago in his book Asylums. They were, along with military training camps, orphanages, and mental hospitals, “total institutions”—places largely cut off from wider society.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "The Philosophy of Loyalty",
+   "author": "Josiah Royce",
+   "note": "IN 1908, A Harvard philosopher named Josiah Royce wrote a book with the title The Philosophy of Loyalty.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Fifty Shades of Grey",
+   "author": "E. L. James",
+   "note": "“Have you read Fifty Shades of Grey yet?” Kahn asked me, impishly. I allowed, modestly, that I had not.",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Laches",
+   "author": "Plato",
+   "note": "In 380 BC, Plato wrote a dialogue, the Laches, in which Socrates and two Athenian generals seek to answer a seemingly simple question: What is courage?",
+   "confidence": "high"
+  },
+  {
+   "source": "Being Mortal",
+   "mentioned": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "note": "The Nobel Prize–winning researcher Daniel Kahneman illuminated what happens in a series of experiments he recounted in his seminal book Thinking, Fast and Slow.",
+   "confidence": "high"
+  },
+  {
+   "source": "Big Little Lies",
+   "mentioned": "King Lear",
+   "author": "William Shakespeare",
+   "note": "The posters to promote next month’s King Lear. Nobody in Pirriwee wanted to see King Lear lurching madly about the stage.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Big Little Lies",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "“They’re having an affair?” “Yup. Just like Romeo and Juliet, except it’s, you know, Geoff and Juliette,” said Lorraine, who had apparently given up hope of trying to keep the details of her conversation secret from her colleagues.",
+   "confidence": "low"
+  },
+  {
+   "source": "Big Little Lies",
+   "mentioned": "All I Really Need to Know I Learned in Kindergarten",
+   "author": "Robert Fulghum",
+   "note": "“There’s some book along those lines, isn’t there?” said Jane. “Something like Everything You Need to Know You Learned in Kindergarten: Don’t Be Mean, Play Nicely, Share Your Toys.”",
+   "confidence": "medium"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Riders of the Purple Sage",
+   "author": "Zane Grey",
+   "note": "What stories…I’m reading the serial of Zane Grey’s Riders of the Purple Sage.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "The Castle",
+   "author": "Franz Kafka",
+   "note": "Like “K” of Kafka’s novel, The Castle, he tried desperately to persuade the authorities of his true identity right up to the day of his death, and failed.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Get-Rich-Quick Wallingford",
+   "author": "George Randolph Chester",
+   "note": "I had, of course, read my Horatio Alger stories, my pulp stories, and I knew my Get-Rich-Quick Wallingford series from cover to cover, though I had sense enough not to hope to get rich; even to my naïve imagination that possibility was too remote.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "A Book of Prefaces",
+   "author": "H. L. Mencken",
+   "note": "A block away from the library I opened one of the books and read a title: A Book of Prefaces.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Prejudices",
+   "author": "H. L. Mencken",
+   "note": "I looked at the other book; it was called Prejudices. I knew what that word meant; I had heard it all my life.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Main Street",
+   "author": "Sinclair Lewis",
+   "note": "My first serious novel was Sinclair Lewis’s Main Street. It made me see my boss, Mr. Gerald, and identify him as an American type.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Babbitt",
+   "author": "Sinclair Lewis",
+   "note": "I felt now that I knew him, that I could feel the very limits of his narrow life. And this had happened because I had read a novel about a mythical man called George F. Babbitt.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Jennie Gerhardt",
+   "author": "Theodore Dreiser",
+   "note": "I read Dreiser’s Jennie Gerhardt and Sister Carrie and they revived in me a vivid sense of my mother’s suffering; I was overwhelmed.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Sister Carrie",
+   "author": "Theodore Dreiser",
+   "note": "I read Dreiser’s Jennie Gerhardt and Sister Carrie and they revived in me a vivid sense of my mother’s suffering; I was overwhelmed.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Three Lives",
+   "author": "Gertrude Stein",
+   "note": "While I crammed my stomach I read Stein’s Three Lives, Crane’s The Red Badge of Courage, and Dostoevski’s The Possessed, all of which revealed new realms of feeling.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "The Red Badge of Courage",
+   "author": "Stephen Crane",
+   "note": "While I crammed my stomach I read Stein’s Three Lives, Crane’s The Red Badge of Courage, and Dostoevski’s The Possessed, all of which revealed new realms of feeling.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Demons",
+   "author": "Fyodor Dostoevsky",
+   "note": "While I crammed my stomach I read Stein’s Three Lives, Crane’s The Red Badge of Courage, and Dostoevski’s The Possessed, all of which revealed new realms of feeling.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "In Search of Lost Time",
+   "author": "Marcel Proust",
+   "note": "I spent my nights reading Proust’s A Remembrance of Things Past, admiring the lucid, subtle but strong prose, stupefied by its dazzling magic, awed by the vast, delicate, intricate, and psychological structure of the Frenchman’s epic of death and decadence. But it crushed me with hopelessness, for I wanted to write of the people in my environment with an equal thoroughness, and the burning example before my eyes made me feel that I never could.",
+   "confidence": "high"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Marxism and the National and Colonial Question",
+   "author": "Joseph Stalin",
+   "note": "It had been Stalin’s The National and Colonial Question that had captured my interest. Stalin’s book showed how diverse minorities could be welded into unity, and I regarded it as a most politically sensitive volume that revealed a new way of looking upon lost and beaten peoples.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Black Boy",
+   "mentioned": "Hymn to the Rising Sun",
+   "author": "Paul Green",
+   "note": "I urged that our first offering should be a bill of three one-act plays, including Paul Green’s Hymn to the Rising Sun, a grim, poetical, powerful one-acter dealing with chain gang conditions in the South.",
+   "confidence": "high"
+  },
+  {
+   "source": "Born a Crime",
+   "mentioned": "James and the Giant Peach",
+   "author": "Roald Dahl",
+   "note": "Give me Roald Dahl. James and the Giant Peach, The BFG, Charlie and the Chocolate Factory, The Wonderful Story of Henry Sugar.",
+   "confidence": "high"
+  },
+  {
+   "source": "Born a Crime",
+   "mentioned": "The BFG",
+   "author": "Roald Dahl",
+   "note": "James and the Giant Peach, The BFG, Charlie and the Chocolate Factory, The Wonderful Story of Henry Sugar.",
+   "confidence": "high"
+  },
+  {
+   "source": "Born a Crime",
+   "mentioned": "Charlie and the Chocolate Factory",
+   "author": "Roald Dahl",
+   "note": "Give me Roald Dahl. James and the Giant Peach, The BFG, Charlie and the Chocolate Factory, The Wonderful Story of Henry Sugar. That was my fix.",
+   "confidence": "high"
+  },
+  {
+   "source": "Born a Crime",
+   "mentioned": "The Wonderful Story of Henry Sugar",
+   "author": "Roald Dahl",
+   "note": "I had no time for that. Give me Roald Dahl. James and the Giant Peach, The BFG, Charlie and the Chocolate Factory, The Wonderful Story of Henry Sugar.",
+   "confidence": "high"
+  },
+  {
+   "source": "Born a Crime",
+   "mentioned": "The Chronicles of Narnia",
+   "author": "C. S. Lewis",
+   "note": "That was my fix.\nI had to fight to convince my mom to get the Narnia books for me. She didn’t like them.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Braiding Sweetgrass",
+   "mentioned": "Grandmothers of the Light",
+   "author": "Paula Gunn Allen",
+   "note": "Paula Gunn Allen, in her book Grandmothers of the Light, writes of the changing roles of women as they spiral through the phases of life, like the changing face of the moon.",
+   "confidence": "high"
+  },
+  {
+   "source": "Braiding Sweetgrass",
+   "mentioned": "Popol Vuh",
+   "author": "Anonymous",
+   "note": "Perhaps this story could be a user’s manual for understanding how we become people of corn. The Popul Vuh, the Mayan sacred text in which this story is contained, is perceived as more than just a chronicle.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Braiding Sweetgrass",
+   "mentioned": "The Wisdom of the Elders",
+   "author": "David Suzuki and Peter Knudtson",
+   "note": "As David Suzuki notes in The Wisdom of the Elders, the Mayan stories are understood as an ilbal—a precious seeing instrument, or lens, with which to view our sacred relationships.",
+   "confidence": "high"
+  },
+  {
+   "source": "Braiding Sweetgrass",
+   "mentioned": "Systema Naturae",
+   "author": "Carl Linnaeus",
+   "note": "Linnaeus explains his Systema Naturae, a scheme designed to show the ways in which all things are related.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Braiding Sweetgrass",
+   "mentioned": "The Indian Industrial School, Carlisle, Pennsylvania, 1879-1918",
+   "author": "Linda F. Witmer",
+   "note": "Tom walks over to the bookshelf and chooses a thick red volume to lay on the counter. The Indian Industrial School, Carlisle Pennsylvania. 1879– 1918. In the back of the book is a list of names, pages and pages of them: Charlotte Bigtree (Mohawk), Stephen Silver Heels (Oneida), Thomas Medicine Horse (Sioux).",
+   "confidence": "medium"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "The Three Musketeers",
+   "author": "Alexandre Dumas",
+   "note": "The four of them—the Sackler brothers and Frohlich—referred to themselves as the “musketeers,” like the three musketeers and d’Artagnan, in Alexandre Dumas’s novel.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "The Age of Anxiety",
+   "author": "Andrea Tone",
+   "note": "But the truth was, Librium and Valium were marketed using such a variety of gendered mid-century tropes—the neurotic singleton, the frazzled housewife, the joyless career woman, the menopausal shrew—that as the historian Andrea Tone noted in her book The Age of Anxiety, what Roche’s tranquilizers really seemed to offer was a quick fix for the problem of “being female.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Care of the Dying",
+   "author": "Cicely Saunders",
+   "note": "The company had been prompted to do so by a hospice in London called St. Christopher’s, which was run by Cicely Saunders, a crusading physician who had written a book called Care of the Dying and pioneered a new palliative care movement, arguing that the medical establishment should provide a more compassionate environment for terminally ill patients to die in.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "The Management of Pain",
+   "author": "John J. Bonica",
+   "note": "Prompted, in part, by the agonizing toll of injuries he had sustained in wrestling, Bonica began to focus on the study, such as it was, of pain. He published a seminal book, The Management of Pain, in 1953. After his own wife nearly died in childbirth, Bonica was instrumental in the development of epidural anesthesia.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Opium: A History",
+   "author": "Martin Booth",
+   "note": "In his book Opium: A History, Martin Booth observes that when it comes to products derived from the opium poppy, “history repeats itself.” During the American Civil War, morphine was widely embraced as a salve for terrible battlefield injuries, but it produced a generation of veterans who came home after the war addicted to the drug.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Pain Killer: An Empire of Deceit and the Origin of America's Opioid Epidemic",
+   "author": "Barry Meier",
+   "note": "In the fall of 2003, Barry Meier published his book, Pain Killer: A “Wonder” Drug’s Trail of Addiction and Death. It was a groundbreaking work of journalism and a brutal assessment of the impact of OxyContin and of the culpability of Purdue.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Leadership",
+   "author": "Rudolph W. Giuliani",
+   "note": "Before the two men sat down, Brownlee bought and read a copy of Giuliani’s book, which had just been published; it was called Leadership.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Exit Wounds: A Survival Guide to Pain Management for Returning Veterans and Their Families",
+   "author": "Derek McGinnis",
+   "note": "The company sponsored the publication of a book, Exit Wounds: A Survival Guide to Pain Management for Returning Veterans and Their Families. The author, Derek McGinnis, was a former navy corpsman who had lost a leg in the Battle of Fallujah in 2004.",
+   "confidence": "high"
+  },
+  {
+   "source": "Empire of Pain",
+   "mentioned": "Dreamland",
+   "author": "Sam Quinones",
+   "note": "In the book Dreamland, the journalist Sam Quinones describes the manner in which, at around this time, drug syndicates in Mexico, sensing an emerging market in the United States, began smuggling unprecedented volumes of cheap heroin into the country.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Little Women",
+   "author": "Louisa May Alcott",
+   "note": "This was from a long-running conversation between the four Padavano sisters. When Julia had first read Little Women, she told her sisters about the four fictional sisters in the book, and they began to argue over which of them was which March girl. Julia and Sylvie both saw themselves as the feisty Jo, and they were both right, Sylvie thought.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Wuthering Heights",
+   "author": "Emily Brontë",
+   "note": "“And the kind of love you’re looking for is made up, anyway. The idea of love in those books—Wuthering Heights, Jane Eyre, Anna Karenina—is that it’s a force that obliterates you. They’re all tragedies, Sylvie.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Jane Eyre",
+   "author": "Charlotte Brontë",
+   "note": "“And the kind of love you’re looking for is made up, anyway. The idea of love in those books—Wuthering Heights, Jane Eyre, Anna Karenina—is that it’s a force that obliterates you. They’re all tragedies, Sylvie.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "note": "“And the kind of love you’re looking for is made up, anyway. The idea of love in those books—Wuthering Heights, Jane Eyre, Anna Karenina—is that it’s a force that obliterates you. They’re all tragedies, Sylvie.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "What Color Is Your Parachute?",
+   "author": "Richard N. Bolles",
+   "note": "Sylvie was shelving copies of What Color Is Your Parachute? when Ernie, a boy her age with a dimple in his chin, smiled his way into her row. They had gone to high school together, and he sometimes stopped by after his morning session of electrician school.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Anne of Green Gables",
+   "author": "L. M. Montgomery",
+   "note": "But she also did it because it was fun. She’d waited through her entire childhood, scanning classrooms for her person, her version of Gilbert Blythe from Anne of Green Gables. Sylvie hadn’t found him yet, but she enjoyed the thrill that accompanied a boy taking her in his arms.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "The Breaks of the Game",
+   "author": "David Halberstam",
+   "note": "Arash nodded, as if agreeing with his own assessment. “Have you read The Breaks of the Game?”",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Leaves of Grass",
+   "author": "Walt Whitman",
+   "note": "She started rereading her father’s copy of Leaves of Grass. Charlie had underlined passages and written in the margin too many times to count: Wonderful!",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Goodnight Moon",
+   "author": "Margaret Wise Brown",
+   "note": "She drank one of William’s beers that was in the refrigerator. Finally sated, she changed Alice’s diaper and then read her Goodnight Moon. “You’re such a good girl,” she cooed at the baby.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "The definition had delighted her, and she’d hoped the girl was correct. The four Padavano sisters dressed up as witches for Halloween that year, and Charlie gleefully quoted Macbeth at them. Julia, in the height of her girlhood, with a pointed black hat on her head, knew that they were a coven of witches, at least to some extent.",
+   "confidence": "high"
+  },
+  {
+   "source": "Hello Beautiful",
+   "mentioned": "Song of Myself",
+   "author": "Walt Whitman",
+   "note": "And peruse manifold objects, no two alike and every one good, The earth good and the stars good, and their adjuncts all good. —Walt Whitman, “Song of Myself,” Verse 7 (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Sundown",
+   "author": "John Joseph Mathews",
+   "note": "She knew this because she had listened all night. —John Joseph Mathews, Sundown (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Little House on the Prairie",
+   "author": "Laura Ingalls Wilder",
+   "note": "government that their Kansas territory would remain their home forever, but before long they were under siege from settlers. Among them was the family of Laura Ingalls Wilder, who later wrote Little House on the Prairie based on her experiences. “Why don’t you like Indians, Ma?”",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Libra",
+   "author": "Don DeLillo",
+   "note": "All conspiracies are the same taut story of men who find coherence in some criminal act. —Don DeLillo, Libra (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Julius Caesar",
+   "author": "William Shakespeare",
+   "note": "As Shakespeare wrote in Julius Caesar: Where wilt thou find a cavern dark enough To mask thy monstrous visage? Seek none, conspiracy: Hide it in smiles and affability.",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Absalom, Absalom!",
+   "author": "William Faulkner",
+   "note": "We have a few old mouth-to-mouth tales; we exhume from old trunks and boxes and drawers letters without salutation or signature, in which men and women who once lived and breathed are now merely initials or nicknames out of some now incomprehensible affection which sound to us like Sanskrit or Chocktaw; we see dimly people, the people in whose living blood and seed we ourselves lay dormant and waiting, in this shadowy attenuation of time possessing now heroic proportions, performing their acts of simple passion and simple violence, impervious to time and inexplicable. —William Faulkner, Absalom, Absalom! (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "The Deaths of Sybil Bolton",
+   "author": "Dennis McAuliffe Jr.",
+   "note": "In 1992, Bolton’s grandson Dennis McAuliffe Jr., an editor at the Washington Post, had investigated her death after discovering numerous contradictions and lies in the official account. As he detailed in a memoir, The Deaths of Sybil Bolton, published in 1994, much of her headright money was stolen, and the evidence suggested that she had been assassinated outdoors, on her lawn, with her sixteen-month-old baby—McAuliffe’s mother—beside her.",
+   "confidence": "high"
+  },
+  {
+   "source": "Killers of the Flower Moon",
+   "mentioned": "Authentic Osage Indian Roll Book",
+   "author": "",
+   "note": "Scholars and investigators who have since looked into the murders believe that the Osage death toll was in the scores, if not the hundreds. To get a better sense of the decimation, McAuliffe looked at the Authentic Osage Indian Roll Book, which cites the deaths of many of the original allotted members of the tribe. He writes, “Over the sixteen-year period from 1907 to 1923, 605 Osages died, averaging about 38 per year, an annual death rate of about 19 per 1,000.",
+   "confidence": "low"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Hite Report: A Nationwide Study of Female Sexuality",
+   "author": "Shere Hite",
+   "note": "Shere Hite is a ‘cultural historian’. She has already given us The Hite Report: A Nationwide Study of Female Sexuality and The Hite Report on Male Sexuality. Her work is an uneasy blend of prurience and pedantry; an attenuated blonde woman with curious white make-up, she has offended US feminists by making money out of sisterhood.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Hite Report on Male Sexuality",
+   "author": "Shere Hite",
+   "note": "She has already given us The Hite Report: A Nationwide Study of Female Sexuality and The Hite Report on Male Sexuality. Her work is an uneasy blend of prurience and pedantry; an attenuated blonde woman with curious white make-up, she has offended US feminists by making money out of sisterhood. She lives in some style, and has a young husband who, she tells us in a preface (there are many prefaces, a sort of philosophical foreplay), ‘fills my life with poetry and music, more every day’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Women and Love",
+   "author": "Shere Hite",
+   "note": "The New Hite Report raises all the difficulties and dilemmas that have beset women for years. Should women fight for change, or lower their expectations?",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Lysistrata",
+   "author": "Aristophanes",
+   "note": "They think they love women. It will take some massive reaction to make them start realising, start thinking … like a national strike, a boycott, a new Lysistrata.’ Or as Shere Hite herself puts it, less dramatically: ‘Women are suffering a lot of pain in their love relationships with men.’",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Satanic Verses",
+   "author": "Salman Rushdie",
+   "note": "The Saudi response to The Satanic Verses has been lowkey; the ayatollah, who refers contemptuously to their faith as ‘American Islam’, has stolen their thunder. But it is not difficult to imagine the depth of outrage.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Kingdom",
+   "author": "Robert Lacey",
+   "note": "We believed that the customs men could not read English; that if they could, they wouldn’t; that a book would be judged by its cover. My copy of Robert Lacey’s monumental work The Kingdom travelled safely inside the dust-jacket of Vincent Cronin’s Louis and Antoinette. Perhaps it was not the wisest choice, since Saudi Arabia has a few things in common with the Ancien Régime: but I was confident that the customs men wouldn’t see the connection.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Louis and Antoinette",
+   "author": "Vincent Cronin",
+   "note": "We believed that the customs men could not read English; that if they could, they wouldn’t; that a book would be judged by its cover. My copy of Robert Lacey’s monumental work The Kingdom travelled safely inside the dust-jacket of Vincent Cronin’s Louis and Antoinette. Perhaps it was not the wisest choice, since Saudi Arabia has a few things in common with the Ancien Régime: but I was confident that the customs men wouldn’t see the connection.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "A Better Class of Person",
+   "author": "John Osborne",
+   "note": "ONE OF THE more extraordinary revelations in A Better Class of Person, the first volume of John Osborne’s memoirs, was the fact that the author was proposed as the leading man in the 1948 film The Blue Lagoon. The teenage Osborne by his own account had a hollow chest and acne, and a loincloth would not have shown these off to advantage; the opportunity to loll among the palms with Jean Simmons went to the Welsh actor Donald Houston.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Almost a Gentleman",
+   "author": "John Osborne",
+   "note": "On the cover of Almost a Gentleman Osborne wears a miscellanea of camp togs, and an expression at once quizzical, combative and prissy. As with the first volume, frail jokes and bad puns decorate the text.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The L-Shaped Room",
+   "author": "Lynne Reid Banks",
+   "note": "Here the reader’s mind may go back to A Better Class of Person. Early in his acting career Osborne worked with Lynne Reid Banks, who went on to write The L-Shaped Room. Pronouncing her ‘unspeakable’, he saved up his hatred until ‘some time later at an improbably posh party in London I offered her a sandwich.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Look Back in Anger",
+   "author": "John Osborne",
+   "note": "The first volume left Osborne in 1956, at the point where – in 17 days – he had completed Look Back in Anger. George Devine, the first artistic director of the English Stage Company, arrives in his life (in a rowing boat) and makes him ‘preposterously famous’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Entertainer",
+   "author": "John Osborne",
+   "note": "Thereafter the hostility of his audiences fuelled his talent; so did rows with the Lord Chamberlain. The list of cuts required to The Entertainer has a strange poetry of its own: ‘Page 30, alter “shagged” … page 43, omit “rogered” (twice) … Act III, page 21, omit “balls”.’",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The World of Paul Slickey",
+   "author": "John Osborne",
+   "note": "Indeed, the book tells us less about Osborne’s work than about other people’s reactions to it, and less about applause than condemnation. After the opening of his musical satire The World of Paul Slickey, the New Statesman said with restraint: ‘It has almost every fault.’ Playgoers, less circumspect, chased him up Charing Cross Road.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "Some critics said: ‘It calls out for the knife.’ All these years on, Osborne will not take the point. ‘Hamlet is too long,’ he says grandly.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Madonna Unauthorised",
+   "author": "Christopher Andersen",
+   "note": "The relation of mature achievement, in any contemporary life, becomes a dreary procession of dates and places and figures; even the potential excitements of a life like Madonna’s seem to melt away under scrutiny – another day, another million dollars. Madonna Unauthorised is full of names of people who were forgotten by the time they reached the page, or which belong to people who were never more than a footnote in the subject’s great narrative. And most people are a footnote to Madonna, who is no nurturer of other people’s reputations.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Reckoning: The Murder of Christopher Marlowe",
+   "author": "Charles Nicholl",
+   "note": "Once you have praised The Reckoning for its sharp focus, it seems ungracious to carp at it for not taking an overview. To get the best from the book you need to understand about the succession problem, about Elizabeth’s constant equivocation, about the efforts of her ministers to stampede and panic her into action; you need to know why the secret service was necessary.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "As You Like It",
+   "author": "William Shakespeare",
+   "note": "They went back a long way, Marlowe and Frizer and Skeres and Poley, much further back than the ‘feast’ at Mrs Bull’s. In As You Like It Shakespeare made a reference to Marlowe’s death, cryptic but pointed: he called it ‘a great reckoning in a little room’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "A Little Commonwealth",
+   "author": "John Demos",
+   "note": "The tide of the times ran against narrative, and he became a pre-eminent analyst, interpreter. His earlier book A Little Commonwealth is a study of Plymouth colony in the first two generations after the Mayflower settlers. It gives a vivid picture of an emerging society, and of the kind of habits, assumptions and ideals from which John Williams and his surviving family were so brutally torn.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Entertaining Satan",
+   "author": "John Demos",
+   "note": "‘Biography, psychology, sociology, history,’ he has written: ‘four corners of one scholar’s compass, four viewpoints overlooking a single field of past experience.’ This compass guided him through Entertaining Satan, his 1982 study of witchcraft in New England. Once you have decided on such a multi-disciplinary approach, where do you stop?",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Dead Certainties (Unwarranted Speculations)",
+   "author": "Simon Schama",
+   "note": "So he has written certain interposed passages of reconstruction, of supposition, of – let us spit the word out – fiction. Like Simon Schama he is dealing in ‘dead certainties’ and ‘unwarranted speculations’. But within the text the line is clearly drawn.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Unredeemed Captive",
+   "author": "John Demos",
+   "note": "Some of the most interesting insights in The Unredeemed Captive concern the Christian response to suffering and loss. The settlers had various psychological methods for coping with their capricious deity.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Confessions",
+   "author": "Jean-Jacques Rousseau",
+   "note": "He has no intention, at this stage, of writing at length; he has been commissioned by an American magazine to cover the trial. He packs two books. One is Rousseau’s Confessions. The other is Rousseau’s Émile.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Emile",
+   "author": "Jean-Jacques Rousseau",
+   "note": "He packs two books. One is Rousseau’s Confessions. The other is Rousseau’s Émile. What would he have felt if, at an early stage, his journey had stalled on some platform: and out of boredom he had flicked through Émile’s preface, to hear Jean-Jacques say: ‘I had at first planned only a monograph of a few pages.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "As If",
+   "author": "Blake Morrison",
+   "note": "It is hard to think of a more just description of As If. Too small (though well-padded); too big (because well-padded).",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Case of Mary Bell",
+   "author": "Gitta Sereny",
+   "note": "And they do say it. It is natural to compare Blake Morrison’s book with Gitta Sereny’s book, The Case of Mary Bell, reissued with an appendix about the Bulger murder.[2] Mary Bell and Norma Bell – neighbours, but not related – were girls of 11 and 13, tried in 1968 for the killing of two little boys, three and four years old.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Family Romance of the French Revolution",
+   "author": "Lynn Hunt",
+   "note": "In The Family Romance of the French Revolution (1992), Lynn Hunt explored the pamphlet literature in detail and observed all its contradictions. How can a vain, half-educated and frivolous woman become a ‘political tarantula’, and exercise a demonic cleverness in affairs of state?",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Essai historique sur la vie de Marie-Antoinette",
+   "author": "Anonymous",
+   "note": "But relentless exposure to even the most ludicrous stories breeds a sort of popular wisdom, a spirit of ‘everybody knows.’ An Essai historique sur la vie de Marie-Antoinette appeared in 1789 and in its final form ran to 146 pages. It was a summary of most of the accusations levelled at the queen over the previous dozen years or so, and some early authorities believe Sade wrote part of it.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Holy Anorexia",
+   "author": "Rudolph M. Bell",
+   "note": "Rudolph Bell’s book Holy Anorexia (1985) concentrates on Italian saints, and is especially rewarding for connoisseurs of the spiritually lurid. St Maria Maddalena de’ Pazzi lay naked on thorns.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Saint Hysteria",
+   "author": "Cristina Mazzoni",
+   "note": "They have both written about her before – the historian Bell in his book on Italian mystics, and Mazzoni, the literary scholar, in her book Saint Hysteria (1996), in which she tried to cast light on the relationship between the typical female manifestations of sanctity and the concept of hysteria, as it was understood at the turn of the 20th century – that is, around the time of Gemma’s death. Here, Bell contributes the note on historical context with which the book begins, and writes on Gemma’s ‘afterlife’ – the process of hagiography and canonisation.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Julius Caesar",
+   "author": "William Shakespeare",
+   "note": "Where Volpi’s doctor had seen blood that could be wiped away, and that suspicious sewing needle on the floor, the Passionists saw eloquent wounds. In Julius Caesar, Antony promises to ‘put a tongue in every wound of Caesar’. Father Germano undertook a similar duty for Gemma.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Studies on Hysteria",
+   "author": "Sigmund Freud and Josef Breuer",
+   "note": "It seems that her doctors were more interested in ascribing meaning to her illnesses than in recording their physical features. If you want to look at Gemma’s life as Freud and Josef Breuer might have looked at it (Studies in Hysteria was published in 1895) you can collude with the church in describing Gemma as a hysteric. But where does that get us?",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Disease of Virgins: Green Sickness, Chlorosis and the Problems of Puberty",
+   "author": "Helen King",
+   "note": "But the phenomenon of starving girls predates any kind of fashion industry. In The Disease of Virgins: Green Sickness, Chlorosis and the Problems of Puberty, Helen King has amassed a huge number of references to a disease entity that was recognised from classical times to the 1920s.[3] Greensick virgins went about looking moony, and didn’t menstruate, possibly because they didn’t weigh enough; in all eras, food refusal was part of the condition.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "A Wonderful Little Girl",
+   "author": "Siân Busby",
+   "note": "Starvation can be, must be, sustained by pride. Siân Busby’s book ‘A Wonderful Little Girl’ introduces us to this pride in a secular context.[4] In 1869, a 12-year-old called Sarah Jacob starved to death in a Welsh farmhouse, under the eye of doctors and nurses who were watching her around the clock.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Hungry Hell",
+   "author": "Kate Chisholm",
+   "note": "Their memoirs burn with self-hatred, expressed in terms which often seem anachronistic. In My Hungry Hell (2002), Kate Chisholm says: ‘Pride is the besetting sin of the anorexic: pride in her self-denial, in her thin body, in her superiority.’ Survivors are reluctant to admit that anorexia, which in the end leads to invalidity and death, is along the way a path of pleasure and power: it is the power that confers pleasure, however freakish and fragile the gratification may seem.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Julie, or the New Heloise",
+   "author": "Jean-Jacques Rousseau",
+   "note": "Perhaps his dreams were different in intensity, though not in kind, from the dreams of those around him. It was an era for the young, clutching their copies of La Nouvelle Héloïse, to look for something interesting to die of: love, or something else. The young dream of transcending their circumstances, of shaming the mediocrities around them; of saving lives, of being martyrs.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Life and Opinions of Maximilien Robespierre",
+   "author": "Norman Hampson",
+   "note": "As Norman Hampson wrote in The Life and Opinions of Maximilien Robespierre, ‘there’s nothing the facts can do to change the myth.’ Still, one must keep trying: stating the facts as we have them, living with the myth while scrutinising it.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "History of Florence",
+   "author": "Niccolò Machiavelli",
+   "note": "In religious matters he moved, like the king, from orthodoxy to an anti-papalist position, without departing from doctrinal conservatism. In 1537 he sent Cromwell copies of Machiavelli’s The History of Florence and The Prince, ‘to pass the time with all in the Italian tongue’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "note": "In 1537 he sent Cromwell copies of Machiavelli’s The History of Florence and The Prince, ‘to pass the time with all in the Italian tongue’. He asked Cromwell to show certain anti-clerical passages to the king: ‘In such places as the Author touches anything concerning the Bishop of Rome, I have noted it with a hand or words in the margin to the intent it should be in a readiness to you at all times in the reading.’",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Rise and Fall of Anne Boleyn",
+   "author": "Retha M. Warnicke",
+   "note": "Her publisher has dressed it up as popular history, and she has provided the padding to go with it; but her credentials as a judicious and restrained historian make her unwilling to set out to entertain, and her uncertainty about who her reader is and what her reader wants makes her unwilling to air conflicting theories in the body of the book. The historian Retha Warnicke, author of The Rise and Fall of Anne Boleyn, also finds Jane Rochford blameless, but her view of the last days of the Boleyns is quite different from Fox’s. She suggests that the foetus Anne miscarried in 1536 was deformed, and that this deformity, which became known, opened the queen and her circle to accusations of witchcraft.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "On Famous Women",
+   "author": "Giovanni Boccaccio",
+   "note": "And how did Lord Morley mark the occasion? He made a translation from Boccaccio’s De claris mulieribus, and presented it to the king at New Year 1543. Always scribble, scribble, scribble, Lord Morley: another exquisite velvet-bound book.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Alone of All Her Sex",
+   "author": "Marina Warner",
+   "note": "She shows how a symbol is fleshed out, and layers of meaning are accreted. She surveys Mary’s story roughly as it unfolded, whereas Marina Warner’s book, Alone of All Her Sex (1976), is organised thematically; the two books share a fascinating readability and cross-cultural ease. There is little about Mary in the gospels – she is mentioned more often in the Quran.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Putting Away Childish Things",
+   "author": "Uta Ranke-Heinemann",
+   "note": "Neither woman nor girl, Mary hovers on the threshold of experience, rapt in a domestic interior swarming with symbols, like a house but a heavenly house; she is baffled by the angel’s message and enthralled by the glitter of gilded wings. The German theologian Uta Ranke-Heinemann, in her book Putting Away Childish Things (1994), calls it ‘stork theology’, but what it really reminds us of is Zeus impregnating Leda. As Yeats describes it, she is ‘mastered by the brute blood of the air’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Hollow Crown",
+   "author": "Miri Rubin",
+   "note": "Rubin is a fluent and stylish writer whose recent book The Hollow Crown, a history of Britain in the late Middle Ages, showed her skill in keeping together a vast and many-layered narrative. She writes with sensitivity and delicate expertise of how, through art, music and Marian poetry, the Virgin’s life story became elaborated.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Corpus Christi",
+   "author": "Miri Rubin",
+   "note": "The image of the Pietà – Mary with Christ’s bleeding body draped across her knees – emerges in the 13th century, the era of plague, war, famine. Here, as in her book Corpus Christi (1992), about the Eucharist, Rubin fights shy of psychological exploration. It is a good idea, in dealing with the medieval mind, to be aware of its impenetrability.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Framing Medieval Bodies",
+   "author": "Sarah Kay and Miri Rubin",
+   "note": "Denying Christ’s divine nature, Jews were seen, by the Middle Ages, as not just ignorant but malevolent, active enemies of Mary and those whom she protected. In an essay in Framing Medieval Bodies (1994) Rubin explored medieval horror stories in which Jews cut out the wombs of Christian women. In 1240 Louis IX staged a mock trial in which the Talmud was tried for blasphemies against Mary.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Danton's Death",
+   "author": "Georg Büchner",
+   "note": "He had a wife, a comfortable home, and an established legal practice; many of the men who were his future comrades had nothing but sheaves of unpublished poems, unsung operas and unapplauded plays. But he was restless and perhaps, as Büchner suggested in his play Dantons Tod, he was easily bored. Revolution offered him five years of diversion and aggrandisement, and amplified his voice to the whole of Europe; in quieter times, thirty years of plodding application, bowing and scraping to his intellectual inferiors, would perhaps have taken him into the lower ranks of the establishment.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Danton: The Gentle Giant of Terror",
+   "author": "David Lawday",
+   "note": "Ambiguity hangs over his life and over his conduct as a leader of the revolution, and what is soon evident about David Lawday’s spirited and highly readable biography is that he stands Danton in a flattering light and pays insufficient attention to movements in the shadows.[1] ‘The Gentle Giant of Terror’, the subtitle calls him: which suggests, along with revolutionary vertu, a certain daft innocence.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Sword of Honour",
+   "author": "Evelyn Waugh",
+   "note": "I reread Evelyn Waugh’s Sword of Honour trilogy, and three Ivy Compton-Burnett novels, though later I can’t remember which ones. I read a new biography of Katherine of Aragon in proof.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "On Being Ill",
+   "author": "Virginia Woolf",
+   "note": "I read a new biography of Katherine of Aragon in proof. I read On Being Ill, by Virginia Woolf. What schoolgirl piffle, I think.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "note": "What schoolgirl piffle, I think. It’s like one of those compositions by young ladies mocked in Tom Sawyer. I can’t understand what she means when she complains about the ‘poverty of the language’ we have to describe illness.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Queen of Fashion: What Marie-Antoinette Wore to the Revolution",
+   "author": "Caroline Weber",
+   "note": "I hate the leaden repetitiveness of these little quizzes: who would be the guests at your ideal dinner party, what book has changed your life, which fictional character do you most resemble? I had to come up with an answer, however, so I chose Kate, the Duchess of Cambridge, and I chose to give her a book published in 2006, by the cultural historian Caroline Weber; it’s called Queen of Fashion: What Marie-Antoinette Wore to the Revolution.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Women Beware Women",
+   "author": "Thomas Middleton",
+   "note": "Always, the writers point to the fact that a man who marries his mistress creates a job vacancy. ‘Women beware women’ is a teaching that never falls out of fashion.",
+   "confidence": "low"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The Paston Letters",
+   "author": "Paston family",
+   "note": "The Mowbray line came to an end in 1481, but before that Charles’s grandfather had married into the powerful Wingfield family and passed into the service of Edward IV. Charles’s father was William Brandon, who according to the Paston letters got himself a bad reputation, ‘for that he should have by force ravished and swived an ancient gentlewoman, and yet was not therewith eased, but swived her oldest daughter, and then would have swived the other sister both’. He fought for the invading Tudor forces against Richard III.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Mary Rose",
+   "author": "David Loades",
+   "note": "His influence waxed and waned but he saw out five of Henry’s queens and any number of ministers and favourites. In Mary Rose, his book about Brandon’s third wife, David Loades says: ‘He was present everywhere, but it is hard to pinpoint what he actually did.’ Throughout his career Charles accumulated grand-sounding titles, which confused outsiders into overestimating his importance as a policymaker.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Charles Brandon: Henry VIII's Closest Friend",
+   "author": "Steven Gunn",
+   "note": "The subtitle of Steven Gunn’s scholarly biography describes its subject as ‘Henry VIII’s Closest Friend’.[1] What a prospect of damp-palmed horror that phrase evokes!",
+   "confidence": "medium"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "The King's Curse",
+   "author": "Philippa Gregory",
+   "note": "But Margaret Pole, one of the great magnates of Tudor England, is not overlooked. In The King’s Curse (2014) she was ground up by the great fictionalising machine that is Philippa Gregory, and in 2003 she was the subject of a major biography by Hazel Pierce: Margaret Pole: Loyalty, Lineage and Leadership. Pierce’s book is thorough and scholarly, and her work is acknowledged in Higginbotham’s biography, which is less detailed, but serious and judicious.",
+   "confidence": "high"
+  },
+  {
+   "source": "Mantel Pieces",
+   "mentioned": "Margaret Pole: Loyalty, Lineage and Leadership",
+   "author": "Hazel Pierce",
+   "note": "But Margaret Pole, one of the great magnates of Tudor England, is not overlooked. In The King’s Curse (2014) she was ground up by the great fictionalising machine that is Philippa Gregory, and in 2003 she was the subject of a major biography by Hazel Pierce: Margaret Pole: Loyalty, Lineage and Leadership. Pierce’s book is thorough and scholarly, and her work is acknowledged in Higginbotham’s biography, which is less detailed, but serious and judicious.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Quiet Strength",
+   "author": "Rosa Parks",
+   "note": "How could you be shy and courageous? Parks herself seemed aware of this paradox, calling her autobiography Quiet Strength—a title that challenges us to question our assumptions. Why shouldn’t quiet be strong?",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Nineteen Eighty-Four",
+   "author": "George Orwell",
+   "note": "Yeats’s “The Second Coming” Chopin’s nocturnes Proust’s In Search of Lost Time Peter Pan Orwell’s Nineteen Eighty-Four and Animal Farm The Cat in the Hat Charlie Brown Schindler’s List, E.T., and Close Encounters of the Third Kind Google Harry Potter* As the science journalist Winifred Gallagher writes: “The glory of the disposition that stops to consider stimuli rather than rushing to engage with them is its long association with intellectual and artistic achievement.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Animal Farm",
+   "author": "George Orwell",
+   "note": "Yeats’s “The Second Coming” Chopin’s nocturnes Proust’s In Search of Lost Time Peter Pan Orwell’s Nineteen Eighty-Four and Animal Farm The Cat in the Hat Charlie Brown Schindler’s List, E.T., and Close Encounters of the Third Kind Google Harry Potter* As the science journalist Winifred Gallagher writes: “The glory of the disposition that stops to consider stimuli rather than rushing to engage with them is its long association with intellectual and artistic achievement.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "In Search of Lost Time",
+   "author": "Marcel Proust",
+   "note": "Yeats’s “The Second Coming” Chopin’s nocturnes Proust’s In Search of Lost Time Peter Pan Orwell’s Nineteen Eighty-Four and Animal Farm The Cat in the Hat Charlie Brown Schindler’s List, E.T., and Close Encounters of the Third Kind Google Harry Potter* As the science journalist Winifred Gallagher writes: “The glory of the disposition that stops to consider stimuli rather than rushing to engage with them is its long association with intellectual and artistic achievement.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Peter Pan",
+   "author": "J. M. Barrie",
+   "note": "Yeats’s “The Second Coming” Chopin’s nocturnes Proust’s In Search of Lost Time Peter Pan Orwell’s Nineteen Eighty-Four and Animal Farm The Cat in the Hat Charlie Brown Schindler’s List, E.T., and Close Encounters of the Third Kind Google Harry Potter* As the science journalist Winifred Gallagher writes: “The glory of the disposition that stops to consider stimuli rather than rushing to engage with them is its long association with intellectual and artistic achievement.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Cat in the Hat",
+   "author": "Dr. Seuss",
+   "note": "Yeats’s “The Second Coming” Chopin’s nocturnes Proust’s In Search of Lost Time Peter Pan Orwell’s Nineteen Eighty-Four and Animal Farm The Cat in the Hat Charlie Brown Schindler’s List, E.T., and Close Encounters of the Third Kind Google Harry Potter* As the science journalist Winifred Gallagher writes: “The glory of the disposition that stops to consider stimuli rather than rushing to engage with them is its long association with intellectual and artistic achievement.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Harry Potter",
+   "author": "J. K. Rowling",
+   "note": "Compare their worries about Ethan to Dr. Miller’s assessment: “He was like the classic Harry Potter kid—he was always reading,” says Dr. Miller enthusiastically.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Psychological Types",
+   "author": "Carl Jung",
+   "note": "When I started writing this book, the first thing I wanted to find out was precisely how researchers define introversion and extroversion. I knew that in 1921 the influential psychologist Carl Jung had published a bombshell of a book, Psychological Types, popularizing the terms introvert and extrovert as the central building blocks of personality.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Waste Land",
+   "author": "T. S. Eliot",
+   "note": "Eliot was a famously private soul who wrote in “The Waste Land” that he could “show you fear in a handful of dust.” Many shy people turn inward, partly as a refuge from the socializing that causes them such anxiety.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Love Song of J. Alfred Prufrock",
+   "author": "T. S. Eliot",
+   "note": "Eliot’s famous 1915 poem The Love Song of J. Alfred Prufrock—in which he laments the need to “prepare a face to meet the faces that you meet”—seems a cri de coeur about the new demands of self-presentation.",
+   "confidence": "medium"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Public Speaking and Influencing Men in Business",
+   "author": "Dale Carnegie",
+   "note": "But the class is an overnight sensation, and Carnegie goes on to found the Dale Carnegie Institute, dedicated to helping businessmen root out the very insecurities that had held him back as a young man. In 1913 he publishes his first book, Public Speaking and Influencing Men in Business. “In the days when pianos and bathrooms were luxuries,” Carnegie writes, “men regarded ability in speaking as a peculiar gift, needed only by the lawyer, clergyman, or statesman.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Character: The Grandest Thing in the World",
+   "author": "Orison Swett Marden",
+   "note": "Success magazine and The Saturday Evening Post introduced departments instructing readers on the art of conversation. The same author, Orison Swett Marden, who wrote Character: The Grandest Thing in the World in 1899, produced another popular title in 1921. It was called Masterful Personality.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Masterful Personality",
+   "author": "Orison Swett Marden",
+   "note": "The same author, Orison Swett Marden, who wrote Character: The Grandest Thing in the World in 1899, produced another popular title in 1921. It was called Masterful Personality. Many of these guides were written for businessmen, but women were also urged to work on a mysterious quality called “fascination.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Understanding Human Nature",
+   "author": "Alfred Adler",
+   "note": "“Do you feel insecure?” inquired the cover of Adler’s best-selling book, Understanding Human Nature.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Organization Man",
+   "author": "William H. Whyte",
+   "note": "William Whyte’s The Organization Man, a 1956 best-seller, describes how parents and teachers conspired to overhaul the personalities of quiet children. “Johnny wasn’t doing so well at school,” Whyte recalls a mother telling him.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "How to Win Friends and Influence People",
+   "author": "Dale Carnegie",
+   "note": "Today, a full century after Dale Carnegie launched that first public- speaking workshop at the YMCA, his best-selling book How to Win Friends and Influence People is a staple of airport bookshelves and business best-seller lists.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Awaken the Giant Within",
+   "author": "Tony Robbins",
+   "note": "Tony uses the word power rather than superior (we’re too sophisticated nowadays to frame our quests for self-improvement in terms of naked social positioning, the way we did at the dawn of the Culture of Personality), but everything about him is an exercise in superiority, from the way he occasionally addresses the audience as “girls and boys,” to the stories he tells about his big houses and powerful friends, to the way he towers— literally—over the crowd. His superhuman physical size is an important part of his brand; the title of his best-selling book, Awaken the Giant Within, says it all. His intellect is impressive, too.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Iconoclast",
+   "author": "Gregory Berns",
+   "note": "In his book Iconoclast, the neuroeconomist Gregory Berns explores what happens when companies rely too heavily on presentation skills to weed out good ideas from nonstarters. He describes a software company called Rite-Solutions that successfully asks employees to share ideas through an online “idea market,” as a way of focusing on substance rather than style.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Good to Great",
+   "author": "Jim Collins",
+   "note": "In his influential book Good to Great, Collins tells the story of Darwin Smith, who in his twenty years as head of Kimberly-Clark turned it into the leading paper company in the world and generated stock returns more than four times higher than the market average. Smith was a shy and mild-mannered man who wore J.C.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Tipping Point",
+   "author": "Malcolm Gladwell",
+   "note": "In his book The Tipping Point, Malcolm Gladwell explores the influence of “Connectors”—people who have a “special gift for bringing the world together” and “an instinctive and natural gift for making social connections.” He describes a “classic Connector” named Roger Horchow, a charming and successful businessman and backer of Broadway hits such as Les Misérables, who “collects people the same way others collect stamps.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Purpose Driven Life",
+   "author": "Rick Warren",
+   "note": "With an average weekly attendance of 22,000 and counting, Saddleback Church is one of the largest and most influential evangelical churches in the nation. Its leader is Rick Warren, author of The Purpose Driven Life, one of the best-selling books of all time, and the man who delivered the invocation at President Obama’s inauguration. Saddleback doesn’t cater to world-famous leaders the way HBS does, but it plays no less mighty a role in society.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Introverts in the Church",
+   "author": "Adam S. McHugh",
+   "note": "McHugh added his own voice to this chorus, first with a blog calling for greater emphasis on religious practices of solitude and contemplation, and later with a book called Introverts in the Church: Finding Our Place in an Extroverted Culture.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "iWoz",
+   "author": "Steve Wozniak",
+   "note": "As he’ll later recall in his memoir, iWoz, where most of this story appears, Wozniak is also excited to be surrounded by kindred spirits. To the Homebrew crowd, computers are a tool for social justice, and he feels the same way.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Organizing Genius",
+   "author": "Warren Bennis",
+   "note": "“None of us is as smart as all of us,” declares the organizational consultant Warren Bennis, in his book Organizing Genius, whose opening chapter heralds the rise of the “Great Group” and “The End of the Great Man.” “Many jobs that we regard as the province of a single mind actually require a crowd,” muses Clay Shirky in his influential book Here Comes Everybody.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Here Comes Everybody",
+   "author": "Clay Shirky",
+   "note": "“None of us is as smart as all of us,” declares the organizational consultant Warren Bennis, in his book Organizing Genius, whose opening chapter heralds the rise of the “Great Group” and “The End of the Great Man.” “Many jobs that we regard as the province of a single mind actually require a crowd,” muses Clay Shirky in his influential book Here Comes Everybody.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Talent Code",
+   "author": "Daniel Coyle",
+   "note": "“I really thought about this a lot,” he recalls in an interview with Daniel Coyle, author of The Talent Code. “Why could that boy, whom I had beaten so easily, now beat me just as easily?",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "A Wrinkle in Time",
+   "author": "Madeleine L'Engle",
+   "note": "Madeleine L’Engle, the author of the classic young adult novel A Wrinkle in Time and more than sixty other books, says that she would never have developed into such a bold thinker had she not spent so much of her childhood alone with books and ideas. As a young boy, Charles Darwin made friends easily but preferred to spend his time taking long, solitary nature walks.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "In an Uncertain World",
+   "author": "Robert Rubin",
+   "note": "In his memoir In an Uncertain World, Robert Rubin, the treasury secretary under President Clinton, describes how he “always liked to be away from the center, whether in the Oval Office or the chief of staff’s office, where my regular seat became the foot of the table. That little bit of physical distance felt more comfortable to me, and let me read the room and comment from a perspective ever so slightly removed.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Galen's Prophecy",
+   "author": "Jerome Kagan",
+   "note": "When I first read Kagan’s book Galen’s Prophecy, I was so excited that I couldn’t sleep. Here, inside these pages, were my friends, my family, myself—all of humanity, in fact!—neatly sorted through the prism of a quiescent nervous system versus a reactive one.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Long Long Dances",
+   "author": "Eric Malpass",
+   "note": "He “had gone through life with one skin fewer than most men,” the novelist Eric Malpass writes of his quiet and cerebral protagonist, also an author, in the novel The Long Long Dances.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Prep",
+   "author": "Curtis Sittenfeld",
+   "note": "In Curtis Sittenfeld’s novel Prep, which explores the adolescent social rituals of boarding-school life with uncanny precision, the protagonist, Lee, is invited unexpectedly to the dorm room of Aspeth, the coolest girl in school. The first thing she notices is how physically stimulating Aspeth’s world is.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Born to Be Good",
+   "author": "Dacher Keltner",
+   "note": "Indeed, Keltner, who is trained in reading people’s faces, has studied photos of moral heroes like Gandhi and the Dalai Lama and found that they feature just such controlled smiles and averted eyes. In his book, Born to Be Good, Keltner even says that if he had to choose his mate by asking a single question at a speed-dating event, the question he would choose is: “What was your last embarrassing experience?” Then he would watch very carefully for lip-presses, blushing, and averted eyes.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Anti-Intellectualism in American Life",
+   "author": "Richard Hofstadter",
+   "note": "Tocqueville saw that the life of constant action and decision which was entailed by the democratic and businesslike character of American life put a premium upon rough and ready habits of mind, quick decision, and the prompt seizure of opportunities—and that all this activity was not propitious for deliberation, elaboration, or precision in thought. —RICHARD HOFSTADTER, IN Anti-Intellectualism in America (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Conspiracy of Fools",
+   "author": "Kurt Eichenwald",
+   "note": "“There have been some complaints, Vince, that you’re not helping people to do transactions,” the president of Enron told him, according to Conspiracy of Fools, a book about the Enron scandal.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Big Short",
+   "author": "Michael Lewis",
+   "note": "Similarly, in his book on the run-up to the 2008 crash, The Big Short, Michael Lewis introduces three of the few people who were astute enough to forecast the coming disaster. One was a solitary hedge-fund manager named Michael Burry who describes himself as “happy in my own head” and who spent the years prior to the crash alone in his office in San Jose, California, combing through financial documents and developing his own contrarian views of market risk.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Snowball",
+   "author": "Alice Schroeder",
+   "note": "In July 1999, according to Alice Schroeder’s excellent biography of Buffett, The Snowball, he was one of those guests.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Tao Te Ching",
+   "author": "Laozi",
+   "note": "Those who know do not speak. Those who speak do not know. —LAO ZI, The Way of Lao Zi (epigraph)",
+   "confidence": "medium"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Maxims of Ptahhotep",
+   "author": "Ptahhotep",
+   "note": "Be a craftsman in speech that thou mayest be strong, for the strength of one is the tongue, and speech is mightier than all fighting. —MAXIMS OF PTAHHOTEP, 2400 B.C.E. (epigraph)",
+   "confidence": "medium"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Magic Mountain",
+   "author": "Thomas Mann",
+   "note": "Speech is civilization itself. The word, even the most contradictory word, preserves contact—it is silence which isolates. —THOMAS MANN, The Magic Mountain (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Big Test",
+   "author": "Nicholas Lemann",
+   "note": "The journalist Nicholas Lemann once interviewed a group of Asian- Americans on the subject of meritocracy for his book The Big Test. “A sentiment that emerges consistently,” he wrote, “is that meritocracy ends on graduation day, and that afterward, Asians start to fall behind because they don’t have quite the right cultural style for getting ahead: too passive, not hail-fellow-well-met enough.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Presentation of Self in Everyday Life",
+   "author": "Erving Goffman",
+   "note": "The postmodern view of self that emerged around this time, influenced by theorists like Erving Goffman, author of The Presentation of Self in Everyday Life, suggested that social life is performance and social masks are our true selves.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Public Appearances, Private Realities",
+   "author": "Mark Snyder",
+   "note": "When in Rome, they do as the Romans do, according to the psychologist Mark Snyder, author of Public Appearances, Private Realities, and creator of the Self-Monitoring Scale.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Audacity of Hope",
+   "author": "Barack Obama",
+   "note": "In The Audacity of Hope, for example, President Obama confides that early in his marriage to Michelle, he was working on his first book and “would often spend the evening holed up in my office in the back of our railroad apartment; what I considered normal often left Michelle feeling lonely.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Anger: The Misunderstood Emotion",
+   "author": "Carol Tavris",
+   "note": "In her book Anger: The Misunderstood Emotion, Carol Tavris recounts a story about a Bengali cobra that liked to bite passing villagers. One day a swami—a man who has achieved self-mastery—convinces the snake that biting is wrong.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "The Republic",
+   "author": "Plato",
+   "note": "With anything young and tender the most important part of the task is the beginning of it; for that is the time at which the character is being formed and the desired impression more readily taken. —PLATO, THE REPUBLIC (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Lord of the Flies",
+   "author": "William Golding",
+   "note": "The students pass around the bag, each contributing a thought in turn. They remind me of the kids in The Lord of the Flies civic-mindedly passing around their conch shell, at least until all hell breaks loose.",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Paradise Lost",
+   "author": "John Milton",
+   "note": "Neither E=mc2 nor Paradise Lost was dashed off by a party animal.”",
+   "confidence": "high"
+  },
+  {
+   "source": "Quiet",
+   "mentioned": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "note": "Lewis Carroll was an introvert, too, by the way. Without him, there would be no Alice in Wonderland. And by now, this shouldn’t surprise us.",
+   "confidence": "high"
+  },
+  {
+   "source": "Ready Player One",
+   "mentioned": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "note": "R. Tolkien had created for The Lord of the Rings. The word dagorath meant “battle,” but Tolkien had spelled the word with just one “g,” not two.",
+   "confidence": "high"
+  },
+  {
+   "source": "Ready Player One",
+   "mentioned": "The Tempest",
+   "author": "William Shakespeare",
+   "note": "“It was,” Art3mis said. “But it was also a clue. That quote was taken from Shakespeare’s final play, The Tempest.” “Shit!”",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Walden",
+   "author": "Henry David Thoreau",
+   "note": "With Hercule Poirot whispering in my ear, I ventured quietly in and picked it up. It was Walden. A five of clubs marked the reader’s progress—though from the colors of the underlinings you could tell it was at least a second reading.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Rules of Civility & Decent Behaviour in Company and Conversation",
+   "author": "Anonymous",
+   "note": "—The Rules of Civility & Decent Behaviour! Remember those? Wait. Let me find one.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Good Earth",
+   "author": "Pearl S. Buck",
+   "note": "I pulled a book from the middle of the pile and started reading. It was Pearl Buck’s Good Earth. When it bogged me down on page 2, I turned to page 104 and started again.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Inferno",
+   "author": "Dante Alighieri",
+   "note": "The one thing for certain at Belmont was that on Wednesday at 5:00 A.M. there was no place for the common man. This was like the circles of Dante’s Inferno—populated with men of varied sins, but also with the shrewdness and devotion of the damned. It was a living reminder of why no one bothers to read Paradiso.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Paradiso",
+   "author": "Dante Alighieri",
+   "note": "The one thing for certain at Belmont was that on Wednesday at 5:00 A.M. there was no place for the common man. This was like the circles of Dante’s Inferno—populated with men of varied sins, but also with the shrewdness and devotion of the damned. It was a living reminder of why no one bothers to read Paradiso. My father hated wagering, but he would have loved the runarounds.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Great Expectations",
+   "author": "Charles Dickens",
+   "note": "Is there anything nice to be said about other people’s vacations? I balled up the letter and threw it in the trash. Then I picked up Great Expectations and turned back to Chapter XX.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "note": "The notion of Florida brought mention of the Keys which brought memories to Tinker of reading Treasure Island as a boy and of digging with his brother for backyard doubloons; which brought memories to both of us of Robinson Crusoe and daydreams of being stranded; which got us on the track of what two belongings we’d want in our pockets when we were eventually shipwrecked alone: for Tinker (sensibly) a jackknife and a flint; for me (insensibly) a pack of cards and Walden by Thoreau—the only book in which infinity can be found on every other page.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "note": "The notion of Florida brought mention of the Keys which brought memories to Tinker of reading Treasure Island as a boy and of digging with his brother for backyard doubloons; which brought memories to both of us of Robinson Crusoe and daydreams of being stranded; which got us on the track of what two belongings we’d want in our pockets when we were eventually shipwrecked alone: for Tinker (sensibly) a jackknife and a flint; for me (insensibly) a pack of cards and Walden by Thoreau—the only book in which infinity can be found on every other page.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "note": "With a pitch-perfect ear for the nineteenth-century narrative sentence and a religious conviction that the novel should illuminate, he had been an early champion of the Russians and originated authoritative translations of Tolstoy and Dostoevsky into English. Some say that he traveled all the way to Yasnaya Polyana, Tolstoy’s country homestead, just to discuss an ambiguous sentence in the closing paragraph of Anna Karenina. Parish had been a correspondent of Chekov’s, a mentor of Wharton’s, a friend to Santayana and James.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Leaves of Grass",
+   "author": "Walt Whitman",
+   "note": "Wallace wandered toward one of the windowsills and plucked Leaves of Grass off a teetering stack.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "A Room with a View",
+   "author": "E. M. Forster",
+   "note": "Charlotte took a furtive look in my direction, obviously working up the courage to approach. Lest there be any doubt, I took A Room with a View from my purse and opened to Chapter VI. It is a lovely oddity of human nature that a person is more inclined to interrupt two people in conversation than one person alone with a book, even if it is a foolish romance:",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Cherry Orchard",
+   "author": "Anton Chekhov",
+   "note": "After perusing the menu unnecessarily, he ordered soup and half a sandwich. Then, before turning to the book that was sitting beside his plate, he did what any of us would do: He surveyed the restaurant with a relaxed smile, satisfied that his food was ordered, his hour was empty, and all was well with the world. That’s when I approached him, a copy of Vishniovy Sad in hand.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Last of the Mohicans",
+   "author": "James Fenimore Cooper",
+   "note": "—Oh, I must have read Last of the Mohicans and Deerslayer three different times. But then, I loved all the adventure books: Treasure Island . . . 20,000 Leagues Under the Sea . . .",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Deerslayer",
+   "author": "James Fenimore Cooper",
+   "note": "—Oh, I must have read Last of the Mohicans and Deerslayer three different times. But then, I loved all the adventure books: Treasure Island . . . 20,000 Leagues Under the Sea . . .",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Twenty Thousand Leagues Under the Sea",
+   "author": "Jules Verne",
+   "note": "But then, I loved all the adventure books: Treasure Island . . . 20,000 Leagues Under the Sea . . . The Call of the Wild . . .",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Call of the Wild",
+   "author": "Jack London",
+   "note": "But then, I loved all the adventure books: Treasure Island . . . 20,000 Leagues Under the Sea . . . The Call of the Wild . . .",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "A Room of One's Own",
+   "author": "Virginia Woolf",
+   "note": "—Why not? Woolf was only half right when she wrote A Room of One’s Own. There are rooms, and there are rooms.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "How to Win Friends and Influence People",
+   "author": "Dale Carnegie",
+   "note": "For Tinker Grey, this little book wasn’t a series of moral aspirations—it was a primer on social advancement. A do-it-yourself charm school. A sort of How to Win Friends and Influence People 150 years ahead of its time.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "When the Cathedrals Were White",
+   "author": "Le Corbusier",
+   "note": "In 1936, the great French architect Le Corbusier published a little book called When the Cathedrals Were White detailing his first trip to New York. In it, he describes the thrill of seeing the city for the first time. Like Walt Whitman he sings of the humanity and the tempo, but he also sings of skyscrapers and elevators and air-conditioning, of polished steel and reflective glass.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Hercule Poirot's Christmas",
+   "author": "Agatha Christie",
+   "note": "Without decorations it looked a little forlorn, so I pulled the mayor’s golden star off the ham and propped it on the highest branch. Then I got myself comfortable and opened Hercule Poirot’s Christmas, Mrs. Christie’s latest. I had bought it back in November and had been saving it for tonight.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Death on the Nile",
+   "author": "Agatha Christie",
+   "note": "I read a lot of Agatha Christies that fall of 1938—maybe all of them. The Hercule Poirots, the Miss Marples. Death on the Nile.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Mysterious Affair at Styles",
+   "author": "Agatha Christie",
+   "note": "The Hercule Poirots, the Miss Marples. Death on the Nile. The Mysterious Affair at Styles.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Murder on the Links",
+   "author": "Agatha Christie",
+   "note": "Death on the Nile. The Mysterious Affair at Styles. Murders . . . on the Links, . . . at the Vicarage, and, ... on the Orient Express. I read them on the subway, at the deli, and in my bed alone.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "The Murder at the Vicarage",
+   "author": "Agatha Christie",
+   "note": "Death on the Nile. The Mysterious Affair at Styles. Murders . . . on the Links, . . . at the Vicarage, and, ... on the Orient Express. I read them on the subway, at the deli, and in my bed alone.",
+   "confidence": "high"
+  },
+  {
+   "source": "Rules of Civility",
+   "mentioned": "Murder on the Orient Express",
+   "author": "Agatha Christie",
+   "note": "Death on the Nile. The Mysterious Affair at Styles. Murders . . . on the Links, . . . at the Vicarage, and, ... on the Orient Express. I read them on the subway, at the deli, and in my bed alone.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "Somebody came up with the idea of leaving the camp by hitching a ride on the underside of one of the refuse lorries. As a stratagem, this was reminiscent of Homer’s Odyssey, in which Odysseus and his men escape the cave of the Cyclops by clinging to the bellies of his sheep. The prisoners constructed a special harness for Hughes to wear so that he could attach himself to the chassis of the lorry.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "Low Intensity Operations",
+   "author": "Frank Kitson",
+   "note": "He studied Mao and Che Guevara and drew on his own combat experience, to produce a manuscript with the anodyne title Low Intensity Operations. In this book, Kitson advanced an argument that would become a cornerstone of later counter-insurgency thinking: it is important not merely to put down an uprising but to win the hearts and minds of the local population.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "The Freedom of the City",
+   "author": "Brian Friel",
+   "note": "As it happened, their visit to London coincided with a production at the Royal Court of The Freedom of the City, a new play by the Irish playwright Brian Friel. The play, which was directed by Albert Finney, told a story that was fictional but highly topical, a story that could only have resonated with Dolours Price: three civil rights protesters seek refuge from gas and rubber bullets in the Guildhall, in Derry – the same hall where Ian Paisley and Major Bunting whipped up their followers the night before the ambush on the march at Burntollet Bridge.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "The Day of the Jackal",
+   "author": "Frederick Forsyth",
+   "note": "Arthur McAllister was a real person, or had been – he had died as an infant but would have been about Brendan’s age. By using this name and constructing a personality around it, Hughes had created what spies call a ‘legend’ – a coherent double identity. (He would later suggest that this cloak-and-dagger tradecraft had been inspired by the thriller The Day of the Jackal, the film of which which was released in 1973.)",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "Translations",
+   "author": "Brian Friel",
+   "note": "The troupe was inaugurated with the world premiere of a play that would come to be regarded as Friel’s masterpiece, Translations. Set in a school in Donegal in 1833, the play concerned a survey by the British Army that would identify local Irish place names and replace them with English translations or phonetic equivalents.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "A Secret History of the IRA",
+   "author": "Ed Moloney",
+   "note": "Moloney had begun work on a new book, A Secret History of the IRA, which would draw on his decades of reporting to tell the story of this process. But as he broke stories that conflicted with the Sinn Féin party line, he encountered hostility.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "The Informer",
+   "author": "Liam O'Flaherty",
+   "note": "In The Informer, an Irish novel published in 1925, the author Liam O’Flaherty tells the story of Gypo Nolan, a police informer. Gypo identifies a Dublin republican who is wanted for murder.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "Blanketmen",
+   "author": "Richard O'Rawe",
+   "note": "In 2005, he published the book. It was called Blanketmen, and it portrayed Adams as a coolheaded visionary, but also a slippery operator. ‘No matter how history chooses to judge Adams’ in relation to the strike itself, O’Rawe wrote, ‘without him and the hunger strikers, there would be no semblance of peace in Ireland today’.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "Voices from the Grave",
+   "author": "Ed Moloney",
+   "note": "When the time came, Moloney volunteered to write the book. Using the Boston College transcript of Hughes, and that of another participant in the project, the loyalist politician and former UVF paramilitary David Ervine, who had also recently died, Moloney wrote a book called Voices from the Grave. It was published in 2010.",
+   "confidence": "high"
+  },
+  {
+   "source": "Say Nothing",
+   "mentioned": "Cyprus Avenue",
+   "author": "David Ireland",
+   "note": "In 2016, the Abbey Theatre, in Dublin, premiered a provocative new play by the East Belfast playwright David Ireland called Cyprus Avenue. It is a scabrous black comedy, the story of a Belfast loyalist named Eric Miller.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "O Pioneers!",
+   "author": "Willa Cather",
+   "note": "Against all this, Youth . . .\n\t\t\t—O Pioneers!, Willa Cather (epigraph)",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "Essays",
+   "author": "Ralph Waldo Emerson",
+   "note": "For his father to tear a page from any book was a sacrilege. What was even more shocking was that the page was torn from Ralph Waldo Emerson’s Essays—that book which his father held in greater esteem than any other. Near the bottom, his father had carefully underlined two sentences in red ink.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "The Three Musketeers",
+   "author": "Alexandre Dumas",
+   "note": "—Have you seen The Three Musketeers, Billy?",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "The first time Woolly heard The Count of Monte Cristo, he must have been younger than Billy. His family was spending the summer at the camp in the Adirondacks, and every night his sister Sarah would read him a chapter before he went to bed. But what his sister was reading from was the original book by Alexander Dumas, which was a thousand pages long.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "—It is fitting that we begin our adventures with the story of Swift-Footed Achilles, whose ancient exploits were forever immortalized by Homer in his epic poem The Iliad.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "—Not surprisingly. You see, the Scottish play is how theater folk refer to Macbeth. Some centuries ago, it was determined that the play was cursed, and that to speak of it by name can only bring misfortune upon the heads of those who dare perform it.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "The Communist Manifesto",
+   "author": "Karl Marx and Friedrich Engels",
+   "note": "His monologue was drawn straight from The Communist Manifesto, and as he spoke he had that audience stirred to the soul. So much so, when he reached his fiery conclusion, they would have leapt to their feet and broken into thunderous applause—had not every door of the auditorium suddenly burst open to admit a small battalion of police officers blowing whistles and wielding billy clubs under the pretext of a fire code violation.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "A Visit from St. Nicholas",
+   "author": "Clement Clarke Moore",
+   "note": "Sure enough, a few weeks later when Fitzy appeared at her party with his bowl full of jelly and rattled off The Night Before Christmas, the crowd brimmed over with the joys of the season.",
+   "confidence": "medium"
+  },
+  {
+   "source": "The Lincoln Highway",
+   "mentioned": "Encyclopaedia Britannica",
+   "author": "Anonymous",
+   "note": "With that in mind, he had visited the little library at Salina, and with volume eighteen of the Encyclopedia Britannica open on the table, he had written down the following:",
+   "confidence": "low"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "My Life in Advertising",
+   "author": "Claude C. Hopkins",
+   "note": "He had turned dozens of previously unknown products—Quaker Oats, Goodyear tires, the Bissell carpet sweeper, Van Camp’s pork and beans—into household names. And in the process, he had made himself so rich that his best-selling autobiography, My Life in Advertising, devoted long passages to the difficulties of spending so much money. Claude Hopkins was best known for a series of rules he coined explaining how to create new habits among consumers.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "An Evolutionary Theory of Economic Change",
+   "author": "Richard R. Nelson and Sidney G. Winter",
+   "note": "When An Evolutionary Theory of Economic Change was first published in 1982, very few people outside of academia noticed. The book’s bland cover and daunting first sentence—“In this volume we develop an evolutionary theory of the capabilities and behavior of business firms operating in a market environment, and construct and analyze a number of models consistent with that theory”—almost seemed designed to ward off readers.12 The authors, Yale professors Richard Nelson and Sidney Winter, were best known for a series of intensely analytic papers exploring Schumpeterian theory that even most PhD candidates didn’t pretend to understand.13 Within the world of business strategy and organizational theory, however, the book went off like a bombshell.14 It was soon hailed as one of the most important texts of the century.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "Parting the Waters: America in the King Years 1954–63",
+   "author": "Taylor Branch",
+   "note": "And within these social networks, Rosa Parks was particularly well known and liked. “Rosa Parks was one of those rare people of whom everyone agreed that she gave more than she got,” Branch wrote in his history of the civil rights movement, Parting the Waters. “Her character represented one of the isolated high blips on the graph of human nature, offsetting a dozen or so sociopaths.”9 Parks’s many friendships and affiliations cut across the city’s racial and economic lines.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "The Purpose Driven Life",
+   "author": "Rick Warren",
+   "note": "Today, thirty years later, Saddleback Church is one of the largest ministries in the world, with more than twenty thousand parishioners visiting its 120-acre campus—and eight satellite campuses—each week. One of Warren’s books, The Purpose-Driven Life, has sold thirty million copies, making it among the biggest sellers in history. There are thousands of other churches modeled on his methods.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "The Nicomachean Ethics",
+   "author": "Aristotle",
+   "note": "“Some thinkers,” Aristotle wrote in Nicomachean Ethics, “hold that it is by nature that people become good, others that it is by habit, and others that it is by instruction.” For Aristotle, habits reigned supreme.",
+   "confidence": "high"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "Essais de critique générale",
+   "author": "Charles Renouvier",
+   "note": "He began spending time with Oliver Wendell Holmes, Jr., who would go on to become a Supreme Court justice, and Charles Sanders Peirce, a pioneer in the study of semiotics, in a discussion group they called the Metaphysical Club.30 Two years after writing his diary entry, James sent a letter to the philosopher Charles Renouvier, who had expounded at length on free will. “I must not lose this opportunity of telling you of the admiration and gratitude which have been excited in me by the reading of your Essais,” James wrote. “Thanks to you I possess for the first time an intelligible and reasonable conception of freedom.…",
+   "confidence": "medium"
+  },
+  {
+   "source": "The Power of Habit",
+   "mentioned": "Principles of Psychology",
+   "author": "William James",
+   "note": "Throughout his life, William James wrote about habits and their central role in creating happiness and success. He eventually devoted an entire chapter in his masterpiece The Principles of Psychology to the topic. Water, he said, is the most apt analogy for how a habit works.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "The Life and Adventures of Joaquín Murieta",
+   "author": "John Rollin Ridge",
+   "note": "The first novel by a Native person, and the first novel written in California, was written in 1854, by a Cherokee guy named John Rollin Ridge. The Life and Adventures of Joaquín Murieta was based on a supposed real-life Mexican bandit from California by the same name, who was killed by a group of Texas Rangers in 1853.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "One Flew Over the Cuckoo's Nest",
+   "author": "Ken Kesey",
+   "note": "He read Ken Kesey. He loved One Flew Over the Cuckoo’s Nest. He was pissed when they made the movie and the Native guy, who was the narrator of the whole book, just played the crazy silent stoic Indian who threw the sink through the window at the end.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "Everybody's Autobiography",
+   "author": "Gertrude Stein",
+   "note": "He knows exactly what the guy is about to say. “There is no there there,” he says in a kind of whisper, with this goofy openmouthed smile Dene wants to punch. Dene wants to tell him he’d looked up the quote in its original context, in her Everybody’s Autobiography, and found that she was talking about how the place where she’d grown up in Oakland had changed so much, that so much development had happened there, that the there of her childhood, the there there, was gone, there was no there there anymore.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "Picatrix",
+   "author": "Anonymous",
+   "note": "This is how I found out about bezoars. A bezoar is a mass found trapped in the gastrointestinal system, but when you search bezoar you’re led to The Picatrix. The Picatrix is a book of magic and astrology from the twelfth century originally written in Arabic and titled Ghāyat al-Ḥakīm, meaning “The Goal of the Wise.” Bezoars have all kinds of uses in The Picatrix, one of which is to make talismans that aid in certain kinds of magic.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "The Autobiography of a Brown Buffalo",
+   "author": "Oscar Zeta Acosta",
+   "note": "He read all the Hunter S. Thompson he could get his hands on. He read Hunter’s lawyer, Oscar Zeta Acosta. He loved The Autobiography of a Brown Buffalo and The Revolt of the Cockroach People. He read Fitzgerald and Hemingway, Carver and Faulkner.",
+   "confidence": "high"
+  },
+  {
+   "source": "There There",
+   "mentioned": "The Revolt of the Cockroach People",
+   "author": "Oscar Zeta Acosta",
+   "note": "He read Hunter’s lawyer, Oscar Zeta Acosta. He loved The Autobiography of a Brown Buffalo and The Revolt of the Cockroach People. He read Fitzgerald and Hemingway, Carver and Faulkner. All the drunks.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Caelica",
+   "author": "Fulke Greville",
+   "note": "You that seek what life is in death,\nNow find it air that once was breath.\nNew names unknown, old names gone:\nTill time end bodies, but souls none. (epigraph)",
+   "confidence": "medium"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Whispers of Immortality",
+   "author": "T. S. Eliot",
+   "note": "And breastless creatures under ground\nLeaned backward with a lipless grin.\n—T. S. Eliot, “Whispers of Immortality” (epigraph)",
+   "confidence": "low"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Nineteen Eighty-Four",
+   "author": "George Orwell",
+   "note": "But she would make sure her kids were not deprived. She made me read 1984 when I was ten years old; I was scandalized by the sex, but it also instilled in me a deep love of, and care for, language.\nEndless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "note": "She made me read 1984 when I was ten years old; I was scandalized by the sex, but it also instilled in me a deep love of, and care for, language.\nEndless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Ivanhoe",
+   "author": "Walter Scott",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Last of the Mohicans",
+   "author": "James Fenimore Cooper",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Billy Budd",
+   "author": "Herman Melville",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus. Some left more of a mark than others.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Candide",
+   "author": "Voltaire",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Le Morte d'Arthur",
+   "author": "Thomas Malory",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Beowulf",
+   "author": "Anonymous",
+   "note": "Endless books and authors followed, as we worked our way methodically down the list: The Count of Monte Cristo, Edgar Allan Poe, Robinson Crusoe, Ivanhoe, Gogol, The Last of the Mohicans, Dickens, Twain, Austen, Billy Budd…By the time I was twelve, I was picking them out myself, and my brother Suman was sending me the books he had read in college: The Prince, Don Quixote, Candide, Le Morte D’Arthur, Beowulf, Thoreau, Sartre, Camus.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Brave New World",
+   "author": "Aldous Huxley",
+   "note": "Some left more of a mark than others. Brave New World founded my nascent moral philosophy and became the subject of my college admissions essay, in which I argued that happiness was not the point of life. Hamlet bore me a thousand times through the usual adolescent crises.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "Brave New World founded my nascent moral philosophy and became the subject of my college admissions essay, in which I argued that happiness was not the point of life. Hamlet bore me a thousand times through the usual adolescent crises. “To His Coy Mistress” and other romantic poems led me and my friends on various joyful misadventures throughout high school—we often sneaked out at night to, for example, sing “American Pie” beneath the window of the captain of the cheerleading team.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "To His Coy Mistress",
+   "author": "Andrew Marvell",
+   "note": "Hamlet bore me a thousand times through the usual adolescent crises. “To His Coy Mistress” and other romantic poems led me and my friends on various joyful misadventures throughout high school—we often sneaked out at night to, for example, sing “American Pie” beneath the window of the captain of the cheerleading team. (Her father was a local minister and so, we reasoned, less likely to shoot.)",
+   "confidence": "medium"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Satan: His Psychotherapy and Cure by the Unfortunate Dr. Kassler, J.S.P.S.",
+   "author": "Jeremy Leven",
+   "note": "It was a five-hundred-page novel called Satan: His Psychotherapy and Cure by the Unfortunate Dr. Kassler, J.S.P.S., by Jeremy Leven. I took it home and read it in a day. It wasn’t high culture.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Waste Land",
+   "author": "T. S. Eliot",
+   "note": "Meaning, while a slippery concept, seemed inextricable from human relationships and moral values. T. S. Eliot’s The Waste Land resonated profoundly, relating meaninglessness and isolation, and the desperate quest for human connection. I found Eliot’s metaphors leaking into my own language.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "How We Die",
+   "author": "Sherwin B. Nuland",
+   "note": "Lucy and I attended the Yale School of Medicine when Shep Nuland still lectured there, but I knew him only in my capacity as a reader. Nuland was a renowned surgeon-philosopher whose seminal book about mortality, How We Die, had come out when I was in high school but made it into my hands only in medical school. Few books I had read so directly and wholly addressed that fundamental fact of existence: all organisms, whether goldfish or grandchild, die.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Religio Medici",
+   "author": "Thomas Browne",
+   "note": "But “what was most evident,” he continued, “was the slow drawing away from life….By the time Bubbeh stopped praying, she had stopped virtually everything else as well.” With her fatal stroke, Nuland remembered Sir Thomas Browne’s Religio Medici: “With what strife and pains we come into the world we know not, but ’tis commonly no easy matter to get out of it.”",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Power and the Glory",
+   "author": "Graham Greene",
+   "note": "And atheism can be justified only on these grounds. The prototypical atheist, then, is Graham Greene’s commandant from The Power and the Glory, whose atheism comes from a revelation of the absence of God. The only real atheism must be grounded in a world-making vision.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Death and Philosophy",
+   "author": "Jeff Malpas",
+   "note": "Why don’t you play over there?”) I remembered a day off as a summer camp counselor, fifteen years prior, sitting on the shore of a lake in Northern California, with a bunch of joyous kids using me as an obstacle in a convoluted game of Capture the Flag, while I read a book called Death and Philosophy. I used to laugh at the incongruities of that moment: a twenty-year-old amid the splendor of trees, lake, mountains, the chirping of birds mixed with the squeal of happy four-year-olds, his nose buried in a small black book about death.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "That to Study Philosophy Is to Learn to Die",
+   "author": "Michel de Montaigne",
+   "note": "Cease Not till Death\nIf I were a writer of books, I would compile a register, with a comment, of the various deaths of men: he who should teach men to die would at the same time teach them to live.\n—Michel de Montaigne, “That to Study Philosophy Is to Learn to Die” (epigraph)",
+   "confidence": "medium"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Cancer Ward",
+   "author": "Aleksandr Solzhenitsyn",
+   "note": "I thought back to my younger self, who might’ve wanted to “forge in the smithy of my soul the uncreated conscience of my race”; looking into my own soul, I found the tools too brittle, the fire too weak, to forge even my own conscience.\nLost in a featureless wasteland of my own mortality, and finding no traction in the reams of scientific studies, intracellular molecular pathways, and endless curves of survival statistics, I began reading literature again: Solzhenitsyn’s Cancer Ward, B. S. Johnson’s The Unfortunates, Tolstoy’s Ivan Ilyich, Nagel’s Mind and Cosmos, Woolf, Kafka, Montaigne, Frost, Greville, memoirs of cancer patients—anything by anyone who had ever written about mortality. I was searching for a vocabulary with which to make sense of death, to find a way to begin defining myself and inching forward again.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Unfortunates",
+   "author": "B. S. Johnson",
+   "note": "I thought back to my younger self, who might’ve wanted to “forge in the smithy of my soul the uncreated conscience of my race”; looking into my own soul, I found the tools too brittle, the fire too weak, to forge even my own conscience.\nLost in a featureless wasteland of my own mortality, and finding no traction in the reams of scientific studies, intracellular molecular pathways, and endless curves of survival statistics, I began reading literature again: Solzhenitsyn’s Cancer Ward, B. S. Johnson’s The Unfortunates, Tolstoy’s Ivan Ilyich, Nagel’s Mind and Cosmos, Woolf, Kafka, Montaigne, Frost, Greville, memoirs of cancer patients—anything by anyone who had ever written about mortality. I was searching for a vocabulary with which to make sense of death, to find a way to begin defining myself and inching forward again.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Death of Ivan Ilyich",
+   "author": "Leo Tolstoy",
+   "note": "I thought back to my younger self, who might’ve wanted to “forge in the smithy of my soul the uncreated conscience of my race”; looking into my own soul, I found the tools too brittle, the fire too weak, to forge even my own conscience.\nLost in a featureless wasteland of my own mortality, and finding no traction in the reams of scientific studies, intracellular molecular pathways, and endless curves of survival statistics, I began reading literature again: Solzhenitsyn’s Cancer Ward, B. S. Johnson’s The Unfortunates, Tolstoy’s Ivan Ilyich, Nagel’s Mind and Cosmos, Woolf, Kafka, Montaigne, Frost, Greville, memoirs of cancer patients—anything by anyone who had ever written about mortality. I was searching for a vocabulary with which to make sense of death, to find a way to begin defining myself and inching forward again.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "Mind and Cosmos",
+   "author": "Thomas Nagel",
+   "note": "I thought back to my younger self, who might’ve wanted to “forge in the smithy of my soul the uncreated conscience of my race”; looking into my own soul, I found the tools too brittle, the fire too weak, to forge even my own conscience.\nLost in a featureless wasteland of my own mortality, and finding no traction in the reams of scientific studies, intracellular molecular pathways, and endless curves of survival statistics, I began reading literature again: Solzhenitsyn’s Cancer Ward, B. S. Johnson’s The Unfortunates, Tolstoy’s Ivan Ilyich, Nagel’s Mind and Cosmos, Woolf, Kafka, Montaigne, Frost, Greville, memoirs of cancer patients—anything by anyone who had ever written about mortality. I was searching for a vocabulary with which to make sense of death, to find a way to begin defining myself and inching forward again.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "King Lear",
+   "author": "William Shakespeare",
+   "note": "As in most modern narratives, a character’s fate depended on human actions, his and others. King Lear’s Gloucester may complain about human fate as “flies to wanton boys,” but it’s Lear’s vanity that sets in motion the dramatic arc of the play. From the Enlightenment onward, the individual occupied center stage.",
+   "confidence": "high"
+  },
+  {
+   "source": "When Breath Becomes Air",
+   "mentioned": "The Pilgrim's Progress",
+   "author": "John Bunyan",
+   "note": "He really was that good and that brave.” Reflecting on his purpose, I often think of lyrics from the hymn derived from The Pilgrim’s Progress: “Who would true valour see, / Let him come hither…/ Then fancies fly away, / He’ll fear not what men say, / He’ll labour night and day / To be a pilgrim.” Paul’s decision to look death in the eye was a testament not just to who he was in the final hours of his life but who he had always been.",
+   "confidence": "medium"
+  }
+ ]
+}
