@@ -1,5 +1,5 @@
 // The link-preview cards (1200×630), drawn inside the running site so they use its real covers, type and colours.
-// tools/render-og.mjs loads the site, adds this file, and calls BJCard.site() or BJCard.book(id) for each picture.
+// tools/render-og.mjs loads the site, adds this file, and calls BJCard.site(), BJCard.book(id) or BJCard.author(slug) for each picture.
 (function () {
   // the running app: catch it the next time it renders
   var P = window.__BJ.P, app, was = P.renderVals; P.renderVals = function () { app = this; return was.apply(this, arguments); };
@@ -8,6 +8,7 @@
   var css = document.createElement('style');
   css.textContent = `
   #card{position:fixed;inset:0;z-index:99999;width:1200px;height:630px;overflow:hidden;background:#f7f5f0;color:#141414;font-family:Cabin,sans-serif;}
+  body>:not(#card):not(svg){visibility:hidden !important;}   /* nothing of the page itself may show through */
   #card *{animation:none !important;transition:none !important;}
   #card .bk{position:absolute;border-radius:3px;box-shadow:0 2px 4px rgba(20,16,8,.3),0 10px 22px rgba(20,16,8,.2);}
   #card .bk .cv-in{box-shadow:none;}#card .bk .cv-in::before{opacity:.45;}#card .bk .cv-b::before{opacity:.42;}#card .bk .cv-b::after{opacity:.3;}
@@ -55,6 +56,19 @@
     if (!fits()) { name = name.split(/: /)[0]; t.textContent = name; z = 72; while (!fits() && z > 44) z -= 4; }
     while (!fits() && name.length > 12) { name = name.replace(/\s+\S*$/, ''); t.textContent = name + '…'; }
   };
+  // one author: the name, and up to eight of their books in order of publication — the best known, and always the first
+  var author = function (slug) {
+    var B = app.all.filter(function (b) { return b.id.split('/')[0] === slug && app._homeOk(b.id); }), agg = app.authorAgg(slug), n = app.all.filter(function (b) { return b.id.split('/')[0] === slug; }).length, s = '';
+    if (!B.length) return false;      // all kept off the home page: no card
+    var when = function (x, y) { return (x.year || 9999) - (y.year || 9999) || ((x.pub || '99') < (y.pub || '99') ? -1 : (x.pub || '99') > (y.pub || '99') ? 1 : x.id < y.id ? -1 : 1); };
+    var first = B.slice().sort(when)[0], L = B.slice().sort(function (x, y) { return (y === first) - (x === first) || y.in.length - x.in.length || y.out.length - x.out.length || (x.id < y.id ? -1 : 1); }).slice(0, 8).sort(when), k = L.length;
+    var cols = k < 4 ? k : k === 4 ? 2 : k < 7 ? 3 : 4, rows = Math.ceil(k / cols), w = [0, 280, 225, 184][k] || (cols === 4 ? 148 : 156), gx = 16, gy = 20, W = cols * w + (cols - 1) * gx, H = rows * w * 1.6 + (rows - 1) * gy, X = 1200 - 48 - W, Y = (630 - H) / 2;
+    L.forEach(function (b, i) { var r = Math.floor(i / cols), left = Math.min(cols, k - r * cols); s += book(b.id, X + (i % cols) * (w + gx) + (cols - left) * (w + gx) / 2, Y + r * (w * 1.6 + gy), w, 1); });
+    var i = agg.in.total, o = agg.out.total, red = i >= o && i ? 'Mentioned ' + (i === 1 ? 'once' : i === 2 ? 'twice' : i + ' times') + ' in other books' : o ? 'Mentions ' + o + ' other book' + (o === 1 ? '' : 's') : '';
+    card.innerHTML = s + logo(52, 50) + '<div id="cw" style="position:absolute;left:52px;top:140px;width:' + (X - 52 - 40) + 'px;height:430px;display:flex;flex-direction:column;justify-content:center"><div class="t" id="ct" style="line-height:.98;text-wrap:balance">' + h(B[0].author) + '</div><div style="font:400 30px/1.2 Cabin,sans-serif;margin-top:18px;opacity:.78">' + n + ' books</div>' + (red ? '<div style="font:600 30px/1.25 Cabin,sans-serif;margin-top:12px;color:#a8432a;text-wrap:balance">' + red + '</div>' : '') + '</div>';
+    var t = document.getElementById('ct'), box = document.getElementById('cw'), z = 104, fits = function () { t.style.fontSize = z + 'px'; return t.offsetHeight <= z * 3.2 && t.scrollWidth <= box.clientWidth && box.scrollHeight <= box.clientHeight; };
+    while (!fits() && z > 38) z -= 3;
+  };
   // anything that would look wrong: a title that's cut, covers without words, something off the card
   var check = function () {
     var t = document.getElementById('ct'), box = document.getElementById('cw'); if (!t || !t.textContent.trim()) return 'no title';
@@ -62,5 +76,5 @@
     var bad = ''; [].forEach.call(card.querySelectorAll('.bk'), function (b) { var r = b.getBoundingClientRect(), m = [].filter.call(b.querySelectorAll('.cv-lg,.cv-md'), function (e) { return getComputedStyle(e).display !== 'none'; }); if (r.left < 0 || r.right > 1200 || r.top < 0 || r.bottom > 630) bad = 'cover off the card'; if (m.length !== 1) bad = 'cover without a title'; if (r.left < box.getBoundingClientRect().right) bad = 'cover on the title'; });
     return bad;
   };
-  window.BJCard = { books: function () { return app.books; }, site: site, book: one, check: check };
+  window.BJCard = { books: function () { return app.books; }, site: site, book: one, author: author, check: check };
 })();
