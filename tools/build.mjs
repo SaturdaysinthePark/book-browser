@@ -40,7 +40,11 @@ export function computeData(db) {
   const aliases = {};
   for (const r of db.prepare('SELECT book_slug AS k, alias FROM aliases ORDER BY book_slug, alias').all()) (aliases[r.k] = aliases[r.k] || []).push(r.alias);
 
-  return { nodes, mentions, aliases };
+  // dates: { key: 'MM' or 'MM-DD' }, only where the full date is known and agrees with the year
+  const dates = {};
+  for (const r of db.prepare("SELECT slug AS k, year AS y, published AS p FROM books WHERE published <> ''").all()) if (+r.p.slice(0, 4) === r.y) dates[r.k] = r.p.slice(5);
+
+  return { nodes, mentions, aliases, dates };
 }
 
 // NOTES: [[mentionIndex, note], ...] — only rows that carry a note, trimmed on a word boundary.
@@ -86,15 +90,16 @@ window.BookJumprData = { NODES: NODES, MENTIONS: MENTIONS, ALIASES: ALIASES };
 //    only written out where that doesn't hold (X).
 //  - bookjumpr-syn.js: the synopses, fetched once somebody needs one.
 // Books and mentions keep their order, so the indexes in bookjumpr-notes.js still apply.
-export function renderCoreFile({ nodes, mentions, aliases = {} }) {
+export function renderCoreFile({ nodes, mentions, aliases = {}, dates = {} }) {
   const K = Object.keys(nodes), at = new Map(K.map((k, i) => [k, i])), uniq = (f) => [...new Set(K.map(f))];
   const S = uniq((k) => nodes[k][1] || ''), G = uniq((k) => nodes[k][4] || ''), si = new Map(S.map((x, i) => [x, i])), X = {}, M = [];
   K.forEach((k, i) => { if (k !== `${slug(nodes[k][1] || '') || 'anonymous'}/${slug(nodes[k][0])}`) X[i] = k; });
   for (const [a, b] of mentions) { const s = at.get(a); if (!M.length || M[M.length - 1][0] !== s) M.push([s]); M[M.length - 1].push(at.get(b)); }
   const core = { T: K.map((k) => nodes[k][0]), S, W: K.map((k) => si.get(nodes[k][1] || '')), Y: K.map((k) => nodes[k][2] || 0), G,
-    H: K.map((k) => G.indexOf(nodes[k][4] || '')), D: K.map((k) => (nodes[k][3] ? 1 : 0)).join(''), X, M, A: aliases };
+    H: K.map((k) => G.indexOf(nodes[k][4] || '')), D: K.map((k) => (nodes[k][3] ? 1 : 0)).join(''), X, M, A: aliases,
+    P: Object.fromEntries(K.map((k, i) => [i, dates[k]]).filter((x) => x[1])) };
   return `// BookJumpr core data — generated from bookjumpr.db by tools/build.mjs. Do not edit.
-// By book: T title, W author (index into S), Y year, H genre (index into G), D has a synopsis; X: keys that don't follow from author and title.
+// By book: T title, W author (index into S), Y year, H genre (index into G), D has a synopsis; X: keys that don't follow from author and title. P: month or month-day it came out.
 // M: [source, mentioned, mentioned, …] as book indexes. A: key -> [other titles].
 window.BookJumprCore = ${JSON.stringify(core)};
 `;

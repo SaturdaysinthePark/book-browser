@@ -61,6 +61,13 @@ console.log('\nBook page /haruki-murakami/norwegian-wood');
   await r.arrayBuffer();
 }
 
+console.log('\nAuthors have their own share picture');
+{
+  const img = ogImage((await get('/matt-dinniman')).html) || '', r = await fetch(BASE + img.replace(SITE, '')), bytes = Buffer.from(await r.arrayBuffer());
+  ok(/^https:\/\/bookjumpr\.com\/og\/matt-dinniman\.jpg\?v=[0-9a-f]{8}$/.test(img) && r.status === 200 && bytes[0] === 0xff && bytes.length < 300000, `an author with several books: ${img} (${Math.round(bytes.length / 1024)} KB)`);
+  ok(ogImage((await get('/adolf-hitler')).html) === `${SITE}/social-preview.png?v=5`, 'authors kept off the home page share the site card');
+}
+
 console.log('\nAuthor page /haruki-murakami');
 {
   const { status, html } = await get('/haruki-murakami');
@@ -152,7 +159,7 @@ for (const path of ['/nobody/nothing-at-all', '/nobody-at-all']) {
 }
 
 console.log('\nFiles');
-for (const path of ['/app.js?v=6', '/bookjumpr-core.js?v=1', '/bookjumpr-syn.js?v=1', '/bookjumpr-notes.js?v=3', '/vendor/react.production.min.js', '/llms.txt', '/llms-full.txt', '/robots.txt', '/sitemap.xml']) {
+for (const path of ['/app.js?v=6', '/bookjumpr-core.js?v=2', '/bookjumpr-syn.js?v=1', '/bookjumpr-notes.js?v=3', '/vendor/react.production.min.js', '/llms.txt', '/llms-full.txt', '/robots.txt', '/sitemap.xml']) {
   const r = await fetch(BASE + path);
   const body = await r.text();
   ok(r.status === 200 && !/^<!DOCTYPE html>/i.test(body), `${path}: ${r.status}, ${body.length.toLocaleString('en-US')} bytes, not the HTML page`);

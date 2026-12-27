@@ -1,0 +1,41 @@
+{
+  "question": "Since launching BookJumpr, hundreds of readers have been making connections.",
+  "accent": "connections.",
+  "caption": "One reader on ChatGPT followed Moby-Dick all the way back to Homer.",
+  "captionAccent": [
+    "Moby-Dick",
+    "Homer."
+  ],
+  "endLine": "What connections will you find?",
+  "path": [
+    "herman-melville/moby-dick",
+    "thomas-hobbes/leviathan",
+    "plato/the-republic",
+    "homer/iliad"
+  ],
+  "end": "bookjumpr.com",
+  "layout": "chain",
+  "excerpts": [
+    [
+      "By art is created that great Leviathan"
+    ],
+    [
+      "and the Common-wealth of Plato"
+    ],
+    [
+      "You know the first lines of the Iliad"
+    ]
+  ],
+  "highlight": [
+    null,
+    "Common-wealth of Plato",
+    null
+  ],
+  "bpm": 100,
+  "hold": 4,
+  "captionHold": 3.5,
+  "captionCenter": true,
+  "captionPop": 0.3,
+  "questionPop": 0.42,
+  "wordmark": "BookJumpr.com"
+}

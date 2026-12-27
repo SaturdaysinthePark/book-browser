@@ -24,7 +24,7 @@ const srv = http.createServer((req, res) => {
 }).listen(0);
 const port = srv.address().port;
 
-const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
 const errs = []; page.on('pageerror', e => errs.push(String(e)));
 await page.goto(`http://localhost:${port}/flow.html?film=${FILM}${LAYOUT ? '&layout=' + LAYOUT : ''}&w=${W}&h=${H}&bpm=${BPM}&t=0`);

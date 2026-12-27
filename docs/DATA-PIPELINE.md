@@ -79,6 +79,8 @@ npm run bj:build
 - **JSON import:** add `"genre": "SCI-FI"` to a `books[]` entry, or a top-level
   `"genres": [ { "title": "Dune", "genre": "SCI-FI" } ]` array (genre-only, no metadata).
 
+A book's `published` column (`YYYY-MM` or `YYYY-MM-DD`, optional) orders books an author put out in the same year.
+
 Genres are stored per book and emitted to the site as a `GENRES` map in `bookjumpr-data.js`.
 
 ---

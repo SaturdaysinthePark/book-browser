@@ -24,6 +24,7 @@ CREATE TABLE IF NOT EXISTS books (
   year       INTEGER,                     -- 0/NULL unknown; negative = BC
   synopsis   TEXT,
   genre      TEXT,                        -- explicit genre name (one of tools/genres.mjs); NULL => MISC fallback
+  published  TEXT,                        -- 'YYYY-MM' or 'YYYY-MM-DD' where known; orders books of the same year
   has_meta   INTEGER NOT NULL DEFAULT 0,  -- 1 => emit into META
   sort_order INTEGER,                     -- deterministic META emit order
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
@@ -64,6 +65,7 @@ export function open(dbPath = DB_PATH) {
   // Migration: add the genre column to a DB created before genres existed (IF NOT EXISTS DDL won't alter it).
   const cols = db.prepare('PRAGMA table_info(books)').all();
   if (!cols.some((c) => c.name === 'genre')) db.exec('ALTER TABLE books ADD COLUMN genre TEXT');
+  if (!cols.some((c) => c.name === 'published')) db.exec('ALTER TABLE books ADD COLUMN published TEXT');
   return db;
 }
 

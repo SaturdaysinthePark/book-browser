@@ -25,12 +25,16 @@ const face = (k) => [NODES[k][0], NODES[k][1], NODES[k][2], NODES[k][4]], pop = 
 const jobs = Object.keys(outs).filter((k) => !ONLY.length || ONLY.includes(k)).sort().map((k) => ({
   k, sig: JSON.stringify([CARD_VERSION, face(k), outs[k].size, [...outs[k]].sort((x, y) => pop(y) - pop(x) || (x < y ? -1 : 1)).slice(0, 8).map(face)]),
 }));
+// authors with two books or more get one too, at og/<author>.jpg
+const who = {}; for (const k in NODES) (who[k.split('/')[0]] = who[k.split('/')[0]] || []).push(k);
+const authors = new Set(Object.keys(who).filter((a) => who[a].length > 1 && !/^(anonymous|unknown|various|traditional)$/.test(a)));
+for (const a of [...authors].sort()) if (!ONLY.length || ONLY.includes(a)) jobs.push({ k: a, author: true, sig: JSON.stringify([CARD_VERSION, 'a1', who[a].sort().map((k) => [...face(k), pop(k), outs[k] ? outs[k].size : 0])]) });
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) : {};
 const file = (k) => path.join(OUT, k + '.jpg');
 const todo = SITE ? [] : jobs.filter((j) => FORCE || manifest[j.k] !== j.sig || !fs.existsSync(file(j.k)));
-// drop cards for books that no longer mention anything
-if (!ONLY.length) for (const k of Object.keys(manifest)) if (!outs[k]) { fs.rmSync(file(k), { force: true }); delete manifest[k]; }
-console.log(`${jobs.length} book cards, ${todo.length} to render`);
+// drop cards for books that no longer mention anything, and authors down to one book
+if (!ONLY.length) for (const k of Object.keys(manifest)) if (!outs[k] && !authors.has(k)) { fs.rmSync(file(k), { force: true }); delete manifest[k]; }
+console.log(`${jobs.length} cards, ${todo.length} to render`);
 
 if (todo.length || SITE || FORCE) {
   const srv = spawn(process.execPath, ['tools/serve.mjs', String(PORT)], { stdio: 'ignore' });
@@ -51,7 +55,8 @@ if (todo.length || SITE || FORCE) {
     }
     while (next < todo.length) {
       const j = todo[next++]; errs = [];
-      const bad = await page.evaluate(async (k) => { window.BJCard.book(k); await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))); return window.BJCard.check(); }, j.k);
+      const bad = await page.evaluate(async ([k, author]) => { if (author) { if (window.BJCard.author(k) === false) return 'skip'; } else window.BJCard.book(k); await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))); return window.BJCard.check(); }, [j.k, !!j.author]);
+      if (bad === 'skip') continue;
       if (errs.length || bad) { failed.push(j.k + ' ' + (errs[0] || bad)); continue; }
       fs.mkdirSync(path.dirname(file(j.k)), { recursive: true });
       await page.screenshot({ path: file(j.k), type: 'jpeg', quality: 96 });

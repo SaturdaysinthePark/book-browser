@@ -8,13 +8,22 @@ Each mention links a book to a book it names, usually with the line from the tex
 
 A book's page is at https://bookjumpr.com/<author-slug>/<title-slug>, e.g. https://bookjumpr.com/haruki-murakami/norwegian-wood. An author's page is at https://bookjumpr.com/<author-slug>. The most-mentioned books are at https://bookjumpr.com/stats.
 
+## Key pages
+
+- [Home](https://bookjumpr.com/): search for a book or author, or wander the wall of covers
+- [The most-mentioned books](https://bookjumpr.com/stats): the books named most often inside other books
+- [Authors A–Z](https://bookjumpr.com/authors): every author on BookJumpr
+- [What's new](https://bookjumpr.com/new): the latest books and mentions, by the day they were added
+- [About](https://bookjumpr.com/about): what BookJumpr is and what counts as a mention
+- [Every book and what it mentions](https://bookjumpr.com/llms-full.txt): the full list, with quotes
+
 ## Example connections
 
-- Norwegian Wood (Haruki Murakami) mentions The Catcher in the Rye: "No War and Peace, no Kenzaburo Oe, no Catcher in the Rye."
-- Brave New World (Aldous Huxley) mentions Romeo and Juliet: "Upstairs in his room the Savage was reading Romeo and Juliet."
-- Franny and Zooey (J. D. Salinger) mentions Peter Pan: "Even before the curtain goes up at 'Peter Pan,' I'm a goddam puddle of tears."
-- The Catcher in the Rye (J. D. Salinger) mentions Oliver Twist: "He's carrying this copy of Oliver Twist and so's she."
-- The Marriage Plot (Jeffrey Eugenides) mentions Invisible Cities: "a girl ... was smoking a clove cigarette and reading Invisible Cities"
+- [Norwegian Wood](https://bookjumpr.com/haruki-murakami/norwegian-wood) (Haruki Murakami) mentions [The Catcher in the Rye](https://bookjumpr.com/j-d-salinger/the-catcher-in-the-rye): "No War and Peace, no Kenzaburo Oe, no Catcher in the Rye."
+- [Brave New World](https://bookjumpr.com/aldous-huxley/brave-new-world) (Aldous Huxley) mentions [Romeo and Juliet](https://bookjumpr.com/william-shakespeare/romeo-and-juliet): "Upstairs in his room the Savage was reading Romeo and Juliet."
+- [Franny and Zooey](https://bookjumpr.com/j-d-salinger/franny-and-zooey) (J. D. Salinger) mentions [Peter Pan](https://bookjumpr.com/j-m-barrie/peter-pan): "Even before the curtain goes up at 'Peter Pan,' I'm a goddam puddle of tears."
+- [The Catcher in the Rye](https://bookjumpr.com/j-d-salinger/the-catcher-in-the-rye) (J. D. Salinger) mentions [Oliver Twist](https://bookjumpr.com/charles-dickens/oliver-twist): "He's carrying this copy of Oliver Twist and so's she."
+- [The Marriage Plot](https://bookjumpr.com/jeffrey-eugenides/the-marriage-plot) (Jeffrey Eugenides) mentions [Invisible Cities](https://bookjumpr.com/italo-calvino/invisible-cities): "a girl ... was smoking a clove cigarette and reading Invisible Cities"
 
 ## The most-mentioned books
 
@@ -82,6 +91,6 @@ For every book and what it mentions, with quotes, see https://bookjumpr.com/llms
 
 ## Elsewhere
 
-- X: https://x.com/saturdaysonx
-- Instagram: https://www.instagram.com/saturdaysinabook/
-- TikTok: https://www.tiktok.com/@saturdaysinabook
+- [X](https://x.com/saturdaysonx)
+- [Instagram](https://www.instagram.com/saturdaysinabook/)
+- [TikTok](https://www.tiktok.com/@saturdaysinabook)

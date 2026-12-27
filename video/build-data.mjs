@@ -62,7 +62,14 @@ const hops = FANS ? [] : PATH.slice(1).map((to, i) => {
   const from = PATH[i], e = MENTIONS.findIndex(([a, b]) => a === from && b === to);
   if (e < 0) throw new Error(NODES[from][0] + ' does not mention ' + NODES[to][0] + (MENTIONS.some(([a, b]) => a === to && b === from) ? ' (it is the other way round)' : ''));
   if (!NOTES[e]) throw new Error(NODES[from][0] + ' mentions ' + NODES[to][0] + ', but there is no quote for it');
-  return { from: i, to: i + 1, src: i, named: i + 1, quote: NOTES[e] };
+  // optional, per hop: "excerpts" shortens the line for the phone — each piece must be found word for word in the
+  // saved quote, and they're joined with " … "; "highlight" is the phrase that names the book when the title itself
+  // isn't in the line (e.g. "Common-wealth of Plato" for The Republic)
+  const ex = CFG.excerpts && CFG.excerpts[i], hl = CFG.highlight && CFG.highlight[i];
+  if (ex) ex.forEach(piece => { if (NOTES[e].indexOf(piece) < 0) throw new Error(NODES[from][0] + ' → ' + NODES[to][0] + ': excerpt not in the saved quote: ' + piece); });
+  const quote = ex ? ex.join(' … ') : NOTES[e];
+  if (hl && quote.indexOf(hl) < 0) throw new Error(NODES[from][0] + ' → ' + NODES[to][0] + ': highlight not in the line: ' + hl);
+  return { from: i, to: i + 1, src: i, named: i + 1, quote, hl: hl || null };
 });
 
 // the starfield: every book on the site, at its real place on the network map, in its territory's colour
@@ -75,7 +82,10 @@ const wall = Object.keys(deg).filter(k => NODES[k] && NODES[k][4] && !/harry pot
   .sort((x, y) => deg[y] - deg[x]).slice(0, 170).map(book);
 
 const out = {
-  name: NAME, question: CFG.question, accent: CFG.accent || null, end: CFG.end || 'bookjumpr.com', layout: CFG.layout || (FANS ? 'fan' : 'chain'),
+  name: NAME, question: CFG.question, accent: CFG.accent || null, end: CFG.end || 'bookjumpr.com',
+  caption: CFG.caption || null, captionAccent: CFG.captionAccent || null, endLine: CFG.endLine || null,
+  // optional pacing and end-card knobs (see video/README.md)
+  ...Object.fromEntries(['hold', 'captionHold', 'captionCenter', 'captionPop', 'questionPop', 'wordmark', 'bpm'].filter(k => CFG[k] != null).map(k => [k, CFG[k]])), layout: CFG.layout || (FANS ? 'fan' : 'chain'),
   palette: regCol, misc: MISC, torus: W.guides.torus,
   path: PATH.map(k => ({ ...book(k), star: idx(k) })), hops, fans, wall, stars
 };

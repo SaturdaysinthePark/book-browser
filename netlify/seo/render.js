@@ -229,7 +229,7 @@ function authorPage(D, slug) {
     ...storyBlock(D, authorStory(D, slug)),
     `<h2>Books by ${esc(name)}</h2>`,
     '<ul>',
-    ...keys.map((k) => {
+    ...[...keys].sort((x, y) => (D.B[x][2] || 1e4) - (D.B[y][2] || 1e4)).map((k) => {      // oldest first, as the page shows them
       const o = (D.O[k] || []).length, i = (D.I[k] || []).length, yl = yearLabel(D.B[k][2]);
       const bits = [o ? `mentions ${plural(o, 'book', 'books')}` : '', i ? `mentioned in ${plural(i, 'book', 'books')}` : ''].filter(Boolean).join(', ');
       return `<li>${link(D, k)}${yl ? ` (${esc(yl)})` : ''}${bits ? `: ${bits}` : ''}</li>`;
@@ -244,7 +244,8 @@ function authorPage(D, slug) {
   const works = { '@type': 'ItemList', name: `Books by ${name}`,
     itemListElement: keys.map((k, i) => ({ '@type': 'ListItem', position: i + 1, item: bookLd(D, k) })) };
   const ld = [person, works, crumbs([['BookJumpr', `${SITE}/`], [name, url]])];
-  return { title, desc, canonical: `/${slug}`, ogType: 'profile', body, ld, noindex: !indexableAuthor(D, slug) };
+  const image = D.G && D.G[slug] ? { url: `${SITE}/og/${slug}.jpg?v=${D.G[slug]}`, alt: `Books by ${name}` } : null;
+  return { title, desc, canonical: `/${slug}`, ogType: 'profile', body, ld, image, noindex: !indexableAuthor(D, slug) };
 }
 
 function statsPage(D) {
@@ -279,7 +280,8 @@ function aboutPage(D) {
     canonical: '/about', ogType: 'website',
     body: ['<nav><a href="/">BookJumpr</a></nav>', '<h1>About BookJumpr: books talk about books</h1>', ...ABOUT_TEXT.map((p) => `<p>${esc(p)}</p>`),
       '<h2>Questions</h2>', ...faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`),
-      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>, or see <a href="/new">what’s new</a>.</p>'],
+      '<p>Browse every author on BookJumpr: <a href="/authors">authors A–Z</a>, or see <a href="/new">what’s new</a>.</p>',
+      '<p>Created by <a href="https://sabtainkhan.com" rel="author">Sabtain Khan</a>.</p>'],
     ld: [crumbs([['BookJumpr', `${SITE}/`], ['About', `${SITE}/about`]]),
       { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
   };

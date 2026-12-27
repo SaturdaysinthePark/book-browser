@@ -39,6 +39,7 @@
     for (i = 0; i < C.M.length; i++) for (j = 1; j < C.M[i].length; j++) MENTIONS.push([CORE_KEYS[C.M[i][0]], CORE_KEYS[C.M[i][j]]]);
     return { NODES: NODES, MENTIONS: MENTIONS, ALIASES: C.A };
   })(CORE) : window.BookJumprData || { NODES: {}, MENTIONS: [] };
+  if (CORE && CORE.P) { DATA.DATES = {}; Object.keys(CORE.P).forEach(function (i) { DATA.DATES[CORE_KEYS[i]] = CORE.P[i]; }); }
   // The served book page brings its own synopsis and lines (netlify/seo/render.js), so it is complete before the big
   // files come: { k: key, s: synopsis, n: { "from|to": line } }.
   var SEED = null;
@@ -691,7 +692,7 @@
       var id = ids[i], n = NODES[id];
       books[id] = {
         id: id, title: n[0], author: n[1] || '', year: n[2] || 0,
-        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], genre: n[4] || null, aliases: ALIASES[id] || [],
+        synopsis: typeof n[3] === 'string' ? n[3] : '', hasSyn: !!n[3], pub: (DATA.DATES && DATA.DATES[id]) || '', genre: n[4] || null, aliases: ALIASES[id] || [],
         out: [], in: [], isSource: false
       };
     }
@@ -1414,7 +1415,9 @@
         h('div', null, h('h3', null, 'How do I use it?'), h('p', null, 'Search for a book or author, or pick one from the wall. Each book shows the books it mentions and the books that mention it, so you can jump from one to the next.')))),
       h('section', { className: 'ab-go' }, h('h2', null, 'Pick a door'),
         h('div', null, h('button', { onClick: luck }, h('svg', { className: 'ic', 'aria-hidden': 'true' }, h('use', { href: '#i-shuffle' })), 'Surprise me'), h('a', { href: '/network' }, 'See the network'), h('a', { href: '/' }, 'Wander the wall')),
-        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')));
+        h('p', null, 'Looking for a particular writer? ', h('a', { href: '/authors' }, 'Browse every author A–Z'), '. Or see ', h('a', { href: '/new' }, 'what’s new'), '.')),
+      // who makes it (also in netlify/seo/render.js and the site's Organization JSON-LD in index.html)
+      h('p', { className: 'ab-by' }, 'Created by ', h('a', { href: 'https://sabtainkhan.com', rel: 'author' }, 'Sabtain Khan'), '.'));
   };
   // Dotted trails from the open book to each cover, and, the first time they're seen, the covers hopping out along them.
   P._aboutTrails = function (el) {
@@ -1482,6 +1485,7 @@
     else if (auth) this.goAuthor(auth.slug);
     else this.navigate({ page: 'search', q: q }, '#/search/' + encodeURIComponent(q));
   };
+  P._sortTitle = function (b) { return this.norm(b.title).replace(/^(the|an?) /, ''); };
   P.subFor = function (b) {
     var o = b.out.length, i = b.in.length;
     var parts = [];
@@ -2008,7 +2012,7 @@
     return this._grOn;
   };
   P._mapSrcs = function () {
-    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=4']);
+    if (this._graphOn()) return (window.BJGraph ? [] : ['graph.js?v=6']).concat(window.BookJumprGraph ? [] : ['graph-data.js?v=5']);
     return (window.BJAtlas ? [] : ['atlas.js?v=14']).concat(window.BookJumprStars ? [] : ['stars-data.js?v=6'], !this._vLab() || window.BookJumprLayouts ? [] : ['layouts-data.js?v=11']);
   };
   P._xMapReady = function () { return this._graphOn() ? !!(window.BJGraph && window.BookJumprGraph) : !!(window.BJAtlas && window.BookJumprStars && (!this._vLab() || window.BookJumprLayouts)); };
@@ -2236,7 +2240,9 @@
       if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : paper);
     }
 
-    var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };
+    // nav links are real <a href> (so crawlers can follow them); a plain click routes in the app, a modified click
+    // (new tab, new window) is left to the browser
+    var go = function (fn) { return function (e) { if (e && (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0)) return; if (e && e.preventDefault) e.preventDefault(); fn(); }; };
     var vals = {
       pgHome: page === 'home' && !hv, pgHomeX: !!hv && hv !== 'd', pgHomeD: hv === 'd', pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
       pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
@@ -2315,7 +2321,7 @@
     vals.aboutPage = page === 'about' && all.length ? this.aboutPage() : null;
     // Mobile: 44px tap targets for the icon buttons (icons inside keep their size).
     var iconBtn = function (size, op) {
-      return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
+      return { width: size + 'px', height: size + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: 'inherit', background: 'none', border: '1.5px solid transparent', borderRadius: '999px', cursor: 'pointer', opacity: op, padding: 0 };
     };
     vals.shuffleBtn = iconBtn(m ? 44 : 32, 0.8);
     // Mobile hero: 1 chip with the shuffle inline beside it, no "rabbit holes" label.
@@ -2356,7 +2362,7 @@
     vals.homeNavBtn = iconBtn(m ? 44 : 34, 0.8);
     // Active-route indication: desktop text nav gets an underline + accent color, mobile icon
     // nav gets full opacity + an ink border (matching its own hover treatment at rest).
-    var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
+    var navBtnBase = { background: 'none', border: 'none', cursor: 'pointer', textDecoration: 'none', display: 'inline-block', fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', letterSpacing: '.13em', textTransform: 'uppercase', padding: '8px 10px', color: 'var(--ink)' };
     var navBtnActive = { color: 'var(--accent)' };
     vals.navBtnNetwork = vals.pgNetwork ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
     vals.navBtnStats = vals.pgStats ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
@@ -2568,7 +2574,15 @@
     if (page === 'author') {
       var aslug = route.slug;
       var mine = all.filter(function (b) { return b.id.split('/')[0] === aslug; });
-      mine.sort(function (x, y) { return (y.out.length + y.in.length) - (x.out.length + x.in.length) || (x.title < y.title ? -1 : 1); });
+      // in order of publication unless asked otherwise: books of one year by date where it's known, undated books last
+      var aSort = this.state.aSort || 'old', byName = function (x, y) { return self._sortTitle(x) < self._sortTitle(y) ? -1 : 1; };
+      mine.sort(aSort === 'name' ? byName : aSort === 'most' ? function (x, y) { return y.in.length - x.in.length || y.out.length - x.out.length || byName(x, y); } : function (x, y) {
+        if (!x.year !== !y.year) return x.year ? -1 : 1;
+        var d = x.year - y.year || ((x.pub || '99') < (y.pub || '99') ? -1 : (x.pub || '99') > (y.pub || '99') ? 1 : 0); return d ? (aSort === 'new' ? -d : d) : byName(x, y);
+      });
+      var yearly = aSort === 'old' || aSort === 'new', sortBtn = function (k, on, label) { return h('button', { key: k, type: 'button', className: 'sh-bt', 'aria-pressed': on, onClick: function () { self.setState({ aSort: k === 'year' ? (yearly ? (aSort === 'old' ? 'new' : 'old') : 'old') : k }); } }, label); };
+      vals.a_sort = mine.length > 2 ? h('div', { className: 'au-sort', role: 'group', 'aria-label': 'Sort books' },
+        sortBtn('year', yearly, aSort === 'new' ? 'Newest first' : 'Oldest first'), sortBtn('most', aSort === 'most', 'Most mentions'), sortBtn('name', aSort === 'name', 'A to Z')) : null;
       vals.a_found = mine.length > 0;
       vals.a_none = mine.length === 0;
       vals.a_name = mine.length ? (mine[0].author || 'Unknown author')
