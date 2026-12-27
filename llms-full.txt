@@ -1,6 +1,6 @@
 # BookJumpr: every book and the books it mentions
 
-> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-26. 1,210 books that mention other books, 11,388 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
+> Generated from BookJumpr (https://bookjumpr.com). Last updated: 2026-12-27. 1,220 books that mention other books, 11,483 mentions in all. Where a mention has a note, it is usually the line from the book where the mention happens.
 
 ## 10:04 by Ben Lerner (2014)
 https://bookjumpr.com/ben-lerner/10-04
@@ -182,6 +182,7 @@ https://bookjumpr.com/mark-twain/a-connecticut-yankee-in-king-arthur-s-court
 - Le Morte d'Arthur by Thomas Malory: "From time to time I dipped into old Sir Thomas Malory's enchanting book, and fed at its rich feast of prodigies and adventures"
 - Tom Jones by Henry Fielding: "However, I had read "Tom Jones," and "Roderick Random," and other books of that kind, and knew that the highest and first ladies and gentlemen in England had remained little or no cleaner in their talk, and in the morals and conduct which such talk implies, clear up to a hundred years ago; in fact…"
 - The Adventures of Roderick Random by Tobias Smollett: "However, I had read "Tom Jones," and "Roderick Random," and other books of that kind, and knew that the highest and first ladies and gentlemen in England had remained little or no cleaner in their talk, and in the morals and conduct which such talk implies, clear up to a hundred years ago; in fact…"
+- Robinson Crusoe by Daniel Defoe: "I saw that I was just another Robinson Crusoe cast away on an uninhabited island, with no society but some more or less tame animals, and if I wanted to make life bearable I must do as he did--invent, contrive, create, reorganize things; set brain and hand to work, and keep them busy."
 
 ## A Country Doctor's Notebook by Mikhail Bulgakov (1926)
 https://bookjumpr.com/mikhail-bulgakov/a-country-doctor-s-notebook
@@ -365,6 +366,7 @@ https://bookjumpr.com/hanya-yanagihara/a-little-life
 https://bookjumpr.com/frances-hodgson-burnett/a-little-princess
 - The French Revolution: A History by Thomas Carlyle: "It was a book about the French Revolution, and she was soon lost in a harrowing picture of the prisoners in the Bastille--men who had spent so many years in dungeons that when they were dragged out by those who rescued them, their long, gray hair and beards almost hid their faces, and they had…"
 - A Thousand and One Nights by Anonymous: "It will be like a story from the Arabian Nights."
+- Sleeping Beauty by Anonymous: "like the Sleeping Beauty, slumbering for a hundred years."
 
 ## A Lost Lady by Willa Cather (1923)
 https://bookjumpr.com/willa-cather/a-lost-lady
@@ -714,6 +716,7 @@ https://bookjumpr.com/susan-sontag/against-interpretation-and-other-essays
 - Primitive Society by Robert Lowie: "it was a reading of Lowie's Primitive Society in 1934 or 1935 which effected his conversion from philosophy to anthropology."
 - Psychoanalysis and Religion by Erich Fromm: "Erich Fromm's Terry lectures, Psychoanalysis and Religion, with its distinction between 'humanistic'...religion"
 - The Interpretation of Dreams by Sigmund Freud: "Like Montaigne's Essays and Freud's Interpretation of Dreams, it is an intellectual autobiography..."
+- Don Quixote by Miguel de Cervantes: "(Candide, Buster Keaton, Gulliver, Don Quixote) playing strange roles which they assent to..."
 
 ## Ajax Penumbra 1969 by Robin Sloan (2013)
 https://bookjumpr.com/robin-sloan/ajax-penumbra-1969
@@ -820,6 +823,8 @@ https://bookjumpr.com/percival-everett/american-desert
 - An Occurrence at Owl Creek Bridge by Ambrose Bierce: "There was a short bookcase where in a hotel room would have been the television and it held several volumes. Ted tilted his head to read the titles. There was a worn copy of Trollope's Phineas Finn, a book with the dry title of Food in History, Oscar Wilde's translation of The Satyricon and The Occurrence at Owl Creek Bridge along with…"
 - Balzac by Stefan Zweig: "but the title which made him laugh was the one that seemed to be in every used-book store he had ever been in, in every summer cottage where he had ever spent a vacation: Stefan Zweig's Balzac."
 - Romeo and Juliet by William Shakespeare: "Imagine me, sitting in the high- school theater, watching that play, Romeo and Julia, and at the end I'm crying, weeping at the deaths of these two people, because they died for love, but yet not weeping at my own death, the death I was living because of my lack of love for God,"
+- Frankenstein by Mary Shelley: "You're trying to take my knight, aren't you, Mr. Frankenstein?" The Frankenstein comment hit Ted like a brick."
+- Rip Van Winkle by Washington Irving: "he had slept for twenty years like Rip Van Winkle."
 
 ## American Gods by Neil Gaiman (2001)
 https://bookjumpr.com/neil-gaiman/american-gods
@@ -1187,6 +1192,10 @@ https://bookjumpr.com/wilkie-collins/armadale
 - Faust by Johann Wolfgang von Goethe: "The carpet-bag contained nothing but a change of clothing, and two books--the Plays of Sophocles, in the original Greek, and the "Faust" of Goethe, in the original German."
 - Macbeth by William Shakespeare: "I may say, like Macbeth: 'Why, so, being gone, I am a man again!"
 
+## Arms and the Man by George Bernard Shaw (1894)
+https://bookjumpr.com/george-bernard-shaw/arms-and-the-man
+- Don Quixote by Miguel de Cervantes: "He did it like an operatic tenor--a regular handsome fellow, with flashing eyes and lovely moustache, shouting a war-cry and charging like Don Quixote at the windmills."
+
 ## Arne by Bjørnstjerne Bjørnson (1859)
 https://bookjumpr.com/bj-rnstjerne-bj-rnson/arne
 - Northern Mythology by Benjamin Thorpe: "The Huldres take possession of the forsaken pasture-spots... --Thorpe's Northern Mythology."
@@ -1454,6 +1463,8 @@ https://bookjumpr.com/a-s-byatt/babel-tower
 - Puss in Boots by Charles Perrault: "Named in the same 'pretty Perrault' passage as Little Red Riding Hood."
 - Sleeping Beauty by Anonymous: "'He thinks about spindles, touches on Sleeping Beauty and her pricked finger, goes back to Persephone, dreaming girls who have eaten forbidden bloody seeds.'"
 - The Theatre and Its Double by Antonin Artaud: "'The new theatre is based on Artaud's Theatre of Cruelty.'"
+- Don Juan by Byron: "'Frederica assumes he votes Tory—it is part of his illicit attraction, like Don Juan, like Byron.'"
+- Beauty and the Beast by Jeanne-Marie Leprince de Beaumont: "'She's closed off from us, like Beauty and the Beast, like Gwendolen and Grandcourt, and one of these days she'll turn up with bag and baggage.'"
 
 ## Babylon's Ashes by James S. A. Corey (2016)
 https://bookjumpr.com/james-s-a-corey/babylon-s-ashes
@@ -1646,6 +1657,7 @@ https://bookjumpr.com/friedrich-nietzsche/beyond-good-and-evil
 https://bookjumpr.com/liane-moriarty/big-little-lies
 - King Lear by William Shakespeare: "The posters to promote next month’s King Lear. Nobody in Pirriwee wanted to see King Lear lurching madly about the stage."
 - All I Really Need to Know I Learned in Kindergarten by Robert Fulghum: "“There’s some book along those lines, isn’t there?” said Jane. “Something like Everything You Need to Know You Learned in Kindergarten: Don’t Be Mean, Play Nicely, Share Your Toys.”"
+- Romeo and Juliet by William Shakespeare: "“They’re having an affair?” “Yup. Just like Romeo and Juliet, except it’s, you know, Geoff and Juliette,” said Lorraine, who had apparently given up hope of trying to keep the details of her conversation secret from her colleagues."
 
 ## Big Little Truths by Liane Moriarty (2026)
 https://bookjumpr.com/liane-moriarty/big-little-truths
@@ -1705,6 +1717,7 @@ https://bookjumpr.com/mikhail-bulgakov/black-snow
 https://bookjumpr.com/charles-dickens/bleak-house
 - Othello by William Shakespeare: "Or "One stone terrace (cracked), one gondola in distance, one Venetian senator's dress complete, richly embroidered white satin costume with profile portrait of Miss Jogg the model, one Scimitar superbly mounted in gold with jewelled handle, elaborate Moorish dress (very rare), and Othello.""
 - Gulliver's Travels by Jonathan Swift: "in hooking one, hook all and bear them off as Lemuel Gulliver bore away the stately fleet of the majestic Lilliput."
+- Robinson Crusoe by Daniel Defoe: "Jarndyce said he doubted if Robinson Crusoe could have read it, though he had had no other on his desolate island."
 
 ## Blink by Malcolm Gladwell (2005)
 https://bookjumpr.com/malcolm-gladwell/blink
@@ -1969,6 +1982,10 @@ https://bookjumpr.com/w-g-sebald/campo-santo
 - The Golden Pot by E. T. A. Hoffmann: "For a whole winter semester we spent a proseminar stirring The Golden Pot, without once discussing the relation in which that strange story stands to the time immediately preceding its composition, to the fields of corpses outside Dresden and the hunger and epidemic disease in the city on the Elbe at that period.* Only when I went to…"
 - Nouveau dictionnaire de géographie universelle by Louis Vivien de Saint-Martin: "But Lear also comments on the timber carts drawn by fourteen or sixteen mules which even then were making their way along the sharply winding road, transporting single trunks a hundred to a hundred and twenty feet long and up to six feet in diameter, an observation that I found confirmed in 1879 by the Dictionnaire de géographie edited…"
 - Hitler's Table Talk by Adolf Hitler: "Whereas Herzl may still have been trying to square the circle when he suggested that German would be the language spoken in Zion, Hitler (somewhere in his table talk, I think) came to a conclusion which he thought irrefutably justified the annihilation of the Jews: there could not be two Chosen Peoples."
+
+## Can You Forgive Her? by Anthony Trollope (1865)
+https://bookjumpr.com/anthony-trollope/can-you-forgive-her
+- Robinson Crusoe by Daniel Defoe: "It will no doubt be understood that George Vavasor did not roam about in the woods unshorn, or wear leathern trappings and sandals, like Robinson Crusoe, instead of coats and trousers."
 
 ## Captain Blood by Rafael Sabatini (1922)
 https://bookjumpr.com/rafael-sabatini/captain-blood
@@ -2321,6 +2338,7 @@ https://bookjumpr.com/elizabeth-gaskell/cranford
 - A Dictionary of the English Language by Samuel Johnson: "Miss Matty said that she had her Bible and “Johnson’s Dictionary,” and should not have much time for reading"
 - The Surprising Adventures of Baron Munchausen by Rudolf Erich Raspe: "told me stories that sounded so very much like Baron Munchausen’s, that I was sure he was making fun of me."
 - A Thousand and One Nights by Anonymous: "told more wonderful stories than Sindbad the Sailor; and, as Miss Pole said, was quite as good as an Arabian Night any evening."
+- Don Quixote by Miguel de Cervantes: "I was helping to decide whether any of the new assortment of coloured silks which they had just received at the shop would do to match a grey and black mousseline-delaine that wanted a new breadth, when a tall, thin, Don Quixote-looking old man came into the shop for some woollen gloves."
 
 ## Crazy Horse by Larry McMurtry (1999)
 https://bookjumpr.com/larry-mcmurtry/crazy-horse
@@ -2604,6 +2622,7 @@ https://bookjumpr.com/hermann-hesse/demian
 - Pollen (Blütenstaub) by Novalis: "It was a book by Novalis, with letters and aphorisms ... "Fate and character are different names for the same idea.""
 - A Treatise on Painting by Leonardo da Vinci: "Only several years later did I find this observation confirmed in a book, by Leonardo da Vinci, who spoke of how good and deeply moving it is to look at a wall that many people have spit on."
 - The Divine Comedy by Dante Alighieri: "I named her Beatrice, because without having read Dante I already knew about Beatrice from an English painting I had a reproduction of."
+- Faust by Johann Wolfgang von Goethe: ""Can you imagine Faust as a regular in some bar night after night?" ... "Yes, well, we can't all be Faust," I said curtly."
 
 ## Democracy in America by Alexis de Tocqueville (1835)
 https://bookjumpr.com/alexis-de-tocqueville/democracy-in-america
@@ -2634,6 +2653,12 @@ https://bookjumpr.com/barbara-kingsolver/demon-copperhead
 - The Catcher in the Rye by J. D. Salinger: "That Holden guy held my interest … all he wants in his heart is to stand at the edge of a field catching little boys before they go over the cliff … so I made him the catcher in the tobacco."
 - Richard III by William Shakespeare: "His book had a name on it I’d heard of, Shakespeare … And if I die no soul will pity me [lines copied onto the kite; Richard III]"
 
+## Demon in White by Christopher Ruocchio (2020)
+https://bookjumpr.com/christopher-ruocchio/demon-in-white
+- Beowulf by Anonymous: "“Here!” I stood then exposed like Beowulf before Grendel, alone on that patch of narrow ground. The monument of bones at my back seemed to push at me, to spur me forward."
+- Othello by William Shakespeare: "I was meant to woo the princess with my war stories, as the old Moor once wooed Desdemona. But I did not wish to be Othello, nor to meet Othello’s end. Nor did I desire this Desdemona."
+- Faust by Johann Wolfgang von Goethe: "For power? For knowledge—like Faust himself? Or out of simple resentment?"
+
 ## Demons by Fyodor Dostoevsky (1872)
 https://bookjumpr.com/fyodor-dostoevsky/demons
 - The Life of Jesus by Ernest Renan: "when reading Renan's "Vie de Jésus.""
@@ -2647,6 +2672,7 @@ https://bookjumpr.com/george-gissing/demos
 ## Desperate Remedies by Thomas Hardy (1871)
 https://bookjumpr.com/thomas-hardy/desperate-remedies
 - The Statue and the Bust by Robert Browning: "Edward came upon her in the street at the first turning, and, like the Great Duke Ferdinand in 'The Statue and the Bust'--"
+- Robinson Crusoe by Daniel Defoe: "No, in her soul she's as solitary as Robinson Crusoe, though she has acquaintances in plenty, if not relations."
 
 ## Destiny Disrupted by Tamim Ansary (2009)
 https://bookjumpr.com/tamim-ansary/destiny-disrupted
@@ -3053,6 +3079,11 @@ https://bookjumpr.com/patrick-radden-keefe/empire-of-pain
 - Dreamland by Sam Quinones: "In the book Dreamland, the journalist Sam Quinones describes the manner in which, at around this time, drug syndicates in Mexico, sensing an emerging market in the United States, began smuggling unprecedented volumes of cheap heroin into the country."
 - Bending the Law: The Story of the Dalkon Shield Bankruptcy by Richard B. Sobol: "In Massachusetts, Sandy Alexander, the attorney who worked for Maura Healey, discovered an out-of-print book about the Dalkon Shield case. He bought ten used copies and distributed them to his colleagues as an indication of the paradigm they might be forced to contend with in White Plains. The title of the book was Bending the Law."
 - The Merchant of Venice by William Shakespeare: "But Merchant of Venice? The reference was so obvious it was hardly a code at all. Did the committee take Arthur for some Shylock, looking to hoodwink them out of their precious appropriations?"
+
+## Empire of Silence by Christopher Ruocchio (2018)
+https://bookjumpr.com/christopher-ruocchio/empire-of-silence
+- Doctor Faustus by Christopher Marlowe: "My stupidity, my cupidity had seen to that. Like Doctor Faustus, I had wanted knowledge—and like Doctor Faustus, that knowledge had cost me dearly, would cost more dearly still. OceanofPDF.com CHAPTER 48 TRIUMPH THE MUSIC OF THE parade as it marched out of the vomitorium beneath the lord’s box was deafening, the martial sounds of brass…"
+- Hamlet by William Shakespeare: "The man bowed and departed, sealing the front doors behind him with a bang. She smiled then and, unknowingly evoking Hamlet, said, “Now we’re alone.” She crossed her arms, surveying me with an expression I could not quite place: lips pursed, brows contracted, amber eyes narrowed."
 
 ## Endymion by John Keats (1818)
 https://bookjumpr.com/john-keats/endymion
@@ -3529,6 +3560,7 @@ https://bookjumpr.com/umberto-eco/foucault-s-pendulum
 - Traité Méthodique de Science Occulte by Papus: "Papus publishes his Traité méthodique de science occulte."
 - Les Prophéties (The Centuries) by Nostradamus: ""Nostradamus himself alludes to it in one of his Centuries...." (quatrain quoted)"
 - The Protocols of the Elders of Zion by Anonymous: "(epigraph) —Sergei Nilus, Epilogue to the Protocols / —Protocols, v; discussed at length as the Okhrana forgery built from Joly's Dialogue"
+- Madame Bovary by Gustave Flaubert: "I who keep searching for my own Madame Bovary so we can have a big scene"
 
 ## Frankenstein by Mary Shelley (1818)
 https://bookjumpr.com/mary-shelley/frankenstein
@@ -3578,6 +3610,7 @@ https://bookjumpr.com/john-galsworthy/fraternity
 - The Autobiography of Benvenuto Cellini by Benvenuto Cellini: "Midshipman Easy"; The Verses of Theocritus, in a very old translation; Renan's "Life of Christ"; and the "Autobiography of Benvenuto Cellini.""
 - Mr Midshipman Easy by Frederick Marryat: "Midshipman Easy”; The Verses of Theocritus, in a very old translation"
 - Idylls by Theocritus: "The Verses of Theocritus, in a very old translation"
+- Hamlet by William Shakespeare: "“Hamlet!” Hilary did not reply."
 
 ## Freakonomics by Steven D. Levitt and Stephen J. Dubner (2005)
 https://bookjumpr.com/steven-d-levitt-and-stephen-j-dubner/freakonomics
@@ -3663,6 +3696,7 @@ https://bookjumpr.com/salman-rushdie/fury
 - The Castle by Franz Kafka: "Please, no obscurely menacing countryhouse sagas: Brideshead in the style of The Castle."
 - The Nigger of the Narcissus by Joseph Conrad: "You know, like in The Nigger of the Narcissus."
 - Rip Van Winkle by Washington Irving: "'Does nobody here know poor Rip van Winkle?' we ask plaintively, and nobody, any longer, does."
+- Winnie-the-Pooh by A. A. Milne: "A third tree was the home of Winnie-the-Pooh."
 
 ## Gai-Jin by James Clavell (1993)
 https://bookjumpr.com/james-clavell/gai-jin
@@ -4765,6 +4799,7 @@ https://bookjumpr.com/elif-shafak/in-one-brief-moment-all-eternity
 - Three Tales by Gustave Flaubert: "It pleased me to see the original manuscript of Madame Bovary there, carefully filed away, accompanied by those of Salammbo, Sentimental Education, The Temptation of St Anthony, Memoirs of a Madman and Three Stories, alongside various other tales, sketches, poems"
 - Das Kapital by Karl Marx: "He wrote Das Kapital as I played by his feet."
 - The Woman Question by Eleanor Marx and Edward Aveling: "Together we wrote The Woman Question."
+- Romeo and Juliet by William Shakespeare: "She wants their love to be a tale told and retold for generations. They will be one of those legendary couples endowed with immortality by amour fou, transfigured by wild, untameable desire, another Romeo and Juliet, a new Orpheus and Eurydice, Odysseus and Penelope, Antony and Cleopatra— yes, they will be Gustave and Louise,…"
 
 ## In Praise of Shadows by Jun'ichirō Tanizaki (1933)
 https://bookjumpr.com/jun-ichiro-tanizaki/in-praise-of-shadows
@@ -4834,6 +4869,7 @@ https://bookjumpr.com/rachel-cusk/in-the-fold
 https://bookjumpr.com/harriet-jacobs/incidents-in-the-life-of-a-slave-girl
 - Uncle Tom's Cabin by Harriet Beecher Stowe: "This honorable gentleman would not have voted for the Fugitive Slave Law, as did the senator in “Uncle Tom's Cabin;”"
 - A South-Side View of Slavery by Nehemiah Adams: "He comes home to publish a “South-Side View of Slavery,” and to complain of the exaggerations of abolitionists."
+- Robinson Crusoe by Daniel Defoe: "My uncle had left it sticking there when he made the trap-door. I was as rejoiced as Robinson Crusoe could have been at finding such a"
 
 ## Infinite Jest by David Foster Wallace (1996)
 https://bookjumpr.com/david-foster-wallace/infinite-jest
@@ -4892,6 +4928,7 @@ https://bookjumpr.com/stephen-king/it
 - A Bird Came Down the Walk by Emily Dickinson: "A bird came down the Walk—He did not know I saw— ... —Emily Dickinson, "A Bird Came Down the Walk""
 - Paterson by William Carlos Williams: "—William Carlos Williams, Paterson"
 - David Copperfield by Charles Dickens: "The distance is quite imaginary.' —Charles Dickens, David Copperfield"
+- Frankenstein by Mary Shelley: "It's Frankenstein!" And so it was, it was the Frankenstein monster, with bolts coming out of its neck..."
 
 ## Italo Calvino by Martin McLaughlin (1998)
 https://bookjumpr.com/martin-mclaughlin/italo-calvino
@@ -4979,6 +5016,7 @@ https://bookjumpr.com/jack-london/john-barleycorn
 - The City of Dreadful Night by James Thomson: "He destroys birth and death, and dissipates to mist the paradox of being, until his victim cries out, as in "The City of Dreadful Night": "Our life's a cheat, our death a black abyss.""
 - Martin Eden by Jack London: "Critics have complained about the swift education one of my characters, Martin Eden, achieved."
 - Tales of the Alhambra by Washington Irving: "and the fourth, Irving's "Alhambra." This last had been lent me by a school-teacher."
+- Oliver Twist by Charles Dickens: "Unlike Oliver Twist, I was incapable of asking for more."
 
 ## John Halifax, Gentleman by Dinah Mulock Craik (1857)
 https://bookjumpr.com/dinah-mulock-craik/john-halifax-gentleman
@@ -5185,6 +5223,7 @@ https://bookjumpr.com/christopher-ruocchio/kingdoms-of-death
 - The Romance of Alexander by Anonymous: "Told stories, recounted tales of Simeon the Red, of Kasia Soulier and the Cid Arthur. I recited passages from The Romance of Alexander, from Meditations and The Book of the Mind, I sang songs I’d learned from Pallino and Switch in Colosso, even some of Valka’s I’d learned by years of long exposure."
 - Meditations by Marcus Aurelius: "Told stories, recounted tales of Simeon the Red, of Kasia Soulier and the Cid Arthur. I recited passages from The Romance of Alexander, from Meditations and The Book of the Mind, I sang songs I’d learned from Pallino and Switch in Colosso, even some of Valka’s I’d learned by years of long exposure."
 - The Odyssey by Homer: "Drawing Valka close beneath my arm, I said, “Homer. The Odyssey. He’s giving them a right classical education.” I could not help but smile. “He used to recite these to me when I was a boy."
+- Hamlet by William Shakespeare: "“Am I a coward?” I asked, echoing Prince Hamlet. “No,”"
 
 ## Kipps by H. G. Wells (1905)
 https://bookjumpr.com/h-g-wells/kipps
@@ -5405,6 +5444,7 @@ https://bookjumpr.com/victor-hugo/les-miserables
 - Manon Lescaut by Abbé Prévost: "Aspasia was a creature in whom two extremes of womanhood met; she was the goddess prostitute; Socrates plus Manon Lescaut."
 - Claude Gueux by Victor Hugo: "It is in a little work entitled Claude Gueux that this word made its appearance."
 - The Last Day of a Condemned Man by Victor Hugo: "as the author of The Last Day of a Condemned Man did in 1828"
+- Don Quixote by Miguel de Cervantes: "We do not think of Don Quixote but of Leonidas."
 
 ## Let Me Tell You What I Mean by Joan Didion (2021)
 https://bookjumpr.com/joan-didion/let-me-tell-you-what-i-mean
@@ -5484,6 +5524,10 @@ https://bookjumpr.com/thomas-hobbes/leviathan
 ## Leviathan Falls by James S. A. Corey (2021)
 https://bookjumpr.com/james-s-a-corey/leviathan-falls
 - The Rime of the Ancient Mariner by Samuel Taylor Coleridge: "She scanned the blue, featureless surface, looking for something. Anything. She remembered a painting inspired by Coleridge’s Rime of the Ancient Mariner. The part where the sailing ship was trapped in a windless still near Earth’s equator. In the painting, the ship had been small, the sea vast and empty."
+
+## Leviathan Wakes by James S. A. Corey (2011)
+https://bookjumpr.com/james-s-a-corey/leviathan-wakes
+- Don Quixote by Miguel de Cervantes: "He did a definition search on Rocinante. Literally meaning “no longer a workhorse,” its first entry was as the name of Don Quixote’s horse. “That you, Holden?”"
 
 ## Li Ling by Atsushi Nakajima (1943)
 https://bookjumpr.com/atsushi-nakajima/li-ling
@@ -5821,6 +5865,7 @@ https://bookjumpr.com/george-bernard-shaw/man-and-superman
 - Henry V by William Shakespeare: "…actions are forced on them from without, and the external force is grotesquely inappropriate except when it is quite conventional, as in the case of Henry V."
 - El Burlador de Sevilla by Tirso de Molina: "What attracts and impresses us in El Burlador de Sevilla is not the immediate urgency of repentance, but the heroism of daring to be the enemy of God."
 - The Autocrat of the Breakfast-Table by Oliver Wendell Holmes: "When he finds people chattering harmlessly about Anatole France and Nietzsche, he devastates them with Matthew Arnold, the Autocrat of the Breakfast Table, and even Macaulay"
+- Don Quixote by Miguel de Cervantes: "When his swagger is exhausted he drivels into erotic poetry or sentimental uxoriousness; and the Tennysonian King Arthur posing as Guinevere becomes Don Quixote grovelling before Dulcinea."
 
 ## Man and Wife by Wilkie Collins (1870)
 https://bookjumpr.com/wilkie-collins/man-and-wife
@@ -6414,10 +6459,12 @@ https://bookjumpr.com/elena-ferrante/my-brilliant-friend
 - The Betrothed by Alessandro Manzoni: "when I tried to talk to him about The Betrothed, or the marvelous books I still borrowed from Maestro Ferraro's library..."
 - War and Peace by Leo Tolstoy: "But meanwhile I saw that under War and Peace, and bearing the label of Maestro Ferraro's library, a tattered volume was sticking out."
 - Bruges-la-Morte by Georges Rodenbach: ""Bruges-la-Morte." "Are there ghosts?" "I don't know." "May I come along when you give it to him?""
+- Don Quixote by Miguel de Cervantes: "Too many bad gallant novels, Lenù, make a Don Quixote; but here in Naples we, with all due respect to Don Quixote, have no need to tilt against windmills."
 
 ## My Cousin Rachel by Daphne du Maurier (1951)
 https://bookjumpr.com/daphne-du-maurier/my-cousin-rachel
 - The New Botanic Garden by Sydenham Edwards: "Beneath was an added note of the source from where she had taken the information: The New Botanic Garden. Printed for John Stockdale and Company, by T. Bousley, Bold Court. Fleet Street. 1812."
+- Rip Van Winkle by Washington Irving: "“Tell me about it,” I said. I had all the curiosity of someone who has been asleep for years, like Rip van Winkle, to find the world had gone along without him."
 
 ## My Individualism by Natsume Sōseki (1914)
 https://bookjumpr.com/natsume-soseki/my-individualism
@@ -6596,6 +6643,7 @@ https://bookjumpr.com/orhan-pamuk/nights-of-plague
 - Madame Bovary by Gustave Flaubert: "The famous French novel's immoral, unstable heroine Madame Bovary also committed suicide in the same manner"
 - The Three Musketeers by Alexandre Dumas: "The Three Musketeers had been screened at the Majestic Cinema in Arkaz this winter, but that my mother...deemed it not appropriate for my age"
 - Oedipus Rex by Sophocles: "the bearded lead actor of a Greek theater troupe who had come to Arkaz for a production of Oedipus Rex"
+- Robinson Crusoe by Daniel Defoe: "living on hills and mountains and in forests, a little like Robinson Crusoe"
 
 ## Nine Stories by J. D. Salinger (1953)
 https://bookjumpr.com/j-d-salinger/nine-stories
@@ -6604,6 +6652,7 @@ https://bookjumpr.com/j-d-salinger/nine-stories
 - Fu Manchu by Sax Rohmer: ""my word for it came straight out of a French edition of Sax Rohmer's Fu Manchu books" (De Daumier-Smith's Blue Period)"
 - Die Zeit ohne Beispiel by Joseph Goebbels: ""It was a book by Goebbels, entitled 'Die Zeit Ohne Beispiel.'" (For Esmé—with Love and Squalor)"
 - The Harvard Classics by Charles W. Eliot: ""I bought a complete set of the Harvard Classics—chiefly because Bobby said we didn't have room for them in our suite—and rather perversely read all fifty volumes." (De Daumier-Smith's Blue Period)"
+- Madame Bovary by Gustave Flaubert: ""Madame Bovary at Columbia Extension School... Madame Bovary takes a course in Television Appreciation." (Pretty Mouth and Green My Eyes)"
 
 ## No Longer Human by Osamu Dazai (1948)
 https://bookjumpr.com/osamu-dazai/no-longer-human
@@ -6675,6 +6724,8 @@ https://bookjumpr.com/elizabeth-gaskell/north-and-south
 - The Republic by Plato: "We will read Plato's Republic as soon as we have finished Homer."
 - A Thousand and One Nights by Anonymous: "the steam-hammer, which was recalling to Mr. Hale some of the wonderful stories of subservient genii in the Arabian Nights"
 - Tales of the Alhambra by Washington Irving: "ever since I read the Tales of the Alhambra."
+- Don Quixote by Miguel de Cervantes: "One cannot help admiring him, with a mixture of pity in one's admiration, something like what one feels for Don Quixote."
+- Robinson Crusoe by Daniel Defoe: "A cast-away lonely as Robinson Crusoe--a prisoner immured in a dungeon for life--nay, even a saint in Patmos, has his endurance, his strength, his faith, best described by being spoken of as "a man.""
 
 ## Northanger Abbey by Jane Austen (1817)
 https://bookjumpr.com/jane-austen/northanger-abbey
@@ -7025,6 +7076,7 @@ https://bookjumpr.com/willa-cather/one-of-ours
 - Robinson Crusoe by Daniel Defoe: "Later he found arithmetic and geography more interesting than "Robinson Crusoe.""
 - Reisebilder by Heinrich Heine: "picked up a book from the table, a volume of Heine's Reisebilder in German."
 - Un Crime d'Amour by Paul Bourget: "the book with which he had read himself to sleep last night; the title, "Un Crime d'Amour""
+- Don Quixote by Miguel de Cervantes: "I'm no sissy, but that fellow's a regular Don Quixote."
 
 ## Onna Keizu by Izumi Kyōka (1907)
 https://bookjumpr.com/izumi-kyoka/onna-keizu
@@ -7216,6 +7268,7 @@ https://bookjumpr.com/edward-w-said/orientalism
 - After Arabs and Jews: Remaking Levantine Culture by Ammiel Alcalay: "It is to be found, to mention only three, in Ammiel Alcalay’s After Arabs and Jews: Remaking Levantine Culture, Paul Gilroy’s The Black Atlantic: Modernity and Double-Consciousness, and Moira Ferguson’s Subject to Others: British Women Writers and Colonial Slavery, 1670–1834.11"
 - The Black Atlantic by Paul Gilroy: "It is to be found, to mention only three, in Ammiel Alcalay’s After Arabs and Jews: Remaking Levantine Culture, Paul Gilroy’s The Black Atlantic: Modernity and Double-Consciousness, and Moira Ferguson’s Subject to Others: British Women Writers and Colonial Slavery, 1670–1834.11"
 - Subject to Others: British Women Writers and Colonial Slavery, 1670–1834 by Moira Ferguson: "It is to be found, to mention only three, in Ammiel Alcalay’s After Arabs and Jews: Remaking Levantine Culture, Paul Gilroy’s The Black Atlantic: Modernity and Double-Consciousness, and Moira Ferguson’s Subject to Others: British Women Writers and Colonial Slavery, 1670–1834.11"
+- Robinson Crusoe by Daniel Defoe: "To so preciously constituted a figure as Chateaubriand, the Orient was a decrepit canvas awaiting his restorative efforts. The Oriental Arab was “civilized man fallen again into a savage state”: no wonder, then, that as he watched Arabs trying to speak French, Chateaubriand felt like Robinson Crusoe thrilled by hearing his parrot speak…"
 
 ## Orlando by Virginia Woolf (1928)
 https://bookjumpr.com/virginia-woolf/orlando
@@ -7266,6 +7319,7 @@ https://bookjumpr.com/charles-dickens/our-mutual-friend
 - Tales of the Genii by James Ridley: "Then, my precious child, the fun of it is that nobody knows who these Veneerings are, and that they know nobody, and that they have a house out of the Tales of the Genii, and give dinners out of the Arabian Nights."
 - Hamlet by William Shakespeare: "I can say to you of the healthful music of my pulse what Hamlet said of his."
 - Gulliver's Travels by Jonathan Swift: "I felt like Gulliver with the Lilliputians firing upon him."
+- Macbeth by William Shakespeare: "Mr George Sampson shortly afterwards took his leave, accompanied by Miss Lavinia with a candle as far as the hall, and without a candle as far as the garden gate; Mrs Wilfer, washing her hands of the Boffins, went to bed after the manner of Lady Macbeth; and R."
 
 ## Out of the East: Reveries and Studies in New Japan by Lafcadio Hearn (1895)
 https://bookjumpr.com/lafcadio-hearn/out-of-the-east-reveries-and-studies-in-new-japan
@@ -7419,6 +7473,7 @@ https://bookjumpr.com/honore-de-balzac/pere-goriot
 - A Thousand and One Nights by Anonymous: "he began to think that this was some story out of the Arabian Nights made real"
 - Delphine by Madame de Staël: ""DELPHINE." That last word doubtless contained an allusion to some scene that had taken place between them."
 - Le Mont Sauvage by René-Charles Guilbert de Pixérécourt: "Marty in Le Mont Sauvage, a fine play taken from Le Solitaire"
+- Don Quixote by Miguel de Cervantes: "I am like Don Quixote, I have a fancy for defending the weak against the strong."
 
 ## Peregrine Pickle by Tobias Smollett (1751)
 https://bookjumpr.com/tobias-smollett/peregrine-pickle
@@ -7497,6 +7552,7 @@ https://bookjumpr.com/susanna-clarke/piranesi
 ## Plain Tales from the Hills by Rudyard Kipling (1888)
 https://bookjumpr.com/rudyard-kipling/plain-tales-from-the-hills
 - Atalanta in Calydon by Algernon Charles Swinburne: "One day, indeed, he began reciting Atalanta in Calydon, and went through it to the end, beating time to the swing of the verse with a bedstead-leg."
+- Robinson Crusoe by Daniel Defoe: "Few people can afford to play Robinson Crusoe anywhere--least of all in India, where we are few in the land, and very much dependent on each other's kind offices."
 
 ## Play It as It Lays by Joan Didion (1970)
 https://bookjumpr.com/joan-didion/play-it-as-it-lays
@@ -7577,6 +7633,7 @@ https://bookjumpr.com/a-s-byatt/possession
 - Totem and Taboo by Sigmund Freud: "I think often of what Freud said about the relations of our primitive forebears to the dead... 'The fact that demons are always regarded as the spirits of those who have died recently.'"
 - Love's Alchemy by John Donne: "Mummy Possest is of course a quotation from John Donne, 'Love's Alchemy.' 'Hope not for minde in women; at their best/Sweetnesse and wit, they are but Mummy, Possest.'"
 - On the Origin of Species by Charles Darwin: "The Origin of Species was published in 1859. Ash’s friend Michelet, the great historian, had at this time taken to nature study"
+- Jane Eyre by Charlotte Brontë: "she resembles the romantic Jane Eyre, so powerful, so passionate, so observant beneath her sober exterior."
 
 ## Pragmatism by William James (1907)
 https://bookjumpr.com/william-james/pragmatism
@@ -7889,6 +7946,7 @@ https://bookjumpr.com/neal-stephenson/reamde
 ## Rebecca by Daphne du Maurier (1938)
 https://bookjumpr.com/daphne-du-maurier/rebecca
 - The Hound of Heaven by Francis Thompson: "I felt rather like someone peering through the keyhole of a locked door, and a little furtively I laid the book aside. What hound of heaven had driven him to the high hills this afternoon?"
+- Alice's Adventures in Wonderland by Lewis Carroll: "“Put a ribbon round your hair and be Alice-in-Wonderland,” said Maxim lightly; “you look like it now, with your finger in your mouth.”"
 
 ## Rebecca of Sunnybrook Farm by Kate Douglas Wiggin (1903)
 https://bookjumpr.com/kate-douglas-wiggin/rebecca-of-sunnybrook-farm
@@ -8005,6 +8063,7 @@ https://bookjumpr.com/kevin-kwan/rich-people-problems
 - Far Eastern Tales by W. Somerset Maugham: "Somerset Maugham's Far Eastern Tales."
 - Debrett's by Debrett's: "I don't know which edition of Debrett's Yolanda Amanjiwo is reading, but she was absolutely incorrect."
 - A Clockwork Orange by Anthony Burgess: ""You might as well have put on A Clockwork Orange for them." "I'm a bad father, Astrid.""
+- Anna Karenina by Leo Tolstoy: "That still doesn't give you any excuse to be Anna Karenina!"
 
 ## Right Ho, Jeeves by P. G. Wodehouse (1934)
 https://bookjumpr.com/p-g-wodehouse/right-ho-jeeves
@@ -8227,6 +8286,7 @@ https://bookjumpr.com/salman-rushdie/shalimar-the-clown
 ## Shallow Soil by Knut Hamsun (1893)
 https://bookjumpr.com/knut-hamsun/shallow-soil
 - Niels Lyhne by J. P. Jacobsen: "reminds one of the very greatest passages in that Danish classic, 'Niels Lyhne.'"
+- King Lear by William Shakespeare: "an emperor in defeat, King Lear, thoughts and thoughts."
 
 ## Shame by Annie Ernaux (1997)
 https://bookjumpr.com/annie-ernaux/shame
@@ -8550,6 +8610,7 @@ https://bookjumpr.com/john-williams/stoner
 - English Bards and Scotch Reviewers by Byron: "Then would you care to comment upon 'English Bards and Scottish Reviewers?'"
 - Hymn to Intellectual Beauty by Percy Bysshe Shelley: "I intend to trace Shelley's first rejection of Godwinian necessitarianism for a more or less Platonic ideal, in the 'Hymn to Intellectual Beauty'"
 - Rhetoric by Aristotle: "You will find an extended discussion of the 'topic' in Book Two of The Rhetoric of Aristotle, and in Lane Cooper's edition there is an introductory essay"
+- Don Quixote by Miguel de Cervantes: "You, too, are among the infirm—you are the dreamer, the madman in a madder world, our own midwestern Don Quixote without his Sancho, gamboling under the blue sky."
 
 ## Stranger in a Strange Land by Robert A. Heinlein (1961)
 https://bookjumpr.com/robert-a-heinlein/stranger-in-a-strange-land
@@ -8567,6 +8628,7 @@ https://bookjumpr.com/belle-burden/strangers-a-memoir-of-marriage
 - The Brothers Karamazov by Fyodor Dostoevsky: "They discovered they had the same favorite book, The Brothers Karamazov, and they walked through Central Park after dinner, to the Doubleday Book Shop on Fifth Avenue, so my father could buy her his favorite anthology of poetry."
 - Deenie by Judy Blume: "I remember many solitary afternoons and evenings, doing my homework at my little desk with a rolltop cover, reading Deenie and Harriet the Spy on my bedroom floor, spending hours watching sitcoms, The Love Boat, and MTV, alone on my mother’s bed."
 - Harriet the Spy by Louise Fitzhugh: "I remember many solitary afternoons and evenings, doing my homework at my little desk with a rolltop cover, reading Deenie and Harriet the Spy on my bedroom floor, spending hours watching sitcoms, The Love Boat, and MTV, alone on my mother’s bed."
+- Clifford the Big Red Dog by Norman Bridwell: "And then, like Clifford the Big Red Dog, Charlie grew before our eyes to almost a hundred pounds, with a thick fluffy coat."
 
 ## Streets of Laredo by Larry McMurtry (1993)
 https://bookjumpr.com/larry-mcmurtry/streets-of-laredo
@@ -8748,6 +8810,7 @@ https://bookjumpr.com/percival-everett/telephone
 - Macbeth by William Shakespeare: "She laughed and asked, “What if Shakespeare was just hitting keys?” “Shakespeare didn’t have a typewriter,” I said. “What if he was just making marks on paper? And that’s how he came up with Macbeth?” “I doubt it. Maybe Measure for Measure. I could see that with Measure for Measure. Not Macbeth.”"
 - Measure for Measure by William Shakespeare: "“What if he was just making marks on paper? And that’s how he came up with Macbeth?” “I doubt it. Maybe Measure for Measure. I could see that with Measure for Measure. Not Macbeth.”"
 - Infinite Jest by David Foster Wallace: "“Most overrated novel?” I asked. Together we said, “Infinite Jest.”"
+- Don Quixote by Miguel de Cervantes: "Without hope. There is nothing to fight. It is like fighting time. Don Quixote. Would that my daughter could have clawed her way back or that I could have rescued her, but no such thing was possible."
 
 ## Terminal Man by Michael Crichton (1972)
 https://bookjumpr.com/michael-crichton/terminal-man
@@ -8807,6 +8870,7 @@ https://bookjumpr.com/tobias-smollett/the-adventures-of-roderick-random
 - Robinson Crusoe by Daniel Defoe: "…of his way; and asked me if I had got never a piece of secret history, thrown into a series of letters, or a volume of adventures, such as those of Robinson Crusoe, and Colonel Jack, or a collection of Conundrums, wherewith to entertain the plantations."
 - Colonel Jack by Daniel Defoe: "…me if I had got never a piece of secret history, thrown into a series of letters, or a volume of adventures, such as those of Robinson Crusoe, and Colonel Jack, or a collection of Conundrums, wherewith to entertain the plantations."
 - Odes by Horace: "for Horace uses the words poto and bibo indifferently for the same purpose, as in the twentieth Ode of his first Book."
+- Don Quixote by Miguel de Cervantes: "A third sort swore, that no other cause could be assigned for this undertaking than that which induced Don Quixote to attack the windmill."
 
 ## The Adventures of Sherlock Holmes by Arthur Conan Doyle (1892)
 https://bookjumpr.com/arthur-conan-doyle/the-adventures-of-sherlock-holmes
@@ -8848,6 +8912,7 @@ https://bookjumpr.com/ben-jonson/the-alchemist
 - Amadis of Gaul by Garci Rodríguez de Montalvo: "It is my humour: you are a pimp and a trig, And an Amadis de Gaul, or a Don Quixote."
 - A Thousand and One Nights by Anonymous: "“It looks like A Thousand and One Nights,” said the Englishman, impatient to meet with the alchemist."
 - The Emerald Tablet by Hermes Trismegistus: "“It’s the Emerald Tablet,” said the Englishman, proud that he might teach something to the boy. ... “What was written on the Emerald Tablet?” the boy wanted to know. — accepted at low confidence despite being a legendary/traditional Hermetic text rather than an ordinary book: the narrative treats it repeatedly as a specific, real, named…"
+- Don Quixote by Miguel de Cervantes: "It is my humour: you are a pimp and a trig, And an Amadis de Gaul, or a Don Quixote."
 
 ## The Alienist by Caleb Carr (1994)
 https://bookjumpr.com/caleb-carr/the-alienist
@@ -8909,6 +8974,7 @@ https://bookjumpr.com/anatole-france/the-amethyst-ring
 - Projet d'une dîme royale by Sébastien Le Prestre de Vauban: "a beautifully written manuscript on Royal Tithes ... presented to the Marshal by Vauban"
 - Handbuch der Archäologie der Kunst by Karl Otfried Müller: "Ottfried Müller's Manual is composed of three volumes and an atlas"
 - Dies Irae by Thomas of Celano: "the Dies Iræ was written during the thirteenth century in a Franciscan convent"
+- Robinson Crusoe by Daniel Defoe: "can't we call the dog Thursday, like Robinson Crusoe who called his man Friday"
 
 ## The Analects by Confucius (c. 400 BC)
 https://bookjumpr.com/confucius/the-analects
@@ -9006,6 +9072,11 @@ https://bookjumpr.com/carlos-ruiz-zafon/the-angel-s-game
 - War and Peace by Leo Tolstoy: "“Don’t be alarmed, Martín. It’s my metabolism; it’s a little slow.” “Today it’s as slow as War and Peace.”"
 - National Episodes by Benito Pérez Galdós: "He had no trouble finding words to tell me off for not putting a collection of the National Episodes in the right order!"
 - Canigó by Jacint Verdaguer: "They’ve assured him that in one morning they’ll get you to recite the entire Cartigó epic."
+- Jane Eyre by Charlotte Brontë: "If you do nothing to save her, it’s tantamount to murder.” “Don’t pull a Jane Eyre on me, Señor Sempere.”"
+- Hansel and Gretel by Brothers Grimm: "“Where are Hansel and Gretel?” “Marcos and Castelo were unable to come."
+- Little Red Riding Hood by Charles Perrault: "Old age is the lubricant of belief. When death knocks at the door, skepticism flies out the window. A serious cardiovascular fright and a person will even believe in Little Red Riding Hood."
+- Snow White by Brothers Grimm: "If there was anything in the press, we’ll find it for you. Besides, the archivist is a good friend of mine. Let me warn you that next to him I’m Snow White."
+- Sleeping Beauty by Anonymous: "I looked around at that holy site filled with nothing but ruins and ashes, emptiness and loneliness and knew that I would go back to fetch her that very night, with no more miracle or blessing than my own determination to tear her away from the clutches of that timid, infatuated doctor who had decided to turn her into his own Sleeping…"
 
 ## The Anthropocene Reviewed by John Green (2021)
 https://bookjumpr.com/john-green/the-anthropocene-reviewed
@@ -9596,6 +9667,7 @@ https://bookjumpr.com/italo-calvino/the-castle-of-crossed-destinies
 - Macbeth by William Shakespeare: "His chariot advances at the head of the English army, and finally Macbeth is forced to say: I 'gin to be aweary of The Sun, and wish the syntax o' The World were now undone."
 - King Lear by William Shakespeare: "the daughter he failed to understand and unjustly drove out while lending credence to the lying treachery of Regan and Goneril."
 - Faust by Johann Wolfgang von Goethe: "So the story of Doctor Faust mingles also with that of King Midas, in the card of the Ace of Coins, which portrays the terrestrial globe turned into a sphere of solid gold."
+- Don Juan Tenorio by José Zorrilla: "Now the tempter shows him the Arcanum of Love, in which the story of Faust is mingled with that of Don Juan Tenorio, also surely concealed within the network of the tarots."
 
 ## The Catcher in the Rye by J. D. Salinger (1951)
 https://bookjumpr.com/j-d-salinger/the-catcher-in-the-rye
@@ -9625,6 +9697,7 @@ https://bookjumpr.com/mary-renault/the-charioteer
 ## The Charterhouse of Parma by Stendhal (1839)
 https://bookjumpr.com/stendhal/the-charterhouse-of-parma
 - La Locandiera by Carlo Goldoni: "the play was Goldoni's _La Locanderia_. He examined the architecture of the building, scarcely did he turn his eyes to the stage."
+- Don Quixote by Miguel de Cervantes: "In all ages, the base Sancho Panza triumphs, you will find, in the long run, over the sublime Don Quixote."
 
 ## The City of God by Augustine of Hippo (426)
 https://bookjumpr.com/augustine-of-hippo/the-city-of-god
@@ -9633,6 +9706,7 @@ https://bookjumpr.com/augustine-of-hippo/the-city-of-god
 ## The City of Mist by Carlos Ruiz Zafón (2020)
 https://bookjumpr.com/carlos-ruiz-zafon/the-city-of-mist
 - Don Quixote by Miguel de Cervantes: "Bring your immortal book back to life and finish off the adventures of Don Quixote and his faithful squire for the pleasure and comfort of this poor reader whom you’ve turned into an orphan of wit and invention.’"
+- Dracula by Bram Stoker: "Because although God is patient, Gaudí, wherever he may be, is still waiting. OceanofPDF.com Two-Minute Apocalypse Written in English by Carlos Ruiz Zafón OceanofPDF.com The day the world ended I was standing at the corner of 5th and 57th checking my phone when a redhead with eyes of silver turned to me and said: ‘Have you noticed how…"
 
 ## The Cloister and the Hearth by Charles Reade (1861)
 https://bookjumpr.com/charles-reade/the-cloister-and-the-hearth
@@ -10202,6 +10276,7 @@ https://bookjumpr.com/tobias-smollett/the-expedition-of-humphry-clinker
 - The Ever Green by Allan Ramsay: "he mentioned a considerable number of pieces, which he insisted were equal in point of humour to any thing extant in any language dead or living--He, in particular, recommended a collection of detached poems, in two small volumes, intituled, The Ever-Green"
 - A Sentimental Journey by Laurence Sterne: "Baretti’s, together with Shandy’s Sentimental Travels, the public seems to be cloyed with that kind of entertainment"
 - Odes by Horace: "as appears in Van Vloudel’s translation of Horace, in that beautiful ode, Quis multa gracilis, &c."
+- Don Quixote by Miguel de Cervantes: "Here he was interrupted by my uncle; who asked peevishly if he was Don Quixote enough, at this time of day, to throw down his gauntlet as champion for a man who had treated him with such ungrateful neglect."
 
 ## The Extraordinary Adventures of Arsène Lupin by Maurice Leblanc (1907)
 https://bookjumpr.com/maurice-leblanc/the-extraordinary-adventures-of-arsene-lupin
@@ -10327,6 +10402,7 @@ https://bookjumpr.com/elif-shafak/the-flea-palace
 - Discourse on Voluntary Servitude by Étienne de La Boétie: "Before the end of the term, I should assign ‘The Discourse of Voluntary Servitude’ to the Thursday section."
 - The Sickness unto Death by Søren Kierkegaard: "I took out the copy of ‘Sickness Unto Death’ from my briefcase and placed it on her desk."
 - The Praise of Folly by Erasmus: "‘We have read from, “In Praise of Folly”, by Erasmus. The part where he mentions Fortuna we compared to Machiavelli’s Fortuna. Entirely read, analyzed and memorized!’ Ece spoke up."
+- Peter Pan by J. M. Barrie: "As we found our voices, became encouraged and burst out with explosions of our own, Ethel provided every comfort by constantly serving us. The genie in the lamp, the houris of heaven, even Peter Pan’s fairy…none would have served their masters with as much devotion. Ultimately, sooner or later, all these guest-masters ended up falling in…"
 
 ## The Flight of the Falcon by Daphne du Maurier (1965)
 https://bookjumpr.com/daphne-du-maurier/the-flight-of-the-falcon
@@ -10353,6 +10429,7 @@ https://bookjumpr.com/elif-shafak/the-forty-rules-of-love
 https://bookjumpr.com/alexandre-dumas/the-forty-five-guardsmen
 - Chicot the Jester by Alexandre Dumas: "led Chicot to the little room already so well known to all readers of "Chicot, the Jester.""
 - On the Nature of Things by Lucretius: "Because you are not a Latin scholar, and have not read the 'De Natura Rerum.'"
+- Don Quixote by Miguel de Cervantes: "a gray-headed lackey, who looked like the precursor of Sancho Panza, as his master did of Don Quixote."
 
 ## The Fountainhead by Ayn Rand (1943)
 https://bookjumpr.com/ayn-rand/the-fountainhead
@@ -10404,6 +10481,7 @@ https://bookjumpr.com/matt-dinniman/the-gate-of-the-feral-gods
 https://bookjumpr.com/elif-shafak/the-gaze
 - Üç Nesil-Üç Hayat by Refik Halid Karay: "‘There are inquisitive eyes behind each lattice screen; It can be said that every lattice screen is a spy-hole shaped like a piece of baklava; Thousands of lattice-framed eyes watch the neighbourhood.’ Refik Halid Üç Nesil-Üç Hayat (epigraph)"
 - Hansel and Gretel by Brothers Grimm: "Without hurrying, and without taking a break, and in great detail, she told the story of Hansel and Gretel, who fell under the power of the world’s most wicked witch, while they were nibbling at the glazed sugar windows, and the door made of marzipan, and the chimney of dough, and the lawn of strawberry pudding, the fences of double…"
+- Snow White by Brothers Grimm: "B-C had come home. Pamuk Prenses (Snow White): The dwarves wept at Snow White’s death, and were heartsick to think they’d never see her beauty again. In the end they decided to put her in a glass coffin so they could look at her forever. ‘So you’ve read the Dictionary of Gazes."
 
 ## The Ghost Writer by Philip Roth (1979)
 https://bookjumpr.com/philip-roth/the-ghost-writer
@@ -10593,6 +10671,7 @@ https://bookjumpr.com/walter-isaacson/the-greatest-sentence-ever-written
 https://bookjumpr.com/fergus-hume/the-green-mummy
 - The White Cat by Madame d'Aulnoy: "resembled the Fairy Garden in Madame D'Aulnoy's story of The White Cat"
 - Alice's Adventures in Wonderland by Lewis Carroll: "I noticed myself, Archie, the oddity of finding a cornfield surrounded by cottages. It's like Alice in Wonderland."
+- Don Quixote by Miguel de Cervantes: "not unlike Dore's conception of Don Quixote"
 
 ## The Guermantes Way by Marcel Proust (1920)
 https://bookjumpr.com/marcel-proust/the-guermantes-way
@@ -11064,6 +11143,7 @@ https://bookjumpr.com/sinclair-lewis/the-job
 - Vanity Fair by William Makepeace Thackeray: "Una had nibbled at Shakespeare, Tennyson, Longfellow, and Vanity Fair in her high-school days"
 - Ships That Pass in the Night by Beatrice Harraden: "listed among library books: "Sartor Resartus, and Ships that Pass in the Night""
 - The Last Rose of Summer by Thomas Moore: "give me one of the good old songs like 'The Last Rose of Summer'"
+- Rip Van Winkle by Washington Irving: "excursionists up the Hudson to the storied hills of Rip Van Winkle"
 
 ## The Jungle by Upton Sinclair (1906)
 https://bookjumpr.com/upton-sinclair/the-jungle
@@ -11134,6 +11214,11 @@ https://bookjumpr.com/carlos-ruiz-zafon/the-labyrinth-of-the-spirits
 - Carmilla by Sheridan Le Fanu: "Celibate and with even fewer prospects than Le Fanu’s Carmilla"
 - Malleus Maleficarum by Heinrich Kramer: "David carried the burden of that raving fantasy and many others, and believed unquestioningly that his literary demon was hunting him down because he, true to character, hadn’t thought of anything better to do than betray him, break their agreement, and destroy the present-day Malleus Maleficarum at the very last moment"
 - Shakespeare's Sonnets by William Shakespeare: "Were you expecting Shakespeare’s sonnets?"
+- Don Quixote by Miguel de Cervantes: "His obsession worried her almost as much as it worried me: I was beginning to fear my father was going off his rocker like Don Quixote, only the other way around: not from too much reading but from too much writing."
+- Cinderella by Anonymous: "Three hours less than Cinderella."
+- The Phantom of the Opera by Gaston Leroux: "And tell me, did you find the Phantom of the Opera?”"
+- The Picture of Dorian Gray by Oscar Wilde: "I began to cry, and cursed my luck. When he touched my cheek, I knew I was still in love with my very own Dorian Gray, my preferred lunatic, and the only man I had always yearned to have his way with me. * * * I can’t remember what words we exchanged. That moment is still a blur in my memory."
+- Lady Chatterley's Lover by D. H. Lawrence: "The day she was due to take the train to Madrid, Fernandito, who by dint of listening to boleros on the radio carried melodrama in his bloodstream, was waiting for her at the station dressed in his Sunday best, polished shoes, and the implausible air of an aspiring matinee idol, though somewhat on the short side. He carried a bunch of…"
 
 ## The Lacuna by Barbara Kingsolver (2009)
 https://bookjumpr.com/barbara-kingsolver/the-lacuna
@@ -11198,6 +11283,7 @@ https://bookjumpr.com/mary-shelley/the-last-man
 - The Shield of Hercules by Hesiod: "[23] Elton's Translation of Hesiod's “Shield of Hercules.”"
 - Arthur Mervyn by Charles Brockden Brown: "the masterly delineations of the author of Arthur Mervyn."
 - The Italian by Ann Radcliffe: "the dark monk, and floating figures of “The Italian”"
+- Robinson Crusoe by Daniel Defoe: "I compared myself to that monarch of the waste—Robinson Crusoe."
 
 ## The Last of the Mohicans by James Fenimore Cooper (1826)
 https://bookjumpr.com/james-fenimore-cooper/the-last-of-the-mohicans
@@ -11266,6 +11352,10 @@ https://bookjumpr.com/anna-katharine-green/the-leavenworth-case
 - The Merchant of Venice by William Shakespeare: "For she is wise, if I can judge of her; And fair she is, if that mine eyes be true; And true she is, as she has proved herself; And therefore like herself, wise, fair, and true, Shall she be placed in my constant soul." --Merchant of Venice."
 - Hamlet by William Shakespeare: "“Something is rotten in the State of Denmark.” Hamlet."
 - Les Misérables by Victor Hugo: "Vous regardez une etoile pour deux motifs, parce qu’elle est lumineuse et parce qu’elle est impenetrable. … la femme.” Les Miserables."
+
+## The Lesser Devil by Christopher Ruocchio (2020)
+https://bookjumpr.com/christopher-ruocchio/the-lesser-devil
+- Faust by Johann Wolfgang von Goethe: "Seen by the light of his soldier’s body armor, that familiar symbol seemed horribly alien. The demon he’d always associated with home and safety felt as threatening as once it must have been for Faust in the old story, and he paused to ask, “What are they?” “I’ve never opened them!” the adorator replied, and, grinning, blew the dust from…"
 
 ## The Library at Mount Char by Scott Hawkins (2015)
 https://bookjumpr.com/scott-hawkins/the-library-at-mount-char
@@ -11376,6 +11466,7 @@ https://bookjumpr.com/john-fowles/the-magus
 - The Golden Bough by James George Frazer: "Disembowelled corpses? Or Frazer … The Golden Bough?"
 - Little Gidding by T. S. Eliot: "a page where four lines had been underscored in red ink; from 'Little Gidding'. 'We shall not cease from exploration...'"
 - Alice's Adventures in Wonderland by Lewis Carroll: "as happily and alertly alone, as Alice in Wonderland."
+- Robinson Crusoe by Daniel Defoe: "For the second time that day I felt like Robinson Crusoe."
 
 ## The Maidens by Alex Michaelides (2021)
 https://bookjumpr.com/alex-michaelides/the-maidens
@@ -11664,6 +11755,7 @@ https://bookjumpr.com/fergus-hume/the-mystery-of-a-hansom-cab
 - An Omnibus Mystery by Fortuné du Boisgobey: "In one of Du Boisgobey's stories, entitled 'An Omnibus Mystery,' a murder closely resembling this tragedy takes place in an omnibus, but we question if even that author would have been daring enough to write about a crime being committed in such an unlikely place as a hansom cab."
 - The Pickwick Papers by Charles Dickens: "Yes; do you remember that horrible story of Dickens', in the 'Pickwick Papers,' about the man who was mad, and knew it, yet successfully concealed it for years?"
 - Aesop's Fables by Aesop: "Surely you don't want every song to have a moral, like a book of Aesop's Fables?""
+- Robinson Crusoe by Daniel Defoe: "A female Robinson Crusoe," says a writer who prided himself upon being a keen observer of human nature--"a female Robinson Crusoe would have gone mad for want of something to talk to.""
 
 ## The Mystery of Cloomber by Arthur Conan Doyle (1888)
 https://bookjumpr.com/arthur-conan-doyle/the-mystery-of-cloomber
@@ -11942,6 +12034,7 @@ https://bookjumpr.com/john-galsworthy/the-patrician
 https://bookjumpr.com/jack-london/the-people-of-the-abyss
 - A Child of the Jago by Arthur Morrison: "We next visited the municipal dwellings erected by the London County Council on the site of the slums where lived Arthur Morrison's "Child of the Jago.""
 - The Galley-Slave by Rudyard Kipling: "at once there came to me a bit of Kipling's "Galley Slave":— "By the brand upon my shoulder, by the gall of clinging steel;"
+- Oliver Twist by Charles Dickens: "When I asked for two rooms, the sublettees looked at me very much in the manner, I imagine, that a certain personage looked at Oliver Twist when he asked for more."
 
 ## The Perks of Being a Wallflower by Stephen Chbosky (1999)
 https://bookjumpr.com/stephen-chbosky/the-perks-of-being-a-wallflower
@@ -12081,6 +12174,7 @@ https://bookjumpr.com/machado-de-assis/the-posthumous-memoirs-of-bras-cubas
 - Macbeth by William Shakespeare: "I didn't want to be either Achilles or Lady Macbeth."
 - The Twelve Caesars by Suetonius: "Suetonius gave us a Claudius who was a simpleton—or 'a pumpkinhead' as Seneca called him."
 - Pensées by Blaise Pascal: "Let Pascal say that man is a thinking reed. No. He's a thinking erratum."
+- Gulliver's Travels by Jonathan Swift: "Fragile chains, my friends. I would break them with the action of a Gulliver."
 
 ## The Power of Habit by Charles Duhigg (2012)
 https://bookjumpr.com/charles-duhigg/the-power-of-habit
@@ -12175,6 +12269,7 @@ https://bookjumpr.com/henry-james/the-princess-casamassima
 https://bookjumpr.com/carlos-ruiz-zafon/the-prisoner-of-heaven
 - The Count of Monte Cristo by Alexandre Dumas: "‘I see you have a copy of The Count of Monte Cristo in that cabinet.’ He wasn’t the first customer to notice the book."
 - Les Misérables by Victor Hugo: "‘I’ve also read Les Misérables, so don’t even think of it,’ warned the priest."
+- Don Juan Tenorio by José Zorrilla: "‘What about her? Didn’t she mention that she’d received a letter from Don Juan Tenorio?’"
 
 ## The Prisoner of Zenda by Anthony Hope (1894)
 https://bookjumpr.com/anthony-hope/the-prisoner-of-zenda
@@ -12545,6 +12640,7 @@ https://bookjumpr.com/roberto-bolano/the-savage-detectives
 - Tractatus Logico-Philosophicus by Ludwig Wittgenstein: "At the time I was reading Wittgenstein's Tractatus, and everything I saw or did only heightened my sense of vulnerability."
 - L'Homme de désir by Louis-Claude de Saint-Martin: "he meant Louis Claude de Saint-Martin, author of The Man of Aspiration"
 - The Shining by Stephen King: "The bad guy in the movie, in The Shining, Jack Nicholson. That's right, the son of a bitch was writing a novel"
+- Don Quixote by Miguel de Cervantes: "a face with a few wrinkles already ... the female version of Don Quixote, as Pedro Garfias once said to me."
 
 ## The Scapegoat by Daphne du Maurier (1957)
 https://bookjumpr.com/daphne-du-maurier/the-scapegoat
@@ -12567,6 +12663,7 @@ https://bookjumpr.com/jack-london/the-sea-wolf
 ## The Secret Agent by Joseph Conrad (1907)
 https://bookjumpr.com/joseph-conrad/the-secret-agent
 - The Malay Archipelago by Alfred Russel Wallace: "does not Alfred Wallace relate in his famous book on the Malay Archipelago"
+- Don Quixote by Miguel de Cervantes: "a long, meagre face with the accentuated features of an energetic Don Quixote"
 
 ## The Secret City by Hugh Walpole (1919)
 https://bookjumpr.com/hugh-walpole/the-secret-city
@@ -12657,6 +12754,7 @@ https://bookjumpr.com/donna-tartt/the-secret-history
 - A Greek-English Lexicon by Henry George Liddell and Robert Scott: "I grabbed my Greek Prose composition book and my Liddell and Scott and ran to Julian’s office."
 - Why So Pale and Wan, Fond Lover? by John Suckling: "past my ghost in the glass (Why so pale and wan, fond lover?) I heard the wind in the trees."
 - Poems by Rupert Brooke: "wrapped around a paperback copy of the poems of Rupert Brooke and a box of Junior Mints."
+- Mary Poppins by P. L. Travers: "Camilla struggled on tiptoe to pull down her umbrella, which dragged her along in little skipping steps— Mary Poppins in her black funeral dress."
 
 ## The Secret of Chimneys by Agatha Christie (1925)
 https://bookjumpr.com/agatha-christie/the-secret-of-chimneys
@@ -12806,6 +12904,10 @@ https://bookjumpr.com/yone-noguchi/the-spirit-of-japanese-art
 - Paintings and Studies by Kyosai Kawanabe by Josiah Conder: "…many an admirer of his, like Josiah Conder in Paintings and Studies by Kyosai Kawanabe, a sumptuous book on the artist containing the representative work of his last eight years, sees only the serious side of his work."
 - Kyōsai Gadan by Kawanabe Kyosai: "I find in Kyosai Gwaden, an illustrated autobiography here and there humorously exaggerated but none the less sincere, from which all the writers on Kyosai, Professor Conder included, draw the materials of his life;"
 - A Japanese Artist in London by Yoshio Markino: "In England, many readers of Mr. Markino’s book, A Japanese Artist in London, will remember Hara’s name, as it is frequently repeated in the book;"
+
+## The Spoils of Poynton by Henry James (1897)
+https://bookjumpr.com/henry-james/the-spoils-of-poynton
+- Don Quixote by Miguel de Cervantes: "Her handsome, high-nosed, excited face might have been that of Don Quixote tilting at a windmill."
 
 ## The Star Rover by Jack London (1915)
 https://bookjumpr.com/jack-london/the-star-rover
@@ -13040,6 +13142,7 @@ https://bookjumpr.com/margaret-atwood/the-testaments
 https://bookjumpr.com/graham-greene/the-third-man
 - Riders of the Purple Sage by Zane Grey: "Martins, without thinking, said, 'Grey.' He meant of course the author of Riders of the Purple Sage, and he was pleased to find his reply gave general satisfaction"
 - Allan Quatermain by H. Rider Haggard: "If you have ever read the adventures of Allan Quartermain and the account of his voyage along the underground river to the city of Milosis, you will be able to picture the scene of Lime's last stand."
+- Peter Pan by J. M. Barrie: "Marlowe's devils wore squibs attached to their tails: evil was like Peter Pan—it carried with it the horrifying and horrible gift of eternal youth."
 
 ## The Thirteenth Tale by Diane Setterfield (2006)
 https://bookjumpr.com/diane-setterfield/the-thirteenth-tale
@@ -13306,6 +13409,7 @@ https://bookjumpr.com/jack-london/the-valley-of-the-moon
 - Afloat in the Forest by Thomas Mayne Reid: "Saxon read the title. It was "Afloat in the Forest.""
 - The Story of the Files: A Review of Californian Writers and Literature by Ella Sterling Mighels: "It's 'The Story of the Files,'" she explained."
 - Erling the Bold by R. M. Ballantyne: "Now if mine had been only Erling--you know, Erling the Bold--or Wolf, or Swen, or Jarl!""
+- Robinson Crusoe by Daniel Defoe: "You're Robinson Crusoe an' I'm your man Friday."
 
 ## The Varieties of Religious Experience by William James (1902)
 https://bookjumpr.com/william-james/the-varieties-of-religious-experience
@@ -13587,6 +13691,7 @@ https://bookjumpr.com/mikhail-bulgakov/the-white-guard
 - War and Peace by Leo Tolstoy: "If you really want to know, I've read War and Peace."
 - Demons by Fyodor Dostoevsky: "A copy of Dostoevsky lay open and unread on the floor by Alexei's bed, the desperate characters of The Possessed prophesying doom while Elena slept peacefully."
 - Eugene Onegin by Alexander Pushkin: "Mikhail Shpolyansky was dark and clean-shaven... and he looked exactly like Eugene Onegin."
+- Taras Bulba by Nikolai Gogol: "In the green shadows he looks exactly like the Taras Bulba."
 
 ## The White Tiger by Aravind Adiga (2008)
 https://bookjumpr.com/aravind-adiga/the-white-tiger
@@ -13779,6 +13884,10 @@ https://bookjumpr.com/elif-shafak/there-are-rivers-in-the-sky
 - The Wind in the Willows by Kenneth Grahame: "Zaleekhah winces, recognizing the reference to a children’s book her mother would read to her – The Wind in the Willows."
 - Les Misérables by Victor Hugo: "He has read Victor Hugo, and remembers the descriptions of water in Les Misérables."
 - Layla and Majnun by Nizami Ganjavi: "‘You know you are behaving like Majnun.’ ‘Who is that?’ ‘It is a famous poem: Layla and Majnun. Qays was in love with Layla and she loved him back, but they could never be together."
+- Don Quixote by Miguel de Cervantes: "And, if not, the sidekicks. Sancho Panza to Don Quixote. Friday to Robinson Crusoe."
+- Robinson Crusoe by Daniel Defoe: "Sancho Panza to Don Quixote. Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.’ ‘Dr Watson to Sherlock Holmes …’ Nen offers helpfully. ‘Precisely!"
+- Adventures of Huckleberry Finn by Mark Twain: "Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.’ ‘Dr Watson to Sherlock Holmes …’ Nen offers helpfully. ‘Precisely! As long as we know our place in the background, it’s fine."
+- The Adventures of Tom Sawyer by Mark Twain: "Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.’ ‘Dr Watson to Sherlock Holmes …’ Nen offers helpfully. ‘Precisely! As long as we know our place in the background, it’s fine."
 
 ## There but for the by Ali Smith (2011)
 https://bookjumpr.com/ali-smith/there-but-for-the
@@ -14030,6 +14139,7 @@ https://bookjumpr.com/mark-z-danielewski/tom-s-crossing
 - Treasure Island by Robert Louis Stevenson: "Like the illustrations from his weathered copy of Treasure Island by Robert Louis Stevenson, this edition published back in 1911, which Cal still had somewhere, though instead of sea adventures, there were mountains, and instead of minted coins in bread bags, there was fire."
 - Cinderella by Anonymous: "Gilbert Gatenby, dead from heat stroke, and just from joggin too, around Capitol Hill, well, he would always warn his students that whether you was talkin about Cinderella or The Red Shoes, or any number of other examples, fairy tales was hard on feet."
 - The Red Shoes by Hans Christian Andersen: "Gilbert Gatenby, dead from heat stroke, and just from joggin too, around Capitol Hill, well, he would always warn his students that whether you was talkin about Cinderella or The Red Shoes, or any number of other examples, fairy tales was hard on feet."
+- Dracula by Bram Stoker: "Maybe it was her that done it! Like some Dracula, she sucked on his neck the whole way back! Though nearly just as unlikely, as more groups were comin to agree, was the Kalin kid cuttin Russel’s throat and then Russel climbin back on the horse and ridin all the way to his brother’s house on Fir Avenue."
 
 ## Tomorrow, and Tomorrow, and Tomorrow by Gabrielle Zevin (2022)
 https://bookjumpr.com/gabrielle-zevin/tomorrow-and-tomorrow-and-tomorrow
@@ -14081,6 +14191,7 @@ https://bookjumpr.com/george-du-maurier/trilby
 - David Copperfield by Charles Dickens: "Then Mrs. Bagot, as a reward for such winning docility, would read her _David Copperfield_, and that was heavenly indeed!"
 - Oliver Twist by Charles Dickens: "putting his forefinger to the side of his nose, like Noah Claypole in _Oliver Twist_."
 - The Cup by Alfred Tennyson: "not even Miss Ellen Terry as the priestess of Artemis in the late Laureate's play, "The Cup.""
+- Quentin Durward by Walter Scott: "like Quentin Durward, this d'Artagnan was a Scotsman"
 
 ## Tristram Shandy by Laurence Sterne (1759)
 https://bookjumpr.com/laurence-sterne/tristram-shandy
@@ -14189,6 +14300,10 @@ https://bookjumpr.com/harriet-beecher-stowe/uncle-tom-s-cabin
 - Paradise Lost by John Milton: "…"keeping-room," as it is termed, he will remember the staid, respectable old book-case, with its glass doors, where Rollin's History,* Milton's Paradise Lost, Bunyan's Pilgrim's Progress, and Scott's Family Bible,** stand side by side in decorous order, with multitudes of other books,…"
 - The Pilgrim's Progress by John Bunyan: "…it is termed, he will remember the staid, respectable old book-case, with its glass doors, where Rollin's History,* Milton's Paradise Lost, Bunyan's Pilgrim's Progress, and Scott's Family Bible,** stand side by side in decorous order, with multitudes of other books, equally solemn and respectable."
 - The Ancient History by Charles Rollin: "* _The Ancient History_, ten volumes (1730-1738), by the French historian Charles Rollin (1661-1741)."
+
+## Under Fire by Henri Barbusse (1916)
+https://bookjumpr.com/henri-barbusse/under-fire
+- Don Quixote by Miguel de Cervantes: "He has bent his long Don Quixote carcase down in the shadow, and outstretched the lean neck"
 
 ## Under Western Eyes by Joseph Conrad (1911)
 https://bookjumpr.com/joseph-conrad/under-western-eyes
@@ -14431,6 +14546,10 @@ https://bookjumpr.com/walter-scott/waverley
 - The Merry Devil of Edmonton by Anonymous: "who often resembled, in his quaint humour, mine Host of the Garter in the Merry Wives of Windsor; or Blague of the George in the Merry Devil of Edmonton."
 - The Gypsies Metamorphosed by Ben Jonson: "Love a horse and a hound, but no part of a swine. The Gipsies Metamorphosed."
 
+## We Have Always Lived in the Castle by Shirley Jackson (1962)
+https://bookjumpr.com/shirley-jackson/we-have-always-lived-in-the-castle
+- Robinson Crusoe by Daniel Defoe: ""Robinson Crusoe dressed in the skins of animals," I told her."
+
 ## We the Living by Ayn Rand (1936)
 https://bookjumpr.com/ayn-rand/we-the-living
 - The ABC of Communism by Nikolai Bukharin and Evgeni Preobrazhensky: "She had copied her thesis, barely changing the words, from the "ABC of Communism," a book whose study was compulsory in every school in the country."
@@ -14543,6 +14662,7 @@ https://bookjumpr.com/philip-roth/when-she-was-good
 https://bookjumpr.com/h-g-wells/when-the-sleeper-wakes
 - Heart of Darkness by Joseph Conrad: "‘The Heart of Darkness,’ he had never heard of before nor ‘The Madonna of the Future’--no doubt if they were indeed stories, they were by post Victorian authors."
 - The Madonna of the Future by Henry James: "‘The Heart of Darkness,’ he had never heard of before nor ‘The Madonna of the Future’--no doubt if they were indeed stories, they were by post Victorian authors."
+- Rip Van Winkle by Washington Irving: "It’s Rip Van Winkle come real.” “It’s Bellamy,” said Warming."
 
 ## When We Were Orphans by Kazuo Ishiguro (2000)
 https://bookjumpr.com/kazuo-ishiguro/when-we-were-orphans
@@ -14825,6 +14945,7 @@ https://bookjumpr.com/hilary-mantel/wolf-hall
 ## Women in Love by D. H. Lawrence (1920)
 https://bookjumpr.com/d-h-lawrence/women-in-love
 - Fathers and Sons by Ivan Turgenev: "“Fathers and Sons, by Turgenev,” said the little foreigner, pronouncing every syllable distinctly."
+- Romeo and Juliet by William Shakespeare: "We’ll go tomorrow to Verona, and find Romeo and Juliet, and sit in the amphitheatre."
 
 ## Words Are My Matter by Ursula K. Le Guin (2016)
 https://bookjumpr.com/ursula-k-le-guin/words-are-my-matter
@@ -14957,6 +15078,10 @@ https://bookjumpr.com/ryunosuke-akutagawa/words-of-a-pygmy
 ## Wuthering Heights by Emily Brontë (1847)
 https://bookjumpr.com/emily-bronte/wuthering-heights
 - King Lear by William Shakespeare: "…their peril to keep me one minute longer--with several incoherent threats of retaliation that, in their indefinite depth of virulency, smacked of King Lear."
+
+## Wylder's Hand by Sheridan Le Fanu (1864)
+https://bookjumpr.com/sheridan-le-fanu/wylder-s-hand
+- Macbeth by William Shakespeare: "I looked at her as she stood gravely gazing from the window. Is it Lady Macbeth?"
 
 ## Yellowface by Rebecca F. Kuang (2023)
 https://bookjumpr.com/rebecca-f-kuang/yellowface

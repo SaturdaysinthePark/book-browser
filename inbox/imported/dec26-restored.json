@@ -1,0 +1,258 @@
+{
+ "books": [
+  {
+   "title": "Clifford the Big Red Dog",
+   "author": "Norman Bridwell",
+   "year": 1963,
+   "synopsis": "A girl named Emily Elizabeth describes life with her enormous red dog, whose size turns everyday play into comic trouble.",
+   "genre": "FICTION"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Orientalism",
+   "sourceAuthor": "Edward W. Said",
+   "mentioned": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "note": "To so preciously constituted a figure as Chateaubriand, the Orient was a decrepit canvas awaiting his restorative efforts. The Oriental Arab was \u201ccivilized man fallen again into a savage state\u201d: no wonder, then, that as he watched Arabs trying to speak French, Chateaubriand felt like Robinson Crusoe thrilled by hearing his parrot speak for the first time. True, there were places like Bethlehem (whose etymological meaning Chateaubriand got completely wrong) in which one found again some semblance of real\u2014that is, European\u2014civilization, but those were few and far between."
+  },
+  {
+   "source": "Strangers: A Memoir of Marriage",
+   "sourceAuthor": "Belle Burden",
+   "mentioned": "Clifford the Big Red Dog",
+   "author": "Norman Bridwell",
+   "note": "And then, like Clifford the Big Red Dog, Charlie grew before our eyes to almost a hundred pounds, with a thick fluffy coat."
+  },
+  {
+   "source": "My Cousin Rachel",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Rip Van Winkle",
+   "author": "Washington Irving",
+   "note": "\u201cTell me about it,\u201d I said. I had all the curiosity of someone who has been asleep for years, like Rip van Winkle, to find the world had gone along without him."
+  },
+  {
+   "source": "Rebecca",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "note": "\u201cPut a ribbon round your hair and be Alice-in-Wonderland,\u201d said Maxim lightly; \u201cyou look like it now, with your finger in your mouth.\u201d"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Frankenstein",
+   "author": "Mary Shelley",
+   "note": "You're trying to take my knight, aren't you, Mr. Frankenstein?\" The Frankenstein comment hit Ted like a brick."
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Rip Van Winkle",
+   "author": "Washington Irving",
+   "note": "he had slept for twenty years like Rip Van Winkle."
+  },
+  {
+   "source": "Telephone",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "Without hope. There is nothing to fight. It is like fighting time. Don Quixote. Would that my daughter could have clawed her way back or that I could have rescued her, but no such thing was possible."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Jane Eyre",
+   "author": "Charlotte Bront\u00eb",
+   "note": "If you do nothing to save her, it\u2019s tantamount to murder.\u201d \u201cDon\u2019t pull a Jane Eyre on me, Se\u00f1or Sempere.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Hansel and Gretel",
+   "author": "Brothers Grimm",
+   "note": "\u201cWhere are Hansel and Gretel?\u201d \u201cMarcos and Castelo were unable to come."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Little Red Riding Hood",
+   "author": "Charles Perrault",
+   "note": "\u201cOld age is the lubricant of belief. When death knocks at the door, skepticism flies out the window. A serious cardiovascular fright and a person will even believe in Little Red Riding Hood.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Snow White",
+   "author": "Brothers Grimm",
+   "note": "If there was anything in the press, we\u2019ll find it for you. Besides, the archivist is a good friend of mine. Let me warn you that next to him I\u2019m Snow White."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Sleeping Beauty",
+   "author": "Anonymous",
+   "note": "I looked around at that holy site filled with nothing but ruins and ashes, emptiness and loneliness and knew that I would go back to fetch her that very night, with no more miracle or blessing than my own determination to tear her away from the clutches of that timid, infatuated doctor who had decided to turn her into his own Sleeping Beauty."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "His obsession worried her almost as much as it worried me: I was beginning to fear my father was going off his rocker like Don Quixote, only the other way around: not from too much reading but from too much writing."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Cinderella",
+   "author": "Anonymous",
+   "note": "Three hours less than Cinderella."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Phantom of the Opera",
+   "author": "Gaston Leroux",
+   "note": "And tell me, did you find the Phantom of the Opera?\u201d"
+  },
+  {
+   "source": "The Prisoner of Heaven",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Don Juan Tenorio",
+   "author": "Jos\u00e9 Zorrilla",
+   "note": "\u2018What about her? Didn\u2019t she mention that she\u2019d received a letter from Don Juan Tenorio?\u2019"
+  },
+  {
+   "source": "Leviathan Wakes",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "He did a definition search on Rocinante. Literally meaning \u201cno longer a workhorse,\u201d its first entry was as the name of Don Quixote\u2019s horse. \u201cThat you, Holden?\u201d"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "And, if not, the sidekicks. Sancho Panza to Don Quixote. Friday to Robinson Crusoe."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "note": "Sancho Panza to Don Quixote. Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.\u2019 \u2018Dr Watson to Sherlock Holmes \u2026\u2019 Nen offers helpfully. \u2018Precisely!"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "note": "Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.\u2019 \u2018Dr Watson to Sherlock Holmes \u2026\u2019 Nen offers helpfully. \u2018Precisely! As long as we know our place in the background, it\u2019s fine."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "note": "Friday to Robinson Crusoe. Huckleberry Finn to Tom Sawyer.\u2019 \u2018Dr Watson to Sherlock Holmes \u2026\u2019 Nen offers helpfully. \u2018Precisely! As long as we know our place in the background, it\u2019s fine."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "She wants their love to be a tale told and retold for generations. They will be one of those legendary couples endowed with immortality by amour fou, transfigured by wild, untameable desire, another Romeo and Juliet, a new Orpheus and Eurydice, Odysseus and Penelope, Antony and Cleopatra\u2014 yes, they will be Gustave and Louise, inseparable, mirroring one another\u2019s deepest truths with that same intensity of passion; only minus, she likes to believe, the torments of their fabled predecessors. She expects him to love her forever."
+  },
+  {
+   "source": "The Gaze",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Snow White",
+   "author": "Brothers Grimm",
+   "note": "B-C had come home. Pamuk Prenses (Snow White): The dwarves wept at Snow White\u2019s death, and were heartsick to think they\u2019d never see her beauty again. In the end they decided to put her in a glass coffin so they could look at her forever. \u2018So you\u2019ve read the Dictionary of Gazes."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Peter Pan",
+   "author": "J. M. Barrie",
+   "note": "As we found our voices, became encouraged and burst out with explosions of our own, Ethel provided every comfort by constantly serving us. The genie in the lamp, the houris of heaven, even Peter Pan\u2019s fairy\u2026none would have served their masters with as much devotion. Ultimately, sooner or later, all these guest-masters ended up falling in love with their host."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Picture of Dorian Gray",
+   "author": "Oscar Wilde",
+   "note": "I began to cry, and cursed my luck. When he touched my cheek, I knew I was still in love with my very own Dorian Gray, my preferred lunatic, and the only man I had always yearned to have his way with me. * * * I can\u2019t remember what words we exchanged. That moment is still a blur in my memory."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Lady Chatterley's Lover",
+   "author": "D. H. Lawrence",
+   "note": "The day she was due to take the train to Madrid, Fernandito, who by dint of listening to boleros on the radio carried melodrama in his bloodstream, was waiting for her at the station dressed in his Sunday best, polished shoes, and the implausible air of an aspiring matinee idol, though somewhat on the short side. He carried a bunch of red roses that had probably cost him a month\u2019s salary and insisted on handing her a passionate love letter that would have made Lady Chatterley blush but only made Alicia cry, and not in the way poor Fernandito longed for. Before Alicia could step onto the train and get safely away from the would-be Casanova, Fernandito summoned up all the courage and nerve he\u2019d been bottling up since puberty and gave her an almighty kiss, the sort of kiss only a fifteen-year-old can give, making her feel, if only for a while, that there was still hope for the world."
+  },
+  {
+   "source": "The City of Mist",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Dracula",
+   "author": "Bram Stoker",
+   "note": "Because although God is patient, Gaud\u00ed, wherever he may be, is still waiting. OceanofPDF.com Two-Minute Apocalypse Written in English by Carlos Ruiz Zaf\u00f3n OceanofPDF.com The day the world ended I was standing at the corner of 5th and 57th checking my phone when a redhead with eyes of silver turned to me and said: \u2018Have you noticed how the smarter phones get, the dumber people become?\u2019 She looked like a bride of Dracula fresh from a Goth shopping spree next door. \u2018Can I help you, miss?\u2019 She said the world was coming to an end. Heavenly Legal had issued a malfunction recall and she was a fallen angel sent from below to ensure poor souls like mine found their way into the tenth circle of hell in an orderly fashion. \u2018I thought there were only nine circles down there,\u2019 I objected. \u2018We had to add one for all of those who\u2019ve lived their lives as if they were going to live forever.\u2019 I never took my medication "
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Dracula",
+   "author": "Bram Stoker",
+   "note": "Maybe it was her that done it! Like some Dracula, she sucked on his neck the whole way back! Though nearly just as unlikely, as more groups were comin to agree, was the Kalin kid cuttin Russel\u2019s throat and then Russel climbin back on the horse and ridin all the way to his brother\u2019s house on Fir Avenue."
+  },
+  {
+   "source": "The Lesser Devil",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Faust",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "Seen by the light of his soldier\u2019s body armor, that familiar symbol seemed horribly alien. The demon he\u2019d always associated with home and safety felt as threatening as once it must have been for Faust in the old story, and he paused to ask, \u201cWhat are they?\u201d \u201cI\u2019ve never opened them!\u201d the adorator replied, and, grinning, blew the dust from the locks."
+  },
+  {
+   "source": "Empire of Silence",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Doctor Faustus",
+   "author": "Christopher Marlowe",
+   "note": "My stupidity, my cupidity had seen to that. Like Doctor Faustus, I had wanted knowledge\u2014and like Doctor Faustus, that knowledge had cost me dearly, would cost more dearly still. OceanofPDF.com CHAPTER 48 TRIUMPH THE MUSIC OF THE parade as it marched out of the vomitorium beneath the lord\u2019s box was deafening, the martial sounds of brass and drums amplified by speaker drones arcing above the heads of the crowd."
+  },
+  {
+   "source": "Empire of Silence",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "The man bowed and departed, sealing the front doors behind him with a bang. She smiled then and, unknowingly evoking Hamlet, said, \u201cNow we\u2019re alone.\u201d She crossed her arms, surveying me with an expression I could not quite place: lips pursed, brows contracted, amber eyes narrowed."
+  },
+  {
+   "source": "Kingdoms of Death",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "\u201cAm I a coward?\u201d I asked, echoing Prince Hamlet. \u201cNo,\u201d"
+  },
+  {
+   "source": "Demon in White",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Beowulf",
+   "author": "Anonymous",
+   "note": "\u201cHere!\u201d I stood then exposed like Beowulf before Grendel, alone on that patch of narrow ground. The monument of bones at my back seemed to push at me, to spur me forward."
+  },
+  {
+   "source": "Demon in White",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Othello",
+   "author": "William Shakespeare",
+   "note": "I was meant to woo the princess with my war stories, as the old Moor once wooed Desdemona. But I did not wish to be Othello, nor to meet Othello\u2019s end. Nor did I desire this Desdemona."
+  },
+  {
+   "source": "Demon in White",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Faust",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "For power? For knowledge\u2014like Faust himself? Or out of simple resentment?"
+  }
+ ]
+}

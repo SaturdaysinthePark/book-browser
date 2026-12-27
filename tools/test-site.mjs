@@ -333,7 +333,7 @@ console.log('\nHeader, search, stats and about');
   ok(path(page) === '/miguel-de-cervantes/don-quixote' && (await noReload(page)), `stats row → ${path(page)}`);
   await page.goto(BASE + '/stats'); await page.waitForTimeout(1200);
   const first = () => page.locator('.st-top b').first().innerText(), rows = () => page.locator('.st-list li').count();
-  ok((await first()) === 'Hamlet' && (await rows()) === 25 && (await page.locator('.st-top li').count()) === 5, 'stats: a row of five covers, then 25 rows');
+  ok((await first()) === 'Don Quixote' && (await rows()) === 25 && (await page.locator('.st-top li').count()) === 5, 'stats: a row of five covers, then 25 rows');
   await page.locator('.st-more').click(); await page.waitForTimeout(200);
   ok((await rows()) === 75, '"Show 50 more" adds 50 rows');
   await page.locator('[role=tab]:has-text("Authors")').click(); await page.waitForTimeout(200);
