@@ -1,7 +1,7 @@
 // Renders the link-preview pictures (1200×630) from the site itself, so they always show its real covers:
 //   social-preview.png            the site's own card
-//   og/<author>/<title>.jpg       one for every book that mentions another: its cover and the best known books it names;
-//                                 a book that only gets mentioned (in two books or more) shows the best known books that mention it
+//   og/<author>/<title>.jpg       one for every book that mentions another, or is mentioned in two books or more, drawn as a
+//                                 path: the books that mention it → its cover → the books it mentions
 // The drawing is tools/share-card.js. Run from the repo root after `npm run bj:build`, then re-run bj:build so the
 // edge function's data picks up the new images:
 //   node tools/render-og.mjs [--force] [--site] [key …]      (npm run bj:og)
@@ -24,13 +24,15 @@ const { NODES, MENTIONS } = ctx.window.BookJumprData, outs = {}, named = {};
 for (const [a, b] of MENTIONS) if (a !== b && NODES[a] && NODES[b]) { (outs[a] = outs[a] || new Set()).add(b); (named[b] = named[b] || new Set()).add(a); }
 const face = (k) => [NODES[k][0], NODES[k][1], NODES[k][2], NODES[k][4]], pop = (k) => (named[k] ? named[k].size : 0);
 const top8 = (set) => [...set].sort((x, y) => pop(y) - pop(x) || (x < y ? -1 : 1)).slice(0, 8).map(face);
+// a book's card shows both sides of its path: the books that mention it and the books it mentions
+const side = (k) => named[k] ? [named[k].size, top8(named[k])] : [0, []];
 const jobs = Object.keys(outs).filter((k) => !ONLY.length || ONLY.includes(k)).sort().map((k) => ({
-  k, sig: JSON.stringify([CARD_VERSION, face(k), outs[k].size, top8(outs[k])]),
+  k, sig: JSON.stringify([CARD_VERSION, 'path', face(k), outs[k].size, top8(outs[k]), ...side(k)]),
 }));
 // books that mention nothing but are mentioned in two books or more: the books that mention them ('by' keeps the old cards'
 // signatures as they were). One mention would make a card of a single cover, for thousands of books.
 const byOnly = new Set(Object.keys(named).filter((k) => !outs[k] && named[k].size >= 2));
-for (const k of [...byOnly].filter((k) => !ONLY.length || ONLY.includes(k)).sort()) jobs.push({ k, sig: JSON.stringify([CARD_VERSION, 'by', face(k), named[k].size, top8(named[k])]) });
+for (const k of [...byOnly].filter((k) => !ONLY.length || ONLY.includes(k)).sort()) jobs.push({ k, sig: JSON.stringify([CARD_VERSION, 'path', face(k), 0, [], ...side(k)]) });
 // authors with two books or more get one too, at og/<author>.jpg
 const who = {}; for (const k in NODES) (who[k.split('/')[0]] = who[k.split('/')[0]] || []).push(k);
 const authors = new Set(Object.keys(who).filter((a) => who[a].length > 1 && !/^(anonymous|unknown|various|traditional)$/.test(a)));
