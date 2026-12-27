@@ -9,6 +9,7 @@
   css.textContent = `
   #card{position:fixed;inset:0;z-index:99999;width:1200px;height:630px;overflow:hidden;background:#f7f5f0;color:#141414;font-family:Cabin,sans-serif;}
   body>:not(#card):not(svg){visibility:hidden !important;}   /* nothing of the page itself may show through */
+  *{view-transition-name:none !important;}::view-transition{display:none !important;}   /* a view transition draws the header above everything */
   #card *{animation:none !important;transition:none !important;}
   #card .bk{position:absolute;border-radius:3px;box-shadow:0 2px 4px rgba(20,16,8,.3),0 10px 22px rgba(20,16,8,.2);}
   #card .bk .cv-in{box-shadow:none;}#card .bk .cv-in::before{opacity:.45;}#card .bk .cv-b::before{opacity:.42;}#card .bk .cv-b::after{opacity:.3;}
@@ -38,9 +39,11 @@
     var m = card.querySelector('#mb').getBoundingClientRect(), o = card.getBoundingClientRect(); card.insertAdjacentHTML('beforeend', pen(m.left - o.left - 4, 545, m.width + 4));
   };
 
-  // one book: its name, its cover, and the best known of the books it mentions, on trails as on its page
+  // one book: its name, its cover, and the best known of the books it mentions, on trails as on its page.
+  // A book that mentions nothing (the Iliad, most of Shakespeare) shows the best known books that mention it instead.
   var one = function (id) {
-    var b = app.books[id], B = app.books, seen = {}, out = b.out.filter(function (k) { if (seen[k] || !B[k] || k === id) return false; seen[k] = 1; return true; }), names = {};
+    var b = app.books[id], B = app.books, seen = {}, uniq = function (k) { if (seen[k] || !B[k] || k === id) return false; seen[k] = 1; return true; }, out = b.out.filter(uniq), names = {}, by_ = !out.length;
+    if (by_) { seen = {}; out = b.in.filter(uniq); }
     // the best known, each title once, and none of the books kept off the home page
     var top = out.filter(function (k) { return app._homeOk(k); }).sort(function (x, y) { return B[y].in.length - B[x].in.length || (x < y ? -1 : 1); }).filter(function (k) { var t = B[k].title.toLowerCase(); if (names[t]) return false; names[t] = 1; return true; }).slice(0, 6), n = top.length;
     var cols = n < 3 ? Math.max(1, n) : n === 4 ? 2 : 3, rows = Math.ceil(n / cols), w = n === 1 ? 190 : rows === 1 ? (n === 2 ? 150 : 118) : cols === 2 ? 142 : 118, gx = 16, gy = 22, H = rows * w * 1.6 + (rows - 1) * gy, Wd = cols * w + (cols - 1) * gx, right = 1200 - 44, x0 = n < 3 ? 850 : right - Wd, y0 = (630 - H) / 2, s = '', tr = '';
@@ -49,7 +52,7 @@
     top.forEach(function (k, i) { s += book(k, x0 + (i % cols) * (w + gx), y0 + Math.floor(i / cols) * (w * 1.6 + gy), w, 1); });
     for (var r = 0; r < rows; r++) { var a = [rx + rw + 14, 315], z = [x0 - 14, y0 + r * (w * 1.6 + gy) + w * 0.8], m = (a[0] + z[0]) / 2; tr += dots((function (a, z, m) { return function (u) { var v = 1 - u; return [v * v * v * a[0] + 3 * v * v * u * m + 3 * v * u * u * m + u * u * u * z[0], v * v * v * a[1] + 3 * v * v * u * a[1] + 3 * v * u * u * z[1] + u * u * u * z[1]]; }; })(a, z, m), Math.max(2, Math.round(Math.hypot(z[0] - a[0], z[1] - a[1]) / 14))); }
     var by = b.author && b.author !== 'Anonymous' ? 'by ' + b.author : '';
-    card.innerHTML = '<svg class="tr">' + tr + '</svg>' + s + logo(52, 50) + '<div id="cw" style="position:absolute;left:52px;top:140px;width:' + (rx - 52 - 40) + 'px;height:430px;display:flex;flex-direction:column;justify-content:center"><div class="t" id="ct" style="line-height:1;text-wrap:balance">' + h(b.title) + '</div>' + (by ? '<div style="font:400 29px/1.2 Cabin,sans-serif;margin-top:18px;opacity:.78">' + h(by) + '</div>' : '') + '<div style="font:600 29px/1.2 Cabin,sans-serif;color:#a8432a;margin-top:20px">Mentions ' + out.length + (out.length === 1 ? ' book' : ' books') + '</div></div>';
+    card.innerHTML = '<svg class="tr">' + tr + '</svg>' + s + logo(52, 50) + '<div id="cw" style="position:absolute;left:52px;top:140px;width:' + (rx - 52 - 40) + 'px;height:430px;display:flex;flex-direction:column;justify-content:center"><div class="t" id="ct" style="line-height:1;text-wrap:balance">' + h(b.title) + '</div>' + (by ? '<div style="font:400 29px/1.2 Cabin,sans-serif;margin-top:18px;opacity:.78">' + h(by) + '</div>' : '') + '<div style="font:600 29px/1.2 Cabin,sans-serif;color:#a8432a;margin-top:20px">' + (by_ ? 'Mentioned in ' : 'Mentions ') + out.length + (out.length === 1 ? ' book' : ' books') + '</div></div>';
     var t = document.getElementById('ct'), box = document.getElementById('cw'), z = 88, name = b.title;
     var fits = function () { t.style.fontSize = z + 'px'; return t.offsetHeight <= z * 4.1 && t.scrollWidth <= box.clientWidth && box.scrollHeight <= box.clientHeight; };
     while (!fits() && z > 44) z -= 4;
