@@ -1,0 +1,328 @@
+{
+ "books": [
+  {
+   "title": "Ashes of Man",
+   "author": "Christopher Ruocchio",
+   "year": 2022,
+   "synopsis": "Recovering from captivity, Hadrian Marlowe is drawn from Colchis back into the war with the Cielcin, carrying what he knows of the Watchers to an Emperor and a court he cannot fully trust. The campaign leads to a ruinous battle at Perfugium.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Dark Age",
+   "author": "Pierce Brown",
+   "year": 2019,
+   "synopsis": "Cut off and branded an outlaw, Darrow fights on Mercury while enemies move against the Republic from several directions, and his family and allies face betrayal on Luna, Mars and beyond.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Demon in White",
+   "author": "Christopher Ruocchio",
+   "year": 2020,
+   "synopsis": "Now a celebrated but distrusted war hero, Hadrian Marlowe survives plots at the Imperial court while hunting through forbidden archives for the truth about the Quiet and his own visions.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Disquiet Gods",
+   "author": "Christopher Ruocchio",
+   "year": 2024,
+   "synopsis": "Years into exile on Jadd, Hadrian is called back by a secret message and a pardon from the Emperor to confront one of the Watchers. The hunt, with his daughter Cassandra beside him, ends up leading to Vorgossos and its ancient master.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Empire of Silence",
+   "author": "Christopher Ruocchio",
+   "year": 2018,
+   "synopsis": "Writing centuries later as the man who destroyed an alien race, Hadrian Marlowe recounts fleeing his noble father's plans for him, only to wash up penniless on a distant world where he must fight in the arena to find his way back to the stars.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Golden Son",
+   "author": "Pierce Brown",
+   "year": 2015,
+   "synopsis": "Now a lancer in a powerful Gold house, Darrow tries to start a civil war among the ruling Color while keeping his Red origins secret, as allies and enemies close in around him.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Howling Dark",
+   "author": "Christopher Ruocchio",
+   "year": 2019,
+   "synopsis": "Decades into his search for the legendary planet Vorgossos, Hadrian Marlowe risks mutiny and his own loyalties to reach its undying ruler and open peace talks with the alien Cielcin.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Iron Gold",
+   "author": "Pierce Brown",
+   "year": 2018,
+   "synopsis": "Ten years after the revolution, the Republic Darrow built is faltering under war and politics. Four narrators, including a young Red refugee, a thief and an exiled Gold heir, show what victory cost.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Kingdoms of Death",
+   "author": "Christopher Ruocchio",
+   "year": 2022,
+   "synopsis": "A diplomatic mission to the totalitarian Lothrian Commonwealth leads Hadrian Marlowe into betrayal and a harrowing captivity at the hands of the Cielcin prophet-king.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Light Bringer",
+   "author": "Pierce Brown",
+   "year": 2023,
+   "synopsis": "A stranded and diminished Darrow has to make his way home and rebuild himself, while Lysander pursues power over the Society and new threats gather in the outer system.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Morning Star",
+   "author": "Pierce Brown",
+   "year": 2016,
+   "synopsis": "Freed from the Jackal's captivity, Darrow rejoins the Sons of Ares and builds a coalition to take the war to the Sovereign and break the Color hierarchy.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Queen Amid Ashes",
+   "author": "Christopher Ruocchio",
+   "year": 2022,
+   "synopsis": "Hadrian Marlowe arrives to liberate the planet Thagura from a Cielcin siege and finds that its ruling baroness has committed a far worse crime against her own people.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "year": 2014,
+   "synopsis": "Darrow, a Red miner on Mars, discovers that the Golds who rule his people have lied to them, and is surgically remade as a Gold to infiltrate their brutal academy and undermine the hierarchy from within.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Shadows Upon Time",
+   "author": "Christopher Ruocchio",
+   "year": 2025,
+   "synopsis": "In the final Sun Eater novel, Hadrian gathers allies and weapons for a last reckoning with the Prophet-King of the Cielcin while the Empire's own court and Chantry move against him.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Songs of the Sun Eater",
+   "author": "Christopher Ruocchio",
+   "year": 2026,
+   "synopsis": "A collection of thirteen Sun Eater stories, from soldiers in the early Cielcin Wars to Hadrian Marlowe's Jaddian exile and the legend that grows after him.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Tales of the Sun Eater, Vol. 1",
+   "author": "Christopher Ruocchio",
+   "year": 2021,
+   "synopsis": "Seven stories set in the Sun Eater universe, including Hadrian Marlowe's hunt for two missing legions and several earlier anthology pieces.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Tales of the Sun Eater, Vol. 2",
+   "author": "Christopher Ruocchio",
+   "year": 2022,
+   "synopsis": "A second set of Sun Eater short fiction following soldiers, scholars, the Monarch of Latarra and Hadrian's family around the edges of the main series.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Tales of the Sun Eater, Vol. 3",
+   "author": "Christopher Ruocchio",
+   "year": 2023,
+   "synopsis": "Seven Sun Eater stories featuring Otavia Corvo, Cassandra Marlowe and others, ranging from the Extrasolarian underworld to the distant past of the Empire.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Tales of the Sun Eater, Vol. 4",
+   "author": "Christopher Ruocchio",
+   "year": 2025,
+   "synopsis": "Longer Sun Eater stories, much of them set during Hadrian Marlowe's years on Jadd, along with legends written about him within his own universe.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Lesser Devil",
+   "author": "Christopher Ruocchio",
+   "year": 2020,
+   "synopsis": "While escorting their sister Sabine across Delos, Crispin Marlowe is shot down by assassins and must protect her among a hidden mountain village of forbidden believers.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Romance of Alexander",
+   "author": "Anonymous",
+   "year": 300,
+   "synopsis": "A legendary account of Alexander the Great's conquests and marvels, first composed in Greek and retold in many languages.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "The Dying Earth",
+   "author": "Jack Vance",
+   "year": 1950,
+   "synopsis": "Linked tales of wizards and adventurers on a far-future Earth under a fading sun.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Theban Plays",
+   "author": "Sophocles",
+   "year": -429,
+   "synopsis": "Sophocles' tragedies of Oedipus and Antigone and the fate of the royal house of Thebes.",
+   "genre": "DRAMA & PLAYS"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Dark Age",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Metamorphoses",
+   "author": "Ovid",
+   "note": "Of iron is the last, In no part good and tractable as former ages past. For when that of this wicked age once open\u2019d was the vein, Therein all mischief rushed forth, then faith and truth were fain, and honest shame to hide their heads; for whom stept stoutly in, Craft, treason, violence, envy, pride, and wicked lust to win. \u2014OVID, METAMORPHOSES, 1.129\u201334 (epigraph)"
+  },
+  {
+   "source": "Dark Age",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Paradise Lost",
+   "author": "John Milton",
+   "note": "Thank Jove Kavax told me to memorize Paradise Lost before I met his firstborn. We might have lost the war if he found me wanting. \u201cA thought\u2019s just occurred to me,\u201d I say. \u201cDid you model yourself after Milton\u2019s depiction of Lucifer?\u201d"
+  },
+  {
+   "source": "Golden Son",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "\u201cThis isn\u2019t The Iliad. Ragnar, kill this fool. We need his gravBoots.\u201d"
+  },
+  {
+   "source": "Howling Dark",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Frankenstein",
+   "author": "Mary Shelley",
+   "note": "\u201cYou remind me of the monster in Shelley\u2019s Frankenstein,\u201d I said, referring to a novel in the Classical English Gibson had suggested to me long ago. \u201cA reminder that mankind\u2019s reach exceeds her grasp.\u201d"
+  },
+  {
+   "source": "Kingdoms of Death",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "The Romance of Alexander",
+   "author": "Anonymous",
+   "note": "Told stories, recounted tales of Simeon the Red, of Kasia Soulier and the Cid Arthur. I recited passages from The Romance of Alexander, from Meditations and The Book of the Mind, I sang songs I\u2019d learned from Pallino and Switch in Colosso, even some of Valka\u2019s I\u2019d learned by years of long exposure."
+  },
+  {
+   "source": "Kingdoms of Death",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Meditations",
+   "author": "Marcus Aurelius",
+   "note": "Told stories, recounted tales of Simeon the Red, of Kasia Soulier and the Cid Arthur. I recited passages from The Romance of Alexander, from Meditations and The Book of the Mind, I sang songs I\u2019d learned from Pallino and Switch in Colosso, even some of Valka\u2019s I\u2019d learned by years of long exposure."
+  },
+  {
+   "source": "Kingdoms of Death",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "Drawing Valka close beneath my arm, I said, \u201cHomer. The Odyssey. He\u2019s giving them a right classical education.\u201d I could not help but smile. \u201cHe used to recite these to me when I was a boy."
+  },
+  {
+   "source": "Light Bringer",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "War scenes and the word Dustmaker are etched into the metal along with a line from the Iliad: I TOO SHALL LIE IN THE DUST WHEN I AM DEAD, BUT NOW LET ME WIN NOBLE RENOWN. This particular Cestus is named the Binds of Zeus."
+  },
+  {
+   "source": "Morning Star",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Dying Earth",
+   "author": "Jack Vance",
+   "note": "I sing childhood ballads and recite Dying Earth, The Lamplighter, the Ramayana, The Odyssey in Greek and Latin, then in the lost languages of Arabic, English, Chinese, and German, pulling from memories of dataDrops Matteo gave me when I was barely more than a boy."
+  },
+  {
+   "source": "Morning Star",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Ramayana",
+   "author": "Valmiki",
+   "note": "I sing childhood ballads and recite Dying Earth, The Lamplighter, the Ramayana, The Odyssey in Greek and Latin, then in the lost languages of Arabic, English, Chinese, and German, pulling from memories of dataDrops Matteo gave me when I was barely more than a boy."
+  },
+  {
+   "source": "Morning Star",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "I sing childhood ballads and recite Dying Earth, The Lamplighter, the Ramayana, The Odyssey in Greek and Latin, then in the lost languages of Arabic, English, Chinese, and German, pulling from memories of dataDrops Matteo gave me when I was barely more than a boy."
+  },
+  {
+   "source": "Morning Star",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Theban Plays",
+   "author": "Sophocles",
+   "note": "Sophocles\u2019s Theban Plays lies open on the bedside. I\u2019ve not changed the page. I\u2019ve not changed anything."
+  },
+  {
+   "source": "Queen Amid Ashes",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Tamburlaine the Great",
+   "author": "Christopher Marlowe",
+   "note": "The devil that adorns their family crest\u2014adopted by Lord Timon I Marlowe early in the tenth millennium\u2014is doubtless drawn from the character of Mephistopheles, the ancient Marlowe\u2019s most famous creation.1 Moreover, it is from another of the poet\u2019s ancient plays, Tamburlaine the Great, that House Marlowe derived its fateful motto: The Sword, Our Orator!2"
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Ulysses",
+   "author": "James Joyce",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Metamorphosis",
+   "author": "Franz Kafka",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Theban Plays",
+   "author": "Sophocles",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Lord of the Flies",
+   "author": "William Golding",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "Nineteen Eighty-Four",
+   "author": "George Orwell",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Red Rising",
+   "sourceAuthor": "Pierce Brown",
+   "mentioned": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "note": "Before I sleep, I drink a tonic laden with processing enhancers and speed-listen to The Colors, The Iliad, Ulysses, Metamorphosis, the Theban plays, The Draconic Labels, and restricted works like The Count of Monte Cristo, Lord of the Flies, Lady Casterly\u2019s Penance, 1984, and The Great Gatsby. I wake knowing three thousand years of literature and legal code and history."
+  },
+  {
+   "source": "Songs of the Sun Eater",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "The prince wore a suit of Oannos blue, gold buttons and braid shining in the stained-glass lamps that hung from the sloping ceiling. Seeing him, I thought of Hamlet\u2019s father\u2019s ghost: resplendent in his first scene, fading in his last."
+  },
+  {
+   "source": "Tales of the Sun Eater, Vol. 4",
+   "sourceAuthor": "Christopher Ruocchio",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "The prince wore a suit of Oannos blue, gold buttons and braid shining in the stained-glass lamps that hung from the sloping ceiling. Seeing him, I thought of Hamlet\u2019s father\u2019s ghost: resplendent in his first scene, fading in his last."
+  }
+ ]
+}

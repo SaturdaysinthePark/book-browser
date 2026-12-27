@@ -1,0 +1,2211 @@
+{
+ "books": [
+  {
+   "title": "10 Minutes 38 Seconds in This Strange World",
+   "author": "Elif Shafak",
+   "year": 2019,
+   "synopsis": "After Tequila Leila, an Istanbul sex worker, is murdered and left in a bin, her mind lingers for a few minutes, recalling her life and the friends she made. Those five friends then set out to give her a proper burial.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Frenchman's Creek",
+   "author": "Daphne du Maurier",
+   "year": 1941,
+   "synopsis": "Bored with Restoration London society, Lady Dona St Columb retreats to her husband's Cornish estate and falls in love with a French pirate who has been hiding his ship in the creek below.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Honour",
+   "author": "Elif Shafak",
+   "year": 2011,
+   "synopsis": "A Turkish-Kurdish family moves from a village by the Euphrates to 1970s London, where the eldest son, Iskender, kills his mother in the name of honour. His sister Esma pieces the story together years later.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "How to Stay Sane in an Age of Division",
+   "author": "Elif Shafak",
+   "year": 2020,
+   "synopsis": "A short essay written during the pandemic on anger, anxiety, apathy and the wish to be heard, arguing that stories and multiple belongings can counter polarisation.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Hungry Hill",
+   "author": "Daphne du Maurier",
+   "year": 1943,
+   "synopsis": "Five generations of the Brodrick family in Ireland, from 1820 to 1920, live with the fortunes of the copper mine Copper John sinks in Hungry Hill and the feud with the Donovans that it feeds.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "I'll Never Be Young Again",
+   "author": "Daphne du Maurier",
+   "year": 1932,
+   "synopsis": "Richard, son of a celebrated poet, is saved from suicide by a drifter named Jake and travels with him, then tries to write in Paris while living with a young music student, Hesta, before accepting an ordinary life.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "In One Brief Moment All Eternity",
+   "author": "Elif Shafak",
+   "year": 2026,
+   "synopsis": "The life of Gustave Flaubert told through thirty voices, most of them women, real and imagined, among them Emma Bovary, his mother, his nursemaid and Eleanor Marx.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Julius",
+   "author": "Daphne du Maurier",
+   "year": 1933,
+   "synopsis": "Julius Lévy, born in poverty in France, claws his way through the siege of Paris, Algiers and London to a catering fortune, driven by a ruthlessness that finally turns on the daughter he is obsessed with.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Katabasis",
+   "author": "R. F. Kuang",
+   "year": 2025,
+   "synopsis": "Cambridge magick postgraduate Alice Law descends into Hell to retrieve the soul of her dead advisor, with her rival Peter Murdoch following. Their journey through its academic courts forces them to face what graduate school has done to them.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Mary Anne",
+   "author": "Daphne du Maurier",
+   "year": 1954,
+   "synopsis": "A fictionalised life of the author's great-great-grandmother Mary Anne Clarke, who rose from a London back alley to become the Duke of York's mistress and the centre of an 1809 scandal over the sale of army commissions.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "My Cousin Rachel",
+   "author": "Daphne du Maurier",
+   "year": 1951,
+   "synopsis": "A young Cornish heir, convinced that his guardian cousin's widow brought about his death in Italy, falls under her spell when she arrives at the estate, and never settles whether she is innocent or a poisoner.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Architect's Apprentice",
+   "author": "Elif Shafak",
+   "year": 2013,
+   "synopsis": "In sixteenth-century Istanbul, Jahan, a boy who arrives with a white elephant, becomes an apprentice to the court architect Sinan. Over decades of building under three sultans he meets love, rivalry and betrayal.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Flea Palace",
+   "author": "Elif Shafak",
+   "year": 2002,
+   "synopsis": "The residents of Bonbon Palace, a run-down Istanbul apartment block plagued by garbage and bugs, lead intersecting lives: hairdressers, a philosophy lecturer, a cleanliness-obsessed mother and others. A frame narrator circles back over how the story was spun.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Flight of the Falcon",
+   "author": "Daphne du Maurier",
+   "year": 1965,
+   "synopsis": "A tour courier returns to the Italian hill city of his childhood and finds the brother he believed dead staging a festival about a notorious Renaissance duke, with increasingly violent results.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Gaze",
+   "author": "Elif Shafak",
+   "year": 1999,
+   "synopsis": "In 1999 Istanbul an obese woman and her dwarf lover B-C, who is compiling a Dictionary of Gazes, live under other people's stares. Their story alternates with tales of spectacle and looking from nineteenth-century Pera and seventeenth-century Siberia.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Glass-Blowers",
+   "author": "Daphne du Maurier",
+   "year": 1963,
+   "synopsis": "An elderly woman sets down for her nephew the story of her family of French master glass-blowers, and of a charming, reckless brother, through the upheavals of the Revolution and after.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Island of Missing Trees",
+   "author": "Elif Shafak",
+   "year": 2021,
+   "synopsis": "A Greek Cypriot boy and a Turkish Cypriot girl fall in love as Cyprus splits apart in 1974; decades later in London their daughter Ada tries to understand the silence around their past. A fig tree rooted in both places narrates part of the story.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The King's General",
+   "author": "Daphne du Maurier",
+   "year": 1946,
+   "synopsis": "Crippled Honor Harris looks back on her lifelong love for the ruthless Royalist commander Sir Richard Grenvile, amid the English Civil War in Cornwall and the secrets hidden at Menabilly.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Loving Spirit",
+   "author": "Daphne du Maurier",
+   "year": 1931,
+   "synopsis": "Four generations of a Cornish shipbuilding family are shaped by the passionate, sea-hungry spirit of Janet Coombe, which finally finds rest in her great-granddaughter Jennifer.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Parasites",
+   "author": "Daphne du Maurier",
+   "year": 1949,
+   "synopsis": "Accused of being parasites, the three Delaney siblings, children of a famous singer and a dancer, look back over a theatrical upbringing and their tangled dependence on one another.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Saint of Incipient Insanities",
+   "author": "Elif Shafak",
+   "year": 2004,
+   "synopsis": "Three foreign graduate students sharing a house in Boston, and the Americans they love, struggle with language, belonging and identity. At the centre is Omer, a Turk whose marriage to the unstable Gail pulls him back across to Istanbul.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Scapegoat",
+   "author": "Daphne du Maurier",
+   "year": 1957,
+   "synopsis": "A lonely English historian meets his exact double in France and finds himself forced to take over the man's chateau, family and failing business.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "There Are Rivers in the Sky",
+   "author": "Elif Shafak",
+   "year": 2024,
+   "synopsis": "A single drop of water links ancient Nineveh, a gifted Victorian boy from the London slums who deciphers cuneiform, a Yazidi girl on the Tigris in 2014 and a hydrologist in London in 2018, all bound up with the Epic of Gilgamesh.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Three Daughters of Eve",
+   "author": "Elif Shafak",
+   "year": 2016,
+   "synopsis": "At a dinner party in Istanbul, a chance photograph sends Peri back to her years at Oxford, her friendship with the rebellious Shirin and the devout Mona, and a charismatic professor's seminar on God that ended in scandal.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Boyhood: Scenes from Provincial Life",
+   "author": "J. M. Coetzee",
+   "year": 1997,
+   "synopsis": "Coetzee's third-person memoir of his childhood in a provincial South African town, marked by family tensions and the country's racial and linguistic divisions.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "South of No North",
+   "author": "Charles Bukowski",
+   "year": 1973,
+   "synopsis": "A collection of Charles Bukowski's short stories about drinkers, drifters and others on society's margins.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Uses of Anger",
+   "author": "Audre Lorde",
+   "year": 1981,
+   "synopsis": "Audre Lorde's address arguing that women's anger at racism can be a source of insight and change.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Conference of the Birds",
+   "author": "Farid ud-Din Attar",
+   "year": 1177,
+   "synopsis": "Attar's Persian allegorical poem in which birds journey in search of the Simorgh, figuring the Sufi path to God.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Les Liaisons Dangereuses",
+   "author": "Pierre Choderlos de Laclos",
+   "year": 1782,
+   "synopsis": "An epistolary novel in which two aristocratic libertines scheme to seduce and ruin others, with disastrous results.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Monsieur de Pourceaugnac",
+   "author": "Molière",
+   "year": 1670,
+   "synopsis": "Molière's comedy-ballet in which a provincial suitor is tormented by elaborate tricks to drive him out of Paris and stop an unwanted marriage.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Dictionnaire Philosophique",
+   "author": "Voltaire",
+   "year": 1764,
+   "synopsis": "Voltaire's alphabetically arranged short essays attacking intolerance, superstition and religious dogma.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "An Essay on Revolutions",
+   "author": "François-René de Chateaubriand",
+   "year": 1797,
+   "synopsis": "Chateaubriand's first major work, written in exile in London, comparing ancient and modern revolutions in the light of the French Revolution.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Rameau's Nephew",
+   "author": "Denis Diderot",
+   "year": 1805,
+   "synopsis": "Diderot's satirical dialogue between a philosopher and the composer Rameau's cynical, brilliant nephew on morality, genius and society. It first appeared in Goethe's German translation.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "History of France",
+   "author": "Jules Michelet",
+   "year": 1833,
+   "synopsis": "Michelet's monumental narrative history of the French nation, published in volumes over more than three decades.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Mémoires de Luther",
+   "author": "Jules Michelet",
+   "year": 1835,
+   "synopsis": "Michelet's life of Martin Luther assembled and translated largely from Luther's own writings.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Philosophy of the Beautiful",
+   "author": "Victor Cousin",
+   "year": 1848,
+   "synopsis": "An English translation of the part of Victor Cousin's lectures dealing with beauty, taste and art.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Memoirs of a Madman",
+   "author": "Gustave Flaubert",
+   "year": 1900,
+   "synopsis": "A youthful autobiographical narrative by Flaubert, written in 1838, recounting adolescent disillusion and his infatuation with an older woman.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "De Medicina",
+   "author": "Aulus Cornelius Celsus",
+   "year": 30,
+   "synopsis": "Celsus's Latin survey of medicine in eight books, covering diet, drugs and surgery. It is a principal source on Roman medical practice.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Afyunieh",
+   "author": "Imad al-Din Mahmud Shirazi",
+   "year": 1591,
+   "synopsis": "A Persian medical treatise on opium, covering its uses, the problem of addiction and ways to reduce dependence. It is described as the first standalone work on the subject.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Lui: A View of Him",
+   "author": "Louise Colet",
+   "year": 1859,
+   "synopsis": "Louise Colet's autobiographical novel about a woman writer's relationships, offering thinly veiled portraits of Alfred de Musset and Flaubert.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "A New Lenten-Like Penance",
+   "author": "Jacques de Béthencourt",
+   "year": 1527,
+   "synopsis": "A French physician's treatise on syphilis that weighs mercury against guaiac as cures and casts the painful treatment as a kind of penitential fast. It is often credited with introducing the term venereal disease.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "A Simple Heart",
+   "author": "Gustave Flaubert",
+   "year": 1877,
+   "synopsis": "Flaubert's story of Félicité, a devoted servant in Normandy whose humble life of losses culminates in her attachment to a parrot. It was published as one of the Three Tales.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Woman Question",
+   "author": "Eleanor Marx and Edward Aveling",
+   "year": 1886,
+   "synopsis": "A socialist pamphlet by Eleanor Marx and Edward Aveling arguing that women's oppression is rooted in economic conditions.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Reasons and Persons",
+   "author": "Derek Parfit",
+   "year": 1984,
+   "synopsis": "Derek Parfit's study of rationality, personal identity and obligations to future generations.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Pharsalia",
+   "author": "Lucan",
+   "year": 65,
+   "synopsis": "Lucan's unfinished Latin epic on the civil war between Julius Caesar and Pompey.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Elements of Style",
+   "author": "William Strunk Jr. and E. B. White",
+   "year": 1918,
+   "synopsis": "A concise guide to clear English usage and composition, written by Strunk and later revised and expanded by E. B. White.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Zhuangzi",
+   "author": "Zhuang Zhou",
+   "year": -300,
+   "synopsis": "A foundational Daoist text of parables and dialogues on spontaneity, relativity and freedom, attributed to Zhuang Zhou.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Greek Anthology",
+   "author": "Anonymous",
+   "year": 980,
+   "synopsis": "A vast collection of Greek epigrams and short poems spanning many centuries, preserved chiefly through Byzantine compilations.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Library of Babel",
+   "author": "Jorge Luis Borges",
+   "year": 1941,
+   "synopsis": "Borges's story of a universe conceived as a near-infinite library holding every possible book, and its inhabitants' search for meaning.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Parallelism",
+   "author": "Piet Hein",
+   "year": 0,
+   "synopsis": "A short comic verse (grook) by Piet Hein, dedicated to Martin Gardner, playing on the idea that parallel lines meet at infinity.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Rival Princes",
+   "author": "Mary Anne Clarke",
+   "year": 1810,
+   "synopsis": "Mary Anne Clarke's account of her dealings with the Duke of York and the political intrigues surrounding the scandal over army commissions.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Honey Moon",
+   "author": "John Tobin",
+   "year": 1805,
+   "synopsis": "John Tobin's verse comedy in which a duke sets out to tame his proud new bride by posing as a man of humble means.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The New Botanic Garden",
+   "author": "Sydenham Edwards",
+   "year": 1805,
+   "synopsis": "An illustrated gardening and botanical work with Sydenham Edwards's coloured plates of ornamental plants, issued in parts and reissued in 1812.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Hound of Heaven",
+   "author": "Francis Thompson",
+   "year": 1890,
+   "synopsis": "Francis Thompson's religious ode in which the speaker flees from God, who relentlessly pursues him.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Book of the Knight Zifar",
+   "author": "Anonymous",
+   "year": 1300,
+   "synopsis": "An early Castilian chivalric romance following the knight Zifar, his separated family and the adventures of his son Roboán.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Regole generali di architettura",
+   "author": "Sebastiano Serlio",
+   "year": 1537,
+   "synopsis": "Serlio's illustrated treatise on the five architectural orders, the first published part of his larger work on architecture.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "De Re Aedificatoria",
+   "author": "Leon Battista Alberti",
+   "year": 1485,
+   "synopsis": "Alberti's ten-book Renaissance treatise on architecture, modelled on Vitruvius and covering design, construction and the city.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Guide for the Perplexed",
+   "author": "Maimonides",
+   "year": 1190,
+   "synopsis": "Maimonides's philosophical work reconciling Jewish scripture with Aristotelian reason for readers troubled by apparent conflicts.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "On War Against the Turk",
+   "author": "Martin Luther",
+   "year": 1529,
+   "synopsis": "Luther's tract on whether and how Christians may wage war against the Ottomans, insisting it is a secular duty and not a crusade.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "The Book Named the Governor",
+   "author": "Thomas Elyot",
+   "year": 1531,
+   "synopsis": "Thomas Elyot's treatise on the education and virtues required of those who will serve in governing a state.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "My Funeral Procession",
+   "author": "Nazim Hikmet",
+   "year": 1963,
+   "synopsis": "A late poem by Nazim Hikmet imagining, with wry tenderness, how his coffin will leave his Moscow apartment building.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Kaddish",
+   "author": "Allen Ginsberg",
+   "year": 1961,
+   "synopsis": "Ginsberg's long elegy for his mother Naomi, recalling her mental illness and his grief in a form echoing the Jewish mourner's prayer.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Moscow Diary",
+   "author": "Walter Benjamin",
+   "year": 1980,
+   "synopsis": "Walter Benjamin's record of his winter 1926-27 visit to Moscow, covering Soviet life and his troubled love for Asja Lācis.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Discourse on Voluntary Servitude",
+   "author": "Étienne de La Boétie",
+   "year": 1576,
+   "synopsis": "La Boétie asks why people submit to tyrants and argues that their power rests on the consent of those they rule.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "The Sickness unto Death",
+   "author": "Søren Kierkegaard",
+   "year": 1849,
+   "synopsis": "Kierkegaard's analysis of despair as a sickness of the self and of faith as its remedy, written under the pseudonym Anti-Climacus.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Canzoniere (Petrarch's Sonnets)",
+   "author": "Francesco Petrarca",
+   "year": 1470,
+   "synopsis": "Petrarch's sequence of sonnets and other lyrics, largely about his love for Laura and his inner conflict before and after her death.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Canti",
+   "author": "Giacomo Leopardi",
+   "year": 1831,
+   "synopsis": "Leopardi's collected lyric poems, meditating on memory, nature, illusion and human unhappiness.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Üç Nesil-Üç Hayat",
+   "author": "Refik Halid Karay",
+   "year": 1943,
+   "synopsis": "Refik Halid Karay's portrait of how daily life and customs changed across three generations, from the late Ottoman era to the early Republic.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Sémiramis",
+   "author": "Voltaire",
+   "year": 1749,
+   "synopsis": "Voltaire's tragedy about the Babylonian queen, haunted by the ghost of the husband she helped murder.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Memoirs",
+   "author": "Pablo Neruda",
+   "year": 1974,
+   "synopsis": "Pablo Neruda's posthumously published recollections of his life as a poet, diplomat and political activist.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Romiosini",
+   "author": "Yannis Ritsos",
+   "year": 1954,
+   "synopsis": "Yannis Ritsos's long poem celebrating the endurance and resistance of the Greek people, later set to music by Mikis Theodorakis.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "I Am Malala",
+   "author": "Malala Yousafzai",
+   "year": 2013,
+   "synopsis": "Malala Yousafzai's memoir of campaigning for girls' education in Pakistan's Swat Valley and surviving a Taliban assassination attempt, written with Christina Lamb.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Book of Common Prayer",
+   "author": "Anonymous",
+   "year": 1549,
+   "synopsis": "The Church of England's service book, first compiled under Thomas Cranmer, setting out the liturgy in English.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Guinevere",
+   "author": "Alfred Tennyson",
+   "year": 1859,
+   "synopsis": "Tennyson's idyll, part of Idylls of the King, in which the fallen queen takes refuge in a convent and is confronted by Arthur.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Who's Who",
+   "author": "Anonymous",
+   "year": 1849,
+   "synopsis": "A British reference directory of notable people, giving short biographical entries from the late nineteenth century onward.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Mary Rose",
+   "author": "J. M. Barrie",
+   "year": 1920,
+   "synopsis": "Barrie's ghostly play about a woman who vanishes on a Hebridean island and returns years later without having aged.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Struwwelpeter",
+   "author": "Heinrich Hoffmann",
+   "year": 1845,
+   "synopsis": "Heinrich Hoffmann's illustrated rhyming cautionary tales, in which misbehaving children meet gruesome consequences.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Did Somebody Say Totalitarianism?",
+   "author": "Slavoj Žižek",
+   "year": 2001,
+   "synopsis": "Žižek argues that the notion of totalitarianism is used to shut down radical political thought, examining five ways the term is deployed.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "The Paul Street Boys",
+   "author": "Ferenc Molnár",
+   "year": 1907,
+   "synopsis": "Molnár's novel about rival gangs of Budapest schoolboys fighting over a vacant lot, and the sacrifice of the small Nemecsek.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Poems of Mao Tse-tung",
+   "author": "Mao Zedong",
+   "year": 1972,
+   "synopsis": "Willis Barnstone's English translation, with notes, of Mao's classical-style Chinese poems.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Cambridge Advanced Learner's Dictionary",
+   "author": "Cambridge University Press",
+   "year": 2003,
+   "synopsis": "A monolingual English dictionary for advanced learners, with plain definitions, example sentences and usage guidance.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Dada Manifesto",
+   "author": "Tristan Tzara",
+   "year": 1918,
+   "synopsis": "Tristan Tzara's provocative declaration of Dada, rejecting logic, bourgeois taste and artistic convention.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Jew as Pariah",
+   "author": "Hannah Arendt",
+   "year": 1978,
+   "synopsis": "A posthumous collection of Hannah Arendt's essays and letters on Jewish identity, Zionism, antisemitism and the Eichmann controversy.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "For They Know Not What They Do",
+   "author": "Slavoj Žižek",
+   "year": 1991,
+   "synopsis": "Žižek reads Hegel and Lacan to examine how enjoyment operates as a political factor in ideology and nationalism.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Advances in Molecular Bioinformatics",
+   "author": "Steffen Schulze-Kremer",
+   "year": 1994,
+   "synopsis": "A collection of research papers edited by Steffen Schulze-Kremer on computational methods for molecular biology, including sequence and protein structure analysis.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Nineveh and Its Remains",
+   "author": "Austen Henry Layard",
+   "year": 1849,
+   "synopsis": "Layard's account of his excavations of Assyrian sites in Mesopotamia and of the peoples he encountered there.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "Chemical and Isotopic Groundwater Hydrology",
+   "author": "Emanuel Mazor",
+   "year": 1991,
+   "synopsis": "A textbook on using chemical and isotopic data to trace the origin, age and movement of groundwater.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Mother's Mistake",
+   "author": "Sarah Stickney Ellis",
+   "year": 1856,
+   "synopsis": "Mrs. Ellis's moral tale showing the danger of a mother failing to understand her child's true character and abilities when preparing him for a path in life.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Counsel to Parents on the Moral Education of Their Children",
+   "author": "Elizabeth Blackwell",
+   "year": 1878,
+   "synopsis": "Elizabeth Blackwell's advice to parents on guiding children's moral and sexual development, argued from her standpoint as a physician.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Poetical Works of John Keats",
+   "author": "John Keats",
+   "year": 0,
+   "synopsis": "A collected edition of Keats's poetry, including his odes, narrative poems and sonnets.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Complete Works of Rabelais",
+   "author": "François Rabelais",
+   "year": 1894,
+   "synopsis": "A collected edition of Rabelais's writings, centred on the comic adventures of the giants Gargantua and Pantagruel.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Layla and Majnun",
+   "author": "Nizami Ganjavi",
+   "year": 1188,
+   "synopsis": "Nizami's Persian romance in verse about Qays, who is driven to madness by his thwarted love for Layla.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Book of Hours",
+   "author": "Rainer Maria Rilke",
+   "year": 1905,
+   "synopsis": "Rilke's cycle of poems in the voice of a monk addressing God, inspired partly by his travels in Russia.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Atatürk: The Rebirth of a Nation",
+   "author": "Lord Kinross",
+   "year": 1964,
+   "synopsis": "Lord Kinross's biography of Mustafa Kemal Atatürk, following his military career and his founding and reshaping of the Turkish Republic.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Nutuk",
+   "author": "Mustafa Kemal Atatürk",
+   "year": 1927,
+   "synopsis": "Atatürk's long speech to his party congress, giving his own account of the War of Independence and the founding of the Republic.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Things I Didn't Know I Loved",
+   "author": "Nâzım Hikmet",
+   "year": 1962,
+   "synopsis": "Nazim Hikmet's poem in which, on a train journey, he takes stock of things he only now realizes he loves.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Doctor Zhivago",
+   "author": "Boris Pasternak",
+   "year": 1957,
+   "synopsis": "Pasternak's novel about a physician and poet, and his love for Lara, amid the Russian Revolution and civil war.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Disciplining the Soul",
+   "author": "Al-Ghazali",
+   "year": 1100,
+   "synopsis": "Al-Ghazali's teaching on reforming character and mastering desire, drawn from his Revival of the Religious Sciences.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "The Permanent Revolution",
+   "author": "Leon Trotsky",
+   "year": 1930,
+   "synopsis": "Trotsky's defence of his theory that revolution in less developed countries must pass directly to socialism and spread internationally.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Homage to Catalonia",
+   "author": "George Orwell",
+   "year": 1938,
+   "synopsis": "Orwell's account of fighting in the Spanish Civil War with a POUM militia and witnessing the political suppression among Republican factions.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Kiss of the Spider Woman",
+   "author": "Manuel Puig",
+   "year": 1976,
+   "synopsis": "Two prisoners in an Argentine cell, a gay window dresser and a revolutionary, grow close as one retells film plots to the other.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Arrows of Misfortune",
+   "author": "Nefi",
+   "year": 0,
+   "synopsis": "A collection of fierce satirical poems (Siham-i Kaza) by the Ottoman poet Nef'i, attacking officials and rival poets.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Blind Owl",
+   "author": "Sadegh Hedayat",
+   "year": 1936,
+   "synopsis": "Hedayat's surreal novella in which a tormented narrator recounts obsessive, recurring visions of death and a mysterious woman.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Love of a Good Woman",
+   "author": "Alice Munro",
+   "year": 1998,
+   "synopsis": "A collection of Alice Munro's stories about women's choices, secrets and desires, mostly set in small-town Canada.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Tutunamayanlar",
+   "author": "Oğuz Atay",
+   "year": 1972,
+   "synopsis": "Oğuz Atay's experimental novel in which a man investigates his friend's suicide and the lives of those unable to fit in.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Two Kinds of Intelligence",
+   "author": "Rumi",
+   "year": 1273,
+   "synopsis": "A Rumi poem contrasting knowledge acquired from schooling with an inner wisdom that flows from within.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Prometheus",
+   "author": "Lord Byron",
+   "year": 1816,
+   "synopsis": "Byron's ode praising the Titan's defiant endurance as an image of the human spirit.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Naked Lunch",
+   "author": "William S. Burroughs",
+   "year": 1959,
+   "synopsis": "Burroughs's fragmented, hallucinatory novel of addiction, control and obscenity, following the junkie William Lee.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Complete Mystical Works of Meister Eckhart",
+   "author": "Meister Eckhart",
+   "year": 2009,
+   "synopsis": "A collected English edition of the medieval Dominican's German sermons and treatises, translated by Maurice O'C. Walshe.",
+   "genre": "PHILOSOPHY"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Boyhood: Scenes from Provincial Life",
+   "author": "J. M. Coetzee",
+   "note": "As long as he can remember he has had a sense of himself as prince of the house, and of his mother as his dubious promoter and anxious protector. J. M. Coetzee, Boyhood: Scenes from Provincial Life (epigraph)"
+  },
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Shining",
+   "author": "Stephen King",
+   "note": "There was a patchwork quilt with the words Medicinal Marijuana embroidered on the edge, several necklaces with signs, a poster of Patti Smith, books (The Shining by Stephen King, South of No North by Charles Bukowski)"
+  },
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "South of No North",
+   "author": "Charles Bukowski",
+   "note": "a poster of Patti Smith, books (The Shining by Stephen King, South of No North by Charles Bukowski), a police helmet (stolen from a police officer who had momentarily left it on a table at a local café), a poster that said Boredom is Revolutionary and a black T-shirt with a picture of a punk band – the Damned."
+  },
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Oxford English Dictionary",
+   "author": "James Murray",
+   "note": "Take the brick-thick Oxford English Dictionary and show a new arrival a couple of pages, ask about a few entries. Especially idioms and metaphors – they’re the worst."
+  },
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Hansel and Gretel",
+   "author": "Brothers Grimm",
+   "note": "Noticing tiny seashells on the beach, I stood up to collect them. I was still lingering by the sea when I saw two men approach my mother. They were eating sunflower seeds, spitting the shells out, leaving a trail behind them like in the Hansel and Gretel story."
+  },
+  {
+   "source": "Honour",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Beauty and the Beast",
+   "author": "Jeanne-Marie Leprince de Beaumont",
+   "note": "As soon as he saw this and learned it was from a tale, ‘Beauty and the Beast’, Yunus recalled that Tobiko was very fond of a David Bowie song with the same title."
+  },
+  {
+   "source": "How to Stay Sane in an Age of Division",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Duino Elegies",
+   "author": "Rainer Maria Rilke",
+   "note": "‘Who, if I cried out, would hear me among the angels’ hierarchies?’ asked the poet and novelist Rainer Maria Rilke in his Duino Elegies, written and published in the earlier part of the twentieth century."
+  },
+  {
+   "source": "How to Stay Sane in an Age of Division",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Grapes of Wrath",
+   "author": "John Steinbeck",
+   "note": "In John Steinbeck’s The Grapes of Wrath there is a moment when a character describes her suffering with the following words: ‘I am just pain covered with skin.’"
+  },
+  {
+   "source": "How to Stay Sane in an Age of Division",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Uses of Anger",
+   "author": "Audre Lorde",
+   "note": "Poet and author Audre Lorde once gave a powerful keynote speech at the National Women’s Studies Association, titled ‘The Uses of Anger: Women Responding to Racism.’"
+  },
+  {
+   "source": "I'll Never Be Young Again",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "‘That’s Helsinor,’ he said, and I could not help smiling at his excitement, and then fell to wondering at this man who had been a sailor, and a prize-fighter, and had killed his friend because of an ideal, and had spent seven years in prison, and who liked me, and who knew about Hamlet."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Conference of the Birds",
+   "author": "Farid ud-Din Attar",
+   "note": "Give up the intellect for love and see In one brief moment all eternity. Attar, The Conference of the Birds (epigraph)"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Madame Bovary",
+   "author": "Gustave Flaubert",
+   "note": "Every day for the past five years he has been working on the story of Madame Bovary."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "It is called Don Quichotte de la Manche by someone named Miguel de Cervantes."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Julie, or the New Heloise",
+   "author": "Jean-Jacques Rousseau",
+   "note": "Julie, ou La Nouvelle Heloise by Jean Jacques Rousseau."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Jacques the Fatalist",
+   "author": "Denis Diderot",
+   "note": "The mahogany desk with lion’s paw feet is fascinated by the adventures of Denis Diderot’s Jacques The Fatalist."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Les Liaisons Dangereuses",
+   "author": "Pierre Choderlos de Laclos",
+   "note": "Les Liaisons Dangereuses by Choderlos de Laclos."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "René",
+   "author": "François-René de Chateaubriand",
+   "note": "Rene by François Rene de Chateaubriand."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Bride of Lammermoor",
+   "author": "Walter Scott",
+   "note": "La Fiancee de Lammermoor by Walter Scott"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Monsieur de Pourceaugnac",
+   "author": "Molière",
+   "note": "Moliere’s Monsieur de Pourceaugnac, secretly delighting in its scathing portrayal"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Songs of Innocence and of Experience",
+   "author": "William Blake",
+   "note": "The chaise longue by the window listens with languid interest to William Blake’s Songs of Innocence and Experience."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Sorrows of Young Werther",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "The melancholy in Goethe’s The Sorrows of Young Werther sets the tassels on the table lamp fluttering in fellow feeling."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Gulliver's Travels",
+   "author": "Jonathan Swift",
+   "note": "There is one novel that is adored by all the furniture and the boy alike — Jonathan Swift’s Gulliver’s Travels."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Tartuffe",
+   "author": "Molière",
+   "note": "Tartuffe captivates him with its bold exposure of sanctimoniousness and pretentiousness, and he starts using the word Tartufferie to refer to all things hypocritical."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Candide",
+   "author": "Voltaire",
+   "note": "Voltaire’s Candide and Philosophical Dictionary open his eyes to the follies of humankind and the calcification of social conventions."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Dictionnaire Philosophique",
+   "author": "Voltaire",
+   "note": "Voltaire’s Candide and Philosophical Dictionary open his eyes to the follies of humankind and the calcification of social conventions."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Emile",
+   "author": "Jean-Jacques Rousseau",
+   "note": "Jean Jacques Rousseau’s Emile makes him wonder about innocence lost."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Spirit of the Laws",
+   "author": "Montesquieu",
+   "note": "Montesquieu’s The Spirit of the Laws encourages him to contemplate the dangers of unlimited power,"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "An Essay on Revolutions",
+   "author": "François-René de Chateaubriand",
+   "note": "Chateaubriand’s Essai Sur Les Revolutions warns him against fanaticism of all kinds."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Rameau's Nephew",
+   "author": "Denis Diderot",
+   "note": "The dialogues in Diderot’s Le Neveu de Rameau make him ponder whether our lives are predetermined by a set of invisible causes"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Marriage of Figaro",
+   "author": "Pierre-Augustin Caron de Beaumarchais",
+   "note": "From Beaumarchais’ The Marriage of Figaro, centred around a clever servant who stands against corrupt nobility, he learns the importance of subversive humour."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "History of France",
+   "author": "Jules Michelet",
+   "note": "He will devour them alongside Michelet’s Histoire de France, and Mémoires de Luther,"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Mémoires de Luther",
+   "author": "Jules Michelet",
+   "note": "alongside Michelet’s Histoire de France, and Mémoires de Luther"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Philosophy of the Beautiful",
+   "author": "Victor Cousin",
+   "note": "Mémoires de Luther, Victor Cousin’s Philosophy of the Beautiful, and the English historian Gibbon’s Decline and Fall of the Roman Empire"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon",
+   "note": "the English historian Gibbon’s Decline and Fall of the Roman Empire"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Temptation of Saint Anthony",
+   "author": "Gustave Flaubert",
+   "note": "He finishes a novel — a dramatic poem in prose — called The Temptation of Saint Anthony."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Memoirs of a Madman",
+   "author": "Gustave Flaubert",
+   "note": "He will call it Memoires d’un Fou —playing with the double meaning of the word, as “madman” and “fool”."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "De Medicina",
+   "author": "Aulus Cornelius Celsus",
+   "note": "Roman encyclopaedist, Aulus Cornelius Celsus, enthused about me as an excellent sedative and pain reliever in his De Medicina."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Afyunieh",
+   "author": "Imad al-Din Mahmud Shirazi",
+   "note": "I’m mentioned in Chinese manuscripts of yore and under the Safavid Empire a whole book was dedicated to me, Afyunieh."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Kubla Khan",
+   "author": "Samuel Taylor Coleridge",
+   "note": "dreamt of Kubla Khan? Charles Baudelaire, John Keats, Percy Shelley, Lord Byron…"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Tempest",
+   "author": "William Shakespeare",
+   "note": "He rhapsodises at length about The Tempest, A Midsummer Night’s Dream, King Lear, Antony and Cleopatra…"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "A Midsummer Night's Dream",
+   "author": "William Shakespeare",
+   "note": "about The Tempest, A Midsummer Night’s Dream"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "King Lear",
+   "author": "William Shakespeare",
+   "note": "A Midsummer Night’s Dream, King Lear"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Antony and Cleopatra",
+   "author": "William Shakespeare",
+   "note": "King Lear, Antony and Cleopatra… Finally, pausing to draw breath, he remembers his manners and asks her if she has read any of them."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "He occupies himself by rereading the Iliad: no matter how many times he has studied these lines and how determined he is to commit them to memory, he will always be a beginner, a novice at the temple of Homer."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Lui: A View of Him",
+   "author": "Louise Colet",
+   "note": "I wrote a novel called Lui: A View of Him."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "West-Eastern Divan",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "So he brings with him a collection of verse — West- Eastern Diwan, by a German author named Goethe, who was inspired by a Persian poet named Hafez."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "A New Lenten-Like Penance",
+   "author": "Jacques de Béthencourt",
+   "note": "including an obscure 16th century treatise by Jacques de Bethencourt with a lengthy title ‘A New Lenten-Like Penance and Purgatory of Expiation for the Usage of Patients Affected with the Venereal Disease."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Salammbô",
+   "author": "Gustave Flaubert",
+   "note": "His next book, Salammbô, will be an epic tale."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Sentimental Education",
+   "author": "Gustave Flaubert",
+   "note": "this sanctuary where he wrote Madame Bovary, Salammbo and Sentimental Education."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "A Simple Heart",
+   "author": "Gustave Flaubert",
+   "note": "He starts working on a new novella, A Simple Heart"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Three Tales",
+   "author": "Gustave Flaubert",
+   "note": "It pleased me to see the original manuscript of Madame Bovary there, carefully filed away, accompanied by those of Salammbo, Sentimental Education, The Temptation of St Anthony, Memoirs of a Madman and Three Stories, alongside various other tales, sketches, poems"
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Das Kapital",
+   "author": "Karl Marx",
+   "note": "He wrote Das Kapital as I played by his feet."
+  },
+  {
+   "source": "In One Brief Moment All Eternity",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Woman Question",
+   "author": "Eleanor Marx and Edward Aveling",
+   "note": "Together we wrote The Woman Question."
+  },
+  {
+   "source": "Julius",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Meditations",
+   "author": "Marcus Aurelius",
+   "note": "Rachel, wishing for solitude, shut herself up in her boudoir between tea and dinner; she had some embroidery to finish, and then she allowed herself a quiet hour with the Thoughts of Marcus Aurelius."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Phaedo",
+   "author": "Plato",
+   "note": "For I deem that the true votary of philosophy is likely to be misunderstood by other men; they do not perceive that he is always pursuing death and dying; and if this be so, and he has had the desire of death all his life long, why when his time comes should he repine at that which he has been always pursuing and desiring? PLATO, PHAEDO (epigraph)"
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Waste Land",
+   "author": "T. S. Eliot",
+   "note": "Dante’s account was so distracted with spiteful potshots that the reportage got lost within. T. S. Eliot had supplied some of the more recent and detailed landscape descriptions on record, but The Waste Land was so self-referential that its status as a sojourner’s account was under serious dispute."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Aeneid",
+   "author": "Virgil",
+   "note": "She had brought a cloth mask, in case the air reeked. In Virgil’s Aeneid, the Greeks had named Hell Aornos, “the place that is birdless,” for none could fly over its foul breath."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Inferno",
+   "author": "Dante Alighieri",
+   "note": "In Dante’s Inferno, Erichtho is passingly mentioned as the one other person who has sent Virgil into the depths of Hell."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Republic",
+   "author": "Plato",
+   "note": "“Read all the recommended texts. Read Russell, for Christ’s sake.” He smacked his palm against the side of his head. “I even followed the regimen in The Republic. I studied mathematics—oh!”"
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Meditations",
+   "author": "Marcus Aurelius",
+   "note": "Books overflowed from the shelves, lay scattered in piles on the floor and the desk. These included, she noticed, the aforementioned copy of Meditations."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Das Kapital",
+   "author": "Karl Marx",
+   "note": "“Now, that one self-published self-help productivity books. “Calls himself a Communist, but hasn’t read Das Kapital. “Recites pi to show off."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Reasons and Persons",
+   "author": "Derek Parfit",
+   "note": "That summer, the philosopher Derek Parfit published the very controversial Reasons and Persons, and for a while it was all that anyone at Cambridge or Oxford would talk about. Alice read it with great interest."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Pharsalia",
+   "author": "Lucan",
+   "note": "“Either way, here Dante is drawing from a more elaborate anecdote in Lucan’s Pharsalia, in which the Thessalian witch Erichtho is asked by the Roman general Sextus Pompey to divine the outcome of the Battle of Pharsalus. And she does."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Elements of Style",
+   "author": "William Strunk Jr. and E. B. White",
+   "note": "She had beside her a copy of Strunk and White’s The Elements of Style, which Alice had not seen since grade school."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Confessions of an English Opium Eater",
+   "author": "Thomas De Quincey",
+   "note": "A while ago someone copied two sentences from the Confessions of an English Opium- Eater and they wouldn’t let him touch paper again for fifty years.”"
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "note": "“Or divine salvation,” called the hawker. “New translated edition of Crime and Punishment here now, brand-new, excavated in mint condition from a Derbyshire tomb—” “No, thank you.”"
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Tractatus Logico-Philosophicus",
+   "author": "Ludwig Wittgenstein",
+   "note": "She reached for Linear B, something she never used, a file her mind just wouldn’t throw away, and was delighted to find that she came up empty. She reached for page 52 of the Tractatus. She couldn’t see it."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Meno",
+   "author": "Plato",
+   "note": "Plato had argued in Meno for a theory of anamnesis—that souls were immortal, knowledge was innate, and learning just was a process of rediscovering that which you had forgotten."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Zhuangzi",
+   "author": "Zhuang Zhou",
+   "note": "It is as the Zhuangzi claims: life is a swelling tumor, and death the bursting of a boil."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Mahabharata",
+   "author": "Anonymous",
+   "note": "Here, however, to get what you wanted meant making sure others did not get it. Bhishma said in the Mahabharata that from covetousness proceeded sin. Saint Paul warned the church that money was the root of all evil."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Greek Anthology",
+   "author": "Anonymous",
+   "note": "Looking at him then Alice was reminded of a line from The Greek Anthology, a text Grimes had asked her to mine for language puzzles but which Alice had lingered over much longer than she should have, astonished by its beauty. She gazed at Peter and thought, I wish I were the night, so that I might watch your sleep with a thousand eyes."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Library of Babel",
+   "author": "Jorge Luis Borges",
+   "note": "Like all good scholars Alice sometimes had fantasies of an infinite library, a Borgian Library of Babel in which one could be forever lost."
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Parallelism",
+   "author": "Piet Hein",
+   "note": "“Lines that are parallel meet at Infinity!” Euclid repeatedly, heatedly, urged Until he died. and so reached that vicinity: in it he found that the damned things diverged. —PIET HEIN, “PARALLELISM” (epigraph)"
+  },
+  {
+   "source": "Katabasis",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Oxford English Dictionary",
+   "author": "James Murray",
+   "note": "They were generally cheerful, unformed minds who still asked for permission to use the restroom during section, who regularly forgot the order of operations when switching from maths to logic, who stuttered from nerves during office hours and opened their papers with inane declarations like “THE OXFORD ENGLISH DICTIONARY DEFINES VALIDITY AS . . .” and “SINCE THE DAWN OF TIME, MANKIND HAS BEEN TROUBLED BY THE PROBLEM OF RATIONALITY.”"
+  },
+  {
+   "source": "Mary Anne",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon",
+   "note": "Books? Who’ll feed me with books? I rely on you all. Gibbon’s Decline and Fall ought to see me through, and Homer’s Odyssey… Any more suggestions?"
+  },
+  {
+   "source": "Mary Anne",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "Books? Who’ll feed me with books? I rely on you all. Gibbon’s Decline and Fall ought to see me through, and Homer’s Odyssey… Any more suggestions?"
+  },
+  {
+   "source": "Mary Anne",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Rival Princes",
+   "author": "Mary Anne Clarke",
+   "note": "Title: The Rival Princes by Mary Anne Clarke. 4 The first edition of The Rival Princes was exhausted within three weeks."
+  },
+  {
+   "source": "Mary Anne",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Honey Moon",
+   "author": "John Tobin",
+   "note": "The curtain rose and a hush came over the house. The title of the piece was Honeymoon. The audience rose and shouted halfway through when one of the leading actors, concluding a speech, was obliged to say, “It will be rather awkward, to be sure, to resign at the end of the month,"
+  },
+  {
+   "source": "My Cousin Rachel",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The New Botanic Garden",
+   "author": "Sydenham Edwards",
+   "note": "Beneath was an added note of the source from where she had taken the information: The New Botanic Garden. Printed for John Stockdale and Company, by T. Bousley, Bold Court. Fleet Street. 1812."
+  },
+  {
+   "source": "Rebecca",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Hound of Heaven",
+   "author": "Francis Thompson",
+   "note": "I felt rather like someone peering through the keyhole of a locked door, and a little furtively I laid the book aside. What hound of heaven had driven him to the high hills this afternoon?"
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Book of the Knight Zifar",
+   "author": "Anonymous",
+   "note": "There was The Book of the Knight Zifar, freshly arrived from Spain; a pile of wooden engravings by Antonio da Sangallo; a treatise titled Regole generali di architettura by a certain Sebastiano Serlio, a Bolognese architect; and a gilt-edged manuscript in Latin, De Architectura, by Vitruvius."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Regole generali di architettura",
+   "author": "Sebastiano Serlio",
+   "note": "There was The Book of the Knight Zifar, freshly arrived from Spain; a pile of wooden engravings by Antonio da Sangallo; a treatise titled Regole generali di architettura by a certain Sebastiano Serlio, a Bolognese architect; and a gilt-edged manuscript in Latin, De Architectura, by Vitruvius."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "De Architectura",
+   "author": "Vitruvius",
+   "note": "There was The Book of the Knight Zifar, freshly arrived from Spain; a pile of wooden engravings by Antonio da Sangallo; a treatise titled Regole generali di architettura by a certain Sebastiano Serlio, a Bolognese architect; and a gilt-edged manuscript in Latin, De Architectura, by Vitruvius."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "De Re Aedificatoria",
+   "author": "Leon Battista Alberti",
+   "note": "A tract by a Leon Battista Alberti was titled De re aedificatoria, which Simeon translated as The Art of Building."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Guide for the Perplexed",
+   "author": "Maimonides",
+   "note": "There was a tome by a man with an awkward name – Ibn Maimon. Its title was The Guide for the Perplexed, which Jahan thought was well suited to himself."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Divine Comedy",
+   "author": "Dante Alighieri",
+   "note": "Only when he arrived at Sinan’s house did it occur to him to examine the gift. It was La Divina Commedia by a gentleman called Dante."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "On War Against the Turk",
+   "author": "Martin Luther",
+   "note": "Slowly, he walked towards the bookshelves in the corner. Inhaling the fragrance of ink, vellum, paper and time, he ran his fingers along the spines. He saw On War against the Turk by this strange monk named Luther and The Book of the Governor that an Englishman called Elyot had dedicated to his king."
+  },
+  {
+   "source": "The Architect's Apprentice",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Book Named the Governor",
+   "author": "Thomas Elyot",
+   "note": "Slowly, he walked towards the bookshelves in the corner. Inhaling the fragrance of ink, vellum, paper and time, he ran his fingers along the spines. He saw On War against the Turk by this strange monk named Luther and The Book of the Governor that an Englishman called Elyot had dedicated to his king."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Masnawi",
+   "author": "Rumi",
+   "note": "She wouldn’t go around without at least a couple of books to hand, including, for sure, a copy of the Mathnawi."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "My Funeral Procession",
+   "author": "Nazim Hikmet",
+   "note": "These included: some of his parents’ letters, Nazim Hikmet’s ‘My Funeral Procession’, fanzines he had gathered from here and there, fanzines he had made himself, strips from Art Spiegelman"
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Kaddish",
+   "author": "Allen Ginsberg",
+   "note": "sketch of the health goddess Hygieia with her rounded breasts, soft belly and the big snake she wound around her necklines from Allen Ginsberg’s ‘Kaddish’"
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Moscow Diary",
+   "author": "Walter Benjamin",
+   "note": "notes of Walter Benjamin from the ‘Moscow Diary’"
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Songs of Innocence and of Experience",
+   "author": "William Blake",
+   "note": "reproductions of William Blake’s drafts of ‘Songs of Innocence’"
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "A Thousand and One Nights",
+   "author": "Anonymous",
+   "note": "Then suddenly, like the men in the ‘Tales of a Thousand and One Nights,’ who go mad with anger when the woman they had their eyes on is interested not in them but in an animal, he had interrupted the game, chased Gaba away and drawn the girl to himself."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Sleeping Beauty",
+   "author": "Anonymous",
+   "note": "To be up when everyone else was asleep was a terrific privilege. The house would then resemble the castle in ‘Sleeping Beauty’."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Discourse on Voluntary Servitude",
+   "author": "Étienne de La Boétie",
+   "note": "Before the end of the term, I should assign ‘The Discourse of Voluntary Servitude’ to the Thursday section."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Sickness unto Death",
+   "author": "Søren Kierkegaard",
+   "note": "I took out the copy of ‘Sickness Unto Death’ from my briefcase and placed it on her desk."
+  },
+  {
+   "source": "The Flea Palace",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Praise of Folly",
+   "author": "Erasmus",
+   "note": "‘We have read from, “In Praise of Folly”, by Erasmus. The part where he mentions Fortuna we compared to Machiavelli’s Fortuna. Entirely read, analyzed and memorized!’ Ece spoke up."
+  },
+  {
+   "source": "The Flight of the Falcon",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Divine Comedy",
+   "author": "Dante Alighieri",
+   "note": "Anyway, the collection proved uninteresting. Uniform editions of Dante’s Divina Commedia, Poems of Leopardi, Sonnets of Petrarca, all lumped together with other miscellaneous works."
+  },
+  {
+   "source": "The Flight of the Falcon",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Canzoniere (Petrarch's Sonnets)",
+   "author": "Francesco Petrarca",
+   "note": "Anyway, the collection proved uninteresting. Uniform editions of Dante’s Divina Commedia, Poems of Leopardi, Sonnets of Petrarca, all lumped together with other miscellaneous works."
+  },
+  {
+   "source": "The Flight of the Falcon",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Canti",
+   "author": "Giacomo Leopardi",
+   "note": "Anyway, the collection proved uninteresting. Uniform editions of Dante’s Divina Commedia, Poems of Leopardi, Sonnets of Petrarca, all lumped together with other miscellaneous works."
+  },
+  {
+   "source": "The Gaze",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Üç Nesil-Üç Hayat",
+   "author": "Refik Halid Karay",
+   "note": "‘There are inquisitive eyes behind each lattice screen; It can be said that every lattice screen is a spy-hole shaped like a piece of baklava; Thousands of lattice-framed eyes watch the neighbourhood.’ Refik Halid Üç Nesil-Üç Hayat (epigraph)"
+  },
+  {
+   "source": "The Gaze",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Hansel and Gretel",
+   "author": "Brothers Grimm",
+   "note": "Without hurrying, and without taking a break, and in great detail, she told the story of Hansel and Gretel, who fell under the power of the world’s most wicked witch, while they were nibbling at the glazed sugar windows, and the door made of marzipan, and the chimney of dough, and the lawn of strawberry pudding, the fences of double whipped cream, the rooms of nougat, and the chocolate roof."
+  },
+  {
+   "source": "The Glass-Blowers",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Marriage of Figaro",
+   "author": "Pierre-Augustin Caron de Beaumarchais",
+   "note": "I was due to leave Paris on the 28th of April, and on the day before, the 27th, the author Beaumarchais was to present the first performance of a new play, Le Mariage de Figaro, at the theater. Robert was determined to see the play"
+  },
+  {
+   "source": "The Glass-Blowers",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Les Liaisons Dangereuses",
+   "author": "Pierre Choderlos de Laclos",
+   "note": "Laclos—author of Les Liaisons Dangereuses, which my mother never allowed me to read— was apparently the prince’s right-hand man, and directed all."
+  },
+  {
+   "source": "The Glass-Blowers",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Sémiramis",
+   "author": "Voltaire",
+   "note": "The play—Voltaire’s Semiramis—was well acted and passed off without incident, and it was in the entr’acte that Edmé nudged me, and murmured, “Watch out—they’re going to begin.”"
+  },
+  {
+   "source": "The Glass-Blowers",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Emile",
+   "author": "Jean-Jacques Rousseau",
+   "note": "This evening, if any of you care to listen, I shall be reading the first few chapters of Rousseau’s Emile aloud. If nobody turns up it does not matter."
+  },
+  {
+   "source": "The Glass-Blowers",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Richard III",
+   "author": "William Shakespeare",
+   "note": "“ ‘Pitchers have ears’—another quotation from Shakespeare, Richard III this time, for I am an English scholar—and if you keep yours alert you may hear a great deal to your ultimate advantage, on the wiles of men and princes."
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Memoirs",
+   "author": "Pablo Neruda",
+   "note": "Anyone who hasn’t been in the Chilean forest doesn’t know this planet. I have come out of that landscape, that mud, that silence, to roam, to go singing through the world. – Pablo Neruda, Memoirs (epigraph)"
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "It will have blood: They say blood will have blood. Stones have been known to move and trees to speak … – William Shakespeare, Macbeth (epigraph)"
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Jane Eyre",
+   "author": "Charlotte Brontë",
+   "note": "Remember Mr Rochester’s first wife inJane Eyre?"
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Romiosini",
+   "author": "Yannis Ritsos",
+   "note": "Standing by the window, a book of poetry in his hands – an old edition of Romiosini that belonged to his elder brother – Kostas stared into the garden,"
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "I Am Malala",
+   "author": "Malala Yousafzai",
+   "note": "Quickly, Ada hid her phone under the pillow and snatched up a book from her bedside table – I Am Malala. ‘Sure.’ Kostas walked in, a candle in his hand. ‘That’s a great book you’re reading.’"
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Encyclopaedia Britannica",
+   "author": "Various",
+   "note": "He nibbled through the twenty-four volumes of the Encyclopaedia Britannica, savouring the burgundy buckram binding with its gilt lettering on the spine."
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Histories",
+   "author": "Herodotus",
+   "note": "He also devoured the classics: Socrates, Plato, Homer, Aristotle … The Histories by Herodotus, Antigone by Sophocles, Lysistrata by Aristophanes."
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Antigone",
+   "author": "Sophocles",
+   "note": "He also devoured the classics: Socrates, Plato, Homer, Aristotle … The Histories by Herodotus, Antigone by Sophocles, Lysistrata by Aristophanes."
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Lysistrata",
+   "author": "Aristophanes",
+   "note": "He also devoured the classics: Socrates, Plato, Homer, Aristotle … The Histories by Herodotus, Antigone by Sophocles, Lysistrata by Aristophanes."
+  },
+  {
+   "source": "The Island of Missing Trees",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Bell Jar",
+   "author": "Sylvia Plath",
+   "note": "Thus saying, Ada sat back and grabbed her book again. She spoke from behind the pages of The Bell Jar, her voice rough and retreating."
+  },
+  {
+   "source": "The King's General",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Book of Common Prayer",
+   "author": "Anonymous",
+   "note": "I believe you are, one and all, faithful subjects of His Majesty?” This was sworn upon the Book of Common Prayer."
+  },
+  {
+   "source": "The Loving Spirit",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Guinevere",
+   "author": "Alfred Tennyson",
+   "note": "When it came to his turn, and Mrs Parkins was gazing at him expectantly, he shut his eyes, fluttered the pages, and a little unfortunately opened the book towards the end of ‘Guinevere’. Swallowing bravely, Christopher made a start in the middle of the page."
+  },
+  {
+   "source": "The Loving Spirit",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Idylls of the King",
+   "author": "Alfred Tennyson",
+   "note": "‘He! he!’ chuckled the tallow merchant, ‘you clever rascal. How on earth did you find that speech? Bless my soul, I’ve searched through the Idylls of the King, and never come across it.Well done, my boy. I can see things will look up now you’re to join us.’"
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Encyclopaedia Britannica",
+   "author": "Various",
+   "note": "Parasites affect their hosts by feeding upon their living tissues or cells, and the intensity of the effect upon the hosts ranges from the slightest local injury to complete destruction. The Encyclopedia Britannica. (epigraph)"
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "Perhaps Mama was sleepwalking, or had taken a pill for her headache that had driven her mad, like Ophelia in Hamlet. It seemed to him that it could not be true, Mama sitting like this beside him at the piano, with her arm in the peignoir round his shoulders."
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Who's Who",
+   "author": "Anonymous",
+   "note": "What’s he like? Is he really as exciting as he looks, and is it true he’s nearly fifty? It doesn’t give his age in Who’s Who…”"
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Mary Rose",
+   "author": "J. M. Barrie",
+   "note": "When he fell in love with me I was playing in that revival of Mary Rose. I’ve forgotten how long it ran—two or three months, wasn’t it?—but all the time I thought of him as Simon."
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Desire Under the Elms",
+   "author": "Eugene O'Neill",
+   "note": "“How does it look?” “It looks good.” “It feels good. I shall call it Desire Under the Elms.”"
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Struwwelpeter",
+   "author": "Heinrich Hoffmann",
+   "note": "“No, said Robert, when it pours, It is better out of doors.” The line from the child’s Strewelpeter came back to her as she lay in the grass hollow when the shower came."
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Le Morte d'Arthur",
+   "author": "Thomas Malory",
+   "note": "The first time he took her out to supper he told her that his bedside book was Malory’s Morte d’Arthur."
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "Niall christened his hard divan Sancho Panza. It was just like the Gustave Doré illustrations to Don Quixote, the small bed beside the large bed was like the little white pony next to the long yellow steed."
+  },
+  {
+   "source": "The Parasites",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Decameron",
+   "author": "Giovanni Boccaccio",
+   "note": "Also a volume of Shakespeare and an unabridged edition of the Decameron, illustrated by an unknown Frenchman."
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Masnawi",
+   "author": "Rumi",
+   "note": "I saw a crow running about with a stork I marveled long and investigated their case, In order that I might find the clue As to what it was that they had in common ... When amazed and bewildered, I approached them, Then indeed I saw that both of them were lame. -Rumi, Matbnawi, Boole fl \"Tbe CaUJe of a BirQj Flying and Feeding witb a Bird Tbat /J Noto/ ltJ Own Kind\" (epigraph)"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Did Somebody Say Totalitarianism?",
+   "author": "Slavoj Žižek",
+   "note": "Trying to avoid the light and ogle Gail simultaneously, Omer caught a blurry glimpse of her face focused on a book titled DiJ Somebody Say Totalitariani.Jm? Omer sank his face into his pillow and muted his own voice as he screamed desperately: \"Oh no, not Zizek again!\""
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "note": "Feisty and lyrical she always was. Feisty and lyrical today, even as she recited passages from The Prince, so inspired and nifty in her interpretations, such a powerful orator with an electrifying presence that had he heard her talk, even Machiavelli would be enthralled by himself."
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Paul Street Boys",
+   "author": "Ferenc Molnár",
+   "note": "In camaraderie they dreamed of the same professions (first tavern owner, then baby doctor, woman's doctor, and then tavern owner again), read the same books (The KiJ.J from Pal Street, ArounJ the Worl.1 in Eighty Day.J, The AJ11enture.1 of Tom Sawyer)"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Around the World in Eighty Days",
+   "author": "Jules Verne",
+   "note": "In camaraderie they dreamed of the same professions (first tavern owner, then baby doctor, woman's doctor, and then tavern owner again), read the same books (The KiJ.J from Pal Street, ArounJ the Worl.1 in Eighty Day.J, The AJ11enture.1 of Tom Sawyer)"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "note": "In camaraderie they dreamed of the same professions (first tavern owner, then baby doctor, woman's doctor, and then tavern owner again), read the same books (The KiJ.J from Pal Street, ArounJ the Worl.1 in Eighty Day.J, The AJ11enture.1 of Tom Sawyer)"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Poems of Mao Tse-tung",
+   "author": "Mao Zedong",
+   "note": "at the entrance of Brookline Booksmith, a couple that either had just quarreled and stopped talking to one another or were frowning at the same time at The Poem.J of Mao 1'.Je-tung."
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Cambridge Advanced Learner's Dictionary",
+   "author": "Cambridge University Press",
+   "note": "For God's sake, CamhriJge Ad1•a11ceJ Learner:1 Didumary had 170,000 of them but he still had to make a hopeless defense, all alone by himself,"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Jungle Book",
+   "author": "Rudyard Kipling",
+   "note": "\"But-you-do-not-worry,\" she added, switching into this caringly instructive idiom reminiscent of a White Colonizer chatting with Mowgli in the Jungle Book."
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Dada Manifesto",
+   "author": "Tristan Tzara",
+   "note": "Next to the closet there was now a huge basket, and in it, a whole bunch of books and journals and articles. Among the pile Abed spotted the Dada Manifesto, a photocopied article titled \"The Silence of Feminine Jouissance,\" Dorothy Parker's poems,"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Jew as Pariah",
+   "author": "Hannah Arendt",
+   "note": "Abed spotted the Dada Manifesto, a photocopied article titled \"The Silence of Feminine Jouissance,\" Dorothy Parker's poems, a book titled The Jew At Pariah: Jewi.Jh Identity and PoliticJ in the Modern Age, and a book titled either For They Know Not What They Do or For They Do Not What They Know. He hoped the content of the book would be more lucid than the title,"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "For They Know Not What They Do",
+   "author": "Slavoj Žižek",
+   "note": "and a book titled either For They Know Not What They Do or For They Do Not What They Know. He hoped the content of the book would be more lucid than the title,"
+  },
+  {
+   "source": "The Saint of Incipient Insanities",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Advances in Molecular Bioinformatics",
+   "author": "Steffen Schulze-Kremer",
+   "note": "Piyu said, his eyes fixed on the book open in front of them: AJvancu in Molecular BioinformaticJ."
+  },
+  {
+   "source": "The Scapegoat",
+   "sourceAuthor": "Daphne du Maurier",
+   "mentioned": "The Sleeping Beauty in the Wood",
+   "author": "Charles Perrault",
+   "note": "I wished that this spirit of early morning did not have to turn to day, to the restless clash of will, of movement, of divided heart and mood, but that all of them, inside the château, might stay suspended, as it were, in time, like the courtiers in La Belle au bois dormant, shielded from the future by a cobweb barricade."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Epic of Gilgamesh",
+   "author": "Anonymous",
+   "note": "In those days, in those far-off days, In those nights, in those far-off nights, In those years, in those far-off years, In olden times … Did you see the sons of Sumer and Akkad? I saw them. How do they fare? They drink water from the place of a massacre. – Tablet XII, Epic of Gilgamesh (translated by Andrew George) (epigraph)"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Nineveh and Its Remains",
+   "author": "Austen Henry Layard",
+   "note": "The book is by someone called A. H. Layard. The boy can make out its title: Nineveh and Its Remains."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Chemical and Isotopic Groundwater Hydrology",
+   "author": "Emanuel Mazor",
+   "note": "Some are lying open, face-down, with their pages getting soaked; others have damp covers. The Science of Water; Aquatic Ecosystems and the Uncertain Future; New Concepts in Hydrogeology and the Earth’s Waterways; Chemical and Isotopic Groundwater Hydrology; The Global Water Cycle and Climate Change; The End of Water: Environmental Destruction and the Implications for the Hydrological Cycle …"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Faust",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "He discovers the oil sketches of the French painter Eugène Delacroix and studies the prints in Faust, by the German writer Goethe, produced a few decades earlier."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Voyage of the Beagle",
+   "author": "Charles Darwin",
+   "note": "geological accounts by Charles Darwin from his Voyage of the Beagle; The Communist Manifesto by Karl Marx and Friedrich Engels;"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Communist Manifesto",
+   "author": "Karl Marx and Friedrich Engels",
+   "note": "geological accounts by Charles Darwin from his Voyage of the Beagle; The Communist Manifesto by Karl Marx and Friedrich Engels;"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Moby-Dick",
+   "author": "Herman Melville",
+   "note": "He discovers an exiled French writer by the name of Victor Hugo, a debut novelist from Russia called Tolstoy and a giant white sperm whale known as Moby-Dick, and he is enthralled by the memoirs of Frederick Douglass, an escaped American slave and abolitionist."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Mother's Mistake",
+   "author": "Sarah Stickney Ellis",
+   "note": "There is no limit to the range of his inquisitive mind, and he even reads literature written for the fairer sex: Complete Etiquette for Ladies, teaching women how to comport themselves; The Mother’s Mistake, advising new mothers how not to raise children;"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Counsel to Parents on the Moral Education of Their Children",
+   "author": "Elizabeth Blackwell",
+   "note": "House and Home and Happiness, instructing housewives how to excel in domestic skills; Counsel to Parents on the Moral Education of Their Children in Relation to Sex, providing exactly what it purports to offer."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Poetical Works of John Keats",
+   "author": "John Keats",
+   "note": "In his bag, he has a book he is looking forward to reading. He was there as it came off the press – The Poetical Works of John Keats."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Complete Works of Rabelais",
+   "author": "François Rabelais",
+   "note": "reviewing a title the company is considering reprinting in English: The Works of Rabelais."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Oliver Twist",
+   "author": "Charles Dickens",
+   "note": "‘But how can I refuse the progenitor of Oliver Twist?"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Dombey and Son",
+   "author": "Charles Dickens",
+   "note": "They publish four of Dickens’s books: Dombey and Son, David Copperfield, Bleak House, Little Dorrit. Arthur reads them all, and, when they reprint his earlier novels, he rereads them as well."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "David Copperfield",
+   "author": "Charles Dickens",
+   "note": "They publish four of Dickens’s books: Dombey and Son, David Copperfield, Bleak House, Little Dorrit. Arthur reads them all, and, when they reprint his earlier novels, he rereads them as well."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Bleak House",
+   "author": "Charles Dickens",
+   "note": "They publish four of Dickens’s books: Dombey and Son, David Copperfield, Bleak House, Little Dorrit. Arthur reads them all, and, when they reprint his earlier novels, he rereads them as well."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Little Dorrit",
+   "author": "Charles Dickens",
+   "note": "They publish four of Dickens’s books: Dombey and Son, David Copperfield, Bleak House, Little Dorrit. Arthur reads them all, and, when they reprint his earlier novels, he rereads them as well."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Jane Eyre",
+   "author": "Charlotte Brontë",
+   "note": "Arthur has read Jane Eyre and, although he has not dwelt on this"
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Descent of Man",
+   "author": "Charles Darwin",
+   "note": "The timing could not be more opportune. Darwin has recently published The Descent of Man, building on the immense success of his previous book, On the Origin of Species."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "On the Origin of Species",
+   "author": "Charles Darwin",
+   "note": "Darwin has recently published The Descent of Man, building on the immense success of his previous book, On the Origin of Species."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Wind in the Willows",
+   "author": "Kenneth Grahame",
+   "note": "Zaleekhah winces, recognizing the reference to a children’s book her mother would read to her – The Wind in the Willows."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Les Misérables",
+   "author": "Victor Hugo",
+   "note": "He has read Victor Hugo, and remembers the descriptions of water in Les Misérables."
+  },
+  {
+   "source": "There Are Rivers in the Sky",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Layla and Majnun",
+   "author": "Nizami Ganjavi",
+   "note": "‘You know you are behaving like Majnun.’ ‘Who is that?’ ‘It is a famous poem: Layla and Majnun. Qays was in love with Layla and she loved him back, but they could never be together."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Book of Hours",
+   "author": "Rainer Maria Rilke",
+   "note": "What will you do, God, when I die? When I, your pitcher, broken, lie? When I, your drink, go stale or dry? I am your garb, the trade you ply, You lose your meaning, losing me. – R. M. Rilke, from The Book of Hours (epigraph)"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Atatürk: The Rebirth of a Nation",
+   "author": "Lord Kinross",
+   "note": "the first of which was reserved for her father’s books – Atatürk: The Rebirth of a Nation by Lord Kinross, The Great Speech by Atatürk himself,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Nutuk",
+   "author": "Mustafa Kemal Atatürk",
+   "note": "Atatürk: The Rebirth of a Nation by Lord Kinross, The Great Speech by Atatürk himself, Things I Didn’t Know I Loved by Nâzim Hikmet,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Things I Didn't Know I Loved",
+   "author": "Nâzım Hikmet",
+   "note": "The Great Speech by Atatürk himself, Things I Didn’t Know I Loved by Nâzim Hikmet,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "note": "Things I Didn’t Know I Loved by Nâzim Hikmet, Crime and Punishment by Dostoyevsky, Doctor Zhivago by Boris Pasternak,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Doctor Zhivago",
+   "author": "Boris Pasternak",
+   "note": "Crime and Punishment by Dostoyevsky, Doctor Zhivago by Boris Pasternak,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Rubáiyát of Omar Khayyám",
+   "author": "Omar Khayyám",
+   "note": "and an old edition of The Rubáiyát of Omar Khayyám, its cover tattered from multiple readings."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Disciplining the Soul",
+   "author": "Al-Ghazali",
+   "note": "Gradually, books began to arrive: Hadiths compiled by al-Bukhari; Disciplining the Soul by al-Ghazali;"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Communist Manifesto",
+   "author": "Karl Marx and Friedrich Engels",
+   "note": "checked the books, all of which belonged to Umut, as Hakan was not much of a reader. The Communist Manifesto by Karl Marx,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Condition of the Working Class in England",
+   "author": "Friedrich Engels",
+   "note": "The Communist Manifesto by Karl Marx, The Condition of the Working Class in England by Friedrich Engels,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Permanent Revolution",
+   "author": "Leon Trotsky",
+   "note": "The Condition of the Working Class in England by Friedrich Engels, The Permanent Revolution by Leon Trotsky,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Of Mice and Men",
+   "author": "John Steinbeck",
+   "note": "The Permanent Revolution by Leon Trotsky, Of Mice and Men by John Steinbeck,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Utopia",
+   "author": "Thomas More",
+   "note": "Of Mice and Men by John Steinbeck, Utopia by Thomas More,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Homage to Catalonia",
+   "author": "George Orwell",
+   "note": "Utopia by Thomas More, Homage to Catalonia by George Orwell …"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Kiss of the Spider Woman",
+   "author": "Manuel Puig",
+   "note": "The police chief grabbed a book – The Kiss of the Spider Woman – and shook it in Umut’s direction."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Tropic of Capricorn",
+   "author": "Henry Miller",
+   "note": "a town along the south-east border and the court decision to ban Henry Miller’s Tropic of Capricorn."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Arrows of Misfortune",
+   "author": "Nefi",
+   "note": "Sultan Murad IV had one stormy night sat down to read Arrows of Misfortune – a collection of satirical poems by the great Nefi."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Blind Owl",
+   "author": "Sadegh Hedayat",
+   "note": "She had brought along a few of her favourite books, some in Turkish, others in English – Sadegh Hedayet’s The Blind Owl,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Love of a Good Woman",
+   "author": "Alice Munro",
+   "note": "Sadegh Hedayet’s The Blind Owl, Alice Munro’s The Love of a Good Woman,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "White Teeth",
+   "author": "Zadie Smith",
+   "note": "Alice Munro’s The Love of a Good Woman, Zadie Smith’s White Teeth,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Hours",
+   "author": "Michael Cunningham",
+   "note": "Zadie Smith’s White Teeth, Michael Cunningham’s The Hours,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The God of Small Things",
+   "author": "Arundhati Roy",
+   "note": "Michael Cunningham’s The Hours, Arundhati Roy’s The God of Small Things,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Tutunamayanlar",
+   "author": "Oğuz Atay",
+   "note": "Arundhati Roy’s The God of Small Things, Oǧuz Atay’s Tutunamayanlar,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Invisible Cities",
+   "author": "Italo Calvino",
+   "note": "Atay’s Tutunamayanlar, Italo Calvino’s Invisible Cities,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "An Artist of the Floating World",
+   "author": "Kazuo Ishiguro",
+   "note": "Italo Calvino’s Invisible Cities, Kazuo Ishiguro’s An Artist of the Floating World."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Two Kinds of Intelligence",
+   "author": "Rumi",
+   "note": "On one of these outings she discovered a bookstore called Two Kinds of Intelligence. Its uneven floorboards creaked in fancied sympathy as she walked across the front room; bookshelves rose to the ceiling on every wall; there was a fireplace in the corner, above which were old prints of Oxford; a flight of wooden stairs led to two small rooms, each packed with hand-picked volumes reflecting the owners’ peculiar tastes in philosophy, psychology, religion, the occult. With framed photographs on the walls, pastel bean bags on the floor for customers to sit on and a coffee machine that served free coffee all day long, it instantly became a favourite spot. The owners (she was Scottish; he, Pakistani) were impressed with her when they realized she knew the origin of the store’s name. It was the title of a poem by Rumi."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Prometheus",
+   "author": "Lord Byron",
+   "note": "but at the moment I’m thinking of a few verses from Lord Byron’s “Prometheus”.’"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "note": "On its branches she hung Alice in Wonderland,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Nineteen Eighty-Four",
+   "author": "George Orwell",
+   "note": "On its branches she hung Alice in Wonderland, 1984,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Catch-22",
+   "author": "Joseph Heller",
+   "note": "On its branches she hung Alice in Wonderland, 1984, Catch-22,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Brave New World",
+   "author": "Aldous Huxley",
+   "note": "On its branches she hung Alice in Wonderland, 1984, Catch-22, Brave New World,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Lady Chatterley's Lover",
+   "author": "D. H. Lawrence",
+   "note": "Alice in Wonderland, 1984, Catch-22, Brave New World, Lady Chatterley’s Lover,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Lolita",
+   "author": "Vladimir Nabokov",
+   "note": "Alice in Wonderland, 1984, Catch-22, Brave New World, Lady Chatterley’s Lover, Lolita,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Naked Lunch",
+   "author": "William S. Burroughs",
+   "note": "Alice in Wonderland, 1984, Catch-22, Brave New World, Lady Chatterley’s Lover, Lolita, The Naked Lunch,"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Animal Farm",
+   "author": "George Orwell",
+   "note": "Alice in Wonderland, 1984, Catch-22, Brave New World, Lady Chatterley’s Lover, Lolita, The Naked Lunch, Animal Farm …"
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Complete Mystical Works of Meister Eckhart",
+   "author": "Meister Eckhart",
+   "note": "Finding her seat number, she buried herself in The Complete Mystical Works of Meister Eckhart."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Conference of the Birds",
+   "author": "Farid ud-Din Attar",
+   "note": "He had also introduced him to the works of mystics – Ibn Arabi, Meister Eckhart, Rumi, Isaac Luria, Fariduddin Attar and his Conference of the Birds, and his favourite, Hafez."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "Faust",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "Mephistopheles. Do you know who that is?’ ‘Sure, from Faust.’ Troy looked pleasantly surprised that a Turkish girl would know about Faust."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "note": "Cleft stick: (from Tolkien, The Lord of the Rings): To be in a difficult situation."
+  },
+  {
+   "source": "Three Daughters of Eve",
+   "sourceAuthor": "Elif Shafak",
+   "mentioned": "The Legend of Sleepy Hollow",
+   "author": "Washington Irving",
+   "note": "Rantipole: (from the Legend of Sleepy Hollow): Wild, reckless, sometimes quarrelsome person."
+  }
+ ]
+}

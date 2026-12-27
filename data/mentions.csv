@@ -450,8 +450,6 @@ North and South,Elizabeth Gaskell,The Divine Comedy,Dante Alighieri
 North and South,Elizabeth Gaskell,The Republic,Plato
 North and South,Elizabeth Gaskell,A Thousand and One Nights,Anonymous
 North and South,Elizabeth Gaskell,Tales of the Alhambra,Washington Irving
-North and South,Elizabeth Gaskell,Don Quixote,Miguel de Cervantes
-North and South,Elizabeth Gaskell,Robinson Crusoe,Daniel Defoe
 The Tenant of Wildfell Hall,Anne Brontë,Marmion,Walter Scott
 The Tenant of Wildfell Hall,Anne Brontë,Macbeth,William Shakespeare
 The Tenant of Wildfell Hall,Anne Brontë,"Consolations in Travels; or, The Last Days of a Philosopher",Humphry Davy
@@ -496,13 +494,11 @@ Tristram Shandy,Laurence Sterne,Gargantua and Pantagruel,François Rabelais
 Tristram Shandy,Laurence Sterne,A Tale of a Tub,Jonathan Swift
 Bleak House,Charles Dickens,Othello,William Shakespeare
 Bleak House,Charles Dickens,Gulliver's Travels,Jonathan Swift
-Bleak House,Charles Dickens,Robinson Crusoe,Daniel Defoe
 Our Mutual Friend,Charles Dickens,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
 Our Mutual Friend,Charles Dickens,Lives and Anecdotes of Misers,Frederic Somner Merryweather
 Our Mutual Friend,Charles Dickens,A Thousand and One Nights,Anonymous
 Our Mutual Friend,Charles Dickens,Tales of the Genii,James Ridley
 Our Mutual Friend,Charles Dickens,Hamlet,William Shakespeare
-Our Mutual Friend,Charles Dickens,Macbeth,William Shakespeare
 Our Mutual Friend,Charles Dickens,Gulliver's Travels,Jonathan Swift
 Daniel Deronda,George Eliot,Ivanhoe,Walter Scott
 Daniel Deronda,George Eliot,Faust,Johann Wolfgang von Goethe
@@ -522,7 +518,6 @@ The Professor,Charlotte Brontë,The Vicar of Wakefield,Oliver Goldsmith
 A Connecticut Yankee in King Arthur's Court,Mark Twain,Le Morte d'Arthur,Thomas Malory
 A Connecticut Yankee in King Arthur's Court,Mark Twain,Tom Jones,Henry Fielding
 A Connecticut Yankee in King Arthur's Court,Mark Twain,The Adventures of Roderick Random,Tobias Smollett
-A Connecticut Yankee in King Arthur's Court,Mark Twain,Robinson Crusoe,Daniel Defoe
 The Prince and the Pauper,Mark Twain,The English Rogue,Richard Head
 Three Men in a Boat,Jerome K. Jerome,The History of Sandford and Merton,Thomas Day
 Madame Bovary,Gustave Flaubert,Paul and Virginia,Bernardin de Saint-Pierre
@@ -545,7 +540,6 @@ Dombey and Son,Charles Dickens,Robinson Crusoe,Daniel Defoe
 Tristram Shandy,Laurence Sterne,The Essays,Michel de Montaigne
 The Island of Doctor Moreau,H. G. Wells,L'Homme qui Rit,Victor Hugo
 The First Men in the Moon,H. G. Wells,The Complete Works of William Shakespeare,William Shakespeare
-Twenty Thousand Leagues Under the Sea,Jules Verne,Iliad,Homer
 King Solomon's Mines,H. Rider Haggard,Ingoldsby Legends,Richard Harris Barham
 King Solomon's Mines,H. Rider Haggard,The Jackdaw of Rheims,Richard Harris Barham
 She,H. Rider Haggard,Hamlet,William Shakespeare
@@ -722,7 +716,6 @@ Sister Carrie,Theodore Dreiser,A Gold Mine,Brander Matthews
 Sister Carrie,Theodore Dreiser,The Queen's Mate,Anonymous
 The Jungle,Upton Sinclair,Wealth Against Commonwealth,Henry Demarest Lloyd
 Les Misérables,Victor Hugo,"God, the King, Honour and the Ladies",Ducray-Duminil
-Les Misérables,Victor Hugo,Don Quixote,Miguel de Cervantes
 Les Misérables,Victor Hugo,La Jeune Malade,André Chénier
 Les Misérables,Victor Hugo,The Memorial of Saint Helena,Emmanuel de Las Cases
 Les Misérables,Victor Hugo,Les Marguerites de la Marguerite,Marguerite de Navarre
@@ -811,7 +804,6 @@ Cranford,Elizabeth Gaskell,The Hungarian Brothers,Anna Maria Porter
 Cranford,Elizabeth Gaskell,"Santo Sebastiano; or, The Young Protector",Catherine Cuthbertson
 Cranford,Elizabeth Gaskell,Old Poz,Maria Edgeworth
 Cranford,Elizabeth Gaskell,A Dictionary of the English Language,Samuel Johnson
-Cranford,Elizabeth Gaskell,Don Quixote,Miguel de Cervantes
 Cranford,Elizabeth Gaskell,The Surprising Adventures of Baron Munchausen,Rudolf Erich Raspe
 Cranford,Elizabeth Gaskell,A Thousand and One Nights,Anonymous
 Ruth,Elizabeth Gaskell,Lexicon totius Latinitatis (Facciolati's Latin Lexicon),Jacopo Facciolati
@@ -844,7 +836,6 @@ Trilby,George du Maurier,Inferno,Dante Alighieri
 Trilby,George du Maurier,On the Origin of Species,Charles Darwin
 Trilby,George du Maurier,Silas Marner,George Eliot
 Trilby,George du Maurier,David Copperfield,Charles Dickens
-Trilby,George du Maurier,Quentin Durward,Walter Scott
 Trilby,George du Maurier,Oliver Twist,Charles Dickens
 Trilby,George du Maurier,The Cup,Alfred Tennyson
 The Innocence of Father Brown,G. K. Chesterton,The Invisible Man,H. G. Wells
@@ -1071,7 +1062,7 @@ The Water-Babies,Charles Kingsley,Ode to Duty,William Wordsworth
 The Water-Babies,Charles Kingsley,Beauty and the Beast,Jeanne-Marie Leprince de Beaumont
 The Water-Babies,Charles Kingsley,Triumph of Antimony,Basil Valentine
 Westward Ho!,Charles Kingsley,Arcadia,Philip Sidney
-Westward Ho!,Charles Kingsley,The Cruelties of the Spaniards,Bartolomé de las Casas
+Westward Ho!,Charles Kingsley,A Short Account of the Destruction of the Indies,Bartolomé de las Casas
 Westward Ho!,Charles Kingsley,The Discoveries of the World,Antonio Galvão
 Westward Ho!,Charles Kingsley,An Apology of the Church of England,John Jewel
 Westward Ho!,Charles Kingsley,Don Quixote,Miguel de Cervantes
@@ -1134,11 +1125,9 @@ Spoon River Anthology,Edgar Lee Masters,"Tears, Idle Tears",Alfred Tennyson
 The Frogs,Aristophanes,Andromeda,Euripides
 The Clouds,Aristophanes,The Shearing of the Ram,Simonides
 The Wild Duck,Henrik Ibsen,Harrison's History of London,Anonymous
-Arms and the Man,George Bernard Shaw,Don Quixote,Miguel de Cervantes
 Man and Superman,George Bernard Shaw,Faust,Johann Wolfgang von Goethe
 Man and Superman,George Bernard Shaw,Inferno,Dante Alighieri
 Man and Superman,George Bernard Shaw,Everyman,Anonymous
-Man and Superman,George Bernard Shaw,Don Quixote,Miguel de Cervantes
 Man and Superman,George Bernard Shaw,Henry V,William Shakespeare
 Man and Superman,George Bernard Shaw,El Burlador de Sevilla,Tirso de Molina
 Man and Superman,George Bernard Shaw,The Autocrat of the Breakfast-Table,Oliver Wendell Holmes
@@ -1186,7 +1175,6 @@ Sentimental Education,Gustave Flaubert,The Mysteries of Paris,Eugène Sue
 Sentimental Education,Gustave Flaubert,Histoire de Napoléon,Jacques de Norvins
 Sentimental Education,Gustave Flaubert,The Imitation of Christ,Thomas a Kempis
 Sentimental Education,Gustave Flaubert,Les Caractères,Jean de La Bruyère
-The Charterhouse of Parma,Stendhal,Don Quixote,Miguel de Cervantes
 The Charterhouse of Parma,Stendhal,La Locandiera,Carlo Goldoni
 Lost Illusions,Honoré de Balzac,Waverley,Walter Scott
 Lost Illusions,Honoré de Balzac,Smarra,Charles Nodier
@@ -1239,9 +1227,8 @@ Puck of Pook's Hill,Rudyard Kipling,The Discoverer of the North Cape,Henry Wadsw
 Captains Courageous,Rudyard Kipling,The Works of Josephus,Flavius Josephus
 Captains Courageous,Rudyard Kipling,Skipper Ireson's Ride,John Greenleaf Whittier
 Plain Tales from the Hills,Rudyard Kipling,Atalanta in Calydon,Algernon Charles Swinburne
-Plain Tales from the Hills,Rudyard Kipling,Robinson Crusoe,Daniel Defoe
 From the Earth to the Moon,Jules Verne,The Plurality of Worlds,Bernard le Bovier de Fontenelle
-From the Earth to the Moon,Jules Verne,Journeys in the Moon,Cyrano de Bergerac
+From the Earth to the Moon,Jules Verne,The Other World: The States and Empires of the Moon,Cyrano de Bergerac
 From the Earth to the Moon,Jules Verne,The Man in the Moone,Francis Godwin
 From the Earth to the Moon,Jules Verne,The Unparalleled Adventure of One Hans Pfaall,Edgar Allan Poe
 From the Earth to the Moon,Jules Verne,The Moon Hoax,Richard Adams Locke
@@ -1269,7 +1256,6 @@ Carmilla,Sheridan Le Fanu,Magia Posthuma,Karl Ferdinand von Schertz
 Carmilla,Sheridan Le Fanu,De Mirabilibus,Phlegon of Tralles
 Carmilla,Sheridan Le Fanu,Philosophicae et Christianae Cogitationes de Vampiris,Johann Christoph Harenberg
 The Mystery of a Hansom Cab,Fergus Hume,A Midsummer Night's Dream,William Shakespeare
-The Mystery of a Hansom Cab,Fergus Hume,Robinson Crusoe,Daniel Defoe
 The Mystery of a Hansom Cab,Fergus Hume,Vivian Grey,Benjamin Disraeli
 The Mystery of a Hansom Cab,Fergus Hume,A Foregone Conclusion,William Dean Howells
 The Mystery of a Hansom Cab,Fergus Hume,The Leavenworth Case,Anna Katharine Green
@@ -1560,7 +1546,6 @@ The Story of My Life,Helen Keller,A Wonder-Book for Girls and Boys,Nathaniel Haw
 The Story of My Life,Helen Keller,King of No-land,Anonymous
 Up from Slavery,Booker T. Washington,Life and Times of Frederick Douglass,Frederick Douglass
 Incidents in the Life of a Slave Girl,Harriet Jacobs,Uncle Tom's Cabin,Harriet Beecher Stowe
-Incidents in the Life of a Slave Girl,Harriet Jacobs,Robinson Crusoe,Daniel Defoe
 Incidents in the Life of a Slave Girl,Harriet Jacobs,A South-Side View of Slavery,Nehemiah Adams
 Herland,Charlotte Perkins Gilman,Titus Andronicus,William Shakespeare
 The Story of an African Farm,Olive Schreiner,First Principles,Herbert Spencer
@@ -1600,7 +1585,6 @@ Barnaby Rudge,Charles Dickens,Letters to His Son,"Philip Dormer Stanhope, Earl o
 Hard Times,Charles Dickens,Robinson Crusoe,Daniel Defoe
 The Small House at Allington,Anthony Trollope,Robinson Crusoe,Daniel Defoe
 The Small House at Allington,Anthony Trollope,The French Revolution: A History,Thomas Carlyle
-Can You Forgive Her?,Anthony Trollope,Robinson Crusoe,Daniel Defoe
 The Eustace Diamonds,Anthony Trollope,Pride and Prejudice,Jane Austen
 The Eustace Diamonds,Anthony Trollope,Adam Bede,George Eliot
 The Eustace Diamonds,Anthony Trollope,Ivanhoe,Walter Scott
@@ -1645,7 +1629,6 @@ The Tragic Muse,Henry James,Cousin Bette,Honoré de Balzac
 The Tragic Muse,Henry James,The Lotos-Eaters,Alfred Tennyson
 The Tragic Muse,Henry James,Edward Gray,Alfred Tennyson
 The Tragic Muse,Henry James,Mary Stuart,Friedrich Schiller
-The Spoils of Poynton,Henry James,Don Quixote,Miguel de Cervantes
 The Reef,Edith Wharton,L'Ami Fritz,Erckmann-Chatrian
 The Reef,Edith Wharton,Le Vertige,Henri Bernstein
 The Fruit of the Tree,Edith Wharton,History of European Morals,William Edward Hartpole Lecky
@@ -1666,14 +1649,12 @@ The Valley of Decision,Edith Wharton,Virginia,Vittorio Alfieri
 The Valley of Decision,Edith Wharton,La Congiura de' Pazzi,Vittorio Alfieri
 The Valley of Decision,Edith Wharton,Verona Illustrata,Scipione Maffei
 The People of the Abyss,Jack London,A Child of the Jago,Arthur Morrison
-The People of the Abyss,Jack London,Oliver Twist,Charles Dickens
 The People of the Abyss,Jack London,The Galley-Slave,Rudyard Kipling
 John Barleycorn,Jack London,Sartor Resartus,Thomas Carlyle
 John Barleycorn,Jack London,Snow-Bound,John Greenleaf Whittier
 John Barleycorn,Jack London,Peregrine Pickle,Tobias Smollett
 John Barleycorn,Jack London,The City of Dreadful Night,James Thomson
 John Barleycorn,Jack London,Martin Eden,Jack London
-John Barleycorn,Jack London,Oliver Twist,Charles Dickens
 The Star Rover,Jack London,Mahabharata,Anonymous
 The Star Rover,Jack London,A Journal of the Shipwreck and Sufferings of Daniel Foss,Daniel Foss
 Burning Daylight,Jack London,Fra Lippo Lippi,Robert Browning
@@ -1687,7 +1668,6 @@ The Valley of the Moon,Jack London,California Fruits and How to Grow Them,Edward
 The Valley of the Moon,Jack London,California Vegetables,Edward J. Wickson
 The Valley of the Moon,Jack London,Afloat in the Forest,Thomas Mayne Reid
 The Valley of the Moon,Jack London,The Story of the Files: A Review of Californian Writers and Literature,Ella Sterling Mighels
-The Valley of the Moon,Jack London,Robinson Crusoe,Daniel Defoe
 The Valley of the Moon,Jack London,Erling the Bold,R. M. Ballantyne
 The Cruise of the Snark,Jack London,Typee,Herman Melville
 The Cruise of the Snark,Jack London,Rubáiyát of Omar Khayyám,Omar Khayyám
@@ -1696,12 +1676,10 @@ The Hand of Ethelberta,Thomas Hardy,Paradise Lost,John Milton
 The Hand of Ethelberta,Thomas Hardy,Romeo and Juliet,William Shakespeare
 The Hand of Ethelberta,Thomas Hardy,The Shortest Way with the Dissenters,Daniel Defoe
 Two on a Tower,Thomas Hardy,Oenone,Alfred Tennyson
-Desperate Remedies,Thomas Hardy,Robinson Crusoe,Daniel Defoe
 Desperate Remedies,Thomas Hardy,The Statue and the Bust,Robert Browning
 Wessex Tales,Thomas Hardy,Domestic Medicine,William Buchan
 Sylvia's Lovers,Elizabeth Gaskell,A Serious Call to a Devout and Holy Life,William Law
 Sylvia's Lovers,Elizabeth Gaskell,A Treatise on Self-Knowledge,John Mason
-The Alchemist,Ben Jonson,Don Quixote,Miguel de Cervantes
 The Alchemist,Ben Jonson,Amadis of Gaul,Garci Rodríguez de Montalvo
 The Varieties of Religious Experience,William James,Deliverance,Mark Rutherford
 The Varieties of Religious Experience,William James,Autobiography,John Stuart Mill
@@ -1890,7 +1868,6 @@ Ulysses,James Joyce,Enoch Arden,Alfred Tennyson
 Journey to the Center of the Earth,Jules Verne,Heimskringla,Snorri Sturluson
 A Little Princess,Frances Hodgson Burnett,The French Revolution: A History,Thomas Carlyle
 A Little Princess,Frances Hodgson Burnett,A Thousand and One Nights,
-A Little Princess,Frances Hodgson Burnett,Sleeping Beauty,
 This Side of Paradise,F. Scott Fitzgerald,Little Women,Louisa May Alcott
 This Side of Paradise,F. Scott Fitzgerald,The Damnation of Theron Ware,Harold Frederic
 This Side of Paradise,F. Scott Fitzgerald,The Research Magnificent,H. G. Wells
@@ -1973,8 +1950,6 @@ The Four Million,O. Henry,Junie's Love Test,Laura Jean Libbey
 Life on the Mississippi,Mark Twain,Don Quixote,Miguel de Cervantes
 The Autocrat of the Breakfast-Table,Oliver Wendell Holmes,Don Quixote,Miguel de Cervantes
 Joseph Andrews,Henry Fielding,Don Quixote,Miguel de Cervantes
-The Expedition of Humphry Clinker,Tobias Smollett,Don Quixote,Miguel de Cervantes
-The Adventures of Roderick Random,Tobias Smollett,Don Quixote,Miguel de Cervantes
 Hard Boiled Wonderland and the End of the World,Haruki Murakami,The Lost World,Arthur Conan Doyle
 The Art of Public Speaking,Dale Carnegie & J. Berg Esenwein,Travels with a Donkey in the Cévennes,Robert Louis Stevenson
 Orthodoxy,G. K. Chesterton,Grimms' Fairy Tales,Jacob and Wilhelm Grimm
@@ -2027,7 +2002,6 @@ The Firm of Girdlestone,Arthur Conan Doyle,A Chronicle of the Conquest of Granad
 The Mystery of Cloomber,Arthur Conan Doyle,Inferno,Dante Alighieri
 The Mystery of Cloomber,Arthur Conan Doyle,Researches on Magnetism and Vital Force,Karl von Reichenbach
 The Mystery of Cloomber,Arthur Conan Doyle,Letters on Animal Magnetism,William Gregory
-The Secret Agent,Joseph Conrad,Don Quixote,Miguel de Cervantes
 The Secret Agent,Joseph Conrad,The Malay Archipelago,Alfred Russel Wallace
 Nostromo,Joseph Conrad,King John,William Shakespeare
 Jacob's Room,Virginia Woolf,Phaedrus,Plato
@@ -2046,7 +2020,6 @@ The Voyage Out,Virginia Woolf,Persuasion,Jane Austen
 The Voyage Out,Virginia Woolf,The Prelude,William Wordsworth
 The Voyage Out,Virginia Woolf,Modern Love,George Meredith
 Women in Love,D. H. Lawrence,Fathers and Sons,Ivan Turgenev
-Women in Love,D. H. Lawrence,Romeo and Juliet,William Shakespeare
 The Rainbow,D. H. Lawrence,Ulysses,Alfred Tennyson
 The Rainbow,D. H. Lawrence,Ode to the West Wind,Percy Bysshe Shelley
 The Rainbow,D. H. Lawrence,Idylls of the King,Alfred Tennyson
@@ -2063,7 +2036,6 @@ Where Angels Fear to Tread,E. M. Forster,Lucia di Lammermoor,Gaetano Donizetti
 One of Ours,Willa Cather,Paradise Lost,John Milton
 One of Ours,Willa Cather,Bleak House,Charles Dickens
 One of Ours,Willa Cather,Robinson Crusoe,Daniel Defoe
-One of Ours,Willa Cather,Don Quixote,Miguel de Cervantes
 One of Ours,Willa Cather,Reisebilder,Heinrich Heine
 One of Ours,Willa Cather,Un Crime d'Amour,Paul Bourget
 The Enormous Room,E. E. Cummings,As You Like It,William Shakespeare
@@ -2110,7 +2082,6 @@ A Girl of the Limberlost,Gene Stratton-Porter,Natural History,Pliny the Elder
 The Vicomte de Bragelonne,Alexandre Dumas,Don Quixote,Miguel de Cervantes
 The Vicomte de Bragelonne,Alexandre Dumas,Mémoires,Agrippa d'Aubigné
 The Forty-Five Guardsmen,Alexandre Dumas,Chicot the Jester,Alexandre Dumas
-The Forty-Five Guardsmen,Alexandre Dumas,Don Quixote,Miguel de Cervantes
 The Forty-Five Guardsmen,Alexandre Dumas,On the Nature of Things,Lucretius
 The Queen's Necklace,Alexandre Dumas,The Marriage of Figaro,Pierre-Augustin Caron de Beaumarchais
 The Queen's Necklace,Alexandre Dumas,Adèle de Ponthieu,
@@ -2206,7 +2177,6 @@ The Aspirations of Jean Servien,Anatole France,The Ancient History,Charles Rolli
 The Aspirations of Jean Servien,Anatole France,Myrrha,Vittorio Alfieri
 The Country House,John Galsworthy,Tom Brown's School Days,Thomas Hughes
 The Country House,John Galsworthy,The Mikado,W. S. Gilbert and Arthur Sullivan
-Fraternity,John Galsworthy,Hamlet,William Shakespeare
 Fraternity,John Galsworthy,Iliad,Homer
 Fraternity,John Galsworthy,Don Quixote,Miguel de Cervantes
 Fraternity,John Galsworthy,The Comedies of Aristophanes,Aristophanes
@@ -2220,7 +2190,6 @@ The Island Pharisees,John Galsworthy,Madame Bovary,Gustave Flaubert
 The Island Pharisees,John Galsworthy,A Thousand and One Nights,
 The Island Pharisees,John Galsworthy,Market Harborough,George John Whyte-Melville
 The Island Pharisees,John Galsworthy,King John,William Shakespeare
-Shallow Soil,Knut Hamsun,King Lear,William Shakespeare
 Shallow Soil,Knut Hamsun,Niels Lyhne,J. P. Jacobsen
 The Job,Sinclair Lewis,Snow-Bound,John Greenleaf Whittier
 The Job,Sinclair Lewis,Sartor Resartus,Thomas Carlyle
@@ -2228,7 +2197,6 @@ The Job,Sinclair Lewis,The People of the Abyss,Jack London
 The Job,Sinclair Lewis,Enoch Arden,Alfred Tennyson
 The Job,Sinclair Lewis,Evangeline,Henry Wadsworth Longfellow
 The Job,Sinclair Lewis,Vanity Fair,William Makepeace Thackeray
-The Job,Sinclair Lewis,Rip Van Winkle,Washington Irving
 The Job,Sinclair Lewis,Ships That Pass in the Night,Beatrice Harraden
 The Job,Sinclair Lewis,The Last Rose of Summer,Thomas Moore
 Free Air,Sinclair Lewis,Ivanhoe,Walter Scott
@@ -2287,7 +2255,6 @@ Riceyman Steps,Arnold Bennett,The Scapegoat,Hall Caine
 Riceyman Steps,Arnold Bennett,Just a Girl,Charles Garvice
 Riceyman Steps,Arnold Bennett,Not Like Other Girls,Rosa Nouchette Carey
 Riceyman Steps,Arnold Bennett,The Complete Works of William Shakespeare,William Shakespeare
-Under Fire,Henri Barbusse,Don Quixote,Miguel de Cervantes
 In Chancery,John Galsworthy,Bel-Ami,Guy de Maupassant
 In Chancery,John Galsworthy,Romeo and Juliet,William Shakespeare
 In Chancery,John Galsworthy,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
@@ -2321,7 +2288,6 @@ The Wicker-Work Woman,Anatole France,Les Contes et Discours d'Eutrapel,Noël du 
 The Wicker-Work Woman,Anatole France,Les Contes aux heures perdues,Antoine Le Métel d'Ouville
 The Wicker-Work Woman,Anatole France,Milesian Tales,Aristides of Miletus
 The Wicker-Work Woman,Anatole France,Élémens de la grammaire française,Charles François Lhomond
-The Amethyst Ring,Anatole France,Robinson Crusoe,Daniel Defoe
 The Amethyst Ring,Anatole France,Contes et Nouvelles en vers,Jean de La Fontaine
 The Amethyst Ring,Anatole France,The Decameron,Giovanni Boccaccio
 The Amethyst Ring,Anatole France,Les Cent Nouvelles Nouvelles,
@@ -2370,7 +2336,6 @@ The World Set Free,H. G. Wells,The Interpretation of Radium,Frederick Soddy
 The World Set Free,H. G. Wells,The Golden Bough,James George Frazer
 When the Sleeper Wakes,H. G. Wells,Heart of Darkness,Joseph Conrad
 When the Sleeper Wakes,H. G. Wells,The Madonna of the Future,Henry James
-When the Sleeper Wakes,H. G. Wells,Rip Van Winkle,Washington Irving
 The War in the Air,H. G. Wells,Robur the Conqueror,Jules Verne
 The Last Man,Mary Shelley,Shakespeare's Sonnets,William Shakespeare
 The Last Man,Mary Shelley,Childe Harold's Pilgrimage,Byron
@@ -2381,7 +2346,6 @@ The Last Man,Mary Shelley,Solomon,Matthew Prior
 The Last Man,Mary Shelley,Poems,John Cleveland
 The Last Man,Mary Shelley,Julius Caesar,William Shakespeare
 The Last Man,Mary Shelley,The Shield of Hercules,Hesiod
-The Last Man,Mary Shelley,Robinson Crusoe,Daniel Defoe
 The Last Man,Mary Shelley,Arthur Mervyn,Charles Brockden Brown
 The Last Man,Mary Shelley,The Italian,Ann Radcliffe
 The Blue Castle,L. M. Montgomery,Robinson Crusoe,Daniel Defoe
@@ -2409,7 +2373,6 @@ The Posthumous Memoirs of Brás Cubas,Machado de Assis,Le Cid,Pierre Corneille
 The Posthumous Memoirs of Brás Cubas,Machado de Assis,Candide,Voltaire
 The Posthumous Memoirs of Brás Cubas,Machado de Assis,The Aeneid,Virgil
 The Posthumous Memoirs of Brás Cubas,Machado de Assis,Macbeth,William Shakespeare
-The Posthumous Memoirs of Brás Cubas,Machado de Assis,Gulliver's Travels,Jonathan Swift
 The Posthumous Memoirs of Brás Cubas,Machado de Assis,The Twelve Caesars,Suetonius
 The Posthumous Memoirs of Brás Cubas,Machado de Assis,Pensées,Blaise Pascal
 The Magus,John Fowles,Les Infortunes de la Vertu,Marquis de Sade
@@ -2419,13 +2382,11 @@ The Magus,John Fowles,Othello,William Shakespeare
 The Magus,John Fowles,Hamlet,William Shakespeare
 The Magus,John Fowles,Huis Clos,Jean-Paul Sartre
 The Magus,John Fowles,Lysistrata,Aristophanes
-The Magus,John Fowles,Robinson Crusoe,Daniel Defoe
 The Magus,John Fowles,The Wind in the Willows,Kenneth Grahame
 The Magus,John Fowles,The Golden Bough,James George Frazer
 The Magus,John Fowles,Little Gidding,T. S. Eliot
 The Magus,John Fowles,Alice's Adventures in Wonderland,Lewis Carroll
 Death and the Dervish,Meša Selimović,Book of Tales,Abu Faraj
-Demian,Hermann Hesse,Faust,Johann Wolfgang von Goethe
 Demian,Hermann Hesse,Pollen (Blütenstaub),Novalis
 Demian,Hermann Hesse,A Treatise on Painting,Leonardo da Vinci
 Demian,Hermann Hesse,The Divine Comedy,Dante Alighieri
@@ -2619,7 +2580,6 @@ The Secret History,Donna Tartt,"Goodbye, Columbus",Philip Roth
 The Secret History,Donna Tartt,Eclogues,Virgil
 The Secret History,Donna Tartt,Odes,Pindar
 The Secret History,Donna Tartt,Theogony,Hesiod
-The Secret History,Donna Tartt,Mary Poppins,P. L. Travers
 The Siege of Krishnapur,J. G. Farrell,The Christian Year,John Keble
 The Siege of Krishnapur,J. G. Farrell,Report on Epidemic Cholera,William Baly
 The Siege of Krishnapur,J. G. Farrell,The Princess,Alfred Tennyson
@@ -2840,7 +2800,6 @@ The Savage Detectives,Roberto Bolaño,Le Parfait Criminel,Alain Jouffroy
 The Savage Detectives,Roberto Bolaño,Astronomica,Marcus Manilius
 The Savage Detectives,Roberto Bolaño,Santa,Federico Gamboa
 The Savage Detectives,Roberto Bolaño,Robinson Crusoe,Daniel Defoe
-The Savage Detectives,Roberto Bolaño,Don Quixote,Miguel de Cervantes
 The White Tiger,Aravind Adiga,The Joy of Sex,Alex Comfort
 The White Tiger,Aravind Adiga,Harry Potter,J.K. Rowling
 White Teeth,Zadie Smith,Fear of Flying,Erica Jong
@@ -3343,7 +3302,6 @@ Foucault's Pendulum,Umberto Eco,The Advancement of Learning,Francis Bacon
 Foucault's Pendulum,Umberto Eco,Don Quixote,Miguel de Cervantes
 Foucault's Pendulum,Umberto Eco,The Communist Manifesto,Karl Marx and Friedrich Engels
 Foucault's Pendulum,Umberto Eco,Mein Kampf,Adolf Hitler
-Foucault's Pendulum,Umberto Eco,Madame Bovary,Gustave Flaubert
 Foucault's Pendulum,Umberto Eco,Nathan the Wise,Gotthold Ephraim Lessing
 Foucault's Pendulum,Umberto Eco,The Little Mermaid,Hans Christian Andersen
 Foucault's Pendulum,Umberto Eco,Little Red Riding Hood,Charles Perrault
@@ -3481,7 +3439,6 @@ Nine Stories,J. D. Salinger,The Robe,Lloyd C. Douglas
 Nine Stories,J. D. Salinger,Little Black Sambo,Helen Bannerman
 Nine Stories,J. D. Salinger,Fu Manchu,Sax Rohmer
 Nine Stories,J. D. Salinger,Die Zeit ohne Beispiel,Joseph Goebbels
-Nine Stories,J. D. Salinger,Madame Bovary,Gustave Flaubert
 Nine Stories,J. D. Salinger,The Harvard Classics,Charles W. Eliot
 The Catcher in the Rye,J. D. Salinger,Oliver Twist,Charles Dickens
 The Catcher in the Rye,J. D. Salinger,"Lord Randal, My Son",Traditional
@@ -3566,7 +3523,6 @@ Babel Tower,A. S. Byatt,Rikki-Tikki-Tavi,Rudyard Kipling
 Babel Tower,A. S. Byatt,Lucky Jim,Kingsley Amis
 Babel Tower,A. S. Byatt,The Wizard of Oz,L. Frank Baum
 Babel Tower,A. S. Byatt,Goblin Market,Christina Rossetti
-Babel Tower,A. S. Byatt,Don Juan,Byron
 Babel Tower,A. S. Byatt,The Pilgrim's Progress,John Bunyan
 Babel Tower,A. S. Byatt,The Coral Island,R. M. Ballantyne
 Babel Tower,A. S. Byatt,Bells and Pomegranates,Robert Browning
@@ -3592,7 +3548,6 @@ Babel Tower,A. S. Byatt,The Little Boy Lost,William Blake
 Babel Tower,A. S. Byatt,The Clod and the Pebble,William Blake
 Babel Tower,A. S. Byatt,A Modest Proposal,Jonathan Swift
 Babel Tower,A. S. Byatt,Emma,Jane Austen
-Babel Tower,A. S. Byatt,Beauty and the Beast,Jeanne-Marie Leprince de Beaumont
 Babel Tower,A. S. Byatt,Little Red Riding Hood,Charles Perrault
 Babel Tower,A. S. Byatt,Puss in Boots,Charles Perrault
 Babel Tower,A. S. Byatt,Sleeping Beauty,
@@ -3614,7 +3569,6 @@ Possession,A. S. Byatt,The Reverberator,Henry James
 Possession,A. S. Byatt,The Faerie Queene,Edmund Spenser
 Possession,A. S. Byatt,La Mer,Jules Michelet
 Possession,A. S. Byatt,Le Chef-d'œuvre inconnu,Honoré de Balzac
-Possession,A. S. Byatt,Jane Eyre,Charlotte Brontë
 Possession,A. S. Byatt,Northanger Abbey,Jane Austen
 Possession,A. S. Byatt,Paradise Lost,John Milton
 Possession,A. S. Byatt,Poems of John Keats,John Keats
@@ -3829,7 +3783,6 @@ Slouching Towards Bethlehem,Joan Didion,The Bostonians,Henry James
 Slouching Towards Bethlehem,Joan Didion,The Wizard of Oz,L. Frank Baum
 Slouching Towards Bethlehem,Joan Didion,Community of Fear,Harrison Brown
 Slouching Towards Bethlehem,Joan Didion,The Life of Mahatma Gandhi,Louis Fischer
-Slouching Towards Bethlehem,Joan Didion,Breaking the Thought Barrier,Jerome Frank
 Slouching Towards Bethlehem,Joan Didion,Civil Disobedience,Henry David Thoreau
 Slouching Towards Bethlehem,Joan Didion,The Power Elite,C. Wright Mills
 Slouching Towards Bethlehem,Joan Didion,Ends and Means,Aldous Huxley
@@ -4586,10 +4539,8 @@ My Life,Richard Wagner,History of German Literature,Georg Gottfried Gervinus
 My Life,Richard Wagner,History of the Hohenstaufen,Friedrich von Raumer
 My Life,Richard Wagner,Universal History,Karl Friedrich Becker
 The Green Mummy,Fergus Hume,The White Cat,Madame d'Aulnoy
-The Green Mummy,Fergus Hume,Don Quixote,Miguel de Cervantes
 Père Goriot,Honoré de Balzac,Delphine,Madame de Staël
 Père Goriot,Honoré de Balzac,Le Mont Sauvage,René-Charles Guilbert de Pixérécourt
-Père Goriot,Honoré de Balzac,Don Quixote,Miguel de Cervantes
 Thérèse Raquin,Émile Zola,Tom Thumb,Charles Perrault
 Thérèse Raquin,Émile Zola,Bluebeard,Charles Perrault
 Second Treatise of Government,John Locke,"Observations on Hobbes, Milton, &c.",Robert Filmer
@@ -4603,7 +4554,7 @@ Demons,Fyodor Dostoevsky,Henry IV,William Shakespeare
 The Private Memoirs and Confessions of a Justified Sinner,James Hogg,A Cloud of Witnesses,
 Self-Reliance,Ralph Waldo Emerson,The Honest Man's Fortune,Francis Beaumont and John Fletcher
 Self-Reliance,Ralph Waldo Emerson,Bonduca,John Fletcher
-The Lair of the White Worm,Bram Stoker,Popular Errors,Thomas Browne
+The Lair of the White Worm,Bram Stoker,Pseudodoxia Epidemica,Thomas Browne
 On the Eve,Ivan Turgenev,History of the Hohenstaufen,Friedrich von Raumer
 On the Eve,Ivan Turgenev,Les Châtiments,Victor Hugo
 Virgin Soil,Ivan Turgenev,Candide,Voltaire
@@ -4659,7 +4610,7 @@ Stalky & Co.,Rudyard Kipling,"Eric, or, Little by Little",Frederic W. Farrar
 Stalky & Co.,Rudyard Kipling,"St. Winifred's, or The World of School",Frederic W. Farrar
 Stalky & Co.,Rudyard Kipling,Men and Women,Robert Browning
 The Golden Bowl,Henry James,The Narrative of Arthur Gordon Pym,Edgar Allan Poe
-The Ambassadors,Henry James,Lewis Lambert,Honoré de Balzac
+The Ambassadors,Henry James,Louis Lambert,Honoré de Balzac
 Swann's Way,Marcel Proust,François le Champi,George Sand
 Swann's Way,Marcel Proust,La Mare au Diable,George Sand
 Swann's Way,Marcel Proust,La Petite Fadette,George Sand
@@ -4679,7 +4630,6 @@ Crito,Plato,Iliad,Homer
 Dick Sand: A Captain at Fifteen,Jules Verne,Livingstone's Travels,David Livingstone
 The Analects,Confucius,The Book of Odes,Anonymous
 The City of God,Augustine of Hippo,De Republica,Cicero
-Wylder's Hand,Sheridan Le Fanu,Macbeth,William Shakespeare
 The Call of Cthulhu,H. P. Lovecraft,The Golden Bough,James George Frazer
 The Call of Cthulhu,H. P. Lovecraft,The Witch-Cult in Western Europe,Margaret Murray
 The Call of Cthulhu,H. P. Lovecraft,Atlantis and the Lost Lemuria,W. Scott-Elliot
@@ -5305,7 +5255,6 @@ The Monk of Mokha,Dave Eggers,The Wretched of the Earth,Frantz Fanon
 The Nickel Boys,Colson Whitehead,Notes of a Native Son,James Baldwin
 The Nickel Boys,Colson Whitehead,Letter from Birmingham Jail,Martin Luther King Jr.
 The Ocean at the End of the Lane,Neil Gaiman,Alice's Adventures in Wonderland,Lewis Carroll
-The Ocean at the End of the Lane,Neil Gaiman,Sadie Sees It Through,Ethel Talbot
 The Satanic Verses,Salman Rushdie,Foundation,Isaac Asimov
 The Satanic Verses,Salman Rushdie,The Martian Chronicles,Ray Bradbury
 The Satanic Verses,Salman Rushdie,Tamburlaine the Great,Christopher Marlowe
@@ -5436,7 +5385,6 @@ East of Eden,John Steinbeck,Principles of Psychology,William James
 East of Eden,John Steinbeck,Book of Common Prayer,
 East of Eden,John Steinbeck,Alice's Adventures in Wonderland,Lewis Carroll
 It,Stephen King,To Build a Fire,Jack London
-It,Stephen King,Frankenstein,Mary Shelley
 It,Stephen King,Leaves of Grass,Walt Whitman
 It,Stephen King,Moby-Dick,Herman Melville
 It,Stephen King,The Time Machine,H. G. Wells
@@ -5463,7 +5411,6 @@ The Quiet American,Graham Greene,Windsor Castle,William Harrison Ainsworth
 My Brilliant Friend,Elena Ferrante,Little Women,Louisa May Alcott
 My Brilliant Friend,Elena Ferrante,Heart,Edmondo De Amicis
 My Brilliant Friend,Elena Ferrante,Three Men in a Boat,Jerome K. Jerome
-My Brilliant Friend,Elena Ferrante,Don Quixote,Miguel de Cervantes
 My Brilliant Friend,Elena Ferrante,Iliad,Homer
 My Brilliant Friend,Elena Ferrante,The Betrothed,Alessandro Manzoni
 My Brilliant Friend,Elena Ferrante,War and Peace,Leo Tolstoy
@@ -5493,7 +5440,6 @@ Stoner,John Williams,The Canterbury Tales,Geoffrey Chaucer
 Stoner,John Williams,English Bards and Scotch Reviewers,Byron
 Stoner,John Williams,Hymn to Intellectual Beauty,Percy Bysshe Shelley
 Stoner,John Williams,Rhetoric,Aristotle
-Stoner,John Williams,Don Quixote,Miguel de Cervantes
 To Kill a Mockingbird,Harper Lee,Ivanhoe,Walter Scott
 To Kill a Mockingbird,Harper Lee,Commentaries on the Laws of England,William Blackstone
 To Kill a Mockingbird,Harper Lee,The Gray Ghost,Robert F. Schulkers
@@ -5554,7 +5500,6 @@ The Thorn Birds,Colleen McCullough,Lord Jim,Joseph Conrad
 The Thorn Birds,Colleen McCullough,Laughing Mary,John O'Hara
 The Unbearable Lightness of Being,Milan Kundera,Anna Karenina,Leo Tolstoy
 The Unbearable Lightness of Being,Milan Kundera,Two Years' Vacation,Jules Verne
-We Have Always Lived in the Castle,Shirley Jackson,Robinson Crusoe,Daniel Defoe
 Butcher's Crossing,John Williams,The Confidence-Man,Herman Melville
 Butcher's Crossing,John Williams,Nature,Ralph Waldo Emerson
 Augustus,John Williams,The Aeneid,Virgil
@@ -5563,7 +5508,6 @@ Demon Copperhead,Barbara Kingsolver,David Copperfield,Charles Dickens
 Demon Copperhead,Barbara Kingsolver,Moby-Dick,Herman Melville
 The Third Man,Graham Greene,Riders of the Purple Sage,Zane Grey
 The Third Man,Graham Greene,Allan Quatermain,H. Rider Haggard
-The Third Man,Graham Greene,Peter Pan,J. M. Barrie
 The Comedians,Graham Greene,The Flowers of Evil,Charles Baudelaire
 The Comedians,Graham Greene,Das Kapital,Karl Marx
 The Comedians,Graham Greene,Les Misérables,Victor Hugo
@@ -5609,7 +5553,6 @@ The White Guard,Mikhail Bulgakov,The Pickwick Papers,Charles Dickens
 The White Guard,Mikhail Bulgakov,War and Peace,Leo Tolstoy
 The White Guard,Mikhail Bulgakov,Demons,Fyodor Dostoevsky
 The White Guard,Mikhail Bulgakov,Eugene Onegin,Alexander Pushkin
-The White Guard,Mikhail Bulgakov,Taras Bulba,Nikolai Gogol
 Black Snow,Mikhail Bulgakov,Dead Souls,Nikolai Gogol
 Black Snow,Mikhail Bulgakov,The Fruits of Enlightenment,Leo Tolstoy
 Burning Bright,John Steinbeck,The Tyger,William Blake
@@ -5675,7 +5618,6 @@ Against Interpretation and Other Essays,Susan Sontag,Tristes Tropiques,Claude L�
 Against Interpretation and Other Essays,Susan Sontag,Doctor Faustus,Thomas Mann
 Against Interpretation and Other Essays,Susan Sontag,The Divine Comedy,Dante Alighieri
 Against Interpretation and Other Essays,Susan Sontag,A Streetcar Named Desire,Tennessee Williams
-Against Interpretation and Other Essays,Susan Sontag,Don Quixote,Miguel de Cervantes
 Against Interpretation and Other Essays,Susan Sontag,Leaves of Grass,Walt Whitman
 Against Interpretation and Other Essays,Susan Sontag,Peyton Place,Grace Metalious
 Against Interpretation and Other Essays,Susan Sontag,The Awkward Age,Henry James
@@ -5805,7 +5747,6 @@ In Search of a Character,Graham Greene,The Spanish Farm,R. H. Mottram
 In Search of a Character,Graham Greene,Fontamara,Ignazio Silone
 In Search of a Character,Graham Greene,The Ocean,James Hanley
 In Search of a Character,Graham Greene,Victory,Joseph Conrad
-In Search of a Character,Graham Greene,David Livingstone,C. Silvester Horne
 In Search of a Character,Graham Greene,Parents and Children,Ivy Compton-Burnett
 In Search of a Character,Graham Greene,Life of Tolstoy,Aylmer Maude
 In Search of a Character,Graham Greene,North and South,Elizabeth Gaskell
@@ -6170,7 +6111,6 @@ Fury,Salman Rushdie,"Bartleby, the Scrivener",Herman Melville
 Fury,Salman Rushdie,The Castle,Franz Kafka
 Fury,Salman Rushdie,The Nigger of the Narcissus,Joseph Conrad
 Fury,Salman Rushdie,Rip Van Winkle,Washington Irving
-Fury,Salman Rushdie,Winnie-the-Pooh,A. A. Milne
 God Help the Child,Toni Morrison,The Name of the Rose,Umberto Eco
 God Help the Child,Toni Morrison,Remembering Slavery,"Ira Berlin, Marc Favreau, and Steven F. Miller"
 God Help the Child,Toni Morrison,Moby-Dick,Herman Melville
@@ -6299,7 +6239,6 @@ Mother Mary Comes to Me,Arundhati Roy,The Satanic Verses,Salman Rushdie
 Mother Mary Comes to Me,Arundhati Roy,Wuthering Heights,Emily Brontë
 Mother Mary Comes to Me,Arundhati Roy,Ulysses,James Joyce
 Mother Mary Comes to Me,Arundhati Roy,The Garden of the Finzi-Continis,Giorgio Bassani
-Murder on the Orient Express,Agatha Christie,Dickens,Charles Dickens
 My Name Is Red,Orhan Pamuk,Shahnameh,Ferdowsi
 My Name Is Red,Orhan Pamuk,Gulistan,Saadi
 My Name Is Red,Orhan Pamuk,Makhzan al-Asrar (Treasury of Secrets),Nizami Ganjavi
@@ -6319,7 +6258,6 @@ Nights of Plague,Orhan Pamuk,The Betrothed,Alessandro Manzoni
 Nights of Plague,Orhan Pamuk,Madame Bovary,Gustave Flaubert
 Nights of Plague,Orhan Pamuk,The Three Musketeers,Alexandre Dumas
 Nights of Plague,Orhan Pamuk,Oedipus Rex,Sophocles
-Nights of Plague,Orhan Pamuk,Robinson Crusoe,Daniel Defoe
 On James Baldwin,Colm Tóibín,Go Tell It on the Mountain,James Baldwin
 On James Baldwin,Colm Tóibín,Giovanni's Room,James Baldwin
 On James Baldwin,Colm Tóibín,Maurice,E. M. Forster
@@ -6526,7 +6464,6 @@ Rich People Problems,Kevin Kwan,War and Peace,Leo Tolstoy
 Rich People Problems,Kevin Kwan,Far Eastern Tales,W. Somerset Maugham
 Rich People Problems,Kevin Kwan,Debrett's,Debrett's
 Rich People Problems,Kevin Kwan,A Clockwork Orange,Anthony Burgess
-Rich People Problems,Kevin Kwan,Anna Karenina,Leo Tolstoy
 SPQR: A History of Ancient Rome,Mary Beard,The Odyssey,Homer
 SPQR: A History of Ancient Rome,Mary Beard,Iliad,Homer
 SPQR: A History of Ancient Rome,Mary Beard,The Great Gatsby,F. Scott Fitzgerald
@@ -6610,7 +6547,6 @@ The Castle of Crossed Destinies,Italo Calvino,Hamlet,William Shakespeare
 The Castle of Crossed Destinies,Italo Calvino,Macbeth,William Shakespeare
 The Castle of Crossed Destinies,Italo Calvino,King Lear,William Shakespeare
 The Castle of Crossed Destinies,Italo Calvino,Faust,Johann Wolfgang von Goethe
-The Castle of Crossed Destinies,Italo Calvino,Don Juan Tenorio,José Zorrilla
 The Charioteer,Mary Renault,Phaedrus,Plato
 The Charioteer,Mary Renault,Hamlet,William Shakespeare
 The Charioteer,Mary Renault,Julius Caesar,William Shakespeare
@@ -6771,8 +6707,6 @@ The Naive and the Sentimental Novelist,Orhan Pamuk,The Words,Jean-Paul Sartre
 The Naive and the Sentimental Novelist,Orhan Pamuk,The Time Regulation Institute,Ahmet Hamdi Tanpınar
 The Nature of Alexander,Mary Renault,Cyropaedia,Xenophon
 The Nature of Alexander,Mary Renault,Iliad,Homer
-The Nature of Alexander,Mary Renault,Julius Caesar,William Shakespeare
-The Nature of Alexander,Mary Renault,Henry V,William Shakespeare
 The Other Americans,Laila Lalami,Rapunzel,Brothers Grimm
 The Other Americans,Laila Lalami,Harry Potter,J. K. Rowling
 The Other Americans,Laila Lalami,The Fire Next Time,James Baldwin
@@ -8876,7 +8810,6 @@ Being Mortal,Atul Gawande,Fifty Shades of Grey,E. L. James
 Being Mortal,Atul Gawande,Laches,Plato
 Being Mortal,Atul Gawande,"Thinking, Fast and Slow",Daniel Kahneman
 Big Little Lies,Liane Moriarty,King Lear,William Shakespeare
-Big Little Lies,Liane Moriarty,Romeo and Juliet,William Shakespeare
 Big Little Lies,Liane Moriarty,All I Really Need to Know I Learned in Kindergarten,Robert Fulghum
 Black Boy,Richard Wright,Riders of the Purple Sage,Zane Grey
 Black Boy,Richard Wright,The Castle,Franz Kafka
@@ -10247,3 +10180,1210 @@ The Eye of the Bedlam Bride,Matt Dinniman,The Missing Piece,Shel Silverstein
 The Eye of the Bedlam Bride,Matt Dinniman,The Missing Piece Meets the Big O,Shel Silverstein
 The Eye of the Bedlam Bride,Matt Dinniman,Falling Up,Shel Silverstein
 The Butcher's Masquerade,Matt Dinniman,The Lord of the Rings,J. R. R. Tolkien
+A Girl's Story,Annie Ernaux,Dusty Answer,Rosamond Lehmann
+A Girl's Story,Annie Ernaux,The Beautiful Summer,Cesare Pavese
+A Girl's Story,Annie Ernaux,The Flowers of Evil,Charles Baudelaire
+A Girl's Story,Annie Ernaux,The Age of Reason,Jean-Paul Sartre
+A Girl's Story,Annie Ernaux,Les Misérables,Victor Hugo
+A Girl's Story,Annie Ernaux,Ce qu'ils disent ou rien,Annie Ernaux
+A Girl's Story,Annie Ernaux,The Rebel,Albert Camus
+A Girl's Story,Annie Ernaux,Histoire illustrée de la littérature française,"Émile Abry, Charles Audic and Paul Crouzet"
+A Girl's Story,Annie Ernaux,Le Grand Meaulnes,Alain-Fournier
+A Girl's Story,Annie Ernaux,Man's Fate,André Malraux
+A Girl's Story,Annie Ernaux,Happening,Annie Ernaux
+A Girl's Story,Annie Ernaux,The Lake,Alphonse de Lamartine
+A Girl's Story,Annie Ernaux,Nights,Alfred de Musset
+A Girl's Story,Annie Ernaux,Poems to Lou,Guillaume Apollinaire
+A Girl's Story,Annie Ernaux,La Chasse à l'amour,Violette Leduc
+A Girl's Story,Annie Ernaux,Notes from Underground,Fyodor Dostoevsky
+A Girl's Story,Annie Ernaux,I Love the Gentle Donkey,Francis Jammes
+A Girl's Story,Annie Ernaux,The Djinns,Victor Hugo
+A Girl's Story,Annie Ernaux,The Second Sex,Simone de Beauvoir
+A Girl's Story,Annie Ernaux,Gone with the Wind,Margaret Mitchell
+A Girl's Story,Annie Ernaux,A Singular Woman,Jules Romains
+A Girl's Story,Annie Ernaux,The Little Prince,Antoine de Saint-Exupéry
+A Girl's Story,Annie Ernaux,Le Repos du Guerrier,Christiane Rochefort
+A Girl's Story,Annie Ernaux,Chocolates for Breakfast,Pamela Moore
+A Girl's Story,Annie Ernaux,La Modification,Michel Butor
+A Girl's Story,Annie Ernaux,The Last of the Just,André Schwarz-Bart
+A Girl's Story,Annie Ernaux,Les Mauvais coups,Roger Vailland
+A Girl's Story,Annie Ernaux,Au pied du mur,Bernard Privat
+A Girl's Story,Annie Ernaux,Les Amitiés particulières,Roger Peyrefitte
+A Girl's Story,Annie Ernaux,Le Dîner en ville,Claude Mauriac
+A Girl's Story,Annie Ernaux,Les Enfants de New York,Jean Blot
+A Girl's Story,Annie Ernaux,She Came to Stay,Simone de Beauvoir
+A Girl's Story,Annie Ernaux,In Search of Lost Time,Marcel Proust
+A Girl's Story,Annie Ernaux,Correspondence,Prosper Mérimée
+Austerlitz,W. G. Sebald,Le Jardin des Plantes,Claude Simon
+Austerlitz,W. G. Sebald,The Descent of Man,Charles Darwin
+Austerlitz,W. G. Sebald,La Comédie humaine,Honoré de Balzac
+Austerlitz,W. G. Sebald,Colonel Chabert,Honoré de Balzac
+Austerlitz,W. G. Sebald,"Paris, ses organes, ses fonctions et sa vie dans la seconde moitié du XIXème siècle",Maxime Du Camp
+Austerlitz,W. G. Sebald,Heshel's Kingdom,Dan Jacobson
+Austerlitz,W. G. Sebald,Icosameron,Giacomo Casanova
+Austerlitz,W. G. Sebald,Wilhelm Tell,Friedrich Schiller
+Campo Santo,W. G. Sebald,Kaspar,Peter Handke
+Campo Santo,W. G. Sebald,Imaginary Magnitude,Stanisław Lem
+Campo Santo,W. G. Sebald,In Darkest Germany,Victor Gollancz
+Campo Santo,W. G. Sebald,Madness and Civilization,Michel Foucault
+Campo Santo,W. G. Sebald,Urn Burial,Thomas Browne
+Campo Santo,W. G. Sebald,The Legend of Saint Julian the Hospitaller,Gustave Flaubert
+Campo Santo,W. G. Sebald,A Report to an Academy,Franz Kafka
+Campo Santo,W. G. Sebald,In the Penal Colony,Franz Kafka
+Campo Santo,W. G. Sebald,On the Genealogy of Morals,Friedrich Nietzsche
+Campo Santo,W. G. Sebald,The Ride Across Lake Constance,Peter Handke
+Campo Santo,W. G. Sebald,The Tower,Hugo von Hofmannsthal
+Campo Santo,W. G. Sebald,A Sorrow Beyond Dreams: A Life Story,Peter Handke
+Campo Santo,W. G. Sebald,Frankfurt Lectures,Heinrich Böll
+Campo Santo,W. G. Sebald,New Stories,Alexander Kluge
+Campo Santo,W. G. Sebald,Nekyia,Hans Erich Nossack
+Campo Santo,W. G. Sebald,The City Beyond the River,Hermann Kasack
+Campo Santo,W. G. Sebald,The End: Hamburg 1943,Hans Erich Nossack
+Campo Santo,W. G. Sebald,Doctor Faustus,Thomas Mann
+Campo Santo,W. G. Sebald,Bericht eines fremden Wesens über die Menschen,Hans Erich Nossack
+Campo Santo,W. G. Sebald,Interview with Death,Hans Erich Nossack
+Campo Santo,W. G. Sebald,The Inability to Mourn,Alexander Mitscherlich and Margarete Mitscherlich
+Campo Santo,W. G. Sebald,The Deputy,Rolf Hochhuth
+Campo Santo,W. G. Sebald,The Investigation,Peter Weiss
+Campo Santo,W. G. Sebald,Father Malachy's Miracle,Bruce Marshall
+Campo Santo,W. G. Sebald,From the Diary of a Snail,Günter Grass
+Campo Santo,W. G. Sebald,Hamlet,William Shakespeare
+Campo Santo,W. G. Sebald,Cat and Mouse,Günter Grass
+Campo Santo,W. G. Sebald,Die Juden der Freien Stadt Danzig unter der Herrschaft des Nationalsozialismus,Erwin Lichtenstein
+Campo Santo,W. G. Sebald,Tynset,Wolfgang Hildesheimer
+Campo Santo,W. G. Sebald,The Anatomy of Melancholy,Robert Burton
+Campo Santo,W. G. Sebald,Aesthetic Theory,Theodor W. Adorno
+Campo Santo,W. G. Sebald,The Castle,Franz Kafka
+Campo Santo,W. G. Sebald,Schizophrenie und Sprache,Leo Navratil
+Campo Santo,W. G. Sebald,Über die Ver-rückung der Sprache,Gisela Steinlechner
+Campo Santo,W. G. Sebald,The Hare,Ernst Herbeck
+Campo Santo,W. G. Sebald,Ins Stammbuch,Ernst Herbeck
+Campo Santo,W. G. Sebald,The Metamorphosis,Franz Kafka
+Campo Santo,W. G. Sebald,Off on a Comet,Jules Verne
+Campo Santo,W. G. Sebald,The Boy's Magic Horn,Achim von Arnim and Clemens Brentano
+Campo Santo,W. G. Sebald,"Speak, Memory",Vladimir Nabokov
+Campo Santo,W. G. Sebald,Pnin,Vladimir Nabokov
+Campo Santo,W. G. Sebald,The Real Life of Sebastian Knight,Vladimir Nabokov
+Campo Santo,W. G. Sebald,Kafka Goes to the Movies,Hanns Zischler
+Campo Santo,W. G. Sebald,Nathan the Wise,Gotthold Ephraim Lessing
+Campo Santo,W. G. Sebald,Tristes Tropiques,Claude Lévi-Strauss
+Campo Santo,W. G. Sebald,Three Tales,Gustave Flaubert
+Campo Santo,W. G. Sebald,"W, or the Memory of Childhood",Georges Perec
+Campo Santo,W. G. Sebald,The Wild Ass's Skin,Honoré de Balzac
+Campo Santo,W. G. Sebald,The Golden Pot,E. T. A. Hoffmann
+Campo Santo,W. G. Sebald,Nouveau dictionnaire de géographie universelle,Louis Vivien de Saint-Martin
+Either/Or,Elif Batuman,Either/Or,Søren Kierkegaard
+Either/Or,Elif Batuman,The Seducer's Diary,Søren Kierkegaard
+Either/Or,Elif Batuman,From the Mixed-Up Files of Mrs. Basil E. Frankweiler,E. L. Konigsburg
+Either/Or,Elif Batuman,Hamlet,William Shakespeare
+Either/Or,Elif Batuman,Nadja,André Breton
+Either/Or,Elif Batuman,The Flowers of Evil,Charles Baudelaire
+Either/Or,Elif Batuman,Don Juan in Hell,Charles Baudelaire
+Either/Or,Elif Batuman,À Rebours,Joris-Karl Huysmans
+Either/Or,Elif Batuman,King Lear,William Shakespeare
+Either/Or,Elif Batuman,Mrs. Dalloway,Virginia Woolf
+Either/Or,Elif Batuman,Iliad,Homer
+Either/Or,Elif Batuman,Oxford English Dictionary,James Murray
+Either/Or,Elif Batuman,The Sorrows of Young Werther,Johann Wolfgang von Goethe
+Either/Or,Elif Batuman,Eugene Onegin,Alexander Pushkin
+Either/Or,Elif Batuman,Anna Karenina,Leo Tolstoy
+Either/Or,Elif Batuman,Frog and Toad Are Friends,Arnold Lobel
+Either/Or,Elif Batuman,Mommie Dearest,Christina Crawford
+Either/Or,Elif Batuman,The Picture of Dorian Gray,Oscar Wilde
+Either/Or,Elif Batuman,Pale Fire,Vladimir Nabokov
+Either/Or,Elif Batuman,Rudolfio,Valentin Rasputin
+Either/Or,Elif Batuman,The Little Prince,Antoine de Saint-Exupéry
+Either/Or,Elif Batuman,I Ching,Anonymous
+Either/Or,Elif Batuman,Today No Letter Was Delivered to Me,Anna Akhmatova
+Either/Or,Elif Batuman,Requiem,Anna Akhmatova
+Either/Or,Elif Batuman,Fear and Trembling,Søren Kierkegaard
+Either/Or,Elif Batuman,Gravity's Rainbow,Thomas Pynchon
+Either/Or,Elif Batuman,The Hobbit,J. R. R. Tolkien
+Either/Or,Elif Batuman,The Rachel Papers,Martin Amis
+Either/Or,Elif Batuman,The Information,Martin Amis
+Either/Or,Elif Batuman,The Lady of Shalott,Alfred Tennyson
+Either/Or,Elif Batuman,Dora: An Analysis of a Case of Hysteria,Sigmund Freud
+Either/Or,Elif Batuman,The Interpretation of Dreams,Sigmund Freud
+Either/Or,Elif Batuman,Swann's Way,Marcel Proust
+Either/Or,Elif Batuman,In Search of Lost Time,Marcel Proust
+Either/Or,Elif Batuman,Finnegans Wake,James Joyce
+Either/Or,Elif Batuman,The Silver Palate Cookbook,Julee Rosso and Sheila Lukins
+Either/Or,Elif Batuman,Prozac Nation,Elizabeth Wurtzel
+Either/Or,Elif Batuman,Brave New World,Aldous Huxley
+Either/Or,Elif Batuman,My First Goose,Isaac Babel
+Either/Or,Elif Batuman,The Lady with the Dog,Anton Chekhov
+Either/Or,Elif Batuman,The Rules,Ellen Fein and Sherrie Schneider
+Either/Or,Elif Batuman,The Unofficial Guide to Life at Harvard,Harvard Student Agencies
+Either/Or,Elif Batuman,The Secret Garden,Frances Hodgson Burnett
+Either/Or,Elif Batuman,The Geography of Strabo,Strabo
+Either/Or,Elif Batuman,The Alchemist,Paulo Coelho
+Either/Or,Elif Batuman,The Portrait of a Lady,Henry James
+Either/Or,Elif Batuman,Madame Bovary,Gustave Flaubert
+Either/Or,Elif Batuman,The Fountainhead,Ayn Rand
+Either/Or,Elif Batuman,An Artist of the Floating World,Kazuo Ishiguro
+Erasure,Percival Everett,Following the Equator,Mark Twain
+Erasure,Percival Everett,The Persians,Aeschylus
+Erasure,Percival Everett,S/Z,Roland Barthes
+Erasure,Percival Everett,Sarrasine,Honoré de Balzac
+Erasure,Percival Everett,Their Eyes Were Watching God,Zora Neale Hurston
+Erasure,Percival Everett,Cane,Jean Toomer
+Erasure,Percival Everett,Box Seat,Jean Toomer
+Erasure,Percival Everett,Peer Gynt,Henrik Ibsen
+Erasure,Percival Everett,Native Son,Richard Wright
+Erasure,Percival Everett,The Color Purple,Alice Walker
+Erasure,Percival Everett,The Satyricon,Petronius
+Erasure,Percival Everett,Self-Reliance,Ralph Waldo Emerson
+Erasure,Percival Everett,The Honest Man's Fortune,Francis Beaumont and John Fletcher
+Erasure,Percival Everett,Lament on the Devastation of the Land of Israel,Joseph ibn Abitur
+Erasure,Percival Everett,Crime and Punishment,Fyodor Dostoevsky
+Erasure,Percival Everett,Silas Marner,George Eliot
+Erasure,Percival Everett,A Portrait of the Artist as a Young Man,James Joyce
+Erasure,Percival Everett,Finnegans Wake,James Joyce
+Glyph,Percival Everett,Invisible Man,Ralph Ellison
+Glyph,Percival Everett,Roughing It,Mark Twain
+Glyph,Percival Everett,Elements of Semiology,Roland Barthes
+Glyph,Percival Everett,S/Z,Roland Barthes
+Glyph,Percival Everett,Symposium,Plato
+Glyph,Percival Everett,Oeconomicus,Xenophon
+Glyph,Percival Everett,Memorabilia,Xenophon
+Glyph,Percival Everett,Thebaid,Statius
+Glyph,Percival Everett,La Fièvre,J. M. G. Le Clézio
+Glyph,Percival Everett,Daisy Miller,Henry James
+Glyph,Percival Everett,Ulysses,James Joyce
+Glyph,Percival Everett,A Map of Misreading,Harold Bloom
+Glyph,Percival Everett,Sartor Resartus,Thomas Carlyle
+Glyph,Percival Everett,Sarrasine,Honoré de Balzac
+Glyph,Percival Everett,Philosophical Investigations,Ludwig Wittgenstein
+Glyph,Percival Everett,The Crying of Lot 49,Thomas Pynchon
+Glyph,Percival Everett,Finnegans Wake,James Joyce
+Glyph,Percival Everett,Romeo and Juliet,William Shakespeare
+Glyph,Percival Everett,The Fire-Worshippers,Thomas Moore
+Glyph,Percival Everett,Of Grammatology,Jacques Derrida
+Glyph,Percival Everett,Beginnings: Intention and Method,Edward W. Said
+Gone with the Wind,Margaret Mitchell,Uncle Tom's Cabin,Harriet Beecher Stowe
+Gone with the Wind,Margaret Mitchell,Les Misérables,Victor Hugo
+Gone with the Wind,Margaret Mitchell,Lines on the Back of a Confederate Note,S. A. Jonas
+Gone with the Wind,Margaret Mitchell,The Sword of Robert Lee,Abram Joseph Ryan
+Gone with the Wind,Margaret Mitchell,The Conquered Banner,Abram Joseph Ryan
+Gone with the Wind,Margaret Mitchell,Macbeth,William Shakespeare
+Gravity's Rainbow,Thomas Pynchon,Duino Elegies,Rainer Maria Rilke
+Gravity's Rainbow,Thomas Pynchon,Alice's Adventures in Wonderland,Lewis Carroll
+Gravity's Rainbow,Thomas Pynchon,Martin Fierro,José Hernández
+Gravity's Rainbow,Thomas Pynchon,The Return of Martín Fierro,José Hernández
+Gravity's Rainbow,Thomas Pynchon,The Betrothed,Alessandro Manzoni
+Gravity's Rainbow,Thomas Pynchon,Pavos Reales,Leopoldo Lugones
+Gravity's Rainbow,Thomas Pynchon,Demian,Hermann Hesse
+Gravity's Rainbow,Thomas Pynchon,I Ching,Anonymous
+Gravity's Rainbow,Thomas Pynchon,Lehrbuch der Ballistik,Carl Cranz
+Gravity's Rainbow,Thomas Pynchon,Lectures on Conditioned Reflexes,Ivan Pavlov
+Gravity's Rainbow,Thomas Pynchon,Henry V,William Shakespeare
+House of Leaves,Mark Z. Danielewski,Paradise Lost,John Milton
+House of Leaves,Mark Z. Danielewski,Inferno,Dante Alighieri
+House of Leaves,Mark Z. Danielewski,Being and Time,Martin Heidegger
+House of Leaves,Mark Z. Danielewski,The Selected Poetry of Rainer Maria Rilke,Rainer Maria Rilke
+House of Leaves,Mark Z. Danielewski,Orpheus. Eurydice. Hermes.,Rainer Maria Rilke
+House of Leaves,Mark Z. Danielewski,War and Peace,Leo Tolstoy
+House of Leaves,Mark Z. Danielewski,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
+House of Leaves,Mark Z. Danielewski,The Jungle Book,Rudyard Kipling
+House of Leaves,Mark Z. Danielewski,The Figure of Echo,John Hollander
+House of Leaves,Mark Z. Danielewski,Mythomystes,Henry Reynolds
+House of Leaves,Mark Z. Danielewski,The Poems of William Wordsworth,William Wordsworth
+House of Leaves,Mark Z. Danielewski,Neue Hall- und Thonkunst,Athanasius Kircher
+House of Leaves,Mark Z. Danielewski,Metamorphoses,Ovid
+House of Leaves,Mark Z. Danielewski,Don Quixote,Miguel de Cervantes
+House of Leaves,Mark Z. Danielewski,No One May Ever Have the Same Knowledge Again,Sarah Simons
+House of Leaves,Mark Z. Danielewski,Listening in the Dark,Donald R. Griffin
+House of Leaves,Mark Z. Danielewski,King Lear,William Shakespeare
+House of Leaves,Mark Z. Danielewski,Autobiography of a Schizophrenic Girl,Marguerite Sechehaye
+House of Leaves,Mark Z. Danielewski,Weetzie Bat,Francesca Lia Block
+House of Leaves,Mark Z. Danielewski,Reviving Ophelia,Mary Pipher
+House of Leaves,Mark Z. Danielewski,In a Different Voice,Carol Gilligan
+House of Leaves,Mark Z. Danielewski,The Elements of Feng Shui,Kwok Man-Ho and Joanne O'Brien
+House of Leaves,Mark Z. Danielewski,The Feng Shui Handbook,Derek Walters
+House of Leaves,Mark Z. Danielewski,Interior Design with Feng Shui,Sarah Rossbach
+House of Leaves,Mark Z. Danielewski,I Ching,Anonymous
+House of Leaves,Mark Z. Danielewski,Fear of Flying,Erica Jong
+House of Leaves,Mark Z. Danielewski,The Ultimate Sex Book,Anne Hooper
+House of Leaves,Mark Z. Danielewski,1001 Sex Secrets Every Man Should Know,Chris Allen
+House of Leaves,Mark Z. Danielewski,1001 Sex Secrets Every Woman Should Know,Chris Allen
+House of Leaves,Mark Z. Danielewski,Paris by Night,Brassaï
+House of Leaves,Mark Z. Danielewski,Bonnettstown: A House in Ireland,Andrew Bush
+House of Leaves,Mark Z. Danielewski,Wisconsin Death Trip,Michael Lesy
+House of Leaves,Mark Z. Danielewski,Antlitz der Zeit,August Sander
+House of Leaves,Mark Z. Danielewski,Where the Wild Things Are,Maurice Sendak
+House of Leaves,Mark Z. Danielewski,To Build a Fire,Jack London
+House of Leaves,Mark Z. Danielewski,Oxford English Dictionary,James Murray
+House of Leaves,Mark Z. Danielewski,Planet Earth: Underground Worlds,Donald Dale Jackson
+House of Leaves,Mark Z. Danielewski,Cave Passages,Michael Ray Taylor
+House of Leaves,Mark Z. Danielewski,Medicine for Mountaineering,James A. Wilkerson
+House of Leaves,Mark Z. Danielewski,Ancient Lore in Medieval Latin Glossaries,W. M. Lindsay and H. J. Thomson
+House of Leaves,Mark Z. Danielewski,The Aeneid,Virgil
+House of Leaves,Mark Z. Danielewski,The Idea of the Labyrinth,Penelope Reed Doob
+House of Leaves,Mark Z. Danielewski,Livre des labyrinthes,Paolo Santarcangeli
+House of Leaves,Mark Z. Danielewski,Labirinti,Hermann Kern
+House of Leaves,Mark Z. Danielewski,Mazes and Labyrinths,W. H. Matthews
+House of Leaves,Mark Z. Danielewski,The Knossos Labyrinth,Rodney Castleden
+House of Leaves,Mark Z. Danielewski,Mathematical Recreations and Essays,W. W. Rouse Ball
+House of Leaves,Mark Z. Danielewski,Entering the Maze,O. B. Hardison Jr.
+House of Leaves,Mark Z. Danielewski,Patterns in Comparative Religion,Mircea Eliade
+House of Leaves,Mark Z. Danielewski,Writing and Difference,Jacques Derrida
+House of Leaves,Mark Z. Danielewski,"Structure, Sign, and Play in the Discourse of the Human Sciences",Jacques Derrida
+House of Leaves,Mark Z. Danielewski,Allegories of Reading,Paul de Man
+House of Leaves,Mark Z. Danielewski,Discourses on Art,Joshua Reynolds
+House of Leaves,Mark Z. Danielewski,The Logic of Architecture,William J. Mitchell
+House of Leaves,Mark Z. Danielewski,The Four Books of Architecture,Andrea Palladio
+House of Leaves,Mark Z. Danielewski,The Rime of the Ancient Mariner,Samuel Taylor Coleridge
+House of Leaves,Mark Z. Danielewski,Henry Hudson,Edgar Mayhew Bacon
+House of Leaves,Mark Z. Danielewski,The Fall of the House of Usher,Edgar Allan Poe
+House of Leaves,Mark Z. Danielewski,The Haunting of Hill House,Shirley Jackson
+House of Leaves,Mark Z. Danielewski,Wieland,Charles Brockden Brown
+House of Leaves,Mark Z. Danielewski,The Moviegoer,Walker Percy
+House of Leaves,Mark Z. Danielewski,The Breathing Method,Stephen King
+House of Leaves,Mark Z. Danielewski,Different Seasons,Stephen King
+House of Leaves,Mark Z. Danielewski,Days Between Stations,Steve Erickson
+House of Leaves,Mark Z. Danielewski,The Road to Los Angeles,John Fante
+House of Leaves,Mark Z. Danielewski,L'Antiquaire,Henri Bosco
+House of Leaves,Mark Z. Danielewski,The Satanic Verses,Salman Rushdie
+House of Leaves,Mark Z. Danielewski,Cave of Danger,Bryce Walton
+House of Leaves,Mark Z. Danielewski,Our Lady of the Flowers,Jean Genet
+House of Leaves,Mark Z. Danielewski,Been Down So Long It Looks Like Up to Me,Richard Fariña
+House of Leaves,Mark Z. Danielewski,October Light,John Gardner
+House of Leaves,Mark Z. Danielewski,V.,Thomas Pynchon
+House of Leaves,Mark Z. Danielewski,The Garden of Forking Paths,Jorge Luis Borges
+House of Leaves,Mark Z. Danielewski,Ficciones,Jorge Luis Borges
+House of Leaves,Mark Z. Danielewski,Heart of Darkness,Joseph Conrad
+House of Leaves,Mark Z. Danielewski,Mr. Wilson's Cabinet of Wonder,Lawrence Weschler
+House of Leaves,Mark Z. Danielewski,One Worm,Jim Kalin
+House of Leaves,Mark Z. Danielewski,No Exit,Jean-Paul Sartre
+House of Leaves,Mark Z. Danielewski,The Flies,Jean-Paul Sartre
+House of Leaves,Mark Z. Danielewski,Journey to the Center of the Earth,Jules Verne
+House of Leaves,Mark Z. Danielewski,Solaris,Stanisław Lem
+House of Leaves,Mark Z. Danielewski,The Fountainhead,Ayn Rand
+House of Leaves,Mark Z. Danielewski,The Turn of the Screw,Henry James
+House of Leaves,Mark Z. Danielewski,Young Goodman Brown,Nathaniel Hawthorne
+House of Leaves,Mark Z. Danielewski,The House of the Seven Gables,Nathaniel Hawthorne
+House of Leaves,Mark Z. Danielewski,"The Lion, the Witch and the Wardrobe",C. S. Lewis
+House of Leaves,Mark Z. Danielewski,Mensch und Raum,Otto Friedrich Bollnow
+House of Leaves,Mark Z. Danielewski,Phenomenology of Perception,Maurice Merleau-Ponty
+House of Leaves,Mark Z. Danielewski,Truth Needs No Ally,Howard Chapnick
+House of Leaves,Mark Z. Danielewski,The Reconfigured Eye,William J. Mitchell
+House of Leaves,Mark Z. Danielewski,Cinema Verite in America,Stephen Mamber
+House of Leaves,Mark Z. Danielewski,Rising Sun,Michael Crichton
+House of Leaves,Mark Z. Danielewski,The Reality Effect,Roland Barthes
+House of Leaves,Mark Z. Danielewski,French Literary Theory Today,Tzvetan Todorov
+House of Leaves,Mark Z. Danielewski,How Buildings Learn,Stewart Brand
+House of Leaves,Mark Z. Danielewski,A Concise History of Western Architecture,R. Furneaux Jordan
+House of Leaves,Mark Z. Danielewski,A History of Architecture: Settings and Rituals,Spiro Kostof
+House of Leaves,Mark Z. Danielewski,Architectural Styles: An Historical Guide to World Design,Herbert Pothorn
+House of Leaves,Mark Z. Danielewski,A History of Building Types,Nikolaus Pevsner
+House of Leaves,Mark Z. Danielewski,A History of Private Life,Antoine Prost and Gérard Vincent
+House of Leaves,Mark Z. Danielewski,African Nomadic Architecture,Labelle Prussin
+House of Leaves,Mark Z. Danielewski,African American Architects in Current Practice,Jack Travis
+House of Leaves,Mark Z. Danielewski,A History of Western Architecture,David Watkin
+House of Leaves,Mark Z. Danielewski,American Architecture Since 1780,Marcus Whiffen
+House of Leaves,Mark Z. Danielewski,Chinese and Indian Architecture,Nelson Ikon Wu
+House of Leaves,Mark Z. Danielewski,Grundlegung zu einer vergleichenden Kunstwissenschaft,Dagobert Frey
+House of Leaves,Mark Z. Danielewski,"Boredom, Self, and Culture",Sean Desmond Healy
+House of Leaves,Mark Z. Danielewski,Boredom: The Literary History of a State of Mind,Patricia Meyer Spacks
+House of Leaves,Mark Z. Danielewski,Lyrical Ballads,William Wordsworth and Samuel Taylor Coleridge
+House of Leaves,Mark Z. Danielewski,The Image of the City,Kevin Lynch
+House of Leaves,Mark Z. Danielewski,The Child's Conception of Geometry,"Jean Piaget, Bärbel Inhelder and Alina Szeminska"
+House of Leaves,Mark Z. Danielewski,The Poetics of Space,Gaston Bachelard
+House of Leaves,Mark Z. Danielewski,American Caves and Caving,William R. Halliday
+House of Leaves,Mark Z. Danielewski,Psychiatric Dictionary,Robert J. Campbell
+House of Leaves,Mark Z. Danielewski,The Interpretation of Dreams,Sigmund Freud
+House of Leaves,Mark Z. Danielewski,The Anxiety of Influence,Harold Bloom
+House of Leaves,Mark Z. Danielewski,The Architectural Uncanny,Anthony Vidler
+House of Leaves,Mark Z. Danielewski,Sexual Personae,Camille Paglia
+House of Leaves,Mark Z. Danielewski,Frankenstein,Mary Shelley
+House of Leaves,Mark Z. Danielewski,The Messianic Idea in Judaism,Gershom Scholem
+House of Leaves,Mark Z. Danielewski,"Self, Struggle and Change",Norman J. Cohen
+House of Leaves,Mark Z. Danielewski,Genesis 12-50,Robert Davidson
+House of Leaves,Mark Z. Danielewski,The Nevada Test Site: A Guide to America's Nuclear Proving Ground,Matthew Coolidge
+House of Leaves,Mark Z. Danielewski,The Nature and Origin of Meteorites,D. W. Sears
+House of Leaves,Mark Z. Danielewski,Meteorites: A Petrologic-Chemical Synthesis,Robert T. Dodd
+House of Leaves,Mark Z. Danielewski,The Hollow Earth,Raymond Bernard
+House of Leaves,Mark Z. Danielewski,Principes de morphologie générale,Édouard Monod-Herzen
+House of Leaves,Mark Z. Danielewski,La Boule de verre,René Rouquier
+House of Leaves,Mark Z. Danielewski,A Natural History of Shells,Geerat J. Vermeij
+House of Leaves,Mark Z. Danielewski,Margins of Philosophy,Jacques Derrida
+House of Leaves,Mark Z. Danielewski,A Briefe and True Report of the New Found Land of Virginia,Thomas Harriot
+House of Leaves,Mark Z. Danielewski,The Ghosts of Virginia,L. B. Taylor Jr.
+House of Leaves,Mark Z. Danielewski,Apparitions and Haunted Houses,Ernest Bennett
+House of Leaves,Mark Z. Danielewski,Oddities: A Book of Unexplained Facts,Rupert T. Gould
+House of Leaves,Mark Z. Danielewski,The Psychic in the House,Walter Franklin Prince
+House of Leaves,Mark Z. Danielewski,Haunted Houses for the Millions,Susy Smith
+House of Leaves,Mark Z. Danielewski,On Photography,Susan Sontag
+House of Leaves,Mark Z. Danielewski,The Little Book of Hand Shadows,Phila H. Webb and Jane Corby
+House of Leaves,Mark Z. Danielewski,Living with Fear,Isaac M. Marks
+House of Leaves,Mark Z. Danielewski,"Fears, Phobias, and Rituals",Isaac M. Marks
+House of Leaves,Mark Z. Danielewski,"The Encyclopedia of Phobias, Fears, and Anxieties",Ronald M. Doctor and Ada P. Kahn
+House of Leaves,Mark Z. Danielewski,Everest: The West Ridge,Thomas F. Hornbein
+House of Leaves,Mark Z. Danielewski,The Seven Lamps of Architecture,John Ruskin
+House of Leaves,Mark Z. Danielewski,The Concise Oxford English Dictionary,H. W. Fowler and F. G. Fowler
+House of Leaves,Mark Z. Danielewski,Pensées,Blaise Pascal
+House of Leaves,Mark Z. Danielewski,Mind and Earth,C. G. Jung
+House of Leaves,Mark Z. Danielewski,The Flowers of Evil,Charles Baudelaire
+House of Leaves,Mark Z. Danielewski,Notebooks,Anton Chekhov
+House of Leaves,Mark Z. Danielewski,Letters and Panegyricus,Pliny the Younger
+House of Leaves,Mark Z. Danielewski,Iliad,Homer
+House of Leaves,Mark Z. Danielewski,Natural History,Pliny the Elder
+House of Leaves,Mark Z. Danielewski,The Assayer,Galileo Galilei
+House of Leaves,Mark Z. Danielewski,The House in Good Taste,Elsie de Wolfe
+House of Leaves,Mark Z. Danielewski,Practicalities,Marguerite Duras
+House of Leaves,Mark Z. Danielewski,Misery,Anton Chekhov
+House of Leaves,Mark Z. Danielewski,The Epic of Gilgamesh,Anonymous
+House of Leaves,Mark Z. Danielewski,Memory,Walter Savage Landor
+House of Leaves,Mark Z. Danielewski,The Night Dances,Sylvia Plath
+House of Leaves,Mark Z. Danielewski,Lord Jim,Joseph Conrad
+House of Leaves,Mark Z. Danielewski,The Battle of Maldon,Anonymous
+House of Leaves,Mark Z. Danielewski,Relativity: The Special and General Theory,Albert Einstein
+House of Leaves,Mark Z. Danielewski,Glas,Jacques Derrida
+House of Leaves,Mark Z. Danielewski,The Most of It,Robert Frost
+House of Leaves,Mark Z. Danielewski,Man and the Echo,W. B. Yeats
+House of Leaves,Mark Z. Danielewski,"Yes, It Was the Mountain Echo",William Wordsworth
+House of Leaves,Mark Z. Danielewski,Chemin de Fer,Elizabeth Bishop
+House of Leaves,Mark Z. Danielewski,Return from Death,Derick Thomson
+House of Leaves,Mark Z. Danielewski,Heaven,George Herbert
+House of Leaves,Mark Z. Danielewski,Cahiers,Simone Weil
+House of Leaves,Mark Z. Danielewski,An Ordinary Evening in New Haven,Wallace Stevens
+House of Leaves,Mark Z. Danielewski,Eros Turannos,Edwin Arlington Robinson
+House of Leaves,Mark Z. Danielewski,Walden,Henry David Thoreau
+House of Leaves,Mark Z. Danielewski,Autumn Day,Rainer Maria Rilke
+House of Leaves,Mark Z. Danielewski,Canto CXVI,Ezra Pound
+House of Leaves,Mark Z. Danielewski,Tympan,Jacques Derrida
+House of Leaves,Mark Z. Danielewski,United Dames of America,Wallace Stevens
+House of Leaves,Mark Z. Danielewski,Letters to Lucilius,Seneca
+House of Leaves,Mark Z. Danielewski,"Existence, Space and Architecture",Christian Norberg-Schulz
+House of Leaves,Mark Z. Danielewski,On the Power of Sound,William Wordsworth
+House of Leaves,Mark Z. Danielewski,Fun With Hand Shadows,Sati Achath and Bala Chandran
+House of Leaves,Mark Z. Danielewski,Kingdoms Within Earth,Norma Cox
+Lolita,Vladimir Nabokov,Don Quixote,Miguel de Cervantes
+Lolita,Vladimir Nabokov,Les Misérables,Victor Hugo
+Lolita,Vladimir Nabokov,Jean-Christophe,Romain Rolland
+Lolita,Vladimir Nabokov,A Murder Is Announced,Agatha Christie
+Lolita,Vladimir Nabokov,Treasure Island,Robert Louis Stevenson
+Lolita,Vladimir Nabokov,A Girl of the Limberlost,Gene Stratton-Porter
+Lolita,Vladimir Nabokov,A Thousand and One Nights,Anonymous
+Lolita,Vladimir Nabokov,Little Women,Louisa May Alcott
+Lolita,Vladimir Nabokov,The Little Mermaid,Hans Christian Andersen
+Lolita,Vladimir Nabokov,Dramatic Technique,George Pierce Baker
+Lolita,Vladimir Nabokov,Trees,Joyce Kilmer
+Lolita,Vladimir Nabokov,Dramatic Works,Robert Browning
+Lolita,Vladimir Nabokov,The Theatre Guild Anthology,Theatre Guild
+Lolita,Vladimir Nabokov,Tennis,Helen Wills
+Lolita,Vladimir Nabokov,King Lear,William Shakespeare
+Lolita,Vladimir Nabokov,Hedda Gabler,Henrik Ibsen
+Lolita,Vladimir Nabokov,The Cherry Orchard,Anton Chekhov
+Lolita,Vladimir Nabokov,Hansel and Gretel,Brothers Grimm
+Lolita,Vladimir Nabokov,The Sleeping Beauty in the Wood,Charles Perrault
+Lolita,Vladimir Nabokov,The Emperor's New Clothes,Hans Christian Andersen
+Lolita,Vladimir Nabokov,Justine,Marquis de Sade
+Lolita,Vladimir Nabokov,A Treatise on the American Law of Guardianship,J. G. Woerner
+Martyr!,Kaveh Akbar,To the Lighthouse,Virginia Woolf
+Martyr!,Kaveh Akbar,My Uncle Napoleon,Iraj Pezeshkzad
+Martyr!,Kaveh Akbar,Hero and Leander,Christopher Marlowe
+Martyr!,Kaveh Akbar,Purgatorio,Dante Alighieri
+Martyr!,Kaveh Akbar,Shahnameh,Ferdowsi
+Martyr!,Kaveh Akbar,Infinite Jest,David Foster Wallace
+Martyr!,Kaveh Akbar,Moby-Dick,Herman Melville
+Martyr!,Kaveh Akbar,The Bell Jar,Sylvia Plath
+Martyr!,Kaveh Akbar,Alcoholics Anonymous,Bill W.
+Martyr!,Kaveh Akbar,The Odyssey,Homer
+Mason & Dixon,Thomas Pynchon,Tom Jones,Henry Fielding
+Mason & Dixon,Thomas Pynchon,Letters Writ by a Turkish Spy,Giovanni Paolo Marana
+Mason & Dixon,Thomas Pynchon,The Republic,Plato
+Mason & Dixon,Thomas Pynchon,Philosophiae Naturalis Principia Mathematica,Isaac Newton
+Mason & Dixon,Thomas Pynchon,The Beggar's Opera,John Gay
+Mason & Dixon,Thomas Pynchon,Florizel and Perdita,David Garrick
+Mason & Dixon,Thomas Pynchon,Encyclopédie,Denis Diderot
+Mason & Dixon,Thomas Pynchon,De Solis et Lunae Defectibus,Roger Joseph Boscovich
+Mason & Dixon,Thomas Pynchon,Rural Architecture in the Chinese Taste,William Halfpenny
+Mason & Dixon,Thomas Pynchon,"Mechanics; or, The Doctrine of Motion",William Emerson
+Mason & Dixon,Thomas Pynchon,De Litteraria Expeditione per Pontificiam Ditionem,Christopher Maire and Roger Joseph Boscovich
+Mason & Dixon,Thomas Pynchon,Hamlet,William Shakespeare
+Mason & Dixon,Thomas Pynchon,Sappho (poems),Sappho
+No Name in the Street,James Baldwin,The Stranger,Albert Camus
+No Name in the Street,James Baldwin,Requiem for a Nun,William Faulkner
+No Name in the Street,James Baldwin,The Idiot,Fyodor Dostoevsky
+No Name in the Street,James Baldwin,The Decline of the West,David Caute
+No Name in the Street,James Baldwin,The Autobiography of Malcolm X,Malcolm X and Alex Haley
+No Name in the Street,James Baldwin,Saint Joan,George Bernard Shaw
+No Name in the Street,James Baldwin,Bleak House,Charles Dickens
+No Name in the Street,James Baldwin,The Confessions of Nat Turner,William Styron
+No Name in the Street,James Baldwin,Soul on Ice,Eldridge Cleaver
+No Name in the Street,James Baldwin,Runagate Runagate,Robert Hayden
+Notes of a Native Son,James Baldwin,Uncle Tom's Cabin,Harriet Beecher Stowe
+Notes of a Native Son,James Baldwin,A Tale of Two Cities,Charles Dickens
+Notes of a Native Son,James Baldwin,Little Women,Louisa May Alcott
+Notes of a Native Son,James Baldwin,Gentleman's Agreement,Laura Z. Hobson
+Notes of a Native Son,James Baldwin,The Postman Always Rings Twice,James M. Cain
+Notes of a Native Son,James Baldwin,The Sound and the Fury,William Faulkner
+Notes of a Native Son,James Baldwin,The Rover Boys,Arthur M. Winfield
+Notes of a Native Son,James Baldwin,Native Son,Richard Wright
+Notes of a Native Son,James Baldwin,Kingsblood Royal,Sinclair Lewis
+Notes of a Native Son,James Baldwin,If He Hollers Let Him Go,Chester Himes
+Notes of a Native Son,James Baldwin,Carmen,Prosper Mérimée
+Notes of a Native Son,James Baldwin,Black No More,George S. Schuyler
+Notes of a Native Son,James Baldwin,Lonely Crusade,Chester Himes
+Notes of a Native Son,James Baldwin,A Passage to India,E. M. Forster
+Notes of a Native Son,James Baldwin,Deep Are the Roots,Arnaud d'Usseau and James Gow
+Notes of a Native Son,James Baldwin,Quality,Cid Ricketts Sumner
+Orientalism,Edward W. Said,The Eighteenth Brumaire of Louis Bonaparte,Karl Marx
+Orientalism,Edward W. Said,Tancred,Benjamin Disraeli
+Orientalism,Edward W. Said,Description de l'Égypte,Various
+Orientalism,Edward W. Said,England in Egypt,Alfred Milner
+Orientalism,Edward W. Said,Modern Egypt,"Evelyn Baring, Earl of Cromer"
+Orientalism,Edward W. Said,La Renaissance orientale,Raymond Schwab
+Orientalism,Edward W. Said,Les Orientales,Victor Hugo
+Orientalism,Edward W. Said,West-Eastern Divan,Johann Wolfgang von Goethe
+Orientalism,Edward W. Said,Vingt-sept ans d'histoire des études orientales,Jules Mohl
+Orientalism,Edward W. Said,Histoire des orientalistes de l'Europe du XIIe au XIXe siècle,Gustave Dugat
+Orientalism,Edward W. Said,Iliad,Homer
+Orientalism,Edward W. Said,The Persians,Aeschylus
+Orientalism,Edward W. Said,The Bacchae,Euripides
+Orientalism,Edward W. Said,The Crescent and the Rose,Samuel C. Chew
+Orientalism,Edward W. Said,The Song of Roland,Anonymous
+Orientalism,Edward W. Said,Bibliothèque Orientale,Barthélemy d'Herbelot
+Orientalism,Edward W. Said,The Cambridge History of Islam,"P. M. Holt, Ann K. S. Lambton and Bernard Lewis"
+Orientalism,Edward W. Said,History of the Saracens,Simon Ockley
+Orientalism,Edward W. Said,Historia Orientalis,Johann Heinrich Hottinger
+Orientalism,Edward W. Said,A Thousand and One Nights,Anonymous
+Orientalism,Edward W. Said,Poem of the Cid,Anonymous
+Orientalism,Edward W. Said,Inferno,Dante Alighieri
+Orientalism,Edward W. Said,The Divine Comedy,Dante Alighieri
+Orientalism,Edward W. Said,Dialogues of the Dead,François Fénelon
+Orientalism,Edward W. Said,Othello,William Shakespeare
+Orientalism,Edward W. Said,The True Nature of Imposture Fully Display'd in the Life of Mahomet,Humphrey Prideaux
+Orientalism,Edward W. Said,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
+Orientalism,Edward W. Said,The Genius of Religions,Edgar Quinet
+Orientalism,Edward W. Said,History of the Arabs,François-Augier de Marigny
+Orientalism,Edward W. Said,Travels in Egypt and Syria,Constantin-François de Volney
+Orientalism,Edward W. Said,Considerations on the Present War of the Turks,Constantin-François de Volney
+Orientalism,Edward W. Said,Campagnes d'Égypte et de Syrie,Napoleon Bonaparte
+Orientalism,Edward W. Said,Lui,Victor Hugo
+Orientalism,Edward W. Said,Itinerary from Paris to Jerusalem,François-René de Chateaubriand
+Orientalism,Edward W. Said,Voyage en Orient,Alphonse de Lamartine
+Orientalism,Edward W. Said,Salammbô,Gustave Flaubert
+Orientalism,Edward W. Said,An Account of the Manners and Customs of the Modern Egyptians,Edward William Lane
+Orientalism,Edward W. Said,Personal Narrative of a Pilgrimage to Al-Madinah and Meccah,Richard Francis Burton
+Orientalism,Edward W. Said,Histoire générale et système comparé des langues sémitiques,Ernest Renan
+Orientalism,Edward W. Said,Candide,Voltaire
+Orientalism,Edward W. Said,Don Quixote,Miguel de Cervantes
+Orientalism,Edward W. Said,Amadis of Gaul,Garci Rodríguez de Montalvo
+Orientalism,Edward W. Said,King Lear,William Shakespeare
+Orientalism,Edward W. Said,Modern Trends in Islam,H. A. R. Gibb
+Orientalism,Edward W. Said,The Talisman,Walter Scott
+Orientalism,Edward W. Said,L'Âme romantique et le rêve,Albert Béguin
+Orientalism,Edward W. Said,Mahomets Gesang,Johann Wolfgang von Goethe
+Orientalism,Edward W. Said,Adieux de l'hôtesse arabe,Victor Hugo
+Orientalism,Edward W. Said,Bouvard and Pécuchet,Gustave Flaubert
+Orientalism,Edward W. Said,The Citizen of the World,Oliver Goldsmith
+Orientalism,Edward W. Said,Histoire des navigations aux terres australes,Charles de Brosses
+Orientalism,Edward W. Said,Ideas for the Philosophy of History of Humanity,Johann Gottfried Herder
+Orientalism,Edward W. Said,Principes de grammaire générale,Antoine-Isaac Silvestre de Sacy
+Orientalism,Edward W. Said,Chrestomathie arabe,Antoine-Isaac Silvestre de Sacy
+Orientalism,Edward W. Said,Kalila and Dimna,Ibn al-Muqaffa'
+Orientalism,Edward W. Said,Maqamat,Al-Hariri of Basra
+Orientalism,Edward W. Said,Tableau historique de l'érudition française,Bon-Joseph Dacier
+Orientalism,Edward W. Said,Louis Lambert,Honoré de Balzac
+Orientalism,Edward W. Said,The Future of Science,Ernest Renan
+Orientalism,Edward W. Said,Our Mutual Friend,Charles Dickens
+Orientalism,Edward W. Said,The Wild Ass's Skin,Honoré de Balzac
+Orientalism,Edward W. Said,La Comédie humaine,Honoré de Balzac
+Orientalism,Edward W. Said,De Lingua Latina,Marcus Terentius Varro
+Orientalism,Edward W. Said,Philosophie anatomique,Étienne Geoffroy Saint-Hilaire
+Orientalism,Edward W. Said,The Life of Jesus,Ernest Renan
+Orientalism,Edward W. Said,Dialogues philosophiques,Ernest Renan
+Orientalism,Edward W. Said,Anniversary Discourses,William Jones
+Orientalism,Edward W. Said,A Comparative Grammar,Franz Bopp
+Orientalism,Edward W. Said,Journal intime,Benjamin Constant
+Orientalism,Edward W. Said,On Religion,Benjamin Constant
+Orientalism,Edward W. Said,On the Language and Wisdom of the Indians,Friedrich Schlegel
+Orientalism,Edward W. Said,Histoire des Mussulmans d'Espagne,Reinhart Dozy
+Orientalism,Edward W. Said,The Life of Mahomet,William Muir
+Orientalism,Edward W. Said,"The Caliphate: Its Rise, Decline and Fall",William Muir
+Orientalism,Edward W. Said,Essai sur l'histoire des Arabes avant l'Islamisme,Armand-Pierre Caussin de Perceval
+Orientalism,Edward W. Said,The Animal Kingdom,Georges Cuvier
+Orientalism,Edward W. Said,The Giaour,Byron
+Orientalism,Edward W. Said,Hegire,Johann Wolfgang von Goethe
+Orientalism,Edward W. Said,Cri de guerre du mufti,Victor Hugo
+Orientalism,Edward W. Said,La Douleur du pacha,Victor Hugo
+Orientalism,Edward W. Said,Tom Jones,Henry Fielding
+Orientalism,Edward W. Said,Daniel Deronda,George Eliot
+Orientalism,Edward W. Said,Voyageurs d'Orient,Henry Bordeaux
+Orientalism,Edward W. Said,René,François-René de Chateaubriand
+Orientalism,Edward W. Said,Atala,François-René de Chateaubriand
+Orientalism,Edward W. Said,The Genius of Christianity,François-René de Chateaubriand
+Orientalism,Edward W. Said,Don Juan,Byron
+Orientalism,Edward W. Said,The Daughters of Fire,Gérard de Nerval
+Orientalism,Edward W. Said,The Romantic Agony,Mario Praz
+Orientalism,Edward W. Said,The Chimeras,Gérard de Nerval
+Orientalism,Edward W. Said,Carnets de voyage,Gustave Flaubert
+Orientalism,Edward W. Said,The Temptation of Saint Anthony,Gustave Flaubert
+Orientalism,Edward W. Said,Hérodias,Gustave Flaubert
+Orientalism,Edward W. Said,Victory,Joseph Conrad
+Orientalism,Edward W. Said,Sentimental Education,Gustave Flaubert
+Orientalism,Edward W. Said,Dictionary of Received Ideas,Gustave Flaubert
+Orientalism,Edward W. Said,Count Robert of Paris,Walter Scott
+Orientalism,Edward W. Said,Rubáiyát of Omar Khayyám,Edward FitzGerald
+Orientalism,Edward W. Said,The Adventures of Hajji Baba of Ispahan,James Morier
+Orientalism,Edward W. Said,Eothen,Alexander William Kinglake
+Orientalism,Edward W. Said,The Land of Midian (Revisited),Richard F. Burton
+Orientalism,Edward W. Said,Discoveries in the Ruins of Nineveh and Babylon,Austen Henry Layard
+Orientalism,Edward W. Said,The Crescent and the Cross,Eliot Warburton
+Orientalism,Edward W. Said,Visits to Monasteries in the Levant,Robert Curzon
+Orientalism,Edward W. Said,Notes of a Journey from Cornhill to Grand Cairo,William Makepeace Thackeray
+Orientalism,Edward W. Said,Heart of Darkness,Joseph Conrad
+Orientalism,Edward W. Said,An Essay on the Inequality of the Human Races,Arthur de Gobineau
+Orientalism,Edward W. Said,The Races of Man,Robert Knox
+Orientalism,Edward W. Said,Chapters on the Principles of International Law,John Westlake
+Orientalism,Edward W. Said,The Psychology of Peoples,Gustave Le Bon
+Orientalism,Edward W. Said,Aphrodite,Pierre Louÿs
+Orientalism,Edward W. Said,Weltgeschichte,Leopold von Ranke
+Orientalism,Edward W. Said,The Decline of the West,Oswald Spengler
+Orientalism,Edward W. Said,L'Islam dans le miroir de l'Occident,Jacques Waardenburg
+Orientalism,Edward W. Said,Ancient and Modern Imperialism,"Evelyn Baring, Earl of Cromer"
+Orientalism,Edward W. Said,The Palace of Art,Alfred Tennyson
+Orientalism,Edward W. Said,The Penetration of Arabia,D. G. Hogarth
+Orientalism,Edward W. Said,Kim,Rudyard Kipling
+Orientalism,Edward W. Said,Travels in Arabia Deserta,Charles M. Doughty
+Orientalism,Edward W. Said,Seven Pillars of Wisdom,T. E. Lawrence
+Orientalism,Edward W. Said,A Passage to India,E. M. Forster
+Orientalism,Edward W. Said,Une enquête aux pays du Levant,Maurice Barrès
+Orientalism,Edward W. Said,The Wandering Scholar in the Levant,D. G. Hogarth
+Orientalism,Edward W. Said,The Religious Attitude and Life in Islam,Duncan Black Macdonald
+Orientalism,Edward W. Said,The Struggle for Existence in Human Society,Thomas Henry Huxley
+Orientalism,Edward W. Said,Social Evolution,Benjamin Kidd
+Orientalism,Edward W. Said,History of Intellectual Development,John Beattie Crozier
+Orientalism,Edward W. Said,The Biology of British Politics,Charles Harvey
+Orientalism,Edward W. Said,Histoire du peuple d'Israël,Ernest Renan
+Orientalism,Edward W. Said,Connaissance de l'Est,Paul Claudel
+Orientalism,Edward W. Said,The Occident and the Orient,Valentine Chirol
+Orientalism,Edward W. Said,Mencius on the Mind,I. A. Richards
+Orientalism,Edward W. Said,The Philosophy of St. Thomas Aquinas,Étienne Gilson
+Orientalism,Edward W. Said,Muhammedanisches Recht,Eduard Sachau
+Orientalism,Edward W. Said,The Legacy of Islam,Thomas Arnold and Alfred Guillaume
+Orientalism,Edward W. Said,Mimesis,Erich Auerbach
+Orientalism,Edward W. Said,Didascalicon,Hugh of Saint Victor
+Orientalism,Edward W. Said,Islam and Capitalism,Maxime Rodinson
+Orientalism,Edward W. Said,The Near East and the Great Powers,Richard N. Frye
+Orientalism,Edward W. Said,Whither Islam?,H. A. R. Gibb
+Orientalism,Edward W. Said,Mohammedanism: An Historical Survey,H. A. R. Gibb
+Orientalism,Edward W. Said,The Encyclopaedia of Islam,Various
+Orientalism,Edward W. Said,Arab Attitudes to Israel,Yehoshafat Harkabi
+Orientalism,Edward W. Said,The Protocols of the Elders of Zion,Anonymous
+Orientalism,Edward W. Said,Attitudes Toward Jewish Statehood in the Arab World,Gil Carl Alroy
+Orientalism,Edward W. Said,Images of Middle East Conflict,Gil Carl Alroy
+Orientalism,Edward W. Said,Golden River to Golden Road,Raphael Patai
+Orientalism,Edward W. Said,The Arab Mind,Raphael Patai
+Orientalism,Edward W. Said,Temperament and Character of the Arabs,Sania Hamady
+Orientalism,Edward W. Said,Self-Determination and History in the Third World,David C. Gordon
+Orientalism,Edward W. Said,Revolution in the Middle East and Other Case Studies,P. J. Vatikiotis
+Orientalism,Edward W. Said,Shakuntala,Kalidasa
+Orientalism,Edward W. Said,Adieu,Alphonse de Lamartine
+Orientalism,Edward W. Said,The Tale of the Caliph Hakim,Gérard de Nerval
+Orientalism,Edward W. Said,The Tale of the Queen of the Morning,Gérard de Nerval
+Shame,Annie Ernaux,The Invention of Solitude,Paul Auster
+Shame,Annie Ernaux,Being and Nothingness,Jean-Paul Sartre
+Shame,Annie Ernaux,Brigitte jeune fille,Berthe Bernage
+Shame,Annie Ernaux,Esclave ou reine,Delly
+Shame,Annie Ernaux,Saint Genet,Jean-Paul Sartre
+Shame,Annie Ernaux,Requiem des innocents,Louis Calaferte
+Shame,Annie Ernaux,The Chairs,Eugène Ionesco
+Shame,Annie Ernaux,Fires on the Plain,Shohei Ooka
+Shame,Annie Ernaux,Missel vespéral romain,Gaspard Lefebvre
+Strangers: A Memoir of Marriage,Belle Burden,The Brothers Karamazov,Fyodor Dostoevsky
+Strangers: A Memoir of Marriage,Belle Burden,Deenie,Judy Blume
+Strangers: A Memoir of Marriage,Belle Burden,Harriet the Spy,Louise Fitzhugh
+The du Mauriers,Daphne du Maurier,Peter Ibbetson,George du Maurier
+The du Mauriers,Daphne du Maurier,The Martian,George du Maurier
+The du Mauriers,Daphne du Maurier,Trilby,George du Maurier
+The du Mauriers,Daphne du Maurier,Don Juan,Byron
+The du Mauriers,Daphne du Maurier,The Count of Monte Cristo,Alexandre Dumas
+The du Mauriers,Daphne du Maurier,The History of Henry Esmond,William Makepeace Thackeray
+The du Mauriers,Daphne du Maurier,Idylls of the King,Alfred Tennyson
+The du Mauriers,Daphne du Maurier,Ruy Blas,Victor Hugo
+The Fire Next Time,James Baldwin,Elmer Gantry,Sinclair Lewis
+The Idiot,Elif Batuman,In Search of Lost Time,Marcel Proust
+The Idiot,Elif Batuman,The Double,Fyodor Dostoevsky
+The Idiot,Elif Batuman,Anna Karenina,Leo Tolstoy
+The Idiot,Elif Batuman,The Federalist Papers,"Alexander Hamilton, James Madison & John Jay"
+The Idiot,Elif Batuman,The Unbearable Lightness of Being,Milan Kundera
+The Idiot,Elif Batuman,À Rebours,Joris-Karl Huysmans
+The Idiot,Elif Batuman,The Canterbury Tales,Geoffrey Chaucer
+The Idiot,Elif Batuman,The Gift of the Magi,O. Henry
+The Idiot,Elif Batuman,Bleak House,Charles Dickens
+The Idiot,Elif Batuman,Père Goriot,Honoré de Balzac
+The Idiot,Elif Batuman,DSM-IV,American Psychiatric Association
+The Idiot,Elif Batuman,Crime and Punishment,Fyodor Dostoevsky
+The Idiot,Elif Batuman,Uncle Vanya,Anton Chekhov
+The Idiot,Elif Batuman,War and Peace,Leo Tolstoy
+The Idiot,Elif Batuman,The Darling,Anton Chekhov
+The Idiot,Elif Batuman,The Interpretation of Dreams,Sigmund Freud
+The Idiot,Elif Batuman,Beowulf,Anonymous
+The Idiot,Elif Batuman,Lectures on Literature,Vladimir Nabokov
+The Idiot,Elif Batuman,Lost Illusions,Honoré de Balzac
+The Idiot,Elif Batuman,To Urania,Joseph Brodsky
+The Idiot,Elif Batuman,The Book of Laughter and Forgetting,Milan Kundera
+The Idiot,Elif Batuman,Little Dorrit,Charles Dickens
+The Idiot,Elif Batuman,Walden,Henry David Thoreau
+The Idiot,Elif Batuman,The New Basics Cookbook,Julee Rosso & Sheila Lukins
+The Idiot,Elif Batuman,Encyclopaedia Britannica,Anonymous
+The Idiot,Elif Batuman,The Fountainhead,Ayn Rand
+The Idiot,Elif Batuman,Dr. Atkins' Diet Revolution,Robert C. Atkins
+The Idiot,Elif Batuman,The Communist Manifesto,Karl Marx and Friedrich Engels
+The Idiot,Elif Batuman,The 7 Habits of Highly Effective People,Stephen R. Covey
+The Idiot,Elif Batuman,"Pericles, Prince of Tyre",William Shakespeare
+The Idiot,Elif Batuman,The Hart in the Ox-Stall,Aesop
+The Idiot,Elif Batuman,The Hart and the Hunter,Aesop
+The Idiot,Elif Batuman,Dracula,Bram Stoker
+The Idiot,Elif Batuman,Three Tales,Gustave Flaubert
+The Idiot,Elif Batuman,Esmé,Saki
+The Idiot,Elif Batuman,The Legend of Saint Julian the Hospitaller,Gustave Flaubert
+The Idiot,Elif Batuman,Ode to the Atom,Pablo Neruda
+The Idiot,Elif Batuman,Teach Yourself Hungarian,Unknown
+The Idiot,Elif Batuman,Just Enough Hungarian,D. L. Ellis
+The Idiot,Elif Batuman,Let's Go: Thailand,"Let's Go, Inc."
+The Idiot,Elif Batuman,One Minute Stories,István Örkény
+The Idiot,Elif Batuman,The ESL Miscellany,"Raymond C. Clark, Patrick R. Moran & Arthur A. Burrows"
+The Idiot,Elif Batuman,The Mill on the Floss,George Eliot
+The Idiot,Elif Batuman,The Magic Mountain,Thomas Mann
+The Idiot,Elif Batuman,Romeo and Juliet,William Shakespeare
+The Idiot,Elif Batuman,Madame Bovary,Gustave Flaubert
+The Idiot,Elif Batuman,A Thousand and One Nights,Anonymous
+The Idiot,Elif Batuman,Death in Venice,Thomas Mann
+The Idiot,Elif Batuman,Inferno,Dante Alighieri
+The Idiot,Elif Batuman,The Plague,Albert Camus
+The Idiot,Elif Batuman,The Fatalist,Mikhail Lermontov
+The Idiot,Elif Batuman,The Joke,Milan Kundera
+The Idiot,Elif Batuman,Hérodias,Gustave Flaubert
+The Idiot,Elif Batuman,Cinderella,Anonymous
+The Rings of Saturn,W. G. Sebald,Brockhaus Encyclopaedia,Various
+The Rings of Saturn,W. G. Sebald,Encyclopaedia Britannica,Various
+The Rings of Saturn,W. G. Sebald,Urn Burial,Thomas Browne
+The Rings of Saturn,W. G. Sebald,Garden of Cyrus,Thomas Browne
+The Rings of Saturn,W. G. Sebald,Illustrirtes Thierleben,Alfred Brehm
+The Rings of Saturn,W. G. Sebald,Pseudodoxia Epidemica,Thomas Browne
+The Rings of Saturn,W. G. Sebald,Book of Imaginary Beings,Jorge Luis Borges
+The Rings of Saturn,W. G. Sebald,"Tlön, Uqbar, Orbis Tertius",Jorge Luis Borges
+The Rings of Saturn,W. G. Sebald,Tristes Tropiques,Claude Lévi-Strauss
+The Rings of Saturn,W. G. Sebald,The Toilers of the Sea,Victor Hugo
+The Rings of Saturn,W. G. Sebald,Heart of Darkness,Joseph Conrad
+The Rings of Saturn,W. G. Sebald,By the North Sea,Algernon Charles Swinburne
+The Rings of Saturn,W. G. Sebald,Atalanta in Calydon,Algernon Charles Swinburne
+The Rings of Saturn,W. G. Sebald,Patmos,Friedrich Hölderlin
+The Rings of Saturn,W. G. Sebald,King Lear,William Shakespeare
+The Rings of Saturn,W. G. Sebald,Rubáiyát of Omar Khayyám,Omar Khayyám
+The Rings of Saturn,W. G. Sebald,Jerusalem Delivered,Torquato Tasso
+The Rings of Saturn,W. G. Sebald,Vita Nuova,Dante Alighieri
+The Rings of Saturn,W. G. Sebald,Memoirs from Beyond the Grave,François-René de Chateaubriand
+The Rings of Saturn,W. G. Sebald,Musaeum Clausum,Thomas Browne
+The Rings of Saturn,W. G. Sebald,Théâtre d'agriculture et mesnage des champs,Olivier de Serres
+The Rings of Saturn,W. G. Sebald,Lehrbuch des Seidenbaus für Deutschland,Joseph von Hazzi
+The Rings of Saturn,W. G. Sebald,Dell'arte di governare i bachi da seta,Vincenzo Dandolo
+The Rings of Saturn,W. G. Sebald,De l'éducation des vers à soie,Matthieu Bonafous
+The Rings of Saturn,W. G. Sebald,Wegweiser zum Seidenbau,A. M. Bolzani
+The Rings of Saturn,W. G. Sebald,Anleitung zur Behandlung des Maulbeerbaums und Erziehung der Seidenraupe,Kettenbeil
+V.,Thomas Pynchon,The Golden Bough,James George Frazer
+V.,Thomas Pynchon,The White Goddess,Robert Graves
+V.,Thomas Pynchon,The Education of Henry Adams,Henry Adams
+V.,Thomas Pynchon,The Search for Bridey Murphy,Morey Bernstein
+V.,Thomas Pynchon,Encyclopaedia Britannica,Various
+V.,Thomas Pynchon,The Surgeon Dentist,Pierre Fauchard
+V.,Thomas Pynchon,The Renaissance,Walter Pater
+V.,Thomas Pynchon,The Prince,Niccolò Machiavelli
+V.,Thomas Pynchon,Modern Seamanship,Austin M. Knight
+V.,Thomas Pynchon,Baltimore Catechism,Third Plenary Council of Baltimore
+V.,Thomas Pynchon,The Cantos,Ezra Pound
+V.,Thomas Pynchon,Tractatus Logico-Philosophicus,Ludwig Wittgenstein
+V.,Thomas Pynchon,Hebdomeros,Giorgio de Chirico
+V.,Thomas Pynchon,The Hollow Men,T. S. Eliot
+V.,Thomas Pynchon,In Flanders Fields,John McCrae
+Vertigo,W. G. Sebald,On Love,Stendhal
+Vertigo,W. G. Sebald,The Robbers,Friedrich Schiller
+Vertigo,W. G. Sebald,Orlando Furioso,Ludovico Ariosto
+Vertigo,W. G. Sebald,Italian Diary,Franz Grillparzer
+Vertigo,W. G. Sebald,The Diary of Samuel Pepys,Samuel Pepys
+Vertigo,W. G. Sebald,1912 + 1,Leonardo Sciascia
+Vertigo,W. G. Sebald,Story of My Flight,Giacomo Casanova
+Vertigo,W. G. Sebald,Der Beredte Italiener,Unknown
+Campo Santo,W. G. Sebald,Hitler's Table Talk,Adolf Hitler
+House of Leaves,Mark Z. Danielewski,Herculaneum: Italy's Buried Treasure,Joseph Jay Deiss
+House of Leaves,Mark Z. Danielewski,The New Harvard Guide to Psychiatry,Armand M. Nicholi Jr.
+House of Leaves,Mark Z. Danielewski,Curiosités de la nature et de l'art sur la végétation,Pierre Le Lorrain de Vallemont
+House of Leaves,Mark Z. Danielewski,Rilke: Selected Poems,Rainer Maria Rilke
+Notes of a Native Son,James Baldwin,Go Tell It on the Mountain,James Baldwin
+Orientalism,Edward W. Said,The Archaeology of Knowledge,Michel Foucault
+Orientalism,Edward W. Said,Discipline and Punish,Michel Foucault
+Orientalism,Edward W. Said,Asia and Western Dominance,K. M. Panikkar
+Orientalism,Edward W. Said,The Lustful Turk,Anonymous
+Orientalism,Edward W. Said,On Liberty,John Stuart Mill
+Orientalism,Edward W. Said,Considerations on Representative Government,John Stuart Mill
+Orientalism,Edward W. Said,The Long Revolution,Raymond Williams
+Orientalism,Edward W. Said,Die Arabischen Studien in Europa,Johann Fück
+Orientalism,Edward W. Said,The Matter of Araby in Medieval England,Dorothee Metlitzki
+Orientalism,Edward W. Said,"""Kubla Khan"" and The Fall of Jerusalem",E. S. Shaer
+Orientalism,Edward W. Said,Middlemarch,George Eliot
+Orientalism,Edward W. Said,The Order of Things,Michel Foucault
+Orientalism,Edward W. Said,Prison Notebooks,Antonio Gramsci
+Orientalism,Edward W. Said,Out of Place,Edward W. Said
+Orientalism,Edward W. Said,The Invention of Tradition,Eric Hobsbawm and Terence Ranger
+Orientalism,Edward W. Said,Black Athena,Martin Bernal
+Orientalism,Edward W. Said,Covering Islam,Edward W. Said
+Orientalism,Edward W. Said,Kitab al-Gharib fi al-Gharb,Michael Rustum
+Orientalism,Edward W. Said,The Question of Palestine,Edward W. Said
+Orientalism,Edward W. Said,Culture and Imperialism,Edward Said
+Orientalism,Edward W. Said,Islam and the West,Bernard Lewis
+Orientalism,Edward W. Said,Orientalism and the Postcolonial Predicament,Carol A. Breckenridge and Peter van der Veer
+Orientalism,Edward W. Said,Colonialism and Culture,Nicholas B. Dirks
+Orientalism,Edward W. Said,Midnight's Children,Salman Rushdie
+Orientalism,Edward W. Said,After Arabs and Jews: Remaking Levantine Culture,Ammiel Alcalay
+Orientalism,Edward W. Said,The Black Atlantic,Paul Gilroy
+Orientalism,Edward W. Said,"Subject to Others: British Women Writers and Colonial Slavery, 1670–1834",Moira Ferguson
+The Idiot,Elif Batuman,The Portable Jung,C. G. Jung
+Honour,Elif Shafak,Boyhood: Scenes from Provincial Life,J. M. Coetzee
+Honour,Elif Shafak,The Shining,Stephen King
+Honour,Elif Shafak,South of No North,Charles Bukowski
+Honour,Elif Shafak,Oxford English Dictionary,James Murray
+Honour,Elif Shafak,Hansel and Gretel,Brothers Grimm
+Honour,Elif Shafak,Beauty and the Beast,Jeanne-Marie Leprince de Beaumont
+How to Stay Sane in an Age of Division,Elif Shafak,Duino Elegies,Rainer Maria Rilke
+How to Stay Sane in an Age of Division,Elif Shafak,The Grapes of Wrath,John Steinbeck
+How to Stay Sane in an Age of Division,Elif Shafak,The Uses of Anger,Audre Lorde
+I'll Never Be Young Again,Daphne du Maurier,Hamlet,William Shakespeare
+In One Brief Moment All Eternity,Elif Shafak,The Conference of the Birds,Farid ud-Din Attar
+In One Brief Moment All Eternity,Elif Shafak,Madame Bovary,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,Don Quixote,Miguel de Cervantes
+In One Brief Moment All Eternity,Elif Shafak,"Julie, or the New Heloise",Jean-Jacques Rousseau
+In One Brief Moment All Eternity,Elif Shafak,Jacques the Fatalist,Denis Diderot
+In One Brief Moment All Eternity,Elif Shafak,Les Liaisons Dangereuses,Pierre Choderlos de Laclos
+In One Brief Moment All Eternity,Elif Shafak,René,François-René de Chateaubriand
+In One Brief Moment All Eternity,Elif Shafak,The Bride of Lammermoor,Walter Scott
+In One Brief Moment All Eternity,Elif Shafak,Monsieur de Pourceaugnac,Molière
+In One Brief Moment All Eternity,Elif Shafak,Songs of Innocence and of Experience,William Blake
+In One Brief Moment All Eternity,Elif Shafak,The Sorrows of Young Werther,Johann Wolfgang von Goethe
+In One Brief Moment All Eternity,Elif Shafak,Gulliver's Travels,Jonathan Swift
+In One Brief Moment All Eternity,Elif Shafak,Tartuffe,Molière
+In One Brief Moment All Eternity,Elif Shafak,Candide,Voltaire
+In One Brief Moment All Eternity,Elif Shafak,Dictionnaire Philosophique,Voltaire
+In One Brief Moment All Eternity,Elif Shafak,Emile,Jean-Jacques Rousseau
+In One Brief Moment All Eternity,Elif Shafak,The Spirit of the Laws,Montesquieu
+In One Brief Moment All Eternity,Elif Shafak,An Essay on Revolutions,François-René de Chateaubriand
+In One Brief Moment All Eternity,Elif Shafak,Rameau's Nephew,Denis Diderot
+In One Brief Moment All Eternity,Elif Shafak,The Marriage of Figaro,Pierre-Augustin Caron de Beaumarchais
+In One Brief Moment All Eternity,Elif Shafak,History of France,Jules Michelet
+In One Brief Moment All Eternity,Elif Shafak,Mémoires de Luther,Jules Michelet
+In One Brief Moment All Eternity,Elif Shafak,The Philosophy of the Beautiful,Victor Cousin
+In One Brief Moment All Eternity,Elif Shafak,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
+In One Brief Moment All Eternity,Elif Shafak,The Temptation of Saint Anthony,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,Memoirs of a Madman,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,De Medicina,Aulus Cornelius Celsus
+In One Brief Moment All Eternity,Elif Shafak,Afyunieh,Imad al-Din Mahmud Shirazi
+In One Brief Moment All Eternity,Elif Shafak,Kubla Khan,Samuel Taylor Coleridge
+In One Brief Moment All Eternity,Elif Shafak,The Tempest,William Shakespeare
+In One Brief Moment All Eternity,Elif Shafak,A Midsummer Night's Dream,William Shakespeare
+In One Brief Moment All Eternity,Elif Shafak,King Lear,William Shakespeare
+In One Brief Moment All Eternity,Elif Shafak,Antony and Cleopatra,William Shakespeare
+In One Brief Moment All Eternity,Elif Shafak,Iliad,Homer
+In One Brief Moment All Eternity,Elif Shafak,Lui: A View of Him,Louise Colet
+In One Brief Moment All Eternity,Elif Shafak,West-Eastern Divan,Johann Wolfgang von Goethe
+In One Brief Moment All Eternity,Elif Shafak,A New Lenten-Like Penance,Jacques de Béthencourt
+In One Brief Moment All Eternity,Elif Shafak,Salammbô,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,Sentimental Education,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,A Simple Heart,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,Three Tales,Gustave Flaubert
+In One Brief Moment All Eternity,Elif Shafak,Das Kapital,Karl Marx
+In One Brief Moment All Eternity,Elif Shafak,The Woman Question,Eleanor Marx and Edward Aveling
+Julius,Daphne du Maurier,Meditations,Marcus Aurelius
+Katabasis,R. F. Kuang,Phaedo,Plato
+Katabasis,R. F. Kuang,The Waste Land,T. S. Eliot
+Katabasis,R. F. Kuang,The Aeneid,Virgil
+Katabasis,R. F. Kuang,Inferno,Dante Alighieri
+Katabasis,R. F. Kuang,The Republic,Plato
+Katabasis,R. F. Kuang,Meditations,Marcus Aurelius
+Katabasis,R. F. Kuang,Das Kapital,Karl Marx
+Katabasis,R. F. Kuang,Reasons and Persons,Derek Parfit
+Katabasis,R. F. Kuang,Pharsalia,Lucan
+Katabasis,R. F. Kuang,The Elements of Style,William Strunk Jr. and E. B. White
+Katabasis,R. F. Kuang,Confessions of an English Opium Eater,Thomas De Quincey
+Katabasis,R. F. Kuang,Crime and Punishment,Fyodor Dostoevsky
+Katabasis,R. F. Kuang,Tractatus Logico-Philosophicus,Ludwig Wittgenstein
+Katabasis,R. F. Kuang,Meno,Plato
+Katabasis,R. F. Kuang,Zhuangzi,Zhuang Zhou
+Katabasis,R. F. Kuang,Mahabharata,Anonymous
+Katabasis,R. F. Kuang,Greek Anthology,Anonymous
+Katabasis,R. F. Kuang,The Library of Babel,Jorge Luis Borges
+Katabasis,R. F. Kuang,Parallelism,Piet Hein
+Katabasis,R. F. Kuang,Oxford English Dictionary,James Murray
+Mary Anne,Daphne du Maurier,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
+Mary Anne,Daphne du Maurier,The Odyssey,Homer
+Mary Anne,Daphne du Maurier,The Rival Princes,Mary Anne Clarke
+Mary Anne,Daphne du Maurier,The Honey Moon,John Tobin
+My Cousin Rachel,Daphne du Maurier,The New Botanic Garden,Sydenham Edwards
+Rebecca,Daphne du Maurier,The Hound of Heaven,Francis Thompson
+The Architect's Apprentice,Elif Shafak,The Book of the Knight Zifar,Anonymous
+The Architect's Apprentice,Elif Shafak,Regole generali di architettura,Sebastiano Serlio
+The Architect's Apprentice,Elif Shafak,De Architectura,Vitruvius
+The Architect's Apprentice,Elif Shafak,De Re Aedificatoria,Leon Battista Alberti
+The Architect's Apprentice,Elif Shafak,The Guide for the Perplexed,Maimonides
+The Architect's Apprentice,Elif Shafak,The Divine Comedy,Dante Alighieri
+The Architect's Apprentice,Elif Shafak,On War Against the Turk,Martin Luther
+The Architect's Apprentice,Elif Shafak,The Book Named the Governor,Thomas Elyot
+The Flea Palace,Elif Shafak,Masnawi,Rumi
+The Flea Palace,Elif Shafak,My Funeral Procession,Nazim Hikmet
+The Flea Palace,Elif Shafak,Kaddish,Allen Ginsberg
+The Flea Palace,Elif Shafak,Moscow Diary,Walter Benjamin
+The Flea Palace,Elif Shafak,Songs of Innocence and of Experience,William Blake
+The Flea Palace,Elif Shafak,A Thousand and One Nights,Anonymous
+The Flea Palace,Elif Shafak,Sleeping Beauty,Anonymous
+The Flea Palace,Elif Shafak,Discourse on Voluntary Servitude,Étienne de La Boétie
+The Flea Palace,Elif Shafak,The Sickness unto Death,Søren Kierkegaard
+The Flea Palace,Elif Shafak,The Praise of Folly,Erasmus
+The Flight of the Falcon,Daphne du Maurier,The Divine Comedy,Dante Alighieri
+The Flight of the Falcon,Daphne du Maurier,Canzoniere (Petrarch's Sonnets),Francesco Petrarca
+The Flight of the Falcon,Daphne du Maurier,Canti,Giacomo Leopardi
+The Gaze,Elif Shafak,Üç Nesil-Üç Hayat,Refik Halid Karay
+The Gaze,Elif Shafak,Hansel and Gretel,Brothers Grimm
+The Glass-Blowers,Daphne du Maurier,The Marriage of Figaro,Pierre-Augustin Caron de Beaumarchais
+The Glass-Blowers,Daphne du Maurier,Les Liaisons Dangereuses,Pierre Choderlos de Laclos
+The Glass-Blowers,Daphne du Maurier,Sémiramis,Voltaire
+The Glass-Blowers,Daphne du Maurier,Emile,Jean-Jacques Rousseau
+The Glass-Blowers,Daphne du Maurier,Richard III,William Shakespeare
+The Island of Missing Trees,Elif Shafak,Memoirs,Pablo Neruda
+The Island of Missing Trees,Elif Shafak,Macbeth,William Shakespeare
+The Island of Missing Trees,Elif Shafak,Jane Eyre,Charlotte Brontë
+The Island of Missing Trees,Elif Shafak,Romiosini,Yannis Ritsos
+The Island of Missing Trees,Elif Shafak,I Am Malala,Malala Yousafzai
+The Island of Missing Trees,Elif Shafak,Encyclopaedia Britannica,Various
+The Island of Missing Trees,Elif Shafak,Histories,Herodotus
+The Island of Missing Trees,Elif Shafak,Antigone,Sophocles
+The Island of Missing Trees,Elif Shafak,Lysistrata,Aristophanes
+The Island of Missing Trees,Elif Shafak,The Bell Jar,Sylvia Plath
+The King's General,Daphne du Maurier,Book of Common Prayer,Anonymous
+The Loving Spirit,Daphne du Maurier,Guinevere,Alfred Tennyson
+The Loving Spirit,Daphne du Maurier,Idylls of the King,Alfred Tennyson
+The Parasites,Daphne du Maurier,Encyclopaedia Britannica,Various
+The Parasites,Daphne du Maurier,Hamlet,William Shakespeare
+The Parasites,Daphne du Maurier,Who's Who,Anonymous
+The Parasites,Daphne du Maurier,Mary Rose,J. M. Barrie
+The Parasites,Daphne du Maurier,Desire Under the Elms,Eugene O'Neill
+The Parasites,Daphne du Maurier,Struwwelpeter,Heinrich Hoffmann
+The Parasites,Daphne du Maurier,Le Morte d'Arthur,Thomas Malory
+The Parasites,Daphne du Maurier,Don Quixote,Miguel de Cervantes
+The Parasites,Daphne du Maurier,The Decameron,Giovanni Boccaccio
+The Saint of Incipient Insanities,Elif Shafak,Masnawi,Rumi
+The Saint of Incipient Insanities,Elif Shafak,Did Somebody Say Totalitarianism?,Slavoj Žižek
+The Saint of Incipient Insanities,Elif Shafak,The Prince,Niccolò Machiavelli
+The Saint of Incipient Insanities,Elif Shafak,The Paul Street Boys,Ferenc Molnár
+The Saint of Incipient Insanities,Elif Shafak,Around the World in Eighty Days,Jules Verne
+The Saint of Incipient Insanities,Elif Shafak,The Adventures of Tom Sawyer,Mark Twain
+The Saint of Incipient Insanities,Elif Shafak,The Poems of Mao Tse-tung,Mao Zedong
+The Saint of Incipient Insanities,Elif Shafak,Cambridge Advanced Learner's Dictionary,Cambridge University Press
+The Saint of Incipient Insanities,Elif Shafak,The Jungle Book,Rudyard Kipling
+The Saint of Incipient Insanities,Elif Shafak,Dada Manifesto,Tristan Tzara
+The Saint of Incipient Insanities,Elif Shafak,The Jew as Pariah,Hannah Arendt
+The Saint of Incipient Insanities,Elif Shafak,For They Know Not What They Do,Slavoj Žižek
+The Saint of Incipient Insanities,Elif Shafak,Advances in Molecular Bioinformatics,Steffen Schulze-Kremer
+The Scapegoat,Daphne du Maurier,The Sleeping Beauty in the Wood,Charles Perrault
+There Are Rivers in the Sky,Elif Shafak,The Epic of Gilgamesh,Anonymous
+There Are Rivers in the Sky,Elif Shafak,Nineveh and Its Remains,Austen Henry Layard
+There Are Rivers in the Sky,Elif Shafak,Chemical and Isotopic Groundwater Hydrology,Emanuel Mazor
+There Are Rivers in the Sky,Elif Shafak,Faust,Johann Wolfgang von Goethe
+There Are Rivers in the Sky,Elif Shafak,The Voyage of the Beagle,Charles Darwin
+There Are Rivers in the Sky,Elif Shafak,The Communist Manifesto,Karl Marx and Friedrich Engels
+There Are Rivers in the Sky,Elif Shafak,Moby-Dick,Herman Melville
+There Are Rivers in the Sky,Elif Shafak,The Mother's Mistake,Sarah Stickney Ellis
+There Are Rivers in the Sky,Elif Shafak,Counsel to Parents on the Moral Education of Their Children,Elizabeth Blackwell
+There Are Rivers in the Sky,Elif Shafak,The Poetical Works of John Keats,John Keats
+There Are Rivers in the Sky,Elif Shafak,The Complete Works of Rabelais,François Rabelais
+There Are Rivers in the Sky,Elif Shafak,Oliver Twist,Charles Dickens
+There Are Rivers in the Sky,Elif Shafak,Dombey and Son,Charles Dickens
+There Are Rivers in the Sky,Elif Shafak,David Copperfield,Charles Dickens
+There Are Rivers in the Sky,Elif Shafak,Bleak House,Charles Dickens
+There Are Rivers in the Sky,Elif Shafak,Little Dorrit,Charles Dickens
+There Are Rivers in the Sky,Elif Shafak,Jane Eyre,Charlotte Brontë
+There Are Rivers in the Sky,Elif Shafak,The Descent of Man,Charles Darwin
+There Are Rivers in the Sky,Elif Shafak,On the Origin of Species,Charles Darwin
+There Are Rivers in the Sky,Elif Shafak,The Wind in the Willows,Kenneth Grahame
+There Are Rivers in the Sky,Elif Shafak,Les Misérables,Victor Hugo
+There Are Rivers in the Sky,Elif Shafak,Layla and Majnun,Nizami Ganjavi
+Three Daughters of Eve,Elif Shafak,The Book of Hours,Rainer Maria Rilke
+Three Daughters of Eve,Elif Shafak,Atatürk: The Rebirth of a Nation,Kinross
+Three Daughters of Eve,Elif Shafak,Nutuk,Mustafa Kemal Atatürk
+Three Daughters of Eve,Elif Shafak,Things I Didn't Know I Loved,Nâzım Hikmet
+Three Daughters of Eve,Elif Shafak,Crime and Punishment,Fyodor Dostoevsky
+Three Daughters of Eve,Elif Shafak,Doctor Zhivago,Boris Pasternak
+Three Daughters of Eve,Elif Shafak,Rubáiyát of Omar Khayyám,Omar Khayyám
+Three Daughters of Eve,Elif Shafak,Disciplining the Soul,Al-Ghazali
+Three Daughters of Eve,Elif Shafak,The Communist Manifesto,Karl Marx and Friedrich Engels
+Three Daughters of Eve,Elif Shafak,The Condition of the Working Class in England,Friedrich Engels
+Three Daughters of Eve,Elif Shafak,The Permanent Revolution,Leon Trotsky
+Three Daughters of Eve,Elif Shafak,Of Mice and Men,John Steinbeck
+Three Daughters of Eve,Elif Shafak,Utopia,Thomas More
+Three Daughters of Eve,Elif Shafak,Homage to Catalonia,George Orwell
+Three Daughters of Eve,Elif Shafak,Kiss of the Spider Woman,Manuel Puig
+Three Daughters of Eve,Elif Shafak,Tropic of Capricorn,Henry Miller
+Three Daughters of Eve,Elif Shafak,Arrows of Misfortune,Nefi
+Three Daughters of Eve,Elif Shafak,The Blind Owl,Sadegh Hedayat
+Three Daughters of Eve,Elif Shafak,The Love of a Good Woman,Alice Munro
+Three Daughters of Eve,Elif Shafak,White Teeth,Zadie Smith
+Three Daughters of Eve,Elif Shafak,The Hours,Michael Cunningham
+Three Daughters of Eve,Elif Shafak,The God of Small Things,Arundhati Roy
+Three Daughters of Eve,Elif Shafak,Tutunamayanlar,Oğuz Atay
+Three Daughters of Eve,Elif Shafak,Invisible Cities,Italo Calvino
+Three Daughters of Eve,Elif Shafak,An Artist of the Floating World,Kazuo Ishiguro
+Three Daughters of Eve,Elif Shafak,Two Kinds of Intelligence,Rumi
+Three Daughters of Eve,Elif Shafak,Prometheus,Byron
+Three Daughters of Eve,Elif Shafak,Alice's Adventures in Wonderland,Lewis Carroll
+Three Daughters of Eve,Elif Shafak,Nineteen Eighty-Four,George Orwell
+Three Daughters of Eve,Elif Shafak,Catch-22,Joseph Heller
+Three Daughters of Eve,Elif Shafak,Brave New World,Aldous Huxley
+Three Daughters of Eve,Elif Shafak,Lady Chatterley's Lover,D. H. Lawrence
+Three Daughters of Eve,Elif Shafak,Lolita,Vladimir Nabokov
+Three Daughters of Eve,Elif Shafak,Naked Lunch,William S. Burroughs
+Three Daughters of Eve,Elif Shafak,Animal Farm,George Orwell
+Three Daughters of Eve,Elif Shafak,The Complete Mystical Works of Meister Eckhart,Meister Eckhart
+Three Daughters of Eve,Elif Shafak,The Conference of the Birds,Farid ud-Din Attar
+Three Daughters of Eve,Elif Shafak,Faust,Johann Wolfgang von Goethe
+Three Daughters of Eve,Elif Shafak,The Lord of the Rings,J. R. R. Tolkien
+Three Daughters of Eve,Elif Shafak,The Legend of Sleepy Hollow,Washington Irving
+A Clockwork Orange,Anthony Burgess,The Winter's Tale,William Shakespeare
+American Desert,Percival Everett,Rubáiyát of Omar Khayyám,Omar Khayyám
+American Desert,Percival Everett,Beowulf,Anonymous
+American Desert,Percival Everett,The Phantom Tollbooth,Norton Juster
+American Desert,Percival Everett,Zhuangzi,Zhuang Zhou
+American Desert,Percival Everett,Phineas Finn,Anthony Trollope
+American Desert,Percival Everett,Food in History,Reay Tannahill
+American Desert,Percival Everett,The Satyricon,Petronius
+American Desert,Percival Everett,An Occurrence at Owl Creek Bridge,Ambrose Bierce
+American Desert,Percival Everett,Balzac,Stefan Zweig
+American Desert,Percival Everett,Romeo and Juliet,William Shakespeare
+Dr. No,Percival Everett,Codex Leicester,Leonardo da Vinci
+Dr. No,Percival Everett,Philosophiae Naturalis Principia Mathematica,Isaac Newton
+Dr. No,Percival Everett,Disquisitiones Generales circa Superficies Curvas,Carl Friedrich Gauss
+Dr. No,Percival Everett,Ulysses,James Joyce
+Dr. No,Percival Everett,Aethiopica,Heliodorus
+Dr. No,Percival Everett,Ars Minor,Aelius Donatus
+Dr. No,Percival Everett,Apology,Plato
+Dr. No,Percival Everett,Adventures of Huckleberry Finn,Mark Twain
+Good Omens,Terry Pratchett and Neil Gaiman,Annales Veteris Testamenti,James Ussher
+Good Omens,Terry Pratchett and Neil Gaiman,The Prophecies,Nostradamus
+Good Omens,Terry Pratchett and Neil Gaiman,The Prophecies of Mother Shipton,Mother Shipton
+Good Omens,Terry Pratchett and Neil Gaiman,Macbeth,William Shakespeare
+Good Omens,Terry Pratchett and Neil Gaiman,Malleus Maleficarum,Heinrich Kramer
+Good Omens,Terry Pratchett and Neil Gaiman,History of My Life,Giacomo Casanova
+Good Omens,Terry Pratchett and Neil Gaiman,The Discoverie of Witchcraft,Reginald Scot
+If Beale Street Could Talk,James Baldwin,Romeo and Juliet,William Shakespeare
+Shadow Ticket,Thomas Pynchon,Twenty Thousand Leagues Under the Sea,Jules Verne
+Shadow Ticket,Thomas Pynchon,Right You Are (If You Think So),Luigi Pirandello
+Shadow Ticket,Thomas Pynchon,Die Mitternachtsmaus,Christian Morgenstern
+So Much Blue,Percival Everett,Beowulf,Anonymous
+So Much Blue,Percival Everett,Lolita,Vladimir Nabokov
+So Much Blue,Percival Everett,Bérénice,Jean Racine
+Telephone,Percival Everett,Macbeth,William Shakespeare
+Telephone,Percival Everett,Measure for Measure,William Shakespeare
+Telephone,Percival Everett,Infinite Jest,David Foster Wallace
+The Amber Spyglass,Philip Pullman,America: A Prophecy,William Blake
+The Amber Spyglass,Philip Pullman,Duino Elegies,Rainer Maria Rilke
+The Amber Spyglass,Philip Pullman,The Ecclesiast,John Ashbery
+The Amber Spyglass,Philip Pullman,I Ching,Anonymous
+The Angel's Game,Carlos Ruiz Zafón,Great Expectations,Charles Dickens
+The Angel's Game,Carlos Ruiz Zafón,Encyclopaedia Britannica,Various
+The Angel's Game,Carlos Ruiz Zafón,Père Goriot,Honoré de Balzac
+The Angel's Game,Carlos Ruiz Zafón,Sentimental Education,Gustave Flaubert
+The Angel's Game,Carlos Ruiz Zafón,Fortunata and Jacinta,Benito Pérez Galdós
+The Angel's Game,Carlos Ruiz Zafón,The Manuscript Found in Saragossa,Jan Potocki
+The Angel's Game,Carlos Ruiz Zafón,Little Women,Louisa May Alcott
+The Angel's Game,Carlos Ruiz Zafón,The Ramayana,Valmiki
+The Angel's Game,Carlos Ruiz Zafón,The Count of Monte Cristo,Alexandre Dumas
+The Angel's Game,Carlos Ruiz Zafón,Tom Thumb,Charles Perrault
+The Angel's Game,Carlos Ruiz Zafón,The Picture of Dorian Gray,Oscar Wilde
+The Angel's Game,Carlos Ruiz Zafón,Moll Flanders,Daniel Defoe
+The Angel's Game,Carlos Ruiz Zafón,War and Peace,Leo Tolstoy
+The Angel's Game,Carlos Ruiz Zafón,National Episodes,Benito Pérez Galdós
+The Angel's Game,Carlos Ruiz Zafón,Canigó,Jacint Verdaguer
+The City of Mist,Carlos Ruiz Zafón,Don Quixote,Miguel de Cervantes
+The Grapes of Wrath,John Steinbeck,The Pilgrim's Progress,John Bunyan
+The Grapes of Wrath,John Steinbeck,The Winning of Barbara Worth,Harold Bell Wright
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Alice's Adventures in Wonderland,Lewis Carroll
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Through the Looking-Glass,Lewis Carroll
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Paradise Lost,John Milton
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,David Copperfield,Charles Dickens
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Jane Eyre,Charlotte Brontë
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,The Grapes of Wrath,John Steinbeck
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,The Mysteries of Paris,Eugène Sue
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Doctor Faustus,Thomas Mann
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Little Women,Louisa May Alcott
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,The Count of Monte Cristo,Alexandre Dumas
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Snow White,Brothers Grimm
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,The Lady of the Camellias,Alexandre Dumas fils
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Carmilla,Sheridan Le Fanu
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Malleus Maleficarum,Heinrich Kramer
+The Labyrinth of the Spirits,Carlos Ruiz Zafón,Shakespeare's Sonnets,William Shakespeare
+The Prisoner of Heaven,Carlos Ruiz Zafón,The Count of Monte Cristo,Alexandre Dumas
+The Prisoner of Heaven,Carlos Ruiz Zafón,Les Misérables,Victor Hugo
+The Trees,Percival Everett,The Art of War,Sun Tzu
+Walk Me to the Distance,Percival Everett,King John,William Shakespeare
+Walk Me to the Distance,Percival Everett,The Virginian,Owen Wister
+Walk Me to the Distance,Percival Everett,The Hamlet,William Faulkner
+Walk Me to the Distance,Percival Everett,Adventures of Huckleberry Finn,Mark Twain
+A Short Stay in Hell,Steven L. Peck,The Library of Babel,Jorge Luis Borges
+A Short Stay in Hell,Steven L. Peck,War and Peace,Leo Tolstoy
+A Short Stay in Hell,Steven L. Peck,Inferno,Dante Alighieri
+After Nature,W. G. Sebald,Inferno,Dante Alighieri
+After Nature,W. G. Sebald,German Academy,Joachim von Sandrart
+After Nature,W. G. Sebald,The Worlds,Friedrich Gottlieb Klopstock
+After Nature,W. G. Sebald,De Bestiis Marinis,Georg Wilhelm Steller
+After Nature,W. G. Sebald,Eclogues,Virgil
+American Hagwon,Min Jin Lee,Little Women,Louisa May Alcott
+American Hagwon,Min Jin Lee,The Stranger,Albert Camus
+American Hagwon,Min Jin Lee,The Art of Dramatic Writing,Lajos Egri
+American Hagwon,Min Jin Lee,On the Education of Children,Michel de Montaigne
+American Hagwon,Min Jin Lee,A House for Mr Biswas,V. S. Naipaul
+American Hagwon,Min Jin Lee,In Search of Excellence,Thomas J. Peters and Robert H. Waterman Jr.
+American Hagwon,Min Jin Lee,The Story of Hong Gildong,Heo Gyun
+American Hagwon,Min Jin Lee,The Psychology of the Child,Jean Piaget and Bärbel Inhelder
+American Hagwon,Min Jin Lee,Identity: Youth and Crisis,Erik H. Erikson
+American Hagwon,Min Jin Lee,Nancy Drew Mystery Stories,Carolyn Keene
+American Hagwon,Min Jin Lee,The Hardy Boys,Franklin W. Dixon
+American Hagwon,Min Jin Lee,The Chronicles of Narnia,C. S. Lewis
+American Hagwon,Min Jin Lee,The Hobbit,J. R. R. Tolkien
+American Hagwon,Min Jin Lee,The Fellowship of the Ring,J. R. R. Tolkien
+American Hagwon,Min Jin Lee,The Return of the King,J. R. R. Tolkien
+American Hagwon,Min Jin Lee,The Two Towers,J. R. R. Tolkien
+American Hagwon,Min Jin Lee,The Secret of the Old Mill,Franklin W. Dixon
+American Hagwon,Min Jin Lee,The Silver Chair,C. S. Lewis
+Coraline,Neil Gaiman,Romeo and Juliet,William Shakespeare
+Dune,Frank Herbert,The Blue Cliff Record,Yuanwu Keqin
+I Am Malala,Malala Yousafzai,Sherlock Holmes,Arthur Conan Doyle
+I Am Malala,Malala Yousafzai,The Satanic Verses,Salman Rushdie
+I Am Malala,Malala Yousafzai,Anna Karenina,Leo Tolstoy
+I Am Malala,Malala Yousafzai,Twilight,Stephenie Meyer
+I Am Malala,Malala Yousafzai,Romeo and Juliet,William Shakespeare
+I Am Malala,Malala Yousafzai,A Brief History of Time,Stephen Hawking
+I Am Malala,Malala Yousafzai,The Alchemist,Paulo Coelho
+I Am Malala,Malala Yousafzai,Oliver Twist,Charles Dickens
+I Am Malala,Malala Yousafzai,"Tom, Dick and Harry",Ray Cooney and Michael Cooney
+I Am Malala,Malala Yousafzai,The Wizard of Oz,L. Frank Baum
+Never Split the Difference,Chris Voss and Tahl Raz,Bargaining with the Devil,Robert Mnookin
+Never Split the Difference,Chris Voss and Tahl Raz,Getting to Yes,Roger Fisher and William Ury
+Never Split the Difference,Chris Voss and Tahl Raz,"Thinking, Fast and Slow",Daniel Kahneman
+Never Split the Difference,Chris Voss and Tahl Raz,Start with No,Jim Camp
+Never Split the Difference,Chris Voss and Tahl Raz,You Can Negotiate Anything,Herb Cohen
+Never Split the Difference,Chris Voss and Tahl Raz,Descartes' Error,Antonio Damasio
+Never Split the Difference,Chris Voss and Tahl Raz,How to Become a Rainmaker,Jeffrey J. Fox
+Never Split the Difference,Chris Voss and Tahl Raz,Split-Second Persuasion,Kevin Dutton
+Never Split the Difference,Chris Voss and Tahl Raz,Fooled by Randomness,Nassim Nicholas Taleb
+Never Split the Difference,Chris Voss and Tahl Raz,The Black Swan,Nassim Nicholas Taleb
+Never Split the Difference,Chris Voss and Tahl Raz,Negotiation Genius,Deepak Malhotra and Max H. Bazerman
+Never Split the Difference,Chris Voss and Tahl Raz,Harry Potter,J. K. Rowling
+Taipei Story,R. F. Kuang,A Small Place,Jamaica Kincaid
+Taipei Story,R. F. Kuang,The Brothers Karamazov,Fyodor Dostoevsky
+Taipei Story,R. F. Kuang,A Touch of Green,Bai Xianyong
+Taipei Story,R. F. Kuang,The White Album,Joan Didion
+Taipei Story,R. F. Kuang,Paper Marriage,Chen Ruoxi
+Taipei Story,R. F. Kuang,Notes of a Desolate Man,Chu T'ien-wen
+Taipei Story,R. F. Kuang,Zhuangzi,Zhuang Zhou
+Taipei Story,R. F. Kuang,The Analects,Confucius
+Taipei Story,R. F. Kuang,The Tribe of Generals,Chen Yingzhen
+Taipei Story,R. F. Kuang,Meditations,Marcus Aurelius
+Taipei Story,R. F. Kuang,Story of Your Life,Ted Chiang
+The Calamity Club,Kathryn Stockett,The Age of Innocence,Edith Wharton
+The Calamity Club,Kathryn Stockett,The Sun Also Rises,Ernest Hemingway
+The Calamity Club,Kathryn Stockett,As I Lay Dying,William Faulkner
+The Calamity Club,Kathryn Stockett,Anne of Green Gables,L. M. Montgomery
+The Calamity Club,Kathryn Stockett,The Story of Doctor Dolittle,Hugh Lofting
+The Calamity Club,Kathryn Stockett,Adventures of Huckleberry Finn,Mark Twain
+The Calamity Club,Kathryn Stockett,The Adventures of Tom Sawyer,Mark Twain
+The Calamity Club,Kathryn Stockett,Ulysses,James Joyce
+The Calamity Club,Kathryn Stockett,This Side of Paradise,F. Scott Fitzgerald
+The Calamity Club,Kathryn Stockett,McGuffey's Eclectic Readers,William Holmes McGuffey
+The Calamity Club,Kathryn Stockett,The Glorious Adventure,Richard Halliburton
+The Calamity Club,Kathryn Stockett,A Preface to Morals,Walter Lippmann
+The Calamity Club,Kathryn Stockett,The Secret Garden,Frances Hodgson Burnett
+The Calamity Club,Kathryn Stockett,The Call of the Wild,Jack London
+The Calamity Club,Kathryn Stockett,Hope is the thing with feathers,Emily Dickinson
+The Calamity Club,Kathryn Stockett,The World Almanac,Anonymous
+The Golden Compass,Philip Pullman,Paradise Lost,John Milton
+The Subtle Knife,Philip Pullman,I Ching,Anonymous
+Tom's Crossing,Mark Z. Danielewski,Much Ado about Nothing,William Shakespeare
+Tom's Crossing,Mark Z. Danielewski,Iliad,Homer
+Tom's Crossing,Mark Z. Danielewski,Hamlet,William Shakespeare
+Tom's Crossing,Mark Z. Danielewski,The Odyssey,Homer
+Tom's Crossing,Mark Z. Danielewski,Black Beauty,Anna Sewell
+Tom's Crossing,Mark Z. Danielewski,Smoky the Cowhorse,Will James
+Tom's Crossing,Mark Z. Danielewski,The Red Pony,John Steinbeck
+Tom's Crossing,Mark Z. Danielewski,A Horse's Tale,Mark Twain
+Tom's Crossing,Mark Z. Danielewski,On Horsemanship,Xenophon
+Tom's Crossing,Mark Z. Danielewski,Paradiso,Dante Alighieri
+Tom's Crossing,Mark Z. Danielewski,The Great Brain,John D. Fitzgerald
+Tom's Crossing,Mark Z. Danielewski,Anabasis,Xenophon
+Tom's Crossing,Mark Z. Danielewski,The Anabasis of Alexander,Arrian
+Tom's Crossing,Mark Z. Danielewski,The Lord of the Rings,J. R. R. Tolkien
+Tom's Crossing,Mark Z. Danielewski,Air Guitar: Essays on Art and Democracy,Dave Hickey
+Tom's Crossing,Mark Z. Danielewski,The Forge,Seamus Heaney
+Tom's Crossing,Mark Z. Danielewski,Treasure Island,Robert Louis Stevenson
+Tom's Crossing,Mark Z. Danielewski,Cinderella,Anonymous
+Tom's Crossing,Mark Z. Danielewski,The Red Shoes,Hans Christian Andersen
+White Nights,Fyodor Dostoevsky,Ivanhoe,Walter Scott
+White Nights,Fyodor Dostoevsky,The Little House in Kolomna,Alexander Pushkin
+Babylon's Ashes,James S. A. Corey,War and Peace,Leo Tolstoy
+Babylon's Ashes,James S. A. Corey,An Essay on Man,Alexander Pope
+Babylon's Ashes,James S. A. Corey,Meditations,Marcus Aurelius
+Ball Lightning,Cixin Liu,War and Peace,Leo Tolstoy
+Ball Lightning,Cixin Liu,The Strange Case of Dr. Jekyll and Mr. Hyde,Robert Louis Stevenson
+Ball Lightning,Cixin Liu,Perestroika,Mikhail Gorbachev
+Ball Lightning,Cixin Liu,The Emperor's New Clothes,Hans Christian Andersen
+Ball Lightning,Cixin Liu,New Concept English,L. G. Alexander
+Cibola Burn,James S. A. Corey,Peter Pan,J. M. Barrie
+Hold Up the Sky,Cixin Liu,Diary of a Madman,Lu Xun
+Hold Up the Sky,Cixin Liu,On the Gate Tower at Youzhou,Chen Zi’ang
+Hold Up the Sky,Cixin Liu,Frigate Pallada,Ivan Goncharov
+Hold Up the Sky,Cixin Liu,Downriver to Jiangling,Li Bai
+Hold Up the Sky,Cixin Liu,Still Night Thoughts,Li Bai
+Hold Up the Sky,Cixin Liu,Bidding Meng Haoran Farewell at Yellow Crane Tower,Li Bai
+Hold Up the Sky,Cixin Liu,River Snow,Liu Zongyuan
+Hold Up the Sky,Cixin Liu,Yellow Crane Tower,Cui Hao
+Hold Up the Sky,Cixin Liu,Spring Dawn,Meng Haoran
+Leviathan Falls,James S. A. Corey,The Rime of the Ancient Mariner,Samuel Taylor Coleridge
+Supernova Era,Cixin Liu,Siku Quanshu,Various
+Supernova Era,Cixin Liu,Romance of the Three Kingdoms,Luo Guanzhong
+Supernova Era,Cixin Liu,The History of the Decline and Fall of the Roman Empire,Edward Gibbon
+Supernova Era,Cixin Liu,The Prince,Niccolò Machiavelli
+Supernova Era,Cixin Liu,The Glory and the Dream,William Manchester
+Supernova Era,Cixin Liu,Le Défi mondial,Jean-Jacques Servan-Schreiber
+Supernova Era,Cixin Liu,The Evolution of Weapons and Warfare,Trevor N. Dupuy
+Supernova Era,Cixin Liu,History of U.S. Political Parties,Arthur M. Schlesinger Jr.
+Supernova Era,Cixin Liu,Critique of Pure Reason,Immanuel Kant
+Supernova Era,Cixin Liu,Economic Geography of the World,K. Spidchenko
+Supernova Era,Cixin Liu,The Necessity for Choice,Henry Kissinger
+Supernova Era,Cixin Liu,Lord of the Flies,William Golding
+Supernova Era,Cixin Liu,Twenty-Four Histories,Various
+The Martian,Andy Weir,The Mysterious Affair at Styles,Agatha Christie
+The Martian,Andy Weir,Evil Under the Sun,Agatha Christie
+The Martian,Andy Weir,The Lord of the Rings,J. R. R. Tolkien
+Tiamat's Wrath,James S. A. Corey,Richard III,William Shakespeare
+Dark Age,Pierce Brown,Metamorphoses,Ovid
+Dark Age,Pierce Brown,Paradise Lost,John Milton
+Golden Son,Pierce Brown,Iliad,Homer
+Howling Dark,Christopher Ruocchio,Frankenstein,Mary Shelley
+Kingdoms of Death,Christopher Ruocchio,The Romance of Alexander,Anonymous
+Kingdoms of Death,Christopher Ruocchio,Meditations,Marcus Aurelius
+Kingdoms of Death,Christopher Ruocchio,The Odyssey,Homer
+Light Bringer,Pierce Brown,Iliad,Homer
+Morning Star,Pierce Brown,The Dying Earth,Jack Vance
+Morning Star,Pierce Brown,The Ramayana,Valmiki
+Morning Star,Pierce Brown,The Odyssey,Homer
+Morning Star,Pierce Brown,The Theban Plays,Sophocles
+Queen Amid Ashes,Christopher Ruocchio,Tamburlaine the Great,Christopher Marlowe
+Red Rising,Pierce Brown,Iliad,Homer
+Red Rising,Pierce Brown,Ulysses,James Joyce
+Red Rising,Pierce Brown,The Metamorphosis,Franz Kafka
+Red Rising,Pierce Brown,The Theban Plays,Sophocles
+Red Rising,Pierce Brown,The Count of Monte Cristo,Alexandre Dumas
+Red Rising,Pierce Brown,Lord of the Flies,William Golding
+Red Rising,Pierce Brown,Nineteen Eighty-Four,George Orwell
+Red Rising,Pierce Brown,The Great Gatsby,F. Scott Fitzgerald
+Songs of the Sun Eater,Christopher Ruocchio,Hamlet,William Shakespeare
+"Tales of the Sun Eater, Vol. 4",Christopher Ruocchio,Hamlet,William Shakespeare

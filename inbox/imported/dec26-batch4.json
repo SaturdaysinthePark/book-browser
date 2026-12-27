@@ -1,0 +1,1133 @@
+{
+ "books": [
+  {
+   "title": "A Shining",
+   "author": "Jon Fosse",
+   "year": 2023,
+   "synopsis": "A man drives into a forest, gets his car stuck and wanders into the snowy dark, where he meets a luminous presence.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "A Short Stay in Hell",
+   "author": "Steven L. Peck",
+   "year": 2009,
+   "synopsis": "A devout Mormon dies and finds his afterlife is a vast library modelled on Borges's, where he can leave only by finding the one book that tells his life story.",
+   "genre": "HORROR"
+  },
+  {
+   "title": "After Nature",
+   "author": "W. G. Sebald",
+   "year": 1988,
+   "synopsis": "A long prose poem in three parts linking the painter Gr\u00fcnewald, the naturalist Georg Steller and the poet's own life.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "American Hagwon",
+   "author": "Min Jin Lee",
+   "year": 2026,
+   "genre": "FICTION",
+   "synopsis": "After the 1990s Asian financial crisis upends their lives, the Koh family moves between Seoul, Sydney and Southern California, where hagwon tutoring schools shape their children's ambitions and their sense of what education is for."
+  },
+  {
+   "title": "May We Feed the King",
+   "author": "Rebecca Perry",
+   "year": 2026,
+   "synopsis": "A curator hired to stage period rooms in a former palace becomes absorbed by the archival traces of a reluctant king, whose story unfolds alongside.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Never Split the Difference",
+   "author": "Chris Voss and Tahl Raz",
+   "year": 2016,
+   "synopsis": "A former FBI hostage negotiator lays out tactics such as mirroring, labeling and calibrated questions, showing with field and business cases how to use them in everyday negotiations.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Taipei Story",
+   "author": "R. F. Kuang",
+   "year": 2026,
+   "synopsis": "Lily Chen, a Chinese American college student, spends a summer in an intensive Mandarin program in Taipei, where new friendships, a fumbled romance and her grandfather's death push her to ask about her family's past.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Calamity Club",
+   "author": "Kathryn Stockett",
+   "year": 2026,
+   "genre": "FICTION",
+   "synopsis": "In Depression-era Oxford, Mississippi, a sharp orphaned girl and a bookkeeper visiting her sister are drawn into a fight against the town's moral crusaders, as desperate women band together to earn money in a risky business."
+  },
+  {
+   "title": "The Golden Compass",
+   "author": "Philip Pullman",
+   "year": 1995,
+   "synopsis": "Lyra, armed with a truth-telling instrument, travels north to rescue kidnapped children in a world where people's souls walk beside them as animals.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Little Blue Kite",
+   "author": "Mark Z. Danielewski",
+   "year": 2019,
+   "synopsis": "An illustrated tale about Kai, who is afraid to fly a little blue kite and, on finally doing so, is carried into a larger confrontation with loss and fear.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Subtle Knife",
+   "author": "Philip Pullman",
+   "year": 1997,
+   "synopsis": "Will, a boy from our world searching for news of his father, joins Lyra and becomes bearer of a knife that cuts windows between worlds.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Tom's Crossing",
+   "author": "Mark Z. Danielewski",
+   "year": 2025,
+   "synopsis": "In Orvop, Utah, in 1982, young Kalin March keeps a promise to his dead friend Tom by taking two horses marked for slaughter up over the mountains, with Tom's little sister alongside and a vengeful family in pursuit.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Whale Harbor",
+   "author": "Mary Beth Keane",
+   "year": 2026,
+   "synopsis": "An Irish boy from a large Connemara family leaves for America, and the disappearance of his younger brother follows him across decades.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "White Nights",
+   "author": "Fyodor Dostoevsky",
+   "year": 1848,
+   "synopsis": "Over a few summer nights in Petersburg a lonely dreamer befriends a young woman waiting for the man she loves. This edition also includes the graveyard tale Bobok.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "German Academy",
+   "author": "Joachim von Sandrart",
+   "year": 1675,
+   "synopsis": "Sandrart's Teutsche Academie, a large compendium on architecture, sculpture and painting that includes artists' biographies.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Worlds",
+   "author": "Friedrich Gottlieb Klopstock",
+   "year": 1771,
+   "synopsis": "Klopstock's ode, composed in 1764, which uses the image of a ship going down in a storm to contemplate the immensity of creation.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "De Bestiis Marinis",
+   "author": "Georg Wilhelm Steller",
+   "year": 1751,
+   "synopsis": "Steller's Latin treatise on marine mammals observed on the Bering expedition, including the now extinct sea cow named for him.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Art of Dramatic Writing",
+   "author": "Lajos Egri",
+   "year": 1946,
+   "synopsis": "Egri's guide to playwriting, built on premise, character and conflict.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "On the Education of Children",
+   "author": "Michel de Montaigne",
+   "year": 1580,
+   "synopsis": "Montaigne's essay arguing that education should form judgment and character rather than fill the memory.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "A House for Mr Biswas",
+   "author": "V. S. Naipaul",
+   "year": 1961,
+   "synopsis": "An Indo-Trinidadian man struggles to escape his overbearing in-laws and own a house of his own.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "In Search of Excellence",
+   "author": "Thomas J. Peters and Robert H. Waterman Jr.",
+   "year": 1982,
+   "synopsis": "Peters and Waterman study successful American companies and distil eight attributes they share.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "The Story of Hong Gildong",
+   "author": "Heo Gyun",
+   "year": 1612,
+   "synopsis": "The illegitimate son of a nobleman becomes an outlaw leader who robs the corrupt and eventually rules his own kingdom. The traditional attribution to Heo Gyun is debated.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "The Psychology of the Child",
+   "author": "Jean Piaget and B\u00e4rbel Inhelder",
+   "year": 1966,
+   "synopsis": "Piaget and Inhelder summarise their account of children's cognitive development from infancy to adolescence.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Identity: Youth and Crisis",
+   "author": "Erik H. Erikson",
+   "year": 1968,
+   "synopsis": "Erikson's collected essays on how identity forms, particularly through the crises of adolescence.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Nancy Drew Mystery Stories",
+   "author": "Carolyn Keene",
+   "year": 1930,
+   "synopsis": "A long-running mystery series, written by ghostwriters as Carolyn Keene, about a resourceful teenage amateur detective.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Hardy Boys",
+   "author": "Franklin W. Dixon",
+   "year": 1927,
+   "synopsis": "A long-running mystery series, written by ghostwriters as Franklin W. Dixon, about two brothers who solve crimes.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Return of the King",
+   "author": "J. R. R. Tolkien",
+   "year": 1955,
+   "synopsis": "The final volume of The Lord of the Rings: the war for Gondor, the destruction of the Ring and the return home.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Two Towers",
+   "author": "J. R. R. Tolkien",
+   "year": 1954,
+   "synopsis": "The second volume of The Lord of the Rings: the broken fellowship fights in Rohan while Frodo and Sam head toward Mordor.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Secret of the Old Mill",
+   "author": "Franklin W. Dixon",
+   "year": 1927,
+   "synopsis": "The Hardy Boys investigate counterfeit money linked to a suspicious old mill.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "The Silver Chair",
+   "author": "C. S. Lewis",
+   "year": 1953,
+   "synopsis": "Eustace and Jill are sent by Aslan to find a lost Narnian prince held underground.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Blue Cliff Record",
+   "author": "Yuanwu Keqin",
+   "year": 1128,
+   "synopsis": "A classic Chan Buddhist collection of one hundred koans with verse and commentary, compiled from Yuanwu's lectures.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Sherlock Holmes",
+   "author": "Arthur Conan Doyle",
+   "year": 1887,
+   "synopsis": "Conan Doyle's stories and novels of the London consulting detective and his companion Dr Watson.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "Tom, Dick and Harry",
+   "author": "Ray Cooney and Michael Cooney",
+   "year": 1993,
+   "synopsis": "A farce by Ray and Michael Cooney in which three brothers' misdeeds snowball while a couple await an adoption agency visit.",
+   "genre": "HUMOR & COMEDY"
+  },
+  {
+   "title": "Bargaining with the Devil",
+   "author": "Robert Mnookin",
+   "year": 2010,
+   "synopsis": "Mnookin weighs when to negotiate with an enemy and when to refuse, using political, business and family case studies.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Start with No",
+   "author": "Jim Camp",
+   "year": 2002,
+   "synopsis": "Camp argues against win-win compromise and urges negotiators to invite and accept 'no' as a starting point.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "You Can Negotiate Anything",
+   "author": "Herb Cohen",
+   "year": 1980,
+   "synopsis": "Cohen's popular guide to negotiation, centred on power, time and information.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "How to Become a Rainmaker",
+   "author": "Jeffrey J. Fox",
+   "year": 2000,
+   "synopsis": "Fox offers brisk rules for winning and keeping customers and bringing revenue into a business.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "Split-Second Persuasion",
+   "author": "Kevin Dutton",
+   "year": 2010,
+   "synopsis": "Dutton examines the psychology of instant influence, from animal signals to con artists.",
+   "genre": "PSYCHOLOGY"
+  },
+  {
+   "title": "Fooled by Randomness",
+   "author": "Nassim Nicholas Taleb",
+   "year": 2001,
+   "synopsis": "Taleb argues that people, especially in finance, mistake luck for skill and underrate the role of chance.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "The Black Swan",
+   "author": "Nassim Nicholas Taleb",
+   "year": 2007,
+   "synopsis": "Taleb examines rare, high-impact, unpredictable events and our habit of explaining them after the fact.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Negotiation Genius",
+   "author": "Deepak Malhotra and Max H. Bazerman",
+   "year": 2007,
+   "synopsis": "Malhotra and Bazerman present research-based strategies for creating and claiming value in negotiations.",
+   "genre": "BUSINESS & ECONOMICS"
+  },
+  {
+   "title": "A Small Place",
+   "author": "Jamaica Kincaid",
+   "year": 1988,
+   "synopsis": "Kincaid's sharp essay on Antigua, addressing tourists and examining the legacy of colonialism and government corruption.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "A Touch of Green",
+   "author": "Bai Xianyong",
+   "year": 1966,
+   "synopsis": "Bai Xianyong's story of air force wives, following a shy girl widowed by war who is later transformed by exile in Taiwan.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Paper Marriage",
+   "author": "Chen Ruoxi",
+   "year": 1986,
+   "synopsis": "A woman from China facing deportation from the United States marries a gay American man for residency, and she later cares for him as he dies of AIDS.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Notes of a Desolate Man",
+   "author": "Chu T'ien-wen",
+   "year": 1994,
+   "synopsis": "A middle-aged gay man in Taiwan reflects on love, loss, AIDS and culture as a friend dies.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Tribe of Generals",
+   "author": "Chen Yingzhen",
+   "year": 1964,
+   "synopsis": "Chen Yingzhen's story of a mainland veteran and a young Taiwanese woman, two marginalised people drawn together in a travelling band.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Story of Your Life",
+   "author": "Ted Chiang",
+   "year": 1998,
+   "synopsis": "A linguist learning an alien written language comes to perceive time differently, including her daughter's whole life.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Story of Doctor Dolittle",
+   "author": "Hugh Lofting",
+   "year": 1920,
+   "synopsis": "A doctor who learns to talk to animals travels to Africa to cure an epidemic among monkeys.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Glorious Adventure",
+   "author": "Richard Halliburton",
+   "year": 1927,
+   "synopsis": "Halliburton retraces the wanderings of Odysseus around the Mediterranean.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "A Preface to Morals",
+   "author": "Walter Lippmann",
+   "year": 1929,
+   "synopsis": "Lippmann asks how people can ground a moral life once modernity has weakened religious authority, and proposes a humanism of disinterestedness.",
+   "genre": "PHILOSOPHY"
+  },
+  {
+   "title": "Hope is the thing with feathers",
+   "author": "Emily Dickinson",
+   "year": 1891,
+   "synopsis": "Dickinson's short poem picturing hope as a bird that sings through every storm and asks nothing in return.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The World Almanac",
+   "author": "Anonymous",
+   "year": 1868,
+   "synopsis": "An annual reference book of facts, statistics and the year's events.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Smoky the Cowhorse",
+   "author": "Will James",
+   "year": 1926,
+   "synopsis": "The life of a Western range horse, from wild colt through cow work, abuse and eventual reunion with his cowboy.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "A Horse's Tale",
+   "author": "Mark Twain",
+   "year": 1906,
+   "synopsis": "Twain's short novel about Soldier Boy, Buffalo Bill's horse, and an orphaned girl at a frontier army post. It builds into a protest against the cruelty of bullfighting.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "On Horsemanship",
+   "author": "Xenophon",
+   "year": -350,
+   "synopsis": "Xenophon's practical treatise on choosing, training, caring for and riding horses.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "The Great Brain",
+   "author": "John D. Fitzgerald",
+   "year": 1967,
+   "synopsis": "In 1890s Utah, a boy narrates the money-making schemes of his clever older brother Tom.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Anabasis of Alexander",
+   "author": "Arrian",
+   "year": 130,
+   "synopsis": "Arrian's history of Alexander the Great's campaigns, drawing on accounts by the king's companions.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Air Guitar: Essays on Art and Democracy",
+   "author": "Dave Hickey",
+   "year": 1997,
+   "synopsis": "Hickey's autobiographical essays on art, popular culture, Las Vegas and the democratic character of taste.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Forge",
+   "author": "Seamus Heaney",
+   "year": 1969,
+   "synopsis": "Heaney's sonnet about a blacksmith at work, opening with a door into the dark, as an image of craft.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Red Shoes",
+   "author": "Hans Christian Andersen",
+   "year": 1845,
+   "synopsis": "A girl's vanity over a pair of red shoes leaves her cursed to dance without stopping.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Little House in Kolomna",
+   "author": "Alexander Pushkin",
+   "year": 1833,
+   "synopsis": "Pushkin's comic poem in octaves, in which a new cook hired by a widow and her daughter turns out to be a man in disguise.",
+   "genre": "POETRY & EPICS"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "A Short Stay in Hell",
+   "sourceAuthor": "Steven L. Peck",
+   "mentioned": "The Library of Babel",
+   "author": "Jorge Luis Borges",
+   "note": "This Hell is based upon a short story by Jorge Luis Borges from your world called \u201cThe Library of Babel.\u201d Here you will find all the books that can possibly be written."
+  },
+  {
+   "source": "A Short Stay in Hell",
+   "sourceAuthor": "Steven L. Peck",
+   "mentioned": "War and Peace",
+   "author": "Leo Tolstoy",
+   "note": "Some books are longer than four hundred ten pages. Take War and Peace, for example.\u201d He looked around, nodding his head trying to find someone to acknowledge his point. \u201cNo. Don\u2019t you see?\u201d Biscuit said. \u201cWar and Peace would be in multiple volumes.\u201d"
+  },
+  {
+   "source": "A Short Stay in Hell",
+   "sourceAuthor": "Steven L. Peck",
+   "mentioned": "Inferno",
+   "author": "Dante Alighieri",
+   "note": "\u201cOf course, I was a little surprised to find myself sitting in a room with a demon and watching a scene from Dante\u2019s Inferno. I\u2019m still a little surprised to find myself here."
+  },
+  {
+   "source": "After Nature",
+   "sourceAuthor": "W. G. Sebald",
+   "mentioned": "Inferno",
+   "author": "Dante Alighieri",
+   "note": "Now go, the will within us being one: you be my guide, Lord, master from this day, I said to him; and when he, moved, led on I entered on the steep wild-wooded way. Dante, Inferno, Canto II (epigraph)"
+  },
+  {
+   "source": "After Nature",
+   "sourceAuthor": "W. G. Sebald",
+   "mentioned": "German Academy",
+   "author": "Joachim von Sandrart",
+   "note": "The first account of the painter in Joachim von Sandrart\u2019s German Academy of the year 1675 begins with the notice that the author knows not one person living who could provide a written or oral testimony of that praiseworthy hand."
+  },
+  {
+   "source": "After Nature",
+   "sourceAuthor": "W. G. Sebald",
+   "mentioned": "The Worlds",
+   "author": "Friedrich Gottlieb Klopstock",
+   "note": ". . Higher and higher, billow, you rise! Ah, you\u2019re the last, the last! the ship\u2019s going down! And muted, over the grave yet open and huge, Still the gale howls its death-chant, its dirge. Friedrich Gottlieb Klopstock, \u201cThe Worlds,\u201d Feb. 1746 (epigraph)"
+  },
+  {
+   "source": "After Nature",
+   "sourceAuthor": "W. G. Sebald",
+   "mentioned": "De Bestiis Marinis",
+   "author": "Georg Wilhelm Steller",
+   "note": "gathered into the dust of an endless inventory, his zoological masterpiece De Bestiis Marinis, travel chart for hunters, blueprint for the counting of pelts-"
+  },
+  {
+   "source": "After Nature",
+   "sourceAuthor": "W. G. Sebald",
+   "mentioned": "Eclogues",
+   "author": "Virgil",
+   "note": "and now far-off smoke pearls from homestead rooftops and from high mountains the greater shadows fall Virgil, Eclogues I (epigraph)"
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "Little Women",
+   "author": "Louisa May Alcott",
+   "note": "That sweet white dress. I hope I can have a little girl one day, or four of them like in Little Women. You can be their aunt."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Stranger",
+   "author": "Albert Camus",
+   "note": "A young woman with short permanent-waved hair resembled Isul, his friend studying for the civil service exam at the gosiwon. She was reading The Stranger in French. Bo hadn\u2019t had time to read a novel since summers in high school, when he used to read classic European and American novels in English."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Art of Dramatic Writing",
+   "author": "Lajos Egri",
+   "note": "In her bedroom, she had not yet unpacked the small stack of plays and writing books that she\u2019d allowed herself to bring to California. In a battered footlocker, she\u2019d stored away her secondhand copy of Lajos Egri\u2019s The Art of Dramatic Writing, which she\u2019d read cover to cover three times, and treasured books from childhood that Bo, DH, and she had read together. Until now, she had forgotten about the trunk."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "On the Education of Children",
+   "author": "Michel de Montaigne",
+   "note": "\u201cThe gain from our study is to have become better and wiser by it,\u201d Lion quoted Montaigne. His essay \u201cOn the Education of Children\u201d was required reading for all employees."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "A House for Mr Biswas",
+   "author": "V. S. Naipaul",
+   "note": "When the kids were on the bus, Peter sat in the back and listened to music on his headphones, while Mido sat in the front reading A House for Mr. Biswas."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "In Search of Excellence",
+   "author": "Thomas J. Peters and Robert H. Waterman Jr.",
+   "note": "It was Saturday night, and after fooling around on his guitar for an hour, Lion took his usual seat in the living room on the beige tweed sectional. He picked up his copy of In Search of Excellence from the coffee table and removed the pen from where he\u2019d been reading."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Story of Hong Gildong",
+   "author": "Heo Gyun",
+   "note": "Even if that were true\u2014and I do not think it is\u2014\u201d Lion sighed and started again, realizing that he was angry. \u201cEven if it were true that children of Asian descent have to do better than non-Asian children, the story of Hong Gildong that our generation and previous generations have swallowed will only reinforce the notion that they have no choice but to perform like a superhero because that is what this culture demands. However, as we know, Hong Gildong is not a real person."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Psychology of the Child",
+   "author": "Jean Piaget and B\u00e4rbel Inhelder",
+   "note": "Mido read out the titles: \u201cThe Psychology of the Child by Jean Piaget and B\u00e4rbel Inhelder and Erik Erikson\u2019s Identity: Youth and Crisis.\u201d"
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "Identity: Youth and Crisis",
+   "author": "Erik H. Erikson",
+   "note": "Mido read out the titles: \u201cThe Psychology of the Child by Jean Piaget and B\u00e4rbel Inhelder and Erik Erikson\u2019s Identity: Youth and Crisis.\u201d"
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "Nancy Drew Mystery Stories",
+   "author": "Carolyn Keene",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Hardy Boys",
+   "author": "Franklin W. Dixon",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing. A big stack of Shakespeare plays was tied together with plastic twine."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Chronicles of Narnia",
+   "author": "C. S. Lewis",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Hobbit",
+   "author": "J. R. R. Tolkien",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Fellowship of the Ring",
+   "author": "J. R. R. Tolkien",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Return of the King",
+   "author": "J. R. R. Tolkien",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Two Towers",
+   "author": "J. R. R. Tolkien",
+   "note": "The locker contained the Hardy Boys and the Nancy Drew Mystery Stories, and the smaller one had all seven volumes of the Chronicles of Narnia as well as The Hobbit, The Fellowship of the Ring, and The Return of the King. The Two Towers was missing. A big stack of Shakespeare plays was tied together with plastic twine."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Secret of the Old Mill",
+   "author": "Franklin W. Dixon",
+   "note": "Anna sat cross-legged and opened The Secret of the Old Mill."
+  },
+  {
+   "source": "American Hagwon",
+   "sourceAuthor": "Min Jin Lee",
+   "mentioned": "The Silver Chair",
+   "author": "C. S. Lewis",
+   "note": "Seated in the carpeted waiting area, Anna was reading The Silver Chair, one of the old books she\u2019d found in Mido\u2019s room. The third grader was no trouble at all."
+  },
+  {
+   "source": "Coraline",
+   "sourceAuthor": "Neil Gaiman",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "\u201cMadame Arcati,\u201d replied Miss Forcible. \u201cThe nurse in Romeo. Lady Bracknell. Character parts. They can\u2019t retire you from the stage.\u201d"
+  },
+  {
+   "source": "Dune",
+   "sourceAuthor": "Frank Herbert",
+   "mentioned": "The Blue Cliff Record",
+   "author": "Yuanwu Keqin",
+   "note": "4. The so-called Ancient Teachings\u2014including those preserved by the Zensunni Wanderers from the first, second, and third Islamic movements; the Navachristianity of Chusuk, the Buddislamic Variants of the types dominant at Lankiveil and Sikun, the Blend Books of the Mahayana Lankavatara, the Zen Hekiganshu of III Delta Pavonis, the Tawrah and Talmudic Zabur surviving on Salusa Secundus, the pervasive Obeah Ritual, the Muadh Quran with its pure Ilm and Fiqh preserved among the pundi rice farmers of Caladan, the Hindu outcroppings found all through the universe in little pockets of insulated pyons, and finally, the Butlerian Jihad."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Sherlock Holmes",
+   "author": "Arthur Conan Doyle",
+   "note": "In high school I read some Sherlock Holmes and laughed to see that this was the same battle where Dr Watson was wounded before becoming partner to the great detective."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "The Satanic Verses",
+   "author": "Salman Rushdie",
+   "note": "One of their most heated debates in that first year was over a novel. The book was called The Satanic Verses by Salman Rushdie, and it was a parody of the Prophet\u2019s life set in Bombay."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "note": "I shivered when he told me such things. I read my books like Anna Karenina and the novels of Jane Austen and trusted in my father\u2019s words: \u2018Malala is free as a bird.\u2019"
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Twilight",
+   "author": "Stephenie Meyer",
+   "note": "I WAS TEN when the Taliban came to our valley. Moniba and I had been reading the Twilight books and longed to be vampires. It seemed to us that the Taliban arrived in the night just like vampires."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "We liked performing plays. I wrote a sketch based on Romeo and Juliet about corruption. I played Romeo as a civil servant interviewing people for a job."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "A Brief History of Time",
+   "author": "Stephen Hawking",
+   "note": "I tried to distract myself by reading Stephen Hawking\u2019s A Brief History of Time, which answered big questions such as how the universe began and whether time could run backwards. I was only eleven years old and already I wished it could."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "The Alchemist",
+   "author": "Paulo Coelho",
+   "note": "Someone gave me a copy of The Alchemist by Paulo Coelho, a fable about a shepherd boy who travels to the Pyramids in search of treasure when all the time it\u2019s at home. I loved that book and read it over and over again."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Oliver Twist",
+   "author": "Charles Dickens",
+   "note": "It was nice being with my cousins but I missed my books. I kept thinking of my school bag at home with copies of Oliver Twist and Romeo and Juliet waiting to be read and the Ugly Betty DVDs on the shelf."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "Tom, Dick and Harry",
+   "author": "Ray Cooney and Michael Cooney",
+   "note": "We went on our first ever visit to the theatre to see an English play called Tom, Dick and Harry and had art classes."
+  },
+  {
+   "source": "I Am Malala",
+   "sourceAuthor": "Malala Yousafzai",
+   "mentioned": "The Wizard of Oz",
+   "author": "L. Frank Baum",
+   "note": "The other good result was that finally my headaches lifted and I started reading again. I began with The Wonderful Wizard of Oz, one of a pile of books sent to me by Gordon Brown. I loved reading about Dorothy and how even though she was trying to get back home she stopped and helped those in need like the cowardly lion and the rusty tin man."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Bargaining with the Devil",
+   "author": "Robert Mnookin",
+   "note": "Mnookin is an impressive guy whom I\u2019d followed for years: not only is he a Harvard law professor, he\u2019s also one of the big shots of the conflict resolution field and the author of Bargaining with the Devil: When to Negotiate, When to Fight.1"
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Getting to Yes",
+   "author": "Roger Fisher and William Ury",
+   "note": "Two years later, Roger Fisher and William Ury\u2014cofounders of the project\u2014came out with Getting to Yes,2 a groundbreaking treatise on negotiation that totally changed the way practitioners thought about the field."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "note": "Kahneman later codified his research in the 2011 bestseller Thinking, Fast and Slow.3 Man, he wrote, has two systems of thought:"
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Start with No",
+   "author": "Jim Camp",
+   "note": "Jim Camp, in his excellent book, Start with NO,1 counsels the reader to give their adversary (his word for counterpart) permission to say \u201cNo\u201d from the outset of a negotiation."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "You Can Negotiate Anything",
+   "author": "Herb Cohen",
+   "note": "In his bestselling 1980 book, You Can Negotiate Anything,1 negotiation expert Herb Cohen tells the story of his first big business deal, when his company sent him to Japan to negotiate with a supplier."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Descartes' Error",
+   "author": "Antonio Damasio",
+   "note": "Emotion is a necessary element to decision making that we ignore at our own peril. Realizing that hits people hard between the eyes. In Descartes\u2019 Error: Emotion, Reason, and the Human Brain,2 neuroscientist Antonio Damasio explained a groundbreaking discovery he made."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "How to Become a Rainmaker",
+   "author": "Jeffrey J. Fox",
+   "note": "A few years ago, I stumbled upon the book How to Become a Rainmaker,3 and I like to review it occasionally to refresh my sense of the emotional drivers that fuel decisions."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Split-Second Persuasion",
+   "author": "Kevin Dutton",
+   "note": "The genius of this technique is really well explained by something that the psychologist Kevin Dutton says in his book Split-Second Persuasion.1 He talks about what he calls \u201cunbelief,\u201d which is active resistance to what the other side is saying, complete rejection."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Fooled by Randomness",
+   "author": "Nassim Nicholas Taleb",
+   "note": "The idea of the Black Swan was popularized by risk analyst Nassim Nicholas Taleb in his bestselling books Fooled by Randomness (2001)1 and The Black Swan (2007),2 but the term goes back much further."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "The Black Swan",
+   "author": "Nassim Nicholas Taleb",
+   "note": "The idea of the Black Swan was popularized by risk analyst Nassim Nicholas Taleb in his bestselling books Fooled by Randomness (2001)1 and The Black Swan (2007),2 but the term goes back much further."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Negotiation Genius",
+   "author": "Deepak Malhotra and Max H. Bazerman",
+   "note": "In their great book Negotiation Genius,4 Harvard Business School professors Deepak Malhotra and Max H. Bazerman provide a look at the common reasons negotiators mistakenly call their counterparts crazy."
+  },
+  {
+   "source": "Never Split the Difference",
+   "sourceAuthor": "Chris Voss and Tahl Raz",
+   "mentioned": "Harry Potter",
+   "author": "J. K. Rowling",
+   "note": "Great negotiators get past these blinders by being relentlessly curious about what is really motivating the other side. Harry Potter author J. K. Rowling has a great quote that sums up this concept:"
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "A Small Place",
+   "author": "Jamaica Kincaid",
+   "note": "Was I an ugly human being? I had just read Jamaica Kincaid\u2019s A Small Place in a writing seminar that spring. It had made a great impression on me then, and I couldn\u2019t stop thinking about it now. A tourist is an ugly human being, wrote Kincaid. An ugly thing, that is what you are when you become a tourist, an ugly, empty thing, a stupid thing, a piece of rubbish pausing here and there"
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Brothers Karamazov",
+   "author": "Fyodor Dostoevsky",
+   "note": "I had read The Brothers Karamazov on my flight to Taipei, so in my head all these associations were natural ones to make."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "A Touch of Green",
+   "author": "Bai Xianyong",
+   "note": "The whole class was structured around discussing episodes from a period drama called A Touch of Green, which was based on a novella by the Taiwanese writer Bai Xianyong. It was about the wives of Chinese air force fighter pilots during World War II. \u201cIt\u2019s really sad,\u201d he said. \u201cWe\u2019re only in the first episode, so we\u2019re just meeting the main characters. It\u2019s really cute. There\u2019s this one hotshot pilot, and he\u2019s fallen in love with this shy wallflower girl. But you know it\u2019s going to be tragic\u2014I mean, the music is just giving a tragic vibe.\u201d I asked if he had read the novella, and he said he was trying to avoid spoilers."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The White Album",
+   "author": "Joan Didion",
+   "note": "She was flipping through a translated edition of Joan Didion\u2019s The White Album. I had read only a little of The White Album for a seminar on the modern essay, from which I learned that Didion had a lot of judgments about California, that her husband had died of a heart attack, and that she was not a feminist."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Paper Marriage",
+   "author": "Chen Ruoxi",
+   "note": "She began with Chen Ruoxi\u2019s novel Paper Marriage. I knew about this novel! It had inspired Ang Lee\u2019s film The Wedding Banquet, which is about a gay Taiwanese American man who fake-marries his Chinese tenant so she can get a green card,"
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Notes of a Desolate Man",
+   "author": "Chu T'ien-wen",
+   "note": "Next, Rayer told us about Zhu Tianwen\u2019s novel Notes of a Desolate Man. Another title I had heard of! This one I had read in translation for a Contemporary Chinese Fiction class. I didn\u2019t like it very much, because it struck me as a mawkish, stereotypical account of a homosexual man with a sex addiction whose friends were dying of AIDS."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Zhuangzi",
+   "author": "Zhuang Zhou",
+   "note": "There were recitations\u2014so many recitations. Every few weeks we were handed a snippet of classical Chinese literature\u2014a passage from the Analects, a line from the Zhuangzi, a piece of Tang poetry\u2014and made to memorize it for a ceremonial recitation before an audience of all our classmates and their parents."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Analects",
+   "author": "Confucius",
+   "note": "There were recitations\u2014so many recitations. Every few weeks we were handed a snippet of classical Chinese literature\u2014a passage from the Analects, a line from the Zhuangzi, a piece of Tang poetry\u2014and made to memorize it for a ceremonial recitation before an audience of all our classmates and their parents."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "The Tribe of Generals",
+   "author": "Chen Yingzhen",
+   "note": "In Modern Chinese Literature, we were reading a story called \u201cThe Tribe of Generals\u201d by Chen Yingzhen. The story was about an old man and a young girl who both belong to a roving music band."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Meditations",
+   "author": "Marcus Aurelius",
+   "note": "In college I was assigned to read passages from Meditations by Marcus Aurelius, and I learned that this mindset was called Stoicism. You couldn\u2019t control external events, but you could control your reactions to them."
+  },
+  {
+   "source": "Taipei Story",
+   "sourceAuthor": "R. F. Kuang",
+   "mentioned": "Story of Your Life",
+   "author": "Ted Chiang",
+   "note": "I had recently read a novella called \u201cStory of Your Life\u201d by Ted Chiang, in which the protagonist learns an alien language and thereby learns to see the future."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Age of Innocence",
+   "author": "Edith Wharton",
+   "note": "To pass the hours I looked through the books Mama had borrowed from the librarian, Mrs. Block. The Age of Innocence. The Sun Also Rises."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Sun Also Rises",
+   "author": "Ernest Hemingway",
+   "note": "The Age of Innocence. The Sun Also Rises. She was bound to be fuming that Mama was late on her return."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "As I Lay Dying",
+   "author": "William Faulkner",
+   "note": "The book I\u2019d taken from the Tartts\u2019 library was As I Lay Dying, a perfect title on a day like this. It was written by a man who lived right here in Oxford."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "Anne of Green Gables",
+   "author": "L. M. Montgomery",
+   "note": "I treat my selection serious since I\u2019m not sure how many you are allowed to take out here. They got a Anne of Green Gables and a Story of Doctor Dolittle that tempt me, but I settle on Adventures of Huckleberry Finn. The other mama used to read me one of his."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Story of Doctor Dolittle",
+   "author": "Hugh Lofting",
+   "note": "I treat my selection serious since I\u2019m not sure how many you are allowed to take out here. They got a Anne of Green Gables and a Story of Doctor Dolittle that tempt me, but I settle on Adventures of Huckleberry Finn. The other mama used to read me one of his."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "note": "I treat my selection serious since I\u2019m not sure how many you are allowed to take out here. They got a Anne of Green Gables and a Story of Doctor Dolittle that tempt me, but I settle on Adventures of Huckleberry Finn. The other mama used to read me one of his."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "note": "When Tom sees what I have chose, he nods and says, I prefer that one over Tom Sawyer, myself."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "Ulysses",
+   "author": "James Joyce",
+   "note": "And of all the books, what else do I see on their shelf? The last book I burned at the cotton-field house, that Ulysses. I say, Well I don\u2019t prefer that one."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "This Side of Paradise",
+   "author": "F. Scott Fitzgerald",
+   "note": "This Side of Paradise, I read aloud. Fitzgerald."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "McGuffey's Eclectic Readers",
+   "author": "William Holmes McGuffey",
+   "note": "After three days in a row of swimming, I am laying on the living room floor after supper, reading my McGuffey Reader. Some of it is too young for my reading level, but that is just the price you pay when you\u2019re in the Exceptional Learner Group."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Glorious Adventure",
+   "author": "Richard Halliburton",
+   "note": "Charlie tucked each girl\u2019s share of money into one of the envelopes pasted in the back of the Tartts\u2019 books. Dixie and Trixie\u2019s book was called The Glorious Adventure, which I\u2019d enjoyed reading and would never quite think of the same, and Ruby\u2019s was titled, of all things, A Preface to Morals."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "A Preface to Morals",
+   "author": "Walter Lippmann",
+   "note": "Charlie tucked each girl\u2019s share of money into one of the envelopes pasted in the back of the Tartts\u2019 books. Dixie and Trixie\u2019s book was called The Glorious Adventure, which I\u2019d enjoyed reading and would never quite think of the same, and Ruby\u2019s was titled, of all things, A Preface to Morals."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Secret Garden",
+   "author": "Frances Hodgson Burnett",
+   "note": "I spend the rest of my morning with my nose in a book. After I finished Huck Finn, I tried one called The Secret Garden, but after a few pages I took it right straight back to the library and told Mrs. Block, who I pretend works there, that I had had enough of orphans for a lifetime and I needed to exchange it for something more cheerful. I was firm so she didn\u2019t argue."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The Call of the Wild",
+   "author": "Jack London",
+   "note": "I was firm so she didn\u2019t argue. Now I am reading a book called The Call of the Wild. The dog in it is nothing like those dogs snarling out my window."
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "Hope is the thing with feathers",
+   "author": "Emily Dickinson",
+   "note": "I whisper that old poem, it feels good and right to say it again\u2014 Hope is the thing with feathers that perches in the soul and sings the tune without the words and never stops at all!"
+  },
+  {
+   "source": "The Calamity Club",
+   "sourceAuthor": "Kathryn Stockett",
+   "mentioned": "The World Almanac",
+   "author": "Anonymous",
+   "note": "As Frances gave me the rest of the tour, which she now pronounced tu-uh, she recited her tellings like she was reading something out of The World Almanac: \u201cIdlewilde was built in 1847."
+  },
+  {
+   "source": "The Golden Compass",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "Paradise Lost",
+   "author": "John Milton",
+   "note": "Into this wild abyss, The womb of nature and perhaps her grave, Of neither sea, nor shore, nor air, nor fire, But all these in their pregnant causes mixed Confusedly, and which thus must ever fight, Unless the almighty maker them ordain His dark materials to create more worlds, Into this wild abyss the wary fiend Stood on the brink of hell and looked a while, Pondering his voyage... \u2014John Milton Paradise Lost Book II (epigraph)"
+  },
+  {
+   "source": "The Subtle Knife",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "I Ching",
+   "author": "Anonymous",
+   "note": "\u201cIt\u2019s Chinese. The symbols of the I Ching. D\u2019you know what that is? Do they have that in your world?\u201d"
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Much Ado about Nothing",
+   "author": "William Shakespeare",
+   "note": "Curiously that very spring Lindsey appeared in the school\u2019s stagin of Much Ado About Nothin."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Iliad",
+   "author": "Homer",
+   "note": "In The Iliad, she would tell her sister one bright mornin as they strolled beside Atlantic waters, the dead Patroclus begged his hero-beau, Achilles, to bury him so his insubstantial self might pass through the gloomy gates and reside in Hades."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "In Hamlet, though, Hamlet\u2019s father\u2019s ghost wants more: He commands his son to vengeance."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Odyssey",
+   "author": "Homer",
+   "note": "He knew back and forth both The Odyssey, about a warrior\u2019s return home, and The Iliad, about a warrior who doesn\u2019t return home."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Black Beauty",
+   "author": "Anna Sewell",
+   "note": "Allison nodded, scannin the shelves surfeit with books on the settlin of the West, ancient battles, World Wars, religion, economics, with the largest share devoted to horses. There were titles like Black Beauty, Smoky the Cowhorse, The Red Pony, A Horse\u2019s Tale, and On Horsemanship. And those were just the start."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Smoky the Cowhorse",
+   "author": "Will James",
+   "note": "Allison nodded, scannin the shelves surfeit with books on the settlin of the West, ancient battles, World Wars, religion, economics, with the largest share devoted to horses. There were titles like Black Beauty, Smoky the Cowhorse, The Red Pony, A Horse\u2019s Tale, and On Horsemanship. And those were just the start."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Red Pony",
+   "author": "John Steinbeck",
+   "note": "Allison nodded, scannin the shelves surfeit with books on the settlin of the West, ancient battles, World Wars, religion, economics, with the largest share devoted to horses. There were titles like Black Beauty, Smoky the Cowhorse, The Red Pony, A Horse\u2019s Tale, and On Horsemanship. And those were just the start."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "A Horse's Tale",
+   "author": "Mark Twain",
+   "note": "Allison nodded, scannin the shelves surfeit with books on the settlin of the West, ancient battles, World Wars, religion, economics, with the largest share devoted to horses. There were titles like Black Beauty, Smoky the Cowhorse, The Red Pony, A Horse\u2019s Tale, and On Horsemanship. And those were just the start."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "On Horsemanship",
+   "author": "Xenophon",
+   "note": "Allison nodded, scannin the shelves surfeit with books on the settlin of the West, ancient battles, World Wars, religion, economics, with the largest share devoted to horses. There were titles like Black Beauty, Smoky the Cowhorse, The Red Pony, A Horse\u2019s Tale, and On Horsemanship. And those were just the start."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Paradiso",
+   "author": "Dante Alighieri",
+   "note": "As many would note over the years, Dallin\u2019s manuscript bears witness to his troubled tourism of places like Hades or Dante\u2019s Paradiso or even the Church\u2019s own notion of Heaven where no horse, whether talkin or mute, exists."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Great Brain",
+   "author": "John D. Fitzgerald",
+   "note": "Pictures of horses, a horse calendar, books on horses, a couple of The Great Brain books too, plus a pink-framed photograph of a horse on a small desk."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Anabasis",
+   "author": "Xenophon",
+   "note": "Benton Bland loved to bring up Xenophon\u2019s Anabasis as well as The Anabasis of Alexander."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Anabasis of Alexander",
+   "author": "Arrian",
+   "note": "Benton Bland loved to bring up Xenophon\u2019s Anabasis as well as The Anabasis of Alexander."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "note": "The eldest Gatestone, Evan, had loved readin The Lord of the Rings. He\u2019d read those books three times and knew all the names."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Air Guitar: Essays on Art and Democracy",
+   "author": "Dave Hickey",
+   "note": "He had no delusions that he was as smart as, say, the art critic Dave Hickey, whom he admired deeply and met twice, even if Hickey\u2019s Air Guitar: Essays on Art and Democracy taught him that he would never be that smart nor anywhere near that cool."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Forge",
+   "author": "Seamus Heaney",
+   "note": "It was in that hallways, on one of the walls, that Shasta had expertly stenciled All I know is a door into the dark from a poem entitled The Forge."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "note": "Like the illustrations from his weathered copy of Treasure Island by Robert Louis Stevenson, this edition published back in 1911, which Cal still had somewhere, though instead of sea adventures, there were mountains, and instead of minted coins in bread bags, there was fire."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "Cinderella",
+   "author": "Anonymous",
+   "note": "Gilbert Gatenby, dead from heat stroke, and just from joggin too, around Capitol Hill, well, he would always warn his students that whether you was talkin about Cinderella or The Red Shoes, or any number of other examples, fairy tales was hard on feet."
+  },
+  {
+   "source": "Tom's Crossing",
+   "sourceAuthor": "Mark Z. Danielewski",
+   "mentioned": "The Red Shoes",
+   "author": "Hans Christian Andersen",
+   "note": "Gilbert Gatenby, dead from heat stroke, and just from joggin too, around Capitol Hill, well, he would always warn his students that whether you was talkin about Cinderella or The Red Shoes, or any number of other examples, fairy tales was hard on feet."
+  },
+  {
+   "source": "White Nights",
+   "sourceAuthor": "Fyodor Dostoevsky",
+   "mentioned": "Ivanhoe",
+   "author": "Walter Scott",
+   "note": "He stopped, I blushed and he blushed; he laughed though, said hello, asked after Grandmother\u2019s health and says: \u201cSo have you read the books?\u201d I answered: \u201cYes.\u201d \u201cWhich one,\u201d he asks, \u201cdid you like the most?\u201d And I say: \u201cI liked Ivanhoe and Pushkin best of all.\u201d And that was the end of it that time."
+  },
+  {
+   "source": "White Nights",
+   "sourceAuthor": "Fyodor Dostoevsky",
+   "mentioned": "The Little House in Kolomna",
+   "author": "Alexander Pushkin",
+   "note": "Danton, Cleopatra ei suoi amanti, the little house in Kolomna; his own little corner, with a dear creature at his side who listens on a winter\u2019s evening, with her little mouth and eyes open, just as you\u2019re listening to me now, my little angel \u2026"
+  }
+ ]
+}

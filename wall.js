@@ -46,7 +46,6 @@
     ['carlos-ruiz-zafon/the-shadow-of-the-wind', 'fyodor-dostoevsky/the-brothers-karamazov', 'The day was turning out to be longer than The Brothers Karamazov.', 'The Brothers Karamazov'],
     ['toni-morrison/god-help-the-child', 'homer/the-odyssey', 'Until I was in prison I’d never read The Odyssey or Jane Austen.', 'The Odyssey'],
     ['d-h-lawrence/the-rainbow', 'emily-bronte/wuthering-heights', 'He bought her a copy of Wuthering Heights from a bookstall.', 'Wuthering Heights'],
-    ['willa-cather/one-of-ours', 'miguel-de-cervantes/don-quixote', 'I’m no sissy, but that fellow’s a regular Don Quixote.', 'Don Quixote'],
     ['min-jin-lee/pachinko', 'charles-dickens/david-copperfield', 'My favorite is the first one he gave me, David Copperfield. I admire David.', 'David Copperfield']
   ];
   // What the empty search box suggests; pressing Enter on it opens the book.

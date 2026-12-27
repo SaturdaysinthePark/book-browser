@@ -1,0 +1,902 @@
+{
+ "books": [
+  {
+   "title": "A Clockwork Orange",
+   "author": "Anthony Burgess",
+   "year": 1962,
+   "synopsis": "Alex, a teenage gang leader with a love of Beethoven, narrates his spree of violence, his imprisonment and a state conditioning programme that strips him of the ability to choose.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "American Desert",
+   "author": "Percival Everett",
+   "year": 2004,
+   "synopsis": "Theodore Street, a professor about to be denied tenure, is beheaded in a car crash on his way to drown himself, then sits up at his own funeral with his head stitched back on. His return sets off a media frenzy and draws religious cultists and government scientists after him.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Assumption",
+   "author": "Percival Everett",
+   "year": 2011,
+   "synopsis": "Ogden Walker, a deputy sheriff in a small New Mexico county, investigates a string of killings and disappearances across three linked cases. The search draws him into hate groups and drug crime, and toward a conclusion that overturns what the reader assumed about him.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "Cutting Lisa",
+   "author": "Percival Everett",
+   "year": 1986,
+   "synopsis": "John Livesey, a widowed and retired doctor, spends the summer with his son's family on the Oregon coast. Haunted by a former patient's act of amateur surgery, he grows convinced his daughter-in-law is carrying another man's child and decides to intervene.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Dr. No",
+   "author": "Percival Everett",
+   "year": 2022,
+   "synopsis": "Wala Kitu, a mathematician whose specialty is nothing, is hired by John Sill, a billionaire who aspires to be a Bond villain. Sill wants his help breaking into Fort Knox to steal the nothing he believes is stored there.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "For Her Dark Skin",
+   "author": "Percival Everett",
+   "year": 1990,
+   "synopsis": "A retelling of the Medea story, narrated in turn by Medea, Jason, Polydeuces, the nurse and others. It casts Medea as a Black woman among pale Greeks and follows her from Colchis to her revenge in Corinth.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "God's Country",
+   "author": "Percival Everett",
+   "year": 1994,
+   "synopsis": "In the American West of 1871, Curt Marder, a cowardly and bigoted gambler, loses his home and wife to raiders and hires Bubba, a Black tracker, to find them. The mock western follows their ride through settlers, outlaws, soldiers and General Custer.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Good Omens",
+   "author": "Terry Pratchett and Neil Gaiman",
+   "year": 1990,
+   "synopsis": "An angel and a demon who have grown fond of life on Earth try to head off Armageddon, guided by a seventeenth-century witch's unerringly accurate prophecies, while the misplaced Antichrist grows up as an ordinary English boy.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Half an Inch of Water",
+   "author": "Percival Everett",
+   "year": 2015,
+   "synopsis": "Nine stories set largely in the contemporary American West, where ranchers, veterinarians and others meet quietly strange turns in ordinary lives.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Shadow Ticket",
+   "author": "Thomas Pynchon",
+   "year": 2025,
+   "synopsis": "In Depression-era Milwaukee, private eye Hicks McTaggart takes a job tracking down a runaway cheese heiress and finds himself shipped off to Europe, caught among spies, smugglers and rising fascism in and around Hungary.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "So Much Blue",
+   "author": "Percival Everett",
+   "year": 2017,
+   "synopsis": "A middle-aged painter guards a secret canvas while his story moves between a mission to find a friend's missing brother in 1979 El Salvador, an affair in Paris and a family crisis at home.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Telephone",
+   "author": "Percival Everett",
+   "year": 2020,
+   "synopsis": "A geologist-paleobiologist facing his young daughter's fatal illness becomes drawn to pleas for help hidden in clothing he orders, which lead him to captive women in New Mexico.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Amber Spyglass",
+   "author": "Philip Pullman",
+   "year": 2000,
+   "synopsis": "As war against the Authority approaches, Lyra and Will journey into the land of the dead to free the ghosts held there, while the scientist Mary Malone studies Dust among a strange people in another world.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "The Angel's Game",
+   "author": "Carlos Ruiz Zaf\u00f3n",
+   "year": 2008,
+   "synopsis": "In 1920s Barcelona, David Mart\u00edn, a struggling writer of pulp serials, accepts a lavish commission from a mysterious Parisian publisher to write the founding book of a new religion, and is drawn into a chain of deaths.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The City of Mist",
+   "author": "Carlos Ruiz Zaf\u00f3n",
+   "year": 2020,
+   "synopsis": "A posthumous collection of short stories, several of them tied to the Cemetery of Forgotten Books, ranging from Cervantes's youth to Gaud\u00ed and wartime Barcelona.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Labyrinth of the Spirits",
+   "author": "Carlos Ruiz Zaf\u00f3n",
+   "year": 2016,
+   "synopsis": "In late-1950s Spain, investigator Alicia Gris searches for a vanished culture minister, following a trail that leads to a forgotten children's book series and into the history of the Sempere family.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Prisoner of Heaven",
+   "author": "Carlos Ruiz Zaf\u00f3n",
+   "year": 2011,
+   "synopsis": "A stranger's visit to the Sempere bookshop in 1957 forces Ferm\u00edn to tell Daniel about his imprisonment in Montju\u00efc castle and his bond with the writer David Mart\u00edn.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Rose of Fire",
+   "author": "Carlos Ruiz Zaf\u00f3n",
+   "year": 2012,
+   "synopsis": "A short story set in fifteenth-century Barcelona, telling how a plague-stricken city, a dragon's curse and a maker of labyrinths gave rise to the Cemetery of Forgotten Books.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Trees",
+   "author": "Percival Everett",
+   "year": 2021,
+   "synopsis": "Detectives investigate a string of gruesome killings in Money, Mississippi, where a body resembling Emmett Till keeps turning up, as a reckoning for lynching spreads across the country.",
+   "genre": "CRIME & MYSTERY"
+  },
+  {
+   "title": "Walk Me to the Distance",
+   "author": "Percival Everett",
+   "year": 1985,
+   "synopsis": "A Vietnam veteran drifts into a small Wyoming town, boards with a one-legged sheep rancher and is drawn into its makeshift family and its violence.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Wounded",
+   "author": "Percival Everett",
+   "year": 2005,
+   "synopsis": "A Black horse trainer in Wyoming who keeps to himself is pulled into events after a gay man's murder and a wave of hate crimes near his ranch.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Phantom Tollbooth",
+   "author": "Norton Juster",
+   "year": 1961,
+   "synopsis": "A bored boy named Milo drives through a mysterious tollbooth into the Lands Beyond, where wordplay and numbers come alive.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Food in History",
+   "author": "Reay Tannahill",
+   "year": 1973,
+   "synopsis": "Tannahill's survey of how the search for food and changing diets have shaped human societies from prehistory to the modern age.",
+   "genre": "FOOD & COOKING"
+  },
+  {
+   "title": "An Occurrence at Owl Creek Bridge",
+   "author": "Ambrose Bierce",
+   "year": 1890,
+   "synopsis": "A Confederate sympathizer about to be hanged from a railway bridge seems to escape and struggle home, until the story reveals what really happened.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Balzac",
+   "author": "Stefan Zweig",
+   "year": 1946,
+   "synopsis": "Zweig's biography of Honor\u00e9 de Balzac, portraying the novelist's enormous ambition, chaotic finances and prodigious work; published after Zweig's death.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Codex Leicester",
+   "author": "Leonardo da Vinci",
+   "year": 1510,
+   "synopsis": "Leonardo's notebook of scientific observations and sketches, chiefly on the movement of water, along with astronomy, fossils and the light of the Moon.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Disquisitiones Generales circa Superficies Curvas",
+   "author": "Carl Friedrich Gauss",
+   "year": 1828,
+   "synopsis": "Gauss's treatise founding the intrinsic differential geometry of curved surfaces, including the Theorema Egregium on curvature.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Aethiopica",
+   "author": "Heliodorus",
+   "year": 350,
+   "synopsis": "An ancient Greek romance following Chariclea, an Ethiopian princess raised abroad, and her lover Theagenes through pirates, captivity and trials until she reclaims her birthright.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "Ars Minor",
+   "author": "Aelius Donatus",
+   "year": 350,
+   "synopsis": "Donatus's short question-and-answer primer on the eight parts of speech, the standard introduction to Latin grammar throughout the Middle Ages.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Annales Veteris Testamenti",
+   "author": "James Ussher",
+   "year": 1650,
+   "synopsis": "Archbishop Ussher's chronology of world history from the Creation, famous for dating that event to 4004 BC.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Prophecies",
+   "author": "Nostradamus",
+   "year": 1555,
+   "synopsis": "Nostradamus's collection of cryptic quatrains, long read as predictions of future events.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Prophecies of Mother Shipton",
+   "author": "Mother Shipton",
+   "year": 1641,
+   "synopsis": "A pamphlet of predictions attributed to a legendary Yorkshire prophetess, later enlarged with invented verses.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Malleus Maleficarum",
+   "author": "Heinrich Kramer",
+   "year": 1486,
+   "synopsis": "A notorious Latin treatise arguing that witchcraft is real and setting out how witches should be identified, prosecuted and punished.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "History of My Life",
+   "author": "Giacomo Casanova",
+   "year": 1822,
+   "synopsis": "Casanova's vast memoir of his love affairs, travels, gambling, escapes and encounters across eighteenth-century Europe.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Discoverie of Witchcraft",
+   "author": "Reginald Scot",
+   "year": 1584,
+   "synopsis": "Reginald Scot's skeptical attack on witch persecution, which also exposes how conjuring tricks are done.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Right You Are (If You Think So)",
+   "author": "Luigi Pirandello",
+   "year": 1917,
+   "synopsis": "Pirandello's play in which townspeople pry into a family's conflicting stories and find that the truth cannot be settled.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Die Mitternachtsmaus",
+   "author": "Christian Morgenstern",
+   "year": 1905,
+   "synopsis": "A short comic-grotesque poem by Morgenstern about a midnight mouse, included in his Galgenlieder (Gallows Songs).",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "B\u00e9r\u00e9nice",
+   "author": "Jean Racine",
+   "year": 1670,
+   "synopsis": "Racine's tragedy in which the newly crowned emperor Titus, bowing to Roman opposition, must send away Queen Berenice, whom he loves.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "America: A Prophecy",
+   "author": "William Blake",
+   "year": 1793,
+   "synopsis": "Blake's illuminated poem casts the American Revolution as a mythic revolt, with the fiery spirit Orc rising against the tyranny of Albion's Angel.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Ecclesiast",
+   "author": "John Ashbery",
+   "year": 1966,
+   "synopsis": "A poem by John Ashbery from his collection Rivers and Mountains, a meditative piece that plays off the voice of the biblical preacher.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Fortunata and Jacinta",
+   "author": "Benito P\u00e9rez Gald\u00f3s",
+   "year": 1887,
+   "synopsis": "Gald\u00f3s's great Madrid novel of two women, one a wealthy wife and one a working-class lover, bound to the same feckless man.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Manuscript Found in Saragossa",
+   "author": "Jan Potocki",
+   "year": 1805,
+   "synopsis": "A labyrinth of nested tales told to a young officer in the Spanish mountains, mixing the supernatural, the erotic and the philosophical.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Tom Thumb",
+   "author": "Charles Perrault",
+   "year": 1697,
+   "synopsis": "Perrault's tale of a tiny youngest son who saves his abandoned brothers from an ogre and takes his seven-league boots.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "Snow White",
+   "author": "Brothers Grimm",
+   "year": 1812,
+   "synopsis": "The Grimms' tale of a princess whose jealous stepmother tries to kill her, who shelters with seven dwarfs and is revived after eating a poisoned apple.",
+   "genre": "FANTASY"
+  },
+  {
+   "title": "National Episodes",
+   "author": "Benito P\u00e9rez Gald\u00f3s",
+   "year": 1873,
+   "synopsis": "Gald\u00f3s's cycle of 46 historical novels dramatizing nineteenth-century Spain from Trafalgar onward through fictional participants.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Canig\u00f3",
+   "author": "Jacint Verdaguer",
+   "year": 1886,
+   "synopsis": "Verdaguer's Catalan epic set around the Canig\u00f3 massif, blending legend, fairies and the Christian origins of medieval Catalonia.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Winning of Barbara Worth",
+   "author": "Harold Bell Wright",
+   "year": 1911,
+   "synopsis": "Wright's novel about the irrigation and settlement of the Southern California desert, centred on an orphan girl raised by a banker.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Hamlet",
+   "author": "William Faulkner",
+   "year": 1940,
+   "synopsis": "The first novel of Faulkner's Snopes trilogy, tracing Flem Snopes's rise to power in the hamlet of Frenchman's Bend, Mississippi.",
+   "genre": "FICTION"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "A Clockwork Orange",
+   "sourceAuthor": "Anthony Burgess",
+   "mentioned": "The Winter's Tale",
+   "author": "William Shakespeare",
+   "note": "SHEPHERD: I would that there were no age between ten and three-and-twenty, or that youth would sleep out the rest; for there is nothing in the between but getting wenches with child, wronging the ancientry, stealing, fighting\u2014 Shakespeare, The Winter\u2019s Tale, Act III, Scene 3 (epigraph)"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Rub\u00e1iy\u00e1t of Omar Khayy\u00e1m",
+   "author": "Omar Khayy\u00e1m",
+   "note": "Then to this earthen Bowl did I adjourn My Lip the secret Well of Life to learn- And Lip to Lip it murmur'd\u2014\"While you live Drink!\u2014For once dead you never shall return\" \u2014RUBAIYAT OF OMAR KHAYYAM (epigraph)"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Beowulf",
+   "author": "Anonymous",
+   "note": "When his department hired a new person in his field, a young woman who had not only already published a book on Beowulf, but was on the cutting edge of digital imaging of manuscripts, Ted saw the writing on the wall."
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "The Phantom Tollbooth",
+   "author": "Norton Juster",
+   "note": "That night, the phone rang while Ted was reading to Perry from The Phantom Tollbooth. Gloria picked up downstairs and called to him."
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Zhuangzi",
+   "author": "Zhuang Zhou",
+   "note": "but the thought of it as a dream made him remember a friend he'd had in graduate school. His friend had been a pretentious sort, fond of quoting that insipid story from Zhuangzi about the man who dreamed he was a butterfly dreaming he was a man."
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Phineas Finn",
+   "author": "Anthony Trollope",
+   "note": "There was a short bookcase where in a hotel room would have been the television and it held several volumes. Ted tilted his head to read the titles. There was a worn copy of Trollope's Phineas Finn, a book with the dry title of Food in History, Oscar Wilde's translation of The Satyricon and The Occurrence at Owl Creek Bridge along with assorted popular novels of suspense and political intrigue,"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Food in History",
+   "author": "Reay Tannahill",
+   "note": "There was a short bookcase where in a hotel room would have been the television and it held several volumes. Ted tilted his head to read the titles. There was a worn copy of Trollope's Phineas Finn, a book with the dry title of Food in History, Oscar Wilde's translation of The Satyricon and The Occurrence at Owl Creek Bridge along with assorted popular novels of suspense and political intrigue,"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "The Satyricon",
+   "author": "Petronius",
+   "note": "There was a short bookcase where in a hotel room would have been the television and it held several volumes. Ted tilted his head to read the titles. There was a worn copy of Trollope's Phineas Finn, a book with the dry title of Food in History, Oscar Wilde's translation of The Satyricon and The Occurrence at Owl Creek Bridge along with assorted popular novels of suspense and political intrigue,"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "An Occurrence at Owl Creek Bridge",
+   "author": "Ambrose Bierce",
+   "note": "There was a short bookcase where in a hotel room would have been the television and it held several volumes. Ted tilted his head to read the titles. There was a worn copy of Trollope's Phineas Finn, a book with the dry title of Food in History, Oscar Wilde's translation of The Satyricon and The Occurrence at Owl Creek Bridge along with assorted popular novels of suspense and political intrigue,"
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Balzac",
+   "author": "Stefan Zweig",
+   "note": "but the title which made him laugh was the one that seemed to be in every used-book store he had ever been in, in every summer cottage where he had ever spent a vacation: Stefan Zweig's Balzac."
+  },
+  {
+   "source": "American Desert",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "Imagine me, sitting in the high- school theater, watching that play, Romeo and Julia, and at the end I'm crying, weeping at the deaths of these two people, because they died for love, but yet not weeping at my own death, the death I was living because of my lack of love for God,"
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Codex Leicester",
+   "author": "Leonardo da Vinci",
+   "note": "placed safely in a Lucite case set a meter off the floor on a pedestal, was the Codex Leicester. The yellowed paper was like gold, the script of da Vinci barely readable, but as clear as the boldest type."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Philosophiae Naturalis Principia Mathematica",
+   "author": "Isaac Newton",
+   "note": "On the shelves I found one treasure after another. A first edition of Newton\u2019s Principia, a nice start,"
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Disquisitiones Generales circa Superficies Curvas",
+   "author": "Carl Friedrich Gauss",
+   "note": "I was sitting in a very comfortable leather chair with Gauss\u2019s Disquisitiones generales circa superficies curvas in my lap when Eigen Vector walked in."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Ulysses",
+   "author": "James Joyce",
+   "note": "I can\u2019t believe the books in here. Do you know there\u2019s a Shakespeare and Company edition of Ulysses over there? Number one."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Aethiopica",
+   "author": "Heliodorus",
+   "note": "I sat in a chair on the lawn, the bay at my feet and, in my lap, Historiae Aethiopicae libri decem, nunquam antea in lucem editi by Heliodorus."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Ars Minor",
+   "author": "Aelius Donatus",
+   "note": "It\u2019s this Gutenberg, Ars minor by Aelius Donatus."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Apology",
+   "author": "Plato",
+   "note": "I\u2019m thinking that in the Apology Socrates\u2019s irony is actually ironic."
+  },
+  {
+   "source": "Dr. No",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "note": "We were in the library now. The P.F. Flyer shoebox was sitting on top of a pristine first edition of Twain\u2019s Huck Finn."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "Annales Veteris Testamenti",
+   "author": "James Ussher",
+   "note": "Archbishop James Usher (1580\u20141656) published Annales Veteris et Novi Testaments in 1654, which suggested that the Heaven and the Earth were created in 4004 B.C."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "The Prophecies",
+   "author": "Nostradamus",
+   "note": "Everywhere you looked, books of prophecy were selling like crazy. The English edition of Nostradamus' Centuries had just gone into its third printing, and five Nostradamuses, all claiming to be the only genuine one, were on triumphant signing tours."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "The Prophecies of Mother Shipton",
+   "author": "Mother Shipton",
+   "note": "five Nostradamuses, all claiming to be the only genuine one, were on triumphant signing tours. And Mother Shipton's Collection of Prophecies was sprinting out of the shops."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "\"What's the book called?\" said Adam. \"The Nice and Accurate Prophecies of Agnes Nutter, Witch,\" said Anathema. \"Which what?\" \"No. Witch. Like in Macbeth,\" said Anathema."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "Malleus Maleficarum",
+   "author": "Heinrich Kramer",
+   "note": "thumbing through an elderly copy of one of the Witchfinder Army library's* books on magic and Demonology\u2014the Necrotelecomnicon or the Liber Fulvarum Paginarum, or his old favorite, the Malleus Malleficarum."
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "History of My Life",
+   "author": "Giacomo Casanova",
+   "note": "Except for Giovanni Jacopo Casanova (1725\u20141798), famed amoutist and litterateur, who revealed in volume 12 of his Memoirs that, as a matter of course, he carried around with him at all times a small valise containing \"a loaf of bread, a pot of choice Seville marmalade"
+  },
+  {
+   "source": "Good Omens",
+   "sourceAuthor": "Terry Pratchett and Neil Gaiman",
+   "mentioned": "The Discoverie of Witchcraft",
+   "author": "Reginald Scot",
+   "note": "\"Witches are well known for affecting the weather,\" he prompted. \"I looked it up in the Discouverie.\""
+  },
+  {
+   "source": "If Beale Street Could Talk",
+   "sourceAuthor": "James Baldwin",
+   "mentioned": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "note": "But, by this time, everybody knew that Fonny and I were friends, it was just simply a fact. At school, and all up and down the block, they called us Romeo and Juliet, though this, was not because they\u2019d read the play,"
+  },
+  {
+   "source": "Shadow Ticket",
+   "sourceAuthor": "Thomas Pynchon",
+   "mentioned": "Twenty Thousand Leagues Under the Sea",
+   "author": "Jules Verne",
+   "note": "\u201cBowling alley on a submarine, Drover?\u201d \u201cSure, quite common in fact, you never heard of 20,000 Leagues Under the Sea?\u201d"
+  },
+  {
+   "source": "Shadow Ticket",
+   "sourceAuthor": "Thomas Pynchon",
+   "mentioned": "Right You Are (If You Think So)",
+   "author": "Luigi Pirandello",
+   "note": "\u201cLong as you don\u2019t start believin none of the propaganda they all keep throwin at you, remember to trust your own judgment,\u201d picking up a concertina, \u201c\u2026and like the great Luigi Pirandello always reminds us, ooh \u2014\u201d \u201cCo\u2026s\u00ec \u00e8, (Se vi pare),\u201d"
+  },
+  {
+   "source": "Shadow Ticket",
+   "sourceAuthor": "Thomas Pynchon",
+   "mentioned": "Die Mitternachtsmaus",
+   "author": "Christian Morgenstern",
+   "note": "One evening just past sundown Daphne wanders into a beer garden the Klezmopolitans once played at, formerly named the Midnight Mouse after a poem by Christian Morgenstern, now converted to a Sturmlokal, Der Schlagstock,"
+  },
+  {
+   "source": "So Much Blue",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Beowulf",
+   "author": "Anonymous",
+   "note": "My best friend, a retired Beowulf scholar named Richard, has promised me that he will burn the studio to the ground if I should die before him."
+  },
+  {
+   "source": "So Much Blue",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Lolita",
+   "author": "Vladimir Nabokov",
+   "note": "At that moment of seeing Victoire childlike on that bench I could have caught myself, freed myself with even the mildest allusion to Lolita, but the fact of the matter was that it was not her youth that attracted me."
+  },
+  {
+   "source": "So Much Blue",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "B\u00e9r\u00e9nice",
+   "author": "Jean Racine",
+   "note": "\u201cDans un mois, dans un an, comment sourirons-nous, Seigneur, que tant de Mers me s\u00e9parent de vous,\u201d he said. \u201cB\u00e9r\u00e9nice,\u201d I said, recognizing the Racine only because he had written the line to me in a letter about this very painting. \u201cTr\u00e8s bon. What shall we call it?\u201d he asked. \u201cWhat about B\u00e9r\u00e9nice?\u201d"
+  },
+  {
+   "source": "Telephone",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Macbeth",
+   "author": "William Shakespeare",
+   "note": "She laughed and asked, \u201cWhat if Shakespeare was just hitting keys?\u201d \u201cShakespeare didn\u2019t have a typewriter,\u201d I said. \u201cWhat if he was just making marks on paper? And that\u2019s how he came up with Macbeth?\u201d \u201cI doubt it. Maybe Measure for Measure. I could see that with Measure for Measure. Not Macbeth.\u201d"
+  },
+  {
+   "source": "Telephone",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Measure for Measure",
+   "author": "William Shakespeare",
+   "note": "\u201cWhat if he was just making marks on paper? And that\u2019s how he came up with Macbeth?\u201d \u201cI doubt it. Maybe Measure for Measure. I could see that with Measure for Measure. Not Macbeth.\u201d"
+  },
+  {
+   "source": "Telephone",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Infinite Jest",
+   "author": "David Foster Wallace",
+   "note": "\u201cMost overrated novel?\u201d I asked. Together we said, \u201cInfinite Jest.\u201d"
+  },
+  {
+   "source": "The Amber Spyglass",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "America: A Prophecy",
+   "author": "William Blake",
+   "note": "For Empire is no more, and now the Lion & Wolf shall cease.\u201d \u2014from \u201cAmerica: A Prophecy\u201d by William Blake (epigraph)"
+  },
+  {
+   "source": "The Amber Spyglass",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "Duino Elegies",
+   "author": "Rainer Maria Rilke",
+   "note": "into her pure features come from the pure constellations? \u2014from \u201cThe Third Elegy\u201d by Rainer Maria Rilke (epigraph)"
+  },
+  {
+   "source": "The Amber Spyglass",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "The Ecclesiast",
+   "author": "John Ashbery",
+   "note": "The chime goes unheard. We are together at last, though far apart. \u2014from \u201cThe Ecclesiast\u201d by John Ashbery (epigraph)"
+  },
+  {
+   "source": "The Amber Spyglass",
+   "sourceAuthor": "Philip Pullman",
+   "mentioned": "I Ching",
+   "author": "Anonymous",
+   "note": "At the bottom, wrapped in a silk scarf, was a book she\u2019d had for twenty years: a commentary on the Chinese method of divination, the I Ching."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Great Expectations",
+   "author": "Charles Dickens",
+   "note": "\u201cGreat Expectations, by Charles Dickens,\u201d I read on the cover. I was aware that Sempere knew a few authors who frequented his establishment and, judging by the care with which he handled the volume, I thought that perhaps this Mr. Dickens was one of them."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Encyclopaedia Britannica",
+   "author": "Various",
+   "note": "\u201cBut of course,\u201d I blurted out, ready to lift the pile of books that turned out to weigh as much as the luxury edition of the Encyclopaedia Britannica, appendices included."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "P\u00e8re Goriot",
+   "author": "Honor\u00e9 de Balzac",
+   "note": "And it is also a piece of my heart, for the small part I played in it. I\u2019ll place you between Le P\u00e8re Goriot and L\u2019\u00c9ducation Sentimentale.\u201d \u201cThat\u2019s a sacrilege.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Sentimental Education",
+   "author": "Gustave Flaubert",
+   "note": "I\u2019ll place you between Le P\u00e8re Goriot and L\u2019\u00c9ducation Sentimentale.\u201d \u201cThat\u2019s a sacrilege.\u201d \u201cNonsense."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Fortunata and Jacinta",
+   "author": "Benito P\u00e9rez Gald\u00f3s",
+   "note": "Sempere was alone in the bookshop gluing down the spine of a copy of Fortunata and Jacinta that was coming apart. When he looked up, he saw me on the other side of the door. In just a few seconds he realized the state I was in and signaled to me to come in."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Manuscript Found in Saragossa",
+   "author": "Jan Potocki",
+   "note": "Sempere the elder was reading a beautiful edition of Potocki\u2019s The Manuscript Found in Saragossa and wouldn\u2019t even hear of it."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Little Women",
+   "author": "Louisa May Alcott",
+   "note": "I pushed her away delicately, keeping my distance. \u201cThe first rule is that this is not Little Women and we don\u2019t hug each other or burst into tears at the slightest thing.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Ramayana",
+   "author": "Valmiki",
+   "note": "From now on I\u2019ll ask you to start reading the stories of the Brothers Grimm, the tragedies of Aeschylus, the Ramayana, or the Celtic legends."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "But if you like, you can come share a tasty meal of bread, raisins, and fresh Burgos cheese. With that, and The Count of Monte Cristo, anyone can live to a hundred.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Tom Thumb",
+   "author": "Charles Perrault",
+   "note": "\u201cYou don\u2019t need any talent to read a face like yours,\u201d Isabella said. \u201cIt\u2019s like reading Tom Thumb.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Picture of Dorian Gray",
+   "author": "Oscar Wilde",
+   "note": "\u201cBy five o\u2019clock I\u2019d already sold two copies of The Picture of Dorian Gray and a set of the complete works of Kipling to a very distinguished gentleman from Madrid who gave me a tip."
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Moll Flanders",
+   "author": "Daniel Defoe",
+   "note": "\u201cBy going upstairs and getting into bed. If you need some spicy company, take a copy of Moll Flanders.\u201d \u201cYou\u2019re right. Good old Defoe never lets you down.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "War and Peace",
+   "author": "Leo Tolstoy",
+   "note": "\u201cDon\u2019t be alarmed, Mart\u00edn. It\u2019s my metabolism; it\u2019s a little slow.\u201d \u201cToday it\u2019s as slow as War and Peace.\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "National Episodes",
+   "author": "Benito P\u00e9rez Gald\u00f3s",
+   "note": "\u201cHe had no trouble finding words to tell me off for not putting a collection of the National Episodes in the right order!\u201d"
+  },
+  {
+   "source": "The Angel's Game",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Canig\u00f3",
+   "author": "Jacint Verdaguer",
+   "note": "They\u2019ve assured him that in one morning they\u2019ll get you to recite the entire Cartig\u00f3 epic."
+  },
+  {
+   "source": "The City of Mist",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "note": "Bring your immortal book back to life and finish off the adventures of Don Quixote and his faithful squire for the pleasure and comfort of this poor reader whom you\u2019ve turned into an orphan of wit and invention.\u2019"
+  },
+  {
+   "source": "The Grapes of Wrath",
+   "sourceAuthor": "John Steinbeck",
+   "mentioned": "The Pilgrim's Progress",
+   "author": "John Bunyan",
+   "note": "This book. My father had it. He liked a book. Pilgrim\u2019s Progress.2 Used to read it. Got his name in it."
+  },
+  {
+   "source": "The Grapes of Wrath",
+   "sourceAuthor": "John Steinbeck",
+   "mentioned": "The Winning of Barbara Worth",
+   "author": "Harold Bell Wright",
+   "note": "\u201cI know that\u2019s right. That\u2019s Scripture, ain\u2019t it?\u2019\u2019 \u201cI guess so,\u2019\u2019 said Tom. \u201cI never could keep Scripture straight sence I read a book name\u2019 The Winning of Barbara Worth."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "note": "Mataix was also partially inspired by the Alice in Wonderland books, which were his daughter\u2019s favorites."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Through the Looking-Glass",
+   "author": "Lewis Carroll",
+   "note": "Hendaya drew closer and read the title: ALICE THROUGH THE LOOKING GLASS Lewis Carroll \u201cSo we\u2019re in the mood for games?\u201d he asked out loud"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Paradise Lost",
+   "author": "John Milton",
+   "note": "Its hands, which were large and looked like tongs, held a book he\u2019d never heard of before: PARADISE LOST John Milton"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "David Copperfield",
+   "author": "Charles Dickens",
+   "note": "\u201cAnd I wish I\u2019d written David Copperfield, yet here I am, getting old and with no decent body of work to show for it."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Jane Eyre",
+   "author": "Charlotte Bront\u00eb",
+   "note": "She went over to the bookshelf where she kept some of her best-loved books, most of which she\u2019d read and reread a few times. Four years had gone by since Alicia had revisited her favorite among them all, Jane Eyre. She took it down and ran her fingertips over the front cover."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Grapes of Wrath",
+   "author": "John Steinbeck",
+   "note": "This card has convinced me. It says: \u2018Recommended by Ferm\u00edn: The Grapes of Wrath, by the roguish Johnny Steinbeck,"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Mysteries of Paris",
+   "author": "Eug\u00e8ne Sue",
+   "note": "At the first roll of the timbale drums, Ferm\u00edn began to sway to the Caribbean rhythm and went back to the repair and restoration work of a six-volume edition of The Mysteries of Paris by Eug\u00e8ne Sue, with Daniel as his kitchen boy and helper."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Doctor Faustus",
+   "author": "Thomas Mann",
+   "note": "She pulled a leather-bound copy of the Bible out from its place next to a French translation of Doctor Faustus and opened it."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Little Women",
+   "author": "Louisa May Alcott",
+   "note": "A quick glance at Bea was enough for Alicia to know that this was not a parish church performance of Little Women,"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "We buried him next to his beloved wife Isabella with a copy of The Count of Monte Cristo."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Snow White",
+   "author": "Brothers Grimm",
+   "note": "He lived with his mother in the next building and worked for a grocer\u2019s as a delivery boy, although the bulk of his toils and talents was devoted to the composition of elaborate amorous verse dedicated to Alicia, in whom he saw an irresistible mixture of the Lady of the Camellias and the wicked queen in Snow White, only racier."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Lady of the Camellias",
+   "author": "Alexandre Dumas fils",
+   "note": "He lived with his mother in the next building and worked for a grocer\u2019s as a delivery boy, although the bulk of his toils and talents was devoted to the composition of elaborate amorous verse dedicated to Alicia, in whom he saw an irresistible mixture of the Lady of the Camellias and the wicked queen in Snow White, only racier."
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Carmilla",
+   "author": "Sheridan Le Fanu",
+   "note": "Celibate and with even fewer prospects than Le Fanu\u2019s Carmilla"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Malleus Maleficarum",
+   "author": "Heinrich Kramer",
+   "note": "David carried the burden of that raving fantasy and many others, and believed unquestioningly that his literary demon was hunting him down because he, true to character, hadn\u2019t thought of anything better to do than betray him, break their agreement, and destroy the present-day Malleus Maleficarum at the very last moment"
+  },
+  {
+   "source": "The Labyrinth of the Spirits",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Shakespeare's Sonnets",
+   "author": "William Shakespeare",
+   "note": "\u201cWere you expecting Shakespeare\u2019s sonnets?\u201d"
+  },
+  {
+   "source": "The Prisoner of Heaven",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "note": "\u2018I see you have a copy of The Count of Monte Cristo in that cabinet.\u2019 He wasn\u2019t the first customer to notice the book."
+  },
+  {
+   "source": "The Prisoner of Heaven",
+   "sourceAuthor": "Carlos Ruiz Zaf\u00f3n",
+   "mentioned": "Les Mis\u00e9rables",
+   "author": "Victor Hugo",
+   "note": "\u2018I\u2019ve also read Les Mis\u00e9rables, so don\u2019t even think of it,\u2019 warned the priest."
+  },
+  {
+   "source": "The Trees",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "The Art of War",
+   "author": "Sun Tzu",
+   "note": "You seen how many of them Panthers were toting around that Art of War book by that Sonny.\u201d \u201cThat\u2019s Sun Tzu,\u201d another agent said. \u201cAnd it\u2019s Chinese,\u201d from another."
+  },
+  {
+   "source": "Walk Me to the Distance",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "King John",
+   "author": "William Shakespeare",
+   "note": "In sooth, I would you were a little sick, That I might sit all night and watch with you. King John, act 4, scene i \u2014William Shakespeare (epigraph)"
+  },
+  {
+   "source": "Walk Me to the Distance",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "The Virginian",
+   "author": "Owen Wister",
+   "note": "It was too cold to stand at the railing at the edge of the cliff for very long, so David went inside to his desk and read. He finished Owen Wister\u2019s The Virginian and then began browsing through the state brochures."
+  },
+  {
+   "source": "Walk Me to the Distance",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "The Hamlet",
+   "author": "William Faulkner",
+   "note": "On a table beside a winged chair was a lamp, The Holy Bible, and another book. He picked up the second book. It was a novel by William Faulkner, The Hamlet. \u201cDo you like Faulkner?\u201d"
+  },
+  {
+   "source": "Walk Me to the Distance",
+   "sourceAuthor": "Percival Everett",
+   "mentioned": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "note": "But I reckon I got to light out for the territory ahead of the rest, because Aunt Sally she\u2019s going to adopt me and sivilize me, and I can\u2019t stand it. I been there before. \u2014Huck Finn (epigraph)"
+  }
+ ]
+}

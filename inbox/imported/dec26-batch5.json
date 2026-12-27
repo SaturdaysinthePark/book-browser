@@ -1,0 +1,580 @@
+{
+ "books": [
+  {
+   "title": "Abaddon's Gate",
+   "author": "James S. A. Corey",
+   "year": 2013,
+   "synopsis": "A vast alien ring opens past Uranus, and ships from every faction go through while a woman bent on revenge schemes to destroy James Holden.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Artemis",
+   "author": "Andy Weir",
+   "year": 2017,
+   "synopsis": "Porter and small-time smuggler Jazz Bashara takes a sabotage job in the only city on the Moon and finds herself caught in a fight over who will control it.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Auberon",
+   "author": "James S. A. Corey",
+   "year": 2019,
+   "synopsis": "Laconia's first governor of the wealthy colony world Auberon arrives with his soil-scientist wife and collides with a one-armed crime boss who has seen regimes come and go.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Babylon's Ashes",
+   "author": "James S. A. Corey",
+   "year": 2016,
+   "synopsis": "With Earth devastated and the Free Navy preying on colony ships, Holden and an uneasy alliance move to break its hold on Medina Station.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Ball Lightning",
+   "author": "Cixin Liu",
+   "year": 2004,
+   "synopsis": "After ball lightning kills his parents, a young man devotes his life to understanding it, and is drawn into a military effort to turn it into a weapon.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Caliban's War",
+   "author": "James S. A. Corey",
+   "year": 2012,
+   "synopsis": "After a monstrous attack on Ganymede, Holden's crew joins a scientist searching for his missing daughter while a UN politician and a Martian marine work to head off interplanetary war.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Cibola Burn",
+   "author": "James S. A. Corey",
+   "year": 2014,
+   "synopsis": "Belter settlers and a corporate science expedition clash over a new world beyond the gates, with Holden sent to mediate as the planet's ancient alien machinery wakes.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Drive",
+   "author": "James S. A. Corey",
+   "year": 2012,
+   "synopsis": "On Mars, engineer Solomon Epstein's test flight of an improved drive leaves him pinned by acceleration he cannot shut off, while memories of his marriage and of the tension with Earth surface.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Gods of Risk",
+   "author": "James S. A. Corey",
+   "year": 2012,
+   "synopsis": "A gifted Martian teenager who secretly cooks drugs for a dealer tries to rescue a girl he is infatuated with, while his aunt Bobbie Draper lives under the family roof.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Hold Up the Sky",
+   "author": "Cixin Liu",
+   "year": 2020,
+   "synopsis": "A collection of science fiction stories that set ordinary people, teachers, miners and poets against cosmic forces and far futures.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Leviathan Falls",
+   "author": "James S. A. Corey",
+   "year": 2021,
+   "synopsis": "As Holden's crew tries to keep a fugitive girl from her transformed father, they face a final choice to save humanity from the beings beyond the gates.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Leviathan Wakes",
+   "author": "James S. A. Corey",
+   "year": 2011,
+   "synopsis": "A missing young woman draws an ice-hauler officer and a Belt detective into a conspiracy around an alien organism that pushes Earth, Mars and the Belt toward war.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Nemesis Games",
+   "author": "James S. A. Corey",
+   "year": 2015,
+   "synopsis": "The Rocinante crew scatters to settle personal business just as a radical Belter faction launches a catastrophic attack on the inner planets.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Persepolis Rising",
+   "author": "James S. A. Corey",
+   "year": 2017,
+   "synopsis": "Decades later, the breakaway Martian colony of Laconia returns with alien-derived warships to seize the ring gates and impose an empire.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Project Hail Mary",
+   "author": "Andy Weir",
+   "year": 2021,
+   "synopsis": "A schoolteacher wakes alone on a starship with no memory and works out that he is humanity's last chance against a microbe that is dimming the Sun, with help from an alien engineer.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Randomize",
+   "author": "Andy Weir",
+   "year": 2019,
+   "synopsis": "A Las Vegas casino installs a quantum computer to protect its keno game, and the IT specialist behind the sale sees a way to cheat it.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Sea of Dreams",
+   "author": "Cixin Liu",
+   "year": 2002,
+   "synopsis": "An alien artist takes Earth's oceans to build an ice sculpture in orbit, leaving an ice sculptor to find a way to bring the water back.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Strange Dogs",
+   "author": "James S. A. Corey",
+   "year": 2017,
+   "synopsis": "On the colony world Laconia, a young girl discovers doglike creatures that can repair dead and broken things, and turns to them after a family tragedy.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Supernova Era",
+   "author": "Cixin Liu",
+   "year": 2003,
+   "synopsis": "Radiation from a nearby supernova dooms everyone over thirteen, and the world's children must learn to run nations before the adults die.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Butcher of Anderson Station",
+   "author": "James S. A. Corey",
+   "year": 2011,
+   "synopsis": "Captured by the Outer Planets Alliance, Colonel Fred Johnson revisits the station assault that earned him a medal and an infamous nickname.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Churn",
+   "author": "James S. A. Corey",
+   "year": 2014,
+   "synopsis": "As a security crackdown sweeps a flooded Baltimore, a young enforcer named Timmy is caught between a crime boss and the people he cares about.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Egg",
+   "author": "Andy Weir",
+   "year": 2009,
+   "synopsis": "A man who has just died in a car crash meets God and learns what every human life is for.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Martian",
+   "author": "Andy Weir",
+   "year": 2011,
+   "synopsis": "Stranded on Mars after his crew believes him dead, botanist Mark Watney uses science and stubborn humour to stay alive until a rescue can be mounted.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Sins of Our Fathers",
+   "author": "James S. A. Corey",
+   "year": 2022,
+   "synopsis": "Stranded on an isolated colony after the ring gates fall, Filip Nagata faces a dangerous strongman and the weight of his own past.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "The Vital Abyss",
+   "author": "James S. A. Corey",
+   "year": 2015,
+   "synopsis": "A Protogen researcher imprisoned with his former colleagues recounts how he became part of the protomolecule project, and schemes to be the one traded out.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Tiamat's Wrath",
+   "author": "James S. A. Corey",
+   "year": 2019,
+   "synopsis": "The scattered resistance fights the Laconian Empire while its ruler's experiments provoke the unknown forces that destroyed the builders of the gates.",
+   "genre": "SCI-FI"
+  },
+  {
+   "title": "Perestroika",
+   "author": "Mikhail Gorbachev",
+   "year": 1987,
+   "synopsis": "Gorbachev explains his programme of restructuring the Soviet system and his new thinking on world affairs.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "New Concept English",
+   "author": "L. G. Alexander",
+   "year": 1967,
+   "synopsis": "L. G. Alexander's graded English course for foreign learners, hugely popular in China.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Diary of a Madman",
+   "author": "Lu Xun",
+   "year": 1918,
+   "synopsis": "A man convinced that those around him are cannibals records his fears, in a satire of traditional Chinese society.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "On the Gate Tower at Youzhou",
+   "author": "Chen Zi\u2019ang",
+   "year": 696,
+   "synopsis": "Chen Zi'ang's brief lament at seeing neither the ancients before him nor those to come.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Frigate Pallada",
+   "author": "Ivan Goncharov",
+   "year": 1858,
+   "synopsis": "Goncharov's account of his voyage aboard a Russian frigate to Japan and other ports, and his return through Siberia.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "Downriver to Jiangling",
+   "author": "Li Bai",
+   "year": 759,
+   "synopsis": "Li Bai's quatrain about a swift boat journey from Baidi to Jiangling, written after his release from banishment.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Still Night Thoughts",
+   "author": "Li Bai",
+   "year": 726,
+   "synopsis": "Li Bai's quatrain in which moonlight by the bed stirs longing for home.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Bidding Meng Haoran Farewell at Yellow Crane Tower",
+   "author": "Li Bai",
+   "year": 730,
+   "synopsis": "Li Bai watches his friend's sail disappear down the Yangtze toward Yangzhou.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "River Snow",
+   "author": "Liu Zongyuan",
+   "year": 806,
+   "synopsis": "Liu Zongyuan's quatrain of a lone old fisherman on a snowbound river.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Yellow Crane Tower",
+   "author": "Cui Hao",
+   "year": 730,
+   "synopsis": "Cui Hao's poem in which the legendary crane has departed and the view at dusk brings homesickness.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Spring Dawn",
+   "author": "Meng Haoran",
+   "year": 730,
+   "synopsis": "Meng Haoran's quatrain about waking to birdsong and wondering how many blossoms fell in the night's storm.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Siku Quanshu",
+   "author": "Various",
+   "year": 1782,
+   "synopsis": "The Qianlong emperor's vast manuscript library collecting thousands of Chinese works in four divisions.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Romance of the Three Kingdoms",
+   "author": "Luo Guanzhong",
+   "year": 1400,
+   "synopsis": "The classic historical novel of the struggle among Wei, Shu and Wu after the fall of the Han.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Glory and the Dream",
+   "author": "William Manchester",
+   "year": 1974,
+   "synopsis": "Manchester's narrative history of the United States from 1932 to 1972.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Le D\u00e9fi mondial",
+   "author": "Jean-Jacques Servan-Schreiber",
+   "year": 1980,
+   "synopsis": "Servan-Schreiber argues that oil power and the microprocessor are reshaping relations between rich and developing nations.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "The Evolution of Weapons and Warfare",
+   "author": "Trevor N. Dupuy",
+   "year": 1980,
+   "synopsis": "Dupuy traces how weapons technology has changed tactics and casualties from antiquity to the nuclear age.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "History of U.S. Political Parties",
+   "author": "Arthur M. Schlesinger Jr.",
+   "year": 1973,
+   "synopsis": "A four-volume history of American political parties, with essays and documents, under Schlesinger's general editorship.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Economic Geography of the World",
+   "author": "K. Spidchenko",
+   "year": 0,
+   "synopsis": "A Soviet survey of the world's economies and their geography.",
+   "genre": "POLITICS & WORLD"
+  },
+  {
+   "title": "Twenty-Four Histories",
+   "author": "Various",
+   "year": 1739,
+   "synopsis": "The official dynastic histories of China, from Sima Qian's Shiji to the History of Ming, gathered as one canon.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Evil Under the Sun",
+   "author": "Agatha Christie",
+   "year": 1941,
+   "synopsis": "Hercule Poirot investigates the strangling of an actress at a seaside resort hotel in Devon.",
+   "genre": "CRIME & MYSTERY"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "Babylon's Ashes",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "War and Peace",
+   "author": "Leo Tolstoy",
+   "note": "In the bedroom, Anna lay on her cushions. A thick volume of Tolstoy rested beside her, its spine bent by being reread.War and Peace. Her complexion was grayish and drawn."
+  },
+  {
+   "source": "Babylon's Ashes",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "An Essay on Man",
+   "author": "Alexander Pope",
+   "note": "One of the men\u2014a serial rapist who\u2019d killed his stepdaughters by torturing them with a chemical stun spray until they stopped breathing\u2014was so taken with a section of Pope\u2019s Essay on Man that he\u2019d compose hour- long epics in rhyming couplets that didn\u2019t quite scan."
+  },
+  {
+   "source": "Babylon's Ashes",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "Meditations",
+   "author": "Marcus Aurelius",
+   "note": "At the end of particularly bad days, Dawes would sometimes pour himself a glass of whiskey and sit for a time with his prized possession: a printed volume of Marcus Aurelius that had belonged to his grandmother. The Meditations were the private thoughts of a person with terrible power\u2014an emperor who could order to death anyone he chose, create the law by speaking it, command any woman to his bed."
+  },
+  {
+   "source": "Ball Lightning",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "War and Peace",
+   "author": "Leo Tolstoy",
+   "note": "On and on, all of it recorded into reference material I recall as being at least as thick as War and Peace, and all of it top secret."
+  },
+  {
+   "source": "Ball Lightning",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+   "author": "Robert Louis Stevenson",
+   "note": "To explain the ensuing experimental failures, he came up with a theory inspired by Dr. Jekyll and Mr. Hyde. The protagonist of that book prepared a drug that could split a person\u2019s personality,"
+  },
+  {
+   "source": "Ball Lightning",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Perestroika",
+   "author": "Mikhail Gorbachev",
+   "note": "I couldn\u2019t read Russian, but from the photo on the frontispiece of the author with a world map birthmark on his head, I knew what it was. Lin Yun took a look at the book and then passed it back. \u201cPerestroika,\u201d she said."
+  },
+  {
+   "source": "Ball Lightning",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Emperor's New Clothes",
+   "author": "Hans Christian Andersen",
+   "note": "Through his laughter he said, \u201cLook at Professor Ding! He\u2019s basically that tailor from \u2018The Emperor\u2019s New Clothes\u2019!\u201d It was an apt analogy,"
+  },
+  {
+   "source": "Ball Lightning",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "New Concept English",
+   "author": "L. G. Alexander",
+   "note": "\u201cNew Concepts?\u201d What sprung to mind was L. G. Alexander\u2019s English-language textbook."
+  },
+  {
+   "source": "Cibola Burn",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "Peter Pan",
+   "author": "J. M. Barrie",
+   "note": "You\u2019re like Peter Pan, she says. When a child died, Peter Pan would fall halfway with them. So they wouldn\u2019t be scared. Weird. And that\u2019s a kid\u2019s story?"
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Diary of a Madman",
+   "author": "Lu Xun",
+   "note": "Yesterday, we read Lu Xun\u2019s Diary of a Madman. You probably didn\u2019t understand much of it, but I want you to read it a few more times, or, better yet, learn to recite it from memory."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "On the Gate Tower at Youzhou",
+   "author": "Chen Zi\u2019ang",
+   "note": "Where, before me, are the ages that have gone? And where, behind me, are the coming generations? I think of heaven and earth, without limit, without end, And I am all alone and my tears fall down. Chen Zi\u2019ang (661\u2013702), \u201cOn the Gate Tower at Yuzhou\u201d (epigraph)"
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Frigate Pallada",
+   "author": "Ivan Goncharov",
+   "note": "Baffled, the ambassador took out a copy of Ivan Aleksandrovich Goncharov\u2019s Frigate Pallada, which she had gotten halfway through before migration. The captain glanced at the title and said, \u201cOpen at random and tell me the page number.\u201d"
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Downriver to Jiangling",
+   "author": "Li Bai",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Still Night Thoughts",
+   "author": "Li Bai",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Bidding Meng Haoran Farewell at Yellow Crane Tower",
+   "author": "Li Bai",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "River Snow",
+   "author": "Liu Zongyuan",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Yellow Crane Tower",
+   "author": "Cui Hao",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Hold Up the Sky",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Spring Dawn",
+   "author": "Meng Haoran",
+   "note": "They included Li Bai\u2019s \u201cDownriver to Jiangling,\u201d \u201cStill Night Thoughts,\u201d and \u201cBidding Meng Haoran Farewell at Yellow Crane Tower\u201d; Liu Zongyuan\u2019s \u201cRiver Snow\u201d; Cui Hao\u2019s \u201cYellow Crane Tower\u201d; Meng Haoran\u2019s \u201cSpring Dawn\u201d; and so forth."
+  },
+  {
+   "source": "Leviathan Falls",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "The Rime of the Ancient Mariner",
+   "author": "Samuel Taylor Coleridge",
+   "note": "She scanned the blue, featureless surface, looking for something. Anything. She remembered a painting inspired by Coleridge\u2019s Rime of the Ancient Mariner. The part where the sailing ship was trapped in a windless still near Earth\u2019s equator. In the painting, the ship had been small, the sea vast and empty."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Siku Quanshu",
+   "author": "Various",
+   "note": "The imperial edict to compile the Sikuquanshu had been issued two years ago, and books were still streaming endlessly toward the capital."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Romance of the Three Kingdoms",
+   "author": "Luo Guanzhong",
+   "note": "The major took out a stack of paper as thick as a copy of Romance of the Three Kingdoms."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon",
+   "note": "He was standing on a copy of Edward Gibbon\u2019s The History of the Decline and Fall of the Roman Empire; just ahead was The Prince, whose author was obscured by another volume, William Manchester\u2019s The Glory and the Dream."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Prince",
+   "author": "Niccol\u00f2 Machiavelli",
+   "note": "He was standing on a copy of Edward Gibbon\u2019s The History of the Decline and Fall of the Roman Empire; just ahead was The Prince, whose author was obscured by another volume, William Manchester\u2019s The Glory and the Dream."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Glory and the Dream",
+   "author": "William Manchester",
+   "note": "He was standing on a copy of Edward Gibbon\u2019s The History of the Decline and Fall of the Roman Empire; just ahead was The Prince, whose author was obscured by another volume, William Manchester\u2019s The Glory and the Dream."
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Le D\u00e9fi mondial",
+   "author": "Jean-Jacques Servan-Schreiber",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Evolution of Weapons and Warfare",
+   "author": "Trevor N. Dupuy",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "History of U.S. Political Parties",
+   "author": "Arthur M. Schlesinger Jr.",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Critique of Pure Reason",
+   "author": "Immanuel Kant",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Economic Geography of the World",
+   "author": "K. Spidchenko",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "The Necessity for Choice",
+   "author": "Henry Kissinger",
+   "note": "There was also Jean-Jacques Servan-Schreiber\u2019s Le D\u00e9fi mondial, Trevor N. Dupuy\u2019s The Evolution of Weapons and Warfare, Arthur M. Schlesinger, Jr.,\u2019s History of U.S. Political Parties, Immanuel Kant\u2019s A Critique of Pure Reason, K. Spidchenko\u2019s Economic Geography of the World, Henry A. Kissinger\u2019s The Necessity for Choice \u2026"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Lord of the Flies",
+   "author": "William Golding",
+   "note": "Oh, for the past couple of days I\u2019ve been reading the copy of Lord of the Flies you gave me.\u201d"
+  },
+  {
+   "source": "Supernova Era",
+   "sourceAuthor": "Cixin Liu",
+   "mentioned": "Twenty-Four Histories",
+   "author": "Various",
+   "note": "Shaking his hand, Huahua glanced at the book. It was a volume of Mao Zedong\u2019s commentary on the Twenty-Four Histories, a thread-bound Chinese edition."
+  },
+  {
+   "source": "The Martian",
+   "sourceAuthor": "Andy Weir",
+   "mentioned": "The Mysterious Affair at Styles",
+   "author": "Agatha Christie",
+   "note": "I remember liking Hercule Poirot TV specials back when I was a kid. I\u2019ll start with The Mysterious Affair at Styles. Looks like that\u2019s the first one."
+  },
+  {
+   "source": "The Martian",
+   "sourceAuthor": "Andy Weir",
+   "mentioned": "Evil Under the Sun",
+   "author": "Agatha Christie",
+   "note": "For relaxation, I read eighty pages of Agatha Christie\u2019s Evil Under the Sun courtesy of Johanssen\u2019s digital book collection."
+  },
+  {
+   "source": "The Martian",
+   "sourceAuthor": "Andy Weir",
+   "mentioned": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "note": "\u201cElrond,\u201d Bruce said. \u201cThe Council of Elrond. From Lord of the Rings. It\u2019s the meeting where they decide to destroy the One Ring.\u201d"
+  },
+  {
+   "source": "Tiamat's Wrath",
+   "sourceAuthor": "James S. A. Corey",
+   "mentioned": "Richard III",
+   "author": "William Shakespeare",
+   "note": "And then made a weird segue into the history of political power struggles on old Earth, with a focus on Richard the Third.\u201d \u201cThat\u2019s . . . obscure.\u201d \u201cNot that obscure. Shakespeare wrote a play about him.\u201d \u201cWhat was it called?\u201d \u201cRichard the Third,\u201d Fayez said."
+  }
+ ]
+}
