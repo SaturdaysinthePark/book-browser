@@ -1,0 +1,1791 @@
+{
+ "books": [
+  {
+   "title": "A Breath of Life",
+   "author": "Clarice Lispector",
+   "year": 1978,
+   "synopsis": "A male author invents a woman, Angela Pralini, and the two trade fragments about writing, objects, God and death. Lispector's last book, assembled after she died.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "\u00c1gua Viva",
+   "author": "Clarice Lispector",
+   "year": 1973,
+   "synopsis": "A painter addresses a former lover in a plotless, improvised meditation that tries to seize the present instant through words.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "An Apprenticeship, or The Book of Pleasures",
+   "author": "Clarice Lispector",
+   "year": 1969,
+   "synopsis": "L\u00f3ri, a primary-school teacher in Rio, slowly learns how to live with joy and pain before giving herself to Ulisses, a philosophy professor who waits for her to be ready.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Covert Joy",
+   "author": "Clarice Lispector",
+   "year": 2025,
+   "synopsis": "A selection of Lispector's stories, from domestic epiphanies and childhood memories of Recife to her late, provocative work.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Daydream and Drunkenness of a Young Lady",
+   "author": "Clarice Lispector",
+   "year": 2018,
+   "synopsis": "A short selection of stories about women whose daily routines give way to drunkenness, longing and sudden unease.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Family Ties",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "Stories of Brazilian family and domestic life in which ordinary moments crack open into sudden, disturbing self-awareness.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Near to the Wild Heart",
+   "author": "Clarice Lispector",
+   "year": 1943,
+   "synopsis": "Lispector's first novel follows Joana from a solitary childhood through an aunt's household, boarding school and a failing marriage to Ot\u00e1vio, told largely from inside her restless consciousness.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Soulstorm",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "Blunt, often comic and strange stories about desire, old age, violence and the supernatural in Brazil and beyond.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Apple in the Dark",
+   "author": "Clarice Lispector",
+   "year": 1961,
+   "synopsis": "Martim, fleeing what he believes is a murder, takes work on a remote farm run by the severe Vit\u00f3ria and her cousin Ermelinda, and tries to rebuild himself from wordlessness.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Besieged City",
+   "author": "Clarice Lispector",
+   "year": 1949,
+   "synopsis": "Lucr\u00e9cia Neves comes of age in the township of S\u00e3o Geraldo as it turns into a city, marrying, being widowed and learning to see and be seen as an object among objects.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Chandelier",
+   "author": "Clarice Lispector",
+   "year": 1946,
+   "synopsis": "Virg\u00ednia grows from a secretive childhood on a decaying farm, bound to her brother Daniel, into a solitary life and love affair in the city before a fatal return journey.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Foreign Legion",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "Stories and short chronicles that move between childhood, domestic life, writing and moral unease.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Passion According to G.H.",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A well-off sculptor in Rio enters her departed maid's room, crushes a cockroach in a wardrobe door, and undergoes a mystical crisis that strips away her sense of self.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Stream of Life",
+   "author": "Clarice Lispector",
+   "year": 1973,
+   "synopsis": "Earlier English translation of \u00c1gua Viva: a painter's unbroken, plotless monologue to a lost lover about time, creation and being.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Woman Who Killed the Fish",
+   "author": "Clarice Lispector",
+   "year": 1968,
+   "synopsis": "Stories for children told in a confiding voice about pets, a thinking rabbit, a jealous fig tree and a hen named Laura.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Why This World: A Biography of Clarice Lispector",
+   "author": "Benjamin Moser",
+   "year": 2009,
+   "synopsis": "A biography of the Brazilian writer Clarice Lispector, tracing her family's flight from Ukraine, her life as a diplomat's wife and the making of her fiction.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "The Egg and the Chicken",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A hypnotic meditation, beginning with an egg on a kitchen table, on being, perception and the hen.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Die Lorelei",
+   "author": "Heinrich Heine",
+   "year": 1824,
+   "synopsis": "A lyric poem about a siren on a Rhine cliff whose song lures a boatman to destruction.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Reina\u00e7\u00f5es de Narizinho",
+   "author": "Monteiro Lobato",
+   "year": 1931,
+   "synopsis": "A girl and her rag doll Em\u00edlia have fantastical adventures from their grandmother's Yellow Woodpecker Farm.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Exorcist",
+   "author": "William Peter Blatty",
+   "year": 1971,
+   "synopsis": "Two priests battle a demon that has possessed a twelve-year-old girl in Georgetown.",
+   "genre": "HORROR"
+  },
+  {
+   "title": "Dona Flor and Her Two Husbands",
+   "author": "Jorge Amado",
+   "year": 1966,
+   "synopsis": "A Bahian cooking teacher, remarried to a staid pharmacist, is visited by the ghost of her rakish first husband.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Pequeno Dicion\u00e1rio Brasileiro da L\u00edngua Portuguesa",
+   "author": "Hildebrando de Lima and Gustavo Barroso",
+   "year": 1938,
+   "synopsis": "A widely used one-volume dictionary of Brazilian Portuguese.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Happy Birthday",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "An 89-year-old matriarch's birthday party lays bare the resentment and emptiness of her family.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Mystery in S\u00e3o Crist\u00f3v\u00e3o",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "Three masked revellers steal hyacinths from a garden and lock eyes with a girl at her window.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Love",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "A housewife's ordered life is shaken when she glimpses a blind man chewing gum from a tram.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Dinner",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "A narrator in a restaurant watches an old man struggle through his meal in evident distress.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Chicken",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "A family's Sunday-lunch hen makes a bid for freedom, lays an egg and wins a brief reprieve before domestic routine reasserts itself.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Beginnings of a Fortune",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "A boy's wish to have money of his own draws him into his first lessons about debt and gain.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Preciousness",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "A fifteen-year-old girl's guarded inner world is violated during an early-morning walk to school.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Imitation of the Rose",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "A woman recently back from a psychiatric stay is drawn again toward madness by the perfection of some roses.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Crime of the Mathematics Professor",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "A man buries an unknown dog in an attempt to atone for having abandoned his own.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Smallest Woman in the World",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "An explorer's discovery of a tiny pregnant woman in Africa provokes revealing reactions among newspaper readers.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Buffalo",
+   "author": "Clarice Lispector",
+   "year": 1960,
+   "synopsis": "A rejected woman wanders a zoo looking for an animal that will teach her to hate.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Mystery of the Thinking Rabbit",
+   "author": "Clarice Lispector",
+   "year": 1967,
+   "synopsis": "A children's mystery about how a rabbit keeps escaping from its hutch.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Profile of a Chosen Being",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A short prose portrait of a person's struggle with the self others have chosen or shaped for him.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Child of the Dark",
+   "author": "Carolina Maria de Jesus",
+   "year": 1960,
+   "synopsis": "The diary of a woman scavenging to feed her children in a S\u00e3o Paulo favela.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "In Exile",
+   "author": "Elisa Lispector",
+   "year": 1948,
+   "synopsis": "An autobiographical novel about a Jewish family fleeing pogroms in Ukraine and settling in Brazil.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Prosopop\u00e9ia",
+   "author": "Bento Teixeira",
+   "year": 1601,
+   "synopsis": "An epic poem praising Jorge de Albuquerque Coelho, among the earliest literary works written in Brazil.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Zekher assiti lenifla\u2019ot El",
+   "author": "Isaac Aboab da Fonseca",
+   "year": 1646,
+   "synopsis": "A Hebrew poem by the rabbi of Dutch Recife commemorating the community's hardships during the siege of the city.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Tempo dos Flamengos",
+   "author": "Jos\u00e9 Ant\u00f4nio Gonsalves de Mello",
+   "year": 1947,
+   "synopsis": "A study of the influence of the Dutch occupation on life and culture in northern Brazil.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Disasters of Sofia",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A woman recalls how, as a provocative nine-year-old, she tormented and unexpectedly moved her teacher.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Red Rover",
+   "author": "James Fenimore Cooper",
+   "year": 1827,
+   "synopsis": "A sea adventure in which a naval officer goes undercover aboard the ship of a notorious pirate.",
+   "genre": "ADVENTURE & TRAVEL"
+  },
+  {
+   "title": "Where Were You at Night",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A collection of stories about old age, desire and mystical nocturnal experience.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Masters and the Slaves",
+   "author": "Gilberto Freyre",
+   "year": 1933,
+   "synopsis": "A study of how plantation society and mixing among Portuguese, Africans and Indigenous people shaped Brazil.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "The Man from Buenos Aires",
+   "author": "Sholem Aleichem",
+   "year": 1909,
+   "synopsis": "A Yiddish monologue in which a prosperous traveller boasts of his success while hinting at his trade in women.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Triumph",
+   "author": "Clarice Lispector",
+   "year": 1940,
+   "synopsis": "A woman abandoned by her lover finds new strength and certainty that he will return.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Jimmy and I",
+   "author": "Clarice Lispector",
+   "year": 1940,
+   "synopsis": "An early story in which a young woman turns her boyfriend's theory of following nature against him.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Maleita",
+   "author": "L\u00facio Cardoso",
+   "year": 1934,
+   "synopsis": "A pioneer struggles to bring order and commerce to a fever-ridden settlement on the S\u00e3o Francisco River.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Light in the Basement",
+   "author": "L\u00facio Cardoso",
+   "year": 1936,
+   "synopsis": "A dark psychological novel of a tormented marriage and metaphysical despair.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "In\u00e1cio",
+   "author": "L\u00facio Cardoso",
+   "year": 1944,
+   "synopsis": "A feverish novella in which a young man is drawn into the shady world of his long-absent father.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Macuna\u00edma",
+   "author": "M\u00e1rio de Andrade",
+   "year": 1928,
+   "synopsis": "A shape-shifting, lazy hero travels from the Amazon to S\u00e3o Paulo in a comic modernist rhapsody of Brazilian folklore.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Song of the Brazilian Augusto Frederico Schmidt",
+   "author": "Augusto Frederico Schmidt",
+   "year": 1928,
+   "synopsis": "Schmidt's debut poem, a lyrical departure from the nationalist themes of Brazilian modernism.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Bourgeois Tragedy",
+   "author": "Oct\u00e1vio de Faria",
+   "year": 1937,
+   "synopsis": "A long novel cycle tracing the moral and spiritual crises of Rio de Janeiro's middle class from a Catholic perspective.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Border",
+   "author": "Corn\u00e9lio Penna",
+   "year": 1935,
+   "synopsis": "An introspective, oppressive novel of guilt and mystery set in an isolated old house in the Minas Gerais interior.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Obsession",
+   "author": "Clarice Lispector",
+   "year": 1979,
+   "synopsis": "A conventional married woman recalls her consuming attachment to the domineering Daniel.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Escape",
+   "author": "Clarice Lispector",
+   "year": 1979,
+   "synopsis": "A married woman leaves home one rainy day dreaming of freedom, only to return.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Gertrude Asks for Advice",
+   "author": "Clarice Lispector",
+   "year": 1979,
+   "synopsis": "An anxious adolescent girl visits a woman adviser hoping for answers about her life.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Sagarana",
+   "author": "Jo\u00e3o Guimar\u00e3es Rosa",
+   "year": 1946,
+   "synopsis": "A collection of stories set in the Minas Gerais backlands, told in an inventive regional language.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Bliss",
+   "author": "Katherine Mansfield",
+   "year": 1918,
+   "synopsis": "A young wife's rapturous evening dinner party ends with the discovery of her husband's affair.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Across the Border",
+   "author": "Elisa Lispector",
+   "year": 1945,
+   "synopsis": "Elisa Lispector's debut novel, an introspective study of S\u00e9rgio, an anguished, unfulfilled artist who longs for human connection.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Prodigal Son",
+   "author": "L\u00facio Cardoso",
+   "year": 1947,
+   "synopsis": "A play reworking the biblical parable, staged by the Black Experimental Theatre.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The Silver String",
+   "author": "L\u00facio Cardoso",
+   "year": 1947,
+   "synopsis": "A play by L\u00facio Cardoso, first staged in 1947 by his own Teatro de C\u00e2mara company.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "The Burnt Sinner and the Harmonious Angels",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "Lispector's only play, about an adulterous woman condemned to be burned.",
+   "genre": "DRAMA & PLAYS"
+  },
+  {
+   "title": "Some Stories",
+   "author": "Clarice Lispector",
+   "year": 1952,
+   "synopsis": "A slim collection of six Lispector stories later absorbed into Family Ties.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Le silence de la mer",
+   "author": "Vercors",
+   "year": 1942,
+   "synopsis": "A Frenchman and his niece resist a cultivated German officer billeted in their house by never speaking to him.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Crossroads",
+   "author": "Erico Verissimo",
+   "year": 1935,
+   "synopsis": "Interwoven lives of rich and poor in Porto Alegre over a few days expose social inequality.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Consider the Lilies of the Field",
+   "author": "Erico Verissimo",
+   "year": 1938,
+   "synopsis": "A doctor who married for money reassesses his ambitions when the woman he loved is dying.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Brazilian Literature: An Outline",
+   "author": "Erico Verissimo",
+   "year": 1945,
+   "synopsis": "A survey of Brazil's literary history, based on lectures Verissimo gave in the United States.",
+   "genre": "HISTORY"
+  },
+  {
+   "title": "Time and the Wind",
+   "author": "Erico Verissimo",
+   "year": 1949,
+   "synopsis": "A trilogy following the Terra-Cambar\u00e1 family through two centuries of Rio Grande do Sul history.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "A Story about Clarice Lispector",
+   "author": "Jo\u00e3o Cabral de Melo Neto",
+   "year": 1985,
+   "synopsis": "A short poem in which Lispector abruptly turns a light-hearted gathering's talk to death.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "Get\u00falio Vargas, My Father",
+   "author": "Alzira Vargas do Amaral Peixoto",
+   "year": 1960,
+   "synopsis": "President Vargas's daughter and aide recounts her father's rule and the politics around him.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "A Time to Meet",
+   "author": "Fernando Sabino",
+   "year": 1956,
+   "synopsis": "A young writer from Belo Horizonte and his friends search for vocation, faith and meaning as they pass into adulthood.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Miss Algrave",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A prudish London typist is transformed after a nocturnal visit from a being from Saturn.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Chronicle of the Murdered House",
+   "author": "L\u00facio Cardoso",
+   "year": 1959,
+   "synopsis": "Letters, diaries and confessions reconstruct the decay of an aristocratic Minas Gerais family after a glamorous outsider marries into it.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Fifth Story",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "One account of killing cockroaches is retold in successively darker versions.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Journey to Petr\u00f3polis",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A homeless old woman is shuttled off by the family that tolerated her to relatives in Petr\u00f3polis.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Drawing a Boy",
+   "author": "Clarice Lispector",
+   "year": 1971,
+   "synopsis": "A narrator tries to capture a baby's consciousness as he begins to become a person.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Greatest Experience",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "A very brief reflection on wanting to be others and discovering that the hardest experience is being oneself.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Bras\u00edlia: Five Days",
+   "author": "Clarice Lispector",
+   "year": 1964,
+   "synopsis": "Lispector's impressions of the newly built capital, seen as an uncanny, timeless city.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Grande sert\u00e3o: veredas",
+   "author": "Jo\u00e3o Guimar\u00e3es Rosa",
+   "year": 1956,
+   "synopsis": "A former bandit recounts his wars in the backlands, his love for the comrade Diadorim and his possible pact with the devil.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The World of Clarice Lispector",
+   "author": "Benedito Nunes",
+   "year": 1966,
+   "synopsis": "A critical study of Lispector's fiction with attention to its existential themes.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Time of Fruit",
+   "author": "N\u00e9lida Pi\u00f1on",
+   "year": 1966,
+   "synopsis": "A collection of short stories by N\u00e9lida Pi\u00f1on.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Discovering the World",
+   "author": "Clarice Lispector",
+   "year": 1984,
+   "synopsis": "A posthumous gathering of the weekly newspaper columns Lispector wrote for the Jornal do Brasil.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "The Gentle Panther",
+   "author": "Marly de Oliveira",
+   "year": 1962,
+   "synopsis": "A poetry collection centred on the figure of a panther, winner of the Olavo Bilac Prize.",
+   "genre": "POETRY & EPICS"
+  },
+  {
+   "title": "The Stone Wall",
+   "author": "Elisa Lispector",
+   "year": 1963,
+   "synopsis": "Marta seeks a divorce to escape a stifling marriage, then finds freedom paralysing and retreats to the family farm, hoping to become a mother.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Remains of Carnival",
+   "author": "Clarice Lispector",
+   "year": 1971,
+   "synopsis": "A woman remembers a childhood Carnival in Recife, overshadowed by her mother's illness.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "A Hundred Years of Pardon",
+   "author": "Clarice Lispector",
+   "year": 1971,
+   "synopsis": "A narrator recalls childhood thefts of roses and pitanga berries from the gardens of Recife's grand houses.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Clarice Lispector: Sketch for a Possible Portrait",
+   "author": "Olga Borelli",
+   "year": 1981,
+   "synopsis": "A memoir of Lispector by the close friend and assistant who was with her in her final years.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "Almost True",
+   "author": "Clarice Lispector",
+   "year": 1978,
+   "synopsis": "A children's tale narrated by Lispector's dog Ulisses about hens exploited by an ambitious fig tree.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Dry Study of Horses",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A sequence of lyrical fragments about horses, freedom and a woman's kinship with the animal.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Laura's Intimate Life",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A children's story about the daily life and fears of a hen named Laura.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Burning Lights",
+   "author": "Bella Chagall",
+   "year": 1945,
+   "synopsis": "Bella Chagall's recollections of Jewish holidays and family life during her childhood in Vitebsk.",
+   "genre": "BIOGRAPHY & MEMOIR"
+  },
+  {
+   "title": "In Search of a Dignity",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "An elderly woman lost in the corridors of Maracan\u00e3 stadium confronts her age and unspent desire.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Departure of the Train",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "An old woman and a younger one leaving her lover share a train journey and their private thoughts.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Report on a Thing",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A meditative text built around an alarm clock and the nature of time.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Via Crucis of the Body",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A collection of blunt, darkly comic stories about sex, the body and older women's desire.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Day after Day",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A short piece from The Via Crucis of the Body in which the author reflects on her own days while writing the book.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "The Body",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "Two women who share one man turn on him together and bury him in the garden.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Pig Latin",
+   "author": "Clarice Lispector",
+   "year": 1974,
+   "synopsis": "A teacher on a train overhears two men plotting against her in a coded language and acts to save herself.",
+   "genre": "FICTION"
+  },
+  {
+   "title": "Vision of Splendor",
+   "author": "Clarice Lispector",
+   "year": 1975,
+   "synopsis": "A collection gathering Lispector's light impressions and short prose, including writing on Bras\u00edlia.",
+   "genre": "ESSAYS & JOURNALISM"
+  },
+  {
+   "title": "Hurricane over Cuba",
+   "author": "Jean-Paul Sartre",
+   "year": 1960,
+   "synopsis": "Sartre's reportage on the Cuban Revolution after visiting the island.",
+   "genre": "POLITICS & WORLD"
+  }
+ ],
+ "mentions": [
+  {
+   "source": "A Breath of Life",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Besieged City",
+   "author": "Clarice Lispector",
+   "note": "The object \u2014 the thing \u2014 always fascinated me and in a certain sense destroyed me. In my book The Besieged City I speak indirectly about the mystery of the thing. The thing is a specialized and immobilized animal."
+  },
+  {
+   "source": "A Breath of Life",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Egg and the Chicken",
+   "author": "Clarice Lispector",
+   "note": "Then it was the telephone\u2019s turn. In \u201cThe Egg and the Hen\u201d I speak of an industrial crane. It\u2019s a timid approach of mine to subverting the living world"
+  },
+  {
+   "source": "A Breath of Life",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "note": "AUTHOR: I created Angela, but now it\u2019s up to me to create a new man, as Robinson Crusoe created his solitude on this earth that is always strange."
+  },
+  {
+   "source": "An Apprenticeship, or The Book of Pleasures",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Die Lorelei",
+   "author": "Heinrich Heine",
+   "note": "Do you know who Loreley was? \u2014 Was she someone? \u2014 Loreley is the name of a legendary character in German folklore, sung about in a lovely poem by Heine. The legend says that Loreley would seduce fishermen with her songs and they\u2019d end up dying at the bottom of the sea, I can\u2019t remember the details anymore."
+  },
+  {
+   "source": "Covert Joy",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Reina\u00e7\u00f5es de Narizinho",
+   "author": "Monteiro Lobato",
+   "note": "Until the momentous day came for her to start performing a kind of Chinese torture on me. As if in passing, she informed me that she owned The Shenanigans of Little Miss Snub-Nose, by Monteiro Lobato. It was a thick book, my God, it was a book you could live with, eating it, sleeping it."
+  },
+  {
+   "source": "Family Ties",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Imitation of Christ",
+   "author": "Thomas a Kempis",
+   "note": "Carlota, seeing danger in nothing; and Laura ever cautious. When they had given her The Imitation of Christ to read, with the zeal of a donkey she had read the book without understanding it, but may God forgive her, she had felt that anyone who imitated Christ would be lost-lost in the light, but dangerously lost. Christ was the worst temptation."
+  },
+  {
+   "source": "Near to the Wild Heart",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "A Portrait of the Artist as a Young Man",
+   "author": "James Joyce",
+   "note": "He was alone. He was unheeded, happy and near to the wild heart of life. -James Joyce A Portrait of the Artist as a Young Man (epigraph)"
+  },
+  {
+   "source": "Near to the Wild Heart",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Divine Comedy",
+   "author": "Dante Alighieri",
+   "note": "One, two, three! I deeply regret suffering as I do amidst the bamboos of the north-east of this city, he began. I do as I please \u2014 he continued \u2014 and no one is forcing me to write the Divine Comedy. There is no way of being other than the way it is, the rest is useless embroidery"
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Three Musketeers",
+   "author": "Alexandre Dumas",
+   "note": "If they had only known that he had been with his prostitute! The three were in truth four, like the Three Musketeers. Xavier arrived with a bottomless hunger."
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "The human being has always tried to communicate with the supernatural, from ancient Egypt with the secret of the pyramids, to Greece with its gods, to Shakespeare with his Hamlet. Well, I'm going to get into it, too."
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Exorcist",
+   "author": "William Peter Blatty",
+   "note": "The journalist doing a marvelous article on raw life. I will gain international fame, like the author of The Exorcist, which I haven't read so as not to be influenced by it. I'm looking straight at raw life, I'm living it."
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Ulysses",
+   "author": "James Joyce",
+   "note": "To live is to be like my dog. Ulysses has nothing in common with Joyce's Ulysses. I tried to read Joyce, but I stopped because he was boring, sorry, Eduardo. Only he's a boring genius."
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Dona Flor and Her Two Husbands",
+   "author": "Jorge Amado",
+   "note": "If there's someone I'd like to have a talk with, it's Dona Frozina. \"Dona Frozina, do you have something in common with Dona Flor and her three husbands?\" \"What are you saying, my dear, but how very sinful!"
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Wuthering Heights",
+   "author": "Emily Bront\u00eb",
+   "note": "I at the edge of the wind. The wuthering heights call me. I go, witch that I am."
+  },
+  {
+   "source": "Soulstorm",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Pequeno Dicion\u00e1rio Brasileiro da L\u00edngua Portuguesa",
+   "author": "Hildebrando de Lima and Gustavo Barroso",
+   "note": "Look up the meaning of conjurations in the dictionary. But I'll do it for you: conjuration-the casting of magical spells, the invocation of spirits; an incantation; a trick. (From the Shorter Brazilian Dictionary of the Portuguese Language)."
+  },
+  {
+   "source": "The Apple in the Dark",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Cinderella",
+   "author": "Anonymous",
+   "note": "Sitting with her body, so much body suddenly. At midnight Cinderella would be the rags she really was, the coach would tum back into a pumpkin, and the horses into mice-that is how it was invented and they had not been lying."
+  },
+  {
+   "source": "The Apple in the Dark",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Bluebeard",
+   "author": "Charles Perrault",
+   "note": "It had been an involuntary mistake, hers, waking up during the night that is made for sleeping, as if against her will she had opened the forbidden door to the secret and had seen the livid wives of Bluebeard."
+  },
+  {
+   "source": "The Chandelier",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Importance of Being Earnest",
+   "author": "Oscar Wilde",
+   "note": "\u201cErnesto,\u201d the director of the newspaper said at last leisurely, \u201cdo you know about the importance of being Ernesto?\u201d The boy was smiling vaguely in reply looking at the wall behind the man, everyone laughed discreetly, a few closed their eyes, quaking. Irene was wanting somehow to thank him, was laughing louder; afraid the newspaper director would think he hadn\u2019t been understood, she said disappointed at the end of a fake and tender laugh: \u201cOscar Wilde. ."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "King Lear",
+   "author": "William Shakespeare",
+   "note": "What did seem strange was the clearness of her skin. The other guests avoided looking at her. She spoke to no one: King Lear. She was silent, huge, dishevelled, and clean."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "A Thousand and One Nights",
+   "author": "Anonymous",
+   "note": "So I shall tell at least three stories, all of them true, because none of the three will contradict the others. Although they constitute one story, they could become a thousand and one, were I to be granted a thousand and one nights. The first story, \u2018How To Kill Cockroaches\u2019, begins like this: I was complaining about the cockroaches."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Cinderella",
+   "author": "Anonymous",
+   "note": "\u2014I want three days off during the Carnival, madam, for I\u2019m tired of playing Cinderella. \u2014Food is a question of salt."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Happy Birthday",
+   "author": "Clarice Lispector",
+   "note": "What I remember of the story entitled \u2018Happy Birthday\u2019, for example,"
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Mystery in S\u00e3o Crist\u00f3v\u00e3o",
+   "author": "Clarice Lispector",
+   "note": "\u2018Mystery in S\u00e3o Crist\u00f3v\u00e3o\u2019 remains a mystery. I began writing the story as tranquilly as someone unwinding a bobbin of thread."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Daydream and Drunkenness of a Young Lady",
+   "author": "Clarice Lispector",
+   "note": "As for \u2018The Daydreams of a Drunk Woman\u2019, I can confidently say that I have rarely enjoyed anything so much."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Family Ties",
+   "author": "Clarice Lispector",
+   "note": "Of the circumstances surrounding \u2018Family Ties\u2019, the title story of the collection, I remember nothing."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Love",
+   "author": "Clarice Lispector",
+   "note": "About the writing of \u2018Love\u2019, two things come to mind. One is the intensity with which I suddenly identified with the woman in the sinister Botanical Garden,"
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Dinner",
+   "author": "Clarice Lispector",
+   "note": "I have nothing to reveal about \u2018The Dinner\u2019."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Chicken",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Chicken\u2019 was written in about thirty minutes. I had been asked to write a chronicle."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Beginnings of a Fortune",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Beginnings of a Fortune\u2019 was written as an experiment. I was curious to see what would emerge if I attempted a technique of such extreme simplicity that it would barely intermingle with the plot."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Preciousness",
+   "author": "Clarice Lispector",
+   "note": "I find \u2018Preciousness\u2019 somewhat irritating and I finished up by disliking intensely the young girl in the narrative."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Imitation of the Rose",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Imitation of the Rose\u2019 made use of several fathers and mothers in order to be born."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Crime of the Mathematics Professor",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Crime of the Mathematics Professor\u2019 was first published with the title of \u2018The Crime\u2019. Years later, I realized that the story seemed unfinished."
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Smallest Woman in the World",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Smallest Woman in the World\u2019 reminds me of Sunday, of spring in Washington, of a child asleep in my arms"
+  },
+  {
+   "source": "The Foreign Legion",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Buffalo",
+   "author": "Clarice Lispector",
+   "note": "\u2018The Buffalo\u2019 vaguely reminds me of the expression I once saw on a woman\u2019s face, perhaps several women or even men;"
+  },
+  {
+   "source": "The Hour of the Star",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "note": "Did I tell you that they said on the radio that a man who was also a mathematician, wrote a book called Alice in Wonderland? They also discussed elgebra. What does elgebra mean?"
+  },
+  {
+   "source": "The Hour of the Star",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Insulted and Injured",
+   "author": "Fyodor Dostoevsky",
+   "note": "One day, however, she saw something that, for one brief moment, she dearly wanted: it was a book that Senhor Raimundo, who was fond ofliterature, had left on the table. The book was entitled The Shamed and Oppressed. The girl remained pensive."
+  },
+  {
+   "source": "The Woman Who Killed the Fish",
+   "sourceAuthor": "Clarice Lispector",
+   "mentioned": "The Mystery of the Thinking Rabbit",
+   "author": "Clarice Lispector",
+   "note": "I even once told the story of a rabbit in a book for little people and big people. My book about rabbits is called: \u201cThe Mystery of the Thinking Rabbit.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Chandelier",
+   "author": "Clarice Lispector",
+   "note": "(The Chandelier, the title of her second novel; The Besieged City, of her third.)"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Besieged City",
+   "author": "Clarice Lispector",
+   "note": "The name Clarice is hidden inside the name Lucr\u00e9cia, the heroine of her third novel, The Besieged City."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Profile of a Chosen Being",
+   "author": "Clarice Lispector",
+   "note": "In a melancholy piece called \u201cProfile of a Chosen Being,\u201d she describes her rebellion against her image: \u201cThe being attempted an underground work of destroying the photograph: he did or said things so opposite to the photograph that it bristled in the drawer."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Child of the Dark",
+   "author": "Carolina Maria de Jesus",
+   "note": "In one photograph, she stands next to Carolina Maria de Jesus, a black woman whose harrowing memoir of Brazilian poverty, Child of the Dark, was one of the literary revelations of 1960."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "In Exile",
+   "author": "Elisa Lispector",
+   "note": "The most important were left by Elisa Lispector, her oldest sister: an unpublished typescript called \u201cOld Pictures\u201d and a novel, In Exile, published in 1948, telling in thinly veiled terms the story of the family\u2019s emigration."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "An Apprenticeship or the Book of Pleasures",
+   "author": "Clarice Lispector",
+   "note": "She repeated this two decades later, in An Apprenticeship or the Book of Pleasures: \u201cEverything that existed was of a great perfection.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "A Breath of Life",
+   "author": "Clarice Lispector",
+   "note": "In the posthumously published A Breath of Life (Pulsations), Clarice puts the following words into the mouth of her character Angela Pralini:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Passion According to G.H.",
+   "author": "Clarice Lispector",
+   "note": "The mystical experience, which she would dramatize most memorably in her novel The Passion According to G.H., is the process of removing language to discover an ultimate, and necessarily nameless, truth."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Prosopop\u00e9ia",
+   "author": "Bento Teixeira",
+   "note": "Among the victims were Bento Teixeira, author of the first literary work written in Brazil, the Prosopop\u00e9ia (\u201cA bad poem, a poor imitation of Cam\u00f5es, and its main intention was to praise the governor of the capitania of Pernambuco,\u201d wrote Clarice\u2019s friend Erico Verissimo),"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Zekher assiti lenifla\u2019ot El",
+   "author": "Isaac Aboab da Fonseca",
+   "note": "At one especially desperate moment two ships, the Falcon and the Elizabeth, magically appeared, inspiring the famous rabbi Isaac Aboab da Fonseca, who was a member of the Amsterdam tribunal that later excommunicated Spinoza, to compose a long song of praise, \u201cZekher assiti lenifla\u2019ot El\u201d (\u201cI wish to recall the miracles of God\u201d). This was the first Hebrew poem written in the New World."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Tempo dos Flamengos",
+   "author": "Jos\u00e9 Ant\u00f4nio Gonsalves de Mello",
+   "note": "Books such as Jos\u00e9 Ant\u00f4nio Gonsalves de Mello\u2019s Tempo dos Flamengos (The Flemish Time), published in 1947, emphasized aspects of Dutch rule that were appealing to a modern, democratic Brazil: the colony\u2019s religious tolerance, along with its substantial artistic and scientific achievements."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Near to the Wild Heart",
+   "author": "Clarice Lispector",
+   "note": "The fullest portrait of this bright, impish child can be found in her own first novel, Near to the Wild Heart, published when she was twenty-three. Like so many of Clarice\u2019s fictional manufactures, the main character, Joana, bears a striking resemblance to her creator:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Madame Bovary",
+   "author": "Gustave Flaubert",
+   "note": "I\u2019ve read everything that\u2019s fallen into my hands. Madame Bovary fell straight into my hands and I reread it. I took advantage of the death scene to cry all the sorrows I\u2019ve ever had along with those I haven\u2019t."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Disasters of Sofia",
+   "author": "Clarice Lispector",
+   "note": "The teacher appears in Near to the Wild Heart, and he appears in \u201cThe Disasters of Sofia,\u201d the story of a wild, brilliant nine-year-old girl who torments a teacher she both loves and despises."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Protocols of the Elders of Zion",
+   "author": "Anonymous",
+   "note": "He was Brazil\u2019s first translator, in 1936, of the Protocols of the Elders of Zion, whose publishers, Ag\u00eancia Minerva of S\u00e3o Paulo,"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Red Rover",
+   "author": "James Fenimore Cooper",
+   "note": "A friend of mine, for example, owned The Red Rover, an adventure story, and it was seized.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Where Were You at Night",
+   "author": "Clarice Lispector",
+   "note": "In a late book of stories, Where Were You at Night, Clarice proves that she never lost the habit of inventing names, spending pages playing with the name of an alarm clock, Sveglia."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Masters and the Slaves",
+   "author": "Gilberto Freyre",
+   "note": "The sociologist Gilberto Freyre was one; his famous study The Masters and the Slaves was first sold in Bernstein\u2019s store"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Reina\u00e7\u00f5es de Narizinho",
+   "author": "Monteiro Lobato",
+   "note": "One day Reveca announced casually that she owned Monteiro Lobato\u2019s As Reina\u00e7\u00f5es de Narizinho, \u201ca thick book, my God, a book to live with, eating it, sleeping it.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Steppenwolf",
+   "author": "Hermann Hesse",
+   "note": "The second, perhaps more interestingly, was Hermann Hesse\u2019s Steppenwolf, an experimental novel published in Germany in 1927. It is easy to see why the book was so attractive to Clarice, whom it left with a \u201creal fever.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "note": "The first was Crime and Punishment, a dramatization of human failing and mystic salvation that would have appealed to a person who felt abandoned by God: Dostoevsky had also been a favorite of her father\u2019s."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Narcissus and Goldmund",
+   "author": "Hermann Hesse",
+   "note": "Narcissus and Goldmund (1930), an allegory of two friends, one a scholarly monk, one a passionate sensualist, outlines two paths that love can take;"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Siddhartha",
+   "author": "Hermann Hesse",
+   "note": "Siddhartha (1922), his fictionalized life of the Buddha, popularized Eastern spiritual concepts in a world that, after the First World War, had been disillusioned by all its institutions, including religious."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "\u00c1gua viva",
+   "author": "Clarice Lispector",
+   "note": "In her late abstract masterpiece \u00c1gua viva she rejects \u201cthe meaning that her father\u2019s mathematics provide and elects instead the sheer it\u201d of the unadorned number:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Man from Buenos Aires",
+   "author": "Sholem Aleichem",
+   "note": "\u201cThe Man from Buenos Aires,\u201d in Scholem Aleichem\u2019s story of that name, was a pimp, a member of a fearsome Jewish mafia known as the Zwi Migdal, first based in Buenos Aires and which, when things heated up there, moved to Rio. For a time, it controlled the white slave trade in South America."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Triumph",
+   "author": "Clarice Lispector",
+   "note": "During her first year of university, she had discovered an outlet for her true vocation, and on May 25, 1940, she published her first known story, \u201cTriumph,\u201d in Pan."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Jimmy and I",
+   "author": "Clarice Lispector",
+   "note": "This was probably \u201cJimmy and I,\u201d which appeared in Vamos L\u00ear! on October 10, 1940."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Maleita",
+   "author": "L\u00facio Cardoso",
+   "note": "He was twenty-two when, in 1934, with the help of the Catholic poet and industrialist Augusto Frederico Schmidt, he published his first novel, Maleita."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Light in the Basement",
+   "author": "L\u00facio Cardoso",
+   "note": "By the time he published his third novel, The Light in the Basement, two years later, he had attracted the attention of Brazil\u2019s ultimate cultural arbiter, M\u00e1rio de Andrade,"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "In\u00e1cio",
+   "author": "L\u00facio Cardoso",
+   "note": "He completed his novel In\u00e1cio in a mere four days."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Macuna\u00edma",
+   "author": "M\u00e1rio de Andrade",
+   "note": "Though not published until 1928, the paradigmatic \u201c22\u201d novel was M\u00e1rio de Andrade\u2019s Macuna\u00edma, an ironic recycling of many of the old national clich\u00e9s: Macuna\u00edma himself is an Indian who comes to the big city of S\u00e3o Paulo, and M\u00e1rio de Andrade\u2019s concern for emancipating the national, Brazilian language from its colonial Portuguese baggage is also typical."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Song of the Brazilian Augusto Frederico Schmidt",
+   "author": "Augusto Frederico Schmidt",
+   "note": "Another was Augusto Frederico Schmidt, L\u00facio Cardoso\u2019s first publisher, who in 1928, at twenty-two, published his own collection of poetry entitled Song of the Brazilian Augusto Frederico Schmidt."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Bourgeois Tragedy",
+   "author": "Oct\u00e1vio de Faria",
+   "note": "the aristocratic novelist Oct\u00e1vio de Faria, whose enormous thirteen-volume cycle Bourgeois Tragedy is one of the famous unread works of Brazilian literature;"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Border",
+   "author": "Corn\u00e9lio Penna",
+   "note": "and the half-blind Corn\u00e9lio Penna, whose novel Border appeared in 1936, the same year as The Light in the Basement."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Obsession",
+   "author": "Clarice Lispector",
+   "note": "\u201cObsession\u201d introduces a dark character, Daniel, who will reappear at length in her second novel, The Chandelier, and who is almost certainly L\u00facio Cardoso, the guide through occult realms."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Escape",
+   "author": "Clarice Lispector",
+   "note": "In \u201cThe Escape,\u201d a story from 1940, a housewife flees her home: \u201cShe had been married for twelve years and three hours of freedom had almost entirely restored her to herself.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Gertrude Asks for Advice",
+   "author": "Clarice Lispector",
+   "note": "In \u201cGertrude Asks for Advice,\u201d a teenage girl seeks a doctor\u2019s help with her screaming existential doubts: \u201cI came to ask what to do with myself,\u201d as she puts it."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "A Portrait of the Artist as a Young Man",
+   "author": "James Joyce",
+   "note": "L\u00facio suggested a title, borrowed from James Joyce\u2019s Portrait of the Artist as a Young Man: \u201cHe was alone. He was unheeded, happy, and near to the wild heart of life.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Sagarana",
+   "author": "Jo\u00e3o Guimar\u00e3es Rosa",
+   "note": "The most famous of these heroes was Jo\u00e3o Guimar\u00e3es Rosa, whose Sagarana, published two years after Near to the Wild Heart, announced the arrival of the other great master of twentieth-century Brazilian prose."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Bliss",
+   "author": "Katherine Mansfield",
+   "note": "Mansfield\u2019s Bliss had made a decisive impact on her a few years before; it was the first book she purchased with her salary as a journalist."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Woman Who Killed the Fish",
+   "author": "Clarice Lispector",
+   "note": "But her closest friend was her dog, Dilermando, whom she found in a Naples street. \u201cOne look at him was all I needed to fall in love with his face,\u201d she recounted in her children\u2019s book The Woman Who Killed the Fish."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Hour of the Star",
+   "author": "Clarice Lispector",
+   "note": "In her final novel, The Hour of the Star, the protagonist is run over by an oncoming Mercedes."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Crime of the Mathematics Professor",
+   "author": "Clarice Lispector",
+   "note": "To excise the guilt of having abandoned Dilermando, she wrote a story, \u201cThe Crime,\u201d published in a Rio newspaper on August 25, 1945."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Family Ties",
+   "author": "Clarice Lispector",
+   "note": "Expanded and rebaptized \u201cThe Crime of the Mathematics Professor,\u201d this is the earliest of the thirteen famous stories that became Family Ties."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Imitation of Christ",
+   "author": "Thomas a Kempis",
+   "note": "At Fernando\u2019s suggestion, she read a French translation of the Imitation of Christ, \u201cwhich has purified me at times.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Across the Border",
+   "author": "Elisa Lispector",
+   "note": "Her first novel, Across the Border, was written in such secrecy that not even Tania knew she was working on it."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Prodigal Son",
+   "author": "L\u00facio Cardoso",
+   "note": "Santa Rosa designed the sets and became codirector of L\u00facio\u2019s The Prodigal Son, a biblical drama performed with an all-black cast."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Silver String",
+   "author": "L\u00facio Cardoso",
+   "note": "To open this ambitious endeavor, L\u00facio produced his own The Silver String."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Foreign Legion",
+   "author": "Clarice Lispector",
+   "note": "He never published it, and may indeed never have seen it, until the piece appeared in 1964 toward the back of The Foreign Legion, a volume of miscellany."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Burnt Sinner and the Harmonious Angels",
+   "author": "Clarice Lispector",
+   "note": "Perhaps it was news of L\u00facio\u2019s new theatrical venture that inspired Clarice, toward the end of her time in Switzerland, to write \u201cThe Choir of Angels,\u201d later published as \u201cThe Burnt Sinner and the Harmonious Angels.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "And Then There Were None",
+   "author": "Agatha Christie",
+   "note": "Agatha Christie was born there in 1890 and set many of her murder mysteries in the area, including her famous Ten Little Indians, also known as And Then There Were None."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Man in the Brown Suit",
+   "author": "Agatha Christie",
+   "note": "She and Maury found time to visit Kents Cavern, a cave system near Torquay that has been inhabited by man for around forty thousand years (and that put in an appearance in Agatha Christie\u2019s The Man in the Brown Suit)."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Love",
+   "author": "Clarice Lispector",
+   "note": "That violence and its repression is the theme of one of Clarice\u2019s great stories, \u201cLove,\u201d written during this prolonged stay in Rio. Unlike Judith Shakespeare, Ana, its protagonist, is not a poet but a middle-class housewife, one who \u201chad pacified life so well, taken such care for it not to explode.\u201d1"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Some Stories",
+   "author": "Clarice Lispector",
+   "note": "\u201cLove\u201d was published in 1952 in a thin volume, really no more than a pamphlet, fifty-two pages long, called Some Stories."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Mystery in S\u00e3o Crist\u00f3v\u00e3o",
+   "author": "Clarice Lispector",
+   "note": "Besides \u201cLove,\u201d the book included \u201cMystery in S\u00e3o Crist\u00f3v\u00e3o,\u201d the story of three children, disguised in costumes, who sneak into a garden and steal hyacinths."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Beginnings of a Fortune",
+   "author": "Clarice Lispector",
+   "note": "Like \u201cBeginnings of a Fortune\u201d and \u201cMystery in S\u00e3o Crist\u00f3v\u00e3o,\u201d it had been written earlier, in Bern."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Dinner",
+   "author": "Clarice Lispector",
+   "note": "The earliest piece was \u201cThe Dinner,\u201d written in 1943, at the time of Near to the Wild Heart, and published in a newspaper in 1946.10"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Chicken",
+   "author": "Clarice Lispector",
+   "note": "\u201cA Hen,\u201d like \u201cLove,\u201d was a more recent production, composed during her visit to Rio."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Le silence de la mer",
+   "author": "Vercors",
+   "note": "Along with \u201cVercors,\u201d the pseudonym of Jean Bruller, author of the celebrated novella Le silence de la mer, Lescure had founded the famous Resistance publishing house Les \u00c9ditions de Minuit."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Crossroads",
+   "author": "Erico Verissimo",
+   "note": "In 1935, his novel Crossroads and Destinies won the Gra\u00e7a Aranha Prize, the same distinction Near to the Wild Heart claimed nine years later."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Consider the Lilies of the Field",
+   "author": "Erico Verissimo",
+   "note": "But his real breakthrough came in 1939, when Consider the Lilies of the Field sold a \u201cfabulous,\u201d and in Brazil unheard-of, sixty-two thousand copies.19"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Brazilian Literature: An Outline",
+   "author": "Erico Verissimo",
+   "note": "His increasing fame brought him an invitation from the State Department to visit the United States in 1941, followed in 1943 by an invitation to teach Brazilian literature at the University of California at Berkeley, where he stayed until 1945 and produced, in English, his short compendium Brazilian Literature. The book\u2019s beginning gives a good impression of the style that won him such a broad readership:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Time and the Wind",
+   "author": "Erico Verissimo",
+   "note": "Early in his career, Brazil\u2019s cultural hogen-mogens\u2014jealous, of course, of his success\u2014attacked his warm, accessible style, until they were silenced by the appearance in 1949 of the first installment of Time and the Wind."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "A Story about Clarice Lispector",
+   "author": "Jo\u00e3o Cabral de Melo Neto",
+   "note": "Jo\u00e3o Cabral remembered the incident in \u201cA Story about Clarice Lispector,\u201d composed shortly after she died."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Get\u00falio Vargas, My Father",
+   "author": "Alzira Vargas do Amaral Peixoto",
+   "note": "Alzira took an instant liking to Clarice Lispector, whom she had met on an earlier visit to Washington.16 Despite her redoubtable reputation, the ambassadress was devastated by her father\u2019s suicide. In Washington, perhaps as a way of working through her grief, she wrote a memoir, Get\u00falio Vargas, My Father, with Clarice\u2019s help."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Mystery of the Thinking Rabbit",
+   "author": "Clarice Lispector",
+   "note": "And Paulo, fed up with her writing for grown-ups, \u201cordered\u201d her to write him a story about their bunny, Jo\u00e3ozinho, published a decade later as The Mystery of the Thinking Rabbit."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Apple in the Dark",
+   "author": "Clarice Lispector",
+   "note": "Imagining that passage to the other side occupied her years in Washington, where she completed her longest, most complexly allegorical novel, The Apple in the Dark. Begun in Torquay and written in her suburban living room in Chevy Chase, the book describes, in poetic detail, a descent into madness."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "A Time to Meet",
+   "author": "Fernando Sabino",
+   "note": "Earlier that year, Silveira had scored a notable success with Fernando Sabino\u2019s own A Time to Meet, a kind of Brazilian Catcher in the Rye based on Fernando\u2019s teenage experiences in Minas Gerais."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Catcher in the Rye",
+   "author": "J. D. Salinger",
+   "note": "Earlier that year, Silveira had scored a notable success with Fernando Sabino\u2019s own A Time to Meet, a kind of Brazilian Catcher in the Rye based on Fernando\u2019s teenage experiences in Minas Gerais."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Smallest Woman in the World",
+   "author": "Clarice Lispector",
+   "note": "Fernando Sabino and Paulo Mendes Campos had recommended one of the new stories, \u201cThe Smallest Woman in the World.\u201d22 Alongside works by Ray Bradbury, W. H. Auden, Ernest Hemingway, and Carlos Lacerda\u2014 Samuel Wainer\u2019s archenemy\u2014this story appeared in Senhor\u2019s inaugural issue, March 1959."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Imitation of the Rose",
+   "author": "Clarice Lispector",
+   "note": "\u201cThe Imitation of the Rose\u201d captures the conundrum that had fascinated and tormented Clarice since childhood."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Body to Body",
+   "author": "Elisa Lispector",
+   "note": "Her sisters felt the distance, too. In Body to Body, the painful reckoning the lonely and insecure Elisa wrote after Clarice\u2019s death, a woman (Elisa) movingly writes to a man (Clarice) she has loved and lost:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Magic Mountain",
+   "author": "Thomas Mann",
+   "note": "She is rather large-boned fair and completely Oriental Russian-looking\u2014\u201cKhergis,\u201d I think is the race, something like that\u2014like the girl in \u201cThe Magic Mountain,\u201d I imagine \u2014but otherwise very Brazilian, and very shy."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Miss Algrave",
+   "author": "Clarice Lispector",
+   "note": "And she seems to have taken a kind of revenge on the other woman when, more than a decade later, she wrote a short story about an Englishwoman, \u201cMiss Algrave.\u201d"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Chronicle of the Murdered House",
+   "author": "L\u00facio Cardoso",
+   "note": "In 1959, he published his masterpiece, Chronicle of the Murdered House, a long Faulknerian novel of his native Minas Gerais, an attack on \u201cMinas, in its flesh and spirit,\u201d25 a meditation on good and evil and God complete with incest, homosexuality, and bestiality."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Moby-Dick",
+   "author": "Herman Melville",
+   "note": "In its ambition and eccentricity, in its sweeping redefinition of what a novel can be, The Passion According to G. H. recalls peculiar masterpieces such as Moby-Dick and Tristram Shandy."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Tristram Shandy",
+   "author": "Laurence Sterne",
+   "note": "In its ambition and eccentricity, in its sweeping redefinition of what a novel can be, The Passion According to G. H. recalls peculiar masterpieces such as Moby-Dick and Tristram Shandy."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Fifth Story",
+   "author": "Clarice Lispector",
+   "note": "By 1962, writing in Senhor, she had fictionalized the recipe as \u201cThe Fifth Story,\u201d which she then republished in 1964 in her collection The Foreign Legion."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Journey to Petr\u00f3polis",
+   "author": "Clarice Lispector",
+   "note": "There are older pieces, such as the beautiful and affecting \u201cJourney to Petr\u00f3polis,\u201d first published in a newspaper in 1949, and \u201cThe Burnt Sinner and the Harmonious Angels,\u201d the play she wrote in Bern."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Drawing a Boy",
+   "author": "Clarice Lispector",
+   "note": "In \u201cDrawing a Boy,\u201d she writes, \u201cOne day we will domesticate him as a human, and will be able to draw him. Since that is what we did with ourselves and with God.\u201d7"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Greatest Experience",
+   "author": "Clarice Lispector",
+   "note": "The three sentences of \u201cThe Greatest Experience\u201d sum up this question as well as Clarice ever would:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Egg and the Chicken",
+   "author": "Clarice Lispector",
+   "note": "One of Clarice\u2019s greatest stories, \u201cThe Egg and the Hen,\u201d appears in The Foreign Legion."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Bras\u00edlia: Five Days",
+   "author": "Clarice Lispector",
+   "note": "\u201cBras\u00edlia: Five Days\u201d is not a traditional essay, of course, but no other description of the city has ever come close to capturing its suffocating and enigmatic air."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Grande sert\u00e3o: veredas",
+   "author": "Jo\u00e3o Guimar\u00e3es Rosa",
+   "note": "When his masterpiece Grande sert\u00e3o: veredas came out in 1956, she told Fernando Sabino, \u201cI\u2019ve never seen anything like it! It\u2019s the most beautiful thing in a long time."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The World of Clarice Lispector",
+   "author": "Benedito Nunes",
+   "note": "In 1965, the first of what would become dozens of theatrical adaptations of her work appeared in Rio; in 1966, the first book about her was published, The World of Clarice Lispector, by the philosopher Benedito Nunes."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Time of Fruit",
+   "author": "N\u00e9lida Pi\u00f1on",
+   "note": "The next evening, N\u00e9lida was launching her first collection of stories, Time of Fruit, an occasion to which she had invited Clarice."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Discovering the World",
+   "author": "Clarice Lispector",
+   "note": "She wrote about her children, her friends, her maids, her childhood, her travels, so much so that Discovering the World, the posthumously published collection of her columns, is the closest thing to an autobiography that Clarice left."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Lysistrata",
+   "author": "Aristophanes",
+   "note": "M\u00e1rcio Moreira Alves, the congressman whose fiery declarations in front of the governor of Guanabara had so agitated Clarice, returned to Bras\u00edlia from S\u00e3o Paulo. There, in one of the theaters not yet shut down, he had seen Aristophanes\u2019s Lysistrata."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Gentle Panther",
+   "author": "Marly de Oliveira",
+   "note": "In June 1968, in a letter to Marly de Oliveira \u2014a fellow diplomatic spouse who had become close to Clarice when, in the early 1960s, she published a long series of articles examining and attacking some critics\u2019 readings of Clarice\u2019s work, and who in 1968 also published a long poem in Clarice\u2019s honor, The Gentle Panther22\u2014she asked her friend not to mention that she was seeing Kemper."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Stone Wall",
+   "author": "Elisa Lispector",
+   "note": "In 1962, with Clarice\u2019s encouragement, she had entered a contest sponsored by the publisher Jos\u00e9 Olympio, and the novel she submitted, The Stone Wall, won first prize out of 119 entries."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Thereza's Longest Day",
+   "author": "Elisa Lispector",
+   "note": "It was also later distinguished with a prize from the Brazilian Academy of Letters.7 In 1965, Thereza\u2019s Longest Day was published.8"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Covert Joy",
+   "author": "Clarice Lispector",
+   "note": "The book of stories Clarice published in 1971, Covert Joy, reflects a growing preoccupation with childhood."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Remains of Carnival",
+   "author": "Clarice Lispector",
+   "note": "\u201cRemains of Carnival\u201d is the story of the little girl dressed as a rose whose carnival was ruined by a crisis in her mother\u2019s health;"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "A Hundred Years of Pardon",
+   "author": "Clarice Lispector",
+   "note": "in \u201cA Hundred Years of Pardon\u201d Clarice remembers stealing roses from the gardens of Recife\u2019s well-to-do."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Clarice Lispector: Sketch for a Possible Portrait",
+   "author": "Olga Borelli",
+   "note": "Her posthumous memoir of her friend, Clarice Lispector: Sketch for a Possible Portrait, displays her writerly talents with concision and elegance.13"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Almost True",
+   "author": "Clarice Lispector",
+   "note": "This mutt\u2019s eccentricity gave him a wide reputation for being as extraordinary as his owner, who wrote about him in several books and even composed an entire book in his voice, a children\u2019s story called Almost True.17"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Dry Study of Horses",
+   "author": "Clarice Lispector",
+   "note": "Another great story, \u201cDry Study of Horses,\u201d is also abstract, and similarly is about animals."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Laura's Intimate Life",
+   "author": "Clarice Lispector",
+   "note": "But the best children\u2019s literature is scary, and in a book published in 1974, Laura\u2019s Intimate Life\u2014dedicated to, among others, Andr\u00e9a Azulay\u2014 Clarice does not spare the gore."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Picture of Dorian Gray",
+   "author": "Oscar Wilde",
+   "note": "For another publisher, she adapted classics for children, including the stories of Edgar Allan Poe and Oscar Wilde\u2019s The Picture of Dorian Gray."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Burning Lights",
+   "author": "Bella Chagall",
+   "note": "She also translated Burning Lights, the Yiddish memoir of Bella Chagall, Marc Chagall\u2019s first wife."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Interview with the Vampire",
+   "author": "Anne Rice",
+   "note": "There were the Poe stories and Dorian Gray, there were two novels by Agatha Christie, and there was Anne Rice\u2019s Interview with the Vampire.11"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "In Search of a Dignity",
+   "author": "Clarice Lispector",
+   "note": "The title of the first story, \u201cIn Search of a Dignity,\u201d refers to this attempt to find a new life for themselves once they have outlived their usefulness as wives and mothers."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Departure of the Train",
+   "author": "Clarice Lispector",
+   "note": "\u201cThe Departure of the Train,\u201d the next story, also shows an old woman trying in vain to revolt against the irrelevance that age has forced upon her."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Report on a Thing",
+   "author": "Clarice Lispector",
+   "note": "Clarice combines this playfulness with the abstraction of \u201cThe Egg and the Hen\u201d in the sparkling \u201cReport on a Thing,\u201d the thing being an alarm clock called Sveglia:"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Via Crucis of the Body",
+   "author": "Clarice Lispector",
+   "note": "She proved this with the bravura of The Via Crucis of the Body, the last of the three books she published in 1974."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Day after Day",
+   "author": "Clarice Lispector",
+   "note": "In the story \u201cDay after Day,\u201d she writes, \u201cWho knows if this book is going to add something to my oeuvre. My oeuvre be damned. I don\u2019t know why people think literature is so important. And as for my good name? it can be damned too, I have other things to worry about.\u201d14"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Body",
+   "author": "Clarice Lispector",
+   "note": "Clarice\u2019s tone ranges from the serious to the farcical, as in \u201cThe Body,\u201d in which two women who share a male lover kill him and bury him in the garden, where he provides excellent mulch for their roses."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Pig Latin",
+   "author": "Clarice Lispector",
+   "note": "\u201cPig Latin\u201d is a story about Cidinha, a prim English teacher from Minas Gerais, who is on a train to Rio de Janeiro."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Exorcist",
+   "author": "William Peter Blatty",
+   "note": "The year before, in Where Were You at Night, she had imagined a ditzy journalist calling up a friend: \u201cClaudia, sorry for calling so early on a Sunday! But I got up with a fabulous inspiration: I\u2019m going to write a book about Black Magic! No, I didn\u2019t read that book about the Exorcist, people said it was no good and I don\u2019t want everybody saying I copied it. Think about it. Human beings have always tried to communicate with the supernatural, from ancient Egypt with the secret of the Pyramids, to Greece with its gods, to Shakespeare in Hamlet. Well, I\u2019m going to do it too.\u201d18"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Hamlet",
+   "author": "William Shakespeare",
+   "note": "Think about it. Human beings have always tried to communicate with the supernatural, from ancient Egypt with the secret of the Pyramids, to Greece with its gods, to Shakespeare in Hamlet. Well, I\u2019m going to do it too.\u201d18"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Vision of Splendor",
+   "author": "Clarice Lispector",
+   "note": "In Vision of Splendor, an anthology of mainly older works she published in 1975, she wrote, \u201cIf I knew how to paint, I would struggle to manage to paint the complete shape of an egg.\u201d21"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Buffalo",
+   "author": "Clarice Lispector",
+   "note": "Looking at it, one might recall what a man said in Washington after reading \u201cThe Buffalo,\u201d included in Family Ties: \u201cHe said the whole story seemed to be made of entrails.\u201d24"
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "The Whole Body",
+   "author": "Clarice Lispector",
+   "note": "Early in the year, \u00c1lvaro Pacheco\u2019s Artenova had brought out a compilation of the interviews she had done through the years with notable Brazilians, under the title The Whole Body."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "I Ching",
+   "author": "Anonymous",
+   "note": "Early on, Clarice consulted the I Ching. \u201cWhat attitude should I take in 1976?\u201d she asked the ancient Chinese text."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Frankenstein",
+   "author": "Mary Shelley",
+   "note": "In these particulars, especially in the way Clarice reverses the creation story, Martin is related to that most famous figure of Jewish folklore, one Clarice surely knew from childhood: the Frankenstein-like Golem."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Hurricane over Cuba",
+   "author": "Jean-Paul Sartre",
+   "note": "Sartre charged them nothing, and the Edit\u00f4ra do Autor had its first title: Hurricane over Cuba."
+  },
+  {
+   "source": "Why This World: A Biography of Clarice Lispector",
+   "sourceAuthor": "Benjamin Moser",
+   "mentioned": "Faust",
+   "author": "Johann Wolfgang von Goethe",
+   "note": "\u201cTwo souls, alas! inhabit my breast\u201d: Faust\u2019s cry, the leitmotif of Hesse\u2019s Steppenwolf, might also serve as a motto of Near to the Wild Heart."
+  }
+ ]
+}
